@@ -1,0 +1,6 @@
+{
+  "brand": "MNC NOW",
+  "devices": [
+    {"model": "CYBORG001", "codename": "HP40A3", "name": "CYBORG001", "source": "google-play"}
+  ]
+}

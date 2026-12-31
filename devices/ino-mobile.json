@@ -1,0 +1,6 @@
+{
+  "brand": "iNO Mobile",
+  "devices": [
+    {"model": "iNO S9", "codename": "iNO_S9", "name": "S9", "source": "google-play"}
+  ]
+}

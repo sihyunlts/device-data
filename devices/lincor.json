@@ -1,0 +1,6 @@
+{
+  "brand": "Lincor",
+  "devices": [
+    {"model": "MWTerm311", "codename": "MWTerm311", "name": "MWTerm311", "source": "google-play"}
+  ]
+}

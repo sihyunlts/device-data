@@ -1,0 +1,13 @@
+{
+  "brand": "Docomo",
+  "devices": [
+    {"model": "d-01J", "codename": "d-01J", "name": "d-01J", "source": "google-play"},
+    {"model": "d-01K", "codename": "d-01K", "name": "d-01K", "source": "google-play"},
+    {"model": "d-02K", "codename": "d-02K", "name": "d-02K", "source": "google-play"},
+    {"model": "KS-6100", "codename": "KSTB6175", "name": "DOCOMO KS-6100", "source": "google-play"},
+    {"model": "F-06F", "codename": "F06F", "name": "F-06F", "source": "google-play"},
+    {"model": "TT01", "codename": "TT01", "name": "Japan", "source": "google-play"},
+    {"model": "N-08D", "codename": "N-08D", "name": "MEDIAS TAB UL N-08D", "source": "google-play"},
+    {"model": "TT02", "codename": "TT02", "name": "TT02", "source": "google-play"}
+  ]
+}

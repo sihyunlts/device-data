@@ -1,0 +1,6 @@
+{
+  "brand": "iFit",
+  "devices": [
+    {"model": "IFT1018", "codename": "IFT1018", "name": "IFT1018", "source": "google-play"}
+  ]
+}

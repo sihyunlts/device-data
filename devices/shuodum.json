@@ -1,0 +1,9 @@
+{
+  "brand": "Shuodum",
+  "devices": [
+    {"model": "X50_15EEA", "codename": "X50_15EEA", "name": "X50_15EEA", "source": "google-play"},
+    {"model": "X50_15US", "codename": "X50_15US", "name": "X50_15US", "source": "google-play"},
+    {"model": "X50_P80_15EEA", "codename": "X50_P80_15EEA", "name": "X50_P80_15EEA", "source": "google-play"},
+    {"model": "X50_P80_15US", "codename": "X50_P80_15US", "name": "X50_P80_15US", "source": "google-play"}
+  ]
+}

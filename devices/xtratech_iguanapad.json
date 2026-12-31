@@ -1,0 +1,6 @@
+{
+  "brand": "XTRATECH_IGUANAPAD",
+  "devices": [
+    {"model": "X8MT16", "codename": "X8MT16", "name": "X8MT16", "source": "google-play"}
+  ]
+}

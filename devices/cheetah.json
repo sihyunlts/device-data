@@ -1,0 +1,6 @@
+{
+  "brand": "CHEETAH",
+  "devices": [
+    {"model": "Diplomat", "codename": "Diplomat", "name": "Diplomat", "source": "google-play"}
+  ]
+}

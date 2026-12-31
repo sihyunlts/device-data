@@ -1,0 +1,27 @@
+{
+  "brand": "Mint",
+  "devices": [
+    {"model": "M4CR", "codename": "M4CR", "name": "Clover", "source": "google-play"},
+    {"model": "M4CRD", "codename": "M4CR", "name": "Clover", "source": "google-play"},
+    {"model": "Emerald_M55CR", "codename": "Emerald", "name": "Emerald", "source": "google-play"},
+    {"model": "Emerald_M55CRD", "codename": "Emerald", "name": "Emerald", "source": "google-play"},
+    {"model": "Mint Fox+", "codename": "Mint_Fox_Plus", "name": "M3CR2", "source": "google-play"},
+    {"model": "M4", "codename": "M4", "name": "M4", "source": "google-play"},
+    {"model": "Mint Clover+", "codename": "Mint_Clover_Plus", "name": "M4CR2", "source": "google-play"},
+    {"model": "M5", "codename": "MINT-M5", "name": "M5", "source": "google-play"},
+    {"model": "Mint_M55LD", "codename": "Mint_fire", "name": "M55LD", "source": "google-play"},
+    {"model": "Mint Fusion", "codename": "Mint_Fusion", "name": "Mint Fusion", "source": "google-play"},
+    {"model": "Mint Leo", "codename": "Mint_Leo", "name": "Mint Leo", "source": "google-play"},
+    {"model": "M341", "codename": "Mint_M341", "name": "MINT M341", "source": "google-play"},
+    {"model": "Mint_M341", "codename": "Mint_M341", "name": "MINT M341", "source": "google-play"},
+    {"model": "MINT Pandora", "codename": "MINT_Pandora", "name": "MINT Pandora", "source": "google-play"},
+    {"model": "Mint Triton", "codename": "Mint_Triton", "name": "Mint Triton", "source": "google-play"},
+    {"model": "Mint VirGo", "codename": "Mint_VirGo", "name": "Mint VirGo", "source": "google-play"},
+    {"model": "Legend", "codename": "MINT_LEGEND", "name": "MINT_LEGEND", "source": "google-play"},
+    {"model": "Pearl+_M5PD", "codename": "MINT_Pearl_plus", "name": "MINT_Pearl_plus", "source": "google-play"},
+    {"model": "MM5114G", "codename": "MM5114G", "name": "MM5514G", "source": "google-play"},
+    {"model": "Orion_DS", "codename": "Orion_DS", "name": "Orion_DS", "source": "google-play"},
+    {"model": "Pearl_Neo", "codename": "Pearl_Neo", "name": "Pearl_Neo", "source": "google-play"},
+    {"model": "ULTRAMINTT X5", "codename": "ULTRAMINTT_X5", "name": "ULTRAMINTT_X5", "source": "google-play"}
+  ]
+}

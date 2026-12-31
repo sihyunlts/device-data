@@ -1,0 +1,10 @@
+{
+  "brand": "AfriOne",
+  "devices": [
+    {"model": "ChampionPro", "codename": "ChampionPro", "name": "ChampionPro", "source": "google-play"},
+    {"model": "CYGNUS", "codename": "CYGNUS", "name": "CYGNUS", "source": "google-play"},
+    {"model": "CYGNUSX", "codename": "CYGNUSX", "name": "CYGNUSX", "source": "google-play"},
+    {"model": "Gravity Z2", "codename": "Gravity_Z2", "name": "Gravity Z2", "source": "google-play"},
+    {"model": "moxie", "codename": "moxie", "name": "moxie", "source": "google-play"}
+  ]
+}

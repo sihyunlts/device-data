@@ -1,0 +1,9 @@
+{
+  "brand": "iMACHINE",
+  "devices": [
+    {"model": "AP02 PLUS", "codename": "AP02_PLUS", "name": "iMACHINE AP02 PLUS", "source": "google-play"},
+    {"model": "AP12", "codename": "AP12", "name": "iMachine AP12", "source": "google-play"},
+    {"model": "i2", "codename": "i2", "name": "iMachine i2", "source": "google-play"},
+    {"model": "AP12", "codename": "MobilePOSTerminal", "name": "MobilePOSTerminal", "source": "google-play"}
+  ]
+}

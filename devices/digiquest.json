@@ -1,0 +1,9 @@
+{
+  "brand": "Digiquest",
+  "devices": [
+    {"model": "DigiquestEA", "codename": "GIU7720D", "name": "DigiquestEA", "source": "google-play"},
+    {"model": "Digiquest 2K Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "Digiquest 2K Android TV", "codename": "tamachi", "name": "Italy", "source": "google-play"},
+    {"model": "Digiquest 4K Android TV", "codename": "yeongdeungpo", "name": "Italy", "source": "google-play"}
+  ]
+}

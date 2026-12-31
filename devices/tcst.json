@@ -1,0 +1,6 @@
+{
+  "brand": "TCST",
+  "devices": [
+    {"model": "L7", "codename": "L7", "name": "L7", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "VOPLLS",
+  "devices": [
+    {"model": "G3", "codename": "himalaya", "name": "G3", "source": "google-play"},
+    {"model": "G7", "codename": "himalaya", "name": "G7", "source": "google-play"},
+    {"model": "Q6", "codename": "coorg", "name": "Q6", "source": "google-play"}
+  ]
+}

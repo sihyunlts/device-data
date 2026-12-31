@@ -1,0 +1,8 @@
+{
+  "brand": "Tpad",
+  "devices": [
+    {"model": "T255", "codename": "T255", "name": "T255", "source": "google-play"},
+    {"model": "Tpad-F45A", "codename": "Tpad-F45A", "name": "TPAD-F45A", "source": "google-play"},
+    {"model": "TPAD-T30B", "codename": "TPAD-T30B", "name": "TPAD-T30B_EEA", "source": "google-play"}
+  ]
+}

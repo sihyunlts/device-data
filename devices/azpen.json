@@ -1,0 +1,24 @@
+{
+  "brand": "AZPEN",
+  "devices": [
+    {"model": "A720", "codename": "wing-inet", "name": "A720", "source": "google-play"},
+    {"model": "A780", "codename": "A780", "name": "A780", "source": "google-play"},
+    {"model": "A780B", "codename": "A780B", "name": "A780B", "source": "google-play"},
+    {"model": "A780G", "codename": "A780G", "name": "A780G", "source": "google-play"},
+    {"model": "A780G", "codename": "A780G1", "name": "A780G1", "source": "google-play"},
+    {"model": "A780G1", "codename": "A780G1", "name": "A780G1", "source": "google-play"},
+    {"model": "A780G", "codename": "A780G2", "name": "A780G2", "source": "google-play"},
+    {"model": "A920", "codename": "wing-ibt", "name": "A920", "source": "google-play"},
+    {"model": "A1046G", "codename": "A1046G", "name": "A1046G", "source": "google-play"},
+    {"model": "A1052", "codename": "A1052", "name": "A1052", "source": "google-play"},
+    {"model": "A1080", "codename": "mid1032_mk_32", "name": "A1080", "source": "google-play"},
+    {"model": "A1080G", "codename": "A1080G", "name": "A1080G", "source": "google-play"},
+    {"model": "A1083", "codename": "A1083", "name": "A1083", "source": "google-play"},
+    {"model": "C-603", "codename": "C-603", "name": "C-603", "source": "google-play"},
+    {"model": "G680", "codename": "Blaze_8", "name": "G680", "source": "google-play"},
+    {"model": "G800", "codename": "G800", "name": "G800", "source": "google-play"},
+    {"model": "K749", "codename": "K749", "name": "K749", "source": "google-play"},
+    {"model": "K749B", "codename": "K749B", "name": "K749B", "source": "google-play"},
+    {"model": "K750", "codename": "K750", "name": "K750", "source": "google-play"}
+  ]
+}

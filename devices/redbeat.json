@@ -1,0 +1,17 @@
+{
+  "brand": "redbeat",
+  "devices": [
+    {"model": "D5", "codename": "D5", "name": "D5", "source": "google-play"},
+    {"model": "E3", "codename": "E3", "name": "E3", "source": "google-play"},
+    {"model": "redbeatA2", "codename": "redbeatA2", "name": "redbeatA2", "source": "google-play"},
+    {"model": "RG-TB10", "codename": "redbeatA2", "name": "redbeatA2", "source": "google-play"},
+    {"model": "A2L", "codename": "redbeatA2L", "name": "redbeatA2L", "source": "google-play"},
+    {"model": "B2", "codename": "redbeatB2", "name": "redbeatB2", "source": "google-play"},
+    {"model": "C1", "codename": "redbeatC1", "name": "redbeatC1", "source": "google-play"},
+    {"model": "redbeatC1", "codename": "redbeatC1", "name": "redbeatC1", "source": "google-play"},
+    {"model": "redbeat D5", "codename": "redbeatD5", "name": "redbeatD5", "source": "google-play"},
+    {"model": "I11", "codename": "redbeatM2", "name": "redbeatM2", "source": "google-play"},
+    {"model": "M2", "codename": "redbeatM2", "name": "redbeatM2", "source": "google-play"},
+    {"model": "redbeatM2", "codename": "redbeatM2", "name": "redbeatM2", "source": "google-play"}
+  ]
+}

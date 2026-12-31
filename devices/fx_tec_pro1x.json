@@ -1,0 +1,7 @@
+{
+  "brand": "Fx_tec_Pro1X",
+  "devices": [
+    {"model": "QX1050", "codename": "QX1050", "name": "QX1050", "source": "google-play"},
+    {"model": "QX1050", "codename": "QX1050", "name": "QX-1050", "source": "google-play"}
+  ]
+}

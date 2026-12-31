@@ -1,0 +1,7 @@
+{
+  "brand": "WeTap",
+  "devices": [
+    {"model": "WeTap_Y10", "codename": "WeTap_Y10", "name": "WeTap_Y10", "source": "google-play"},
+    {"model": "WeTap_Y10", "codename": "WeTap_Y10_EEA", "name": "WeTap_Y10_EEA", "source": "google-play"}
+  ]
+}

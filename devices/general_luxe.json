@@ -1,0 +1,9 @@
+{
+  "brand": "General_luxe",
+  "devices": [
+    {"model": "F17", "codename": "F17", "name": "F17", "source": "google-play"},
+    {"model": "F35", "codename": "F35", "name": "F35", "source": "google-play"},
+    {"model": "General Luxe E16", "codename": "gle16", "name": "General_Luxe_E16", "source": "google-play"},
+    {"model": "SHAHIN III", "codename": "Shahin_III", "name": "Shahin_III", "source": "google-play"}
+  ]
+}

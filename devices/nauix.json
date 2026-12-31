@@ -1,0 +1,6 @@
+{
+  "brand": "NAUIX",
+  "devices": [
+    {"model": "N803S", "codename": "N803S", "name": "N803S", "source": "google-play"}
+  ]
+}

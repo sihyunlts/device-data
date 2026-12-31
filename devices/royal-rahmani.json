@@ -1,0 +1,8 @@
+{
+  "brand": "Royal-rahmani",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "stanford", "name": "ROYALRAHMANI", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "ROYALRAHMANI", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"}
+  ]
+}

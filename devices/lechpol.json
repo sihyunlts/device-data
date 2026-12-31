@@ -1,0 +1,10 @@
+{
+  "brand": "Lechpol",
+  "devices": [
+    {"model": "KM1069", "codename": "EAGLE_1069", "name": "EAGLE1069", "source": "google-play"},
+    {"model": "LIVE4_KM0438", "codename": "LIVE4_KM0438", "name": "LIVE 4 KM0438", "source": "google-play"},
+    {"model": "KrugerMatz_LIVE4", "codename": "LIVE4_KM0439", "name": "LIVE 4 KM0439", "source": "google-play"},
+    {"model": "LIVE4_KM0439", "codename": "LIVE4_KM0439", "name": "LIVE 4 KM0439", "source": "google-play"},
+    {"model": "MOVE_6_mini", "codename": "MOVE_6_mini", "name": "MOVE 6 mini", "source": "google-play"}
+  ]
+}

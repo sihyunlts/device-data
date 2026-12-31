@@ -1,0 +1,9 @@
+{
+  "brand": "PicassoTab",
+  "devices": [
+    {"model": "PicassoTab A10", "codename": "A10", "name": "PicassoTab_A10", "source": "google-play"},
+    {"model": "PicassoTab X11", "codename": "X11", "name": "PicassoTab_X11", "source": "google-play"},
+    {"model": "PicassoTab_X11_2025", "codename": "PicassoTab_X11_2025", "name": "PicassoTab_X11_2025", "source": "google-play"},
+    {"model": "PicassoTab_Z13", "codename": "Z13", "name": "PicassoTab_Z13", "source": "google-play"}
+  ]
+}

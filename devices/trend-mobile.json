@@ -1,0 +1,14 @@
+{
+  "brand": "Trend Mobile",
+  "devices": [
+    {"model": "Trend Echo", "codename": "Trend_Echo", "name": "ECHO", "source": "google-play"},
+    {"model": "Lite 07", "codename": "Lite_07", "name": "Lite_07", "source": "google-play"},
+    {"model": "Meta 17", "codename": "Meta_17", "name": "Meta_17", "source": "google-play"},
+    {"model": "Prime 100", "codename": "Prime_100", "name": "Prime_100", "source": "google-play"},
+    {"model": "T5", "codename": "T5", "name": "T5", "source": "google-play"},
+    {"model": "Trend Prime 200", "codename": "Trend_Prime_200", "name": "Trend Prime 200", "source": "google-play"},
+    {"model": "Trend Lite 08", "codename": "Trend_Lite_08", "name": "Trend_Lite_08", "source": "google-play"},
+    {"model": "Trend Lite 08 s", "codename": "Trend_Lite_08_s", "name": "Trend_Lite_08_s", "source": "google-play"},
+    {"model": "TREND_T4", "codename": "TREND_T4", "name": "TREND_T4", "source": "google-play"}
+  ]
+}

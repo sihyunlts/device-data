@@ -1,0 +1,33 @@
+{
+  "brand": "Umax",
+  "devices": [
+    {"model": "7A_3G", "codename": "7A_3G", "name": "7A_3G", "source": "google-play"},
+    {"model": "7A_Plus", "codename": "7A_Plus", "name": "7A_Plus_eea", "source": "google-play"},
+    {"model": "7Qa_3G", "codename": "7Qa_3G", "name": "7Qa_3G", "source": "google-play"},
+    {"model": "8A_Plus", "codename": "8A_Plus_eea", "name": "8A_Plus_eea", "source": "google-play"},
+    {"model": "8C_LTE", "codename": "8C_LTE", "name": "8C_LTE", "source": "google-play"},
+    {"model": "8L_PLUS_EEA", "codename": "8L_PLUS_EEA", "name": "8L_PLUS_EEA", "source": "google-play"},
+    {"model": "10A_3G", "codename": "10A_3G", "name": "10A_3G", "source": "google-play"},
+    {"model": "10A_LTE_eea", "codename": "10A_LTE", "name": "10A_LTE_eea", "source": "google-play"},
+    {"model": "10C-LTE-A11", "codename": "10C-LTE-A11", "name": "10C-LTE-A11", "source": "google-play"},
+    {"model": "10C-PRO-LTE", "codename": "10C-PRO-LTE", "name": "10C-PRO-LTE", "source": "google-play"},
+    {"model": "10C_LTE", "codename": "10C_LTE", "name": "10C_LTE", "source": "google-play"},
+    {"model": "10L-PLUS", "codename": "10L-PLUS", "name": "10L-PLUS", "source": "google-play"},
+    {"model": "VisionBook_10Qa_3G", "codename": "10Qa_3G", "name": "10Qa_3G", "source": "google-play"},
+    {"model": "10T-LTE", "codename": "10T-LTE_EEA", "name": "10T-LTE_EEA", "source": "google-play"},
+    {"model": "11T-LTE-Pro", "codename": "11T-LTE-Pro_EEA", "name": "11T-LTE-Pro_EEA", "source": "google-play"},
+    {"model": "8Qa_3G", "codename": "8Qa_3G", "name": "MediaTek", "source": "google-play"},
+    {"model": "T8_3G", "codename": "T8_3G", "name": "T8_3G_eea", "source": "google-play"},
+    {"model": "U452TL", "codename": "U452TL", "name": "U452TL", "source": "google-play"},
+    {"model": "Premium 2K GTV", "codename": "tennoji", "name": "UMAX", "source": "google-play"},
+    {"model": "Ultra 4K GTV", "codename": "kaitak", "name": "UMAX", "source": "google-play"},
+    {"model": "UMAX4KAndroidTV", "codename": "shilin", "name": "Umax", "source": "google-play"},
+    {"model": "UMAX 4K Android TV", "codename": "seocho", "name": "UMAX", "source": "google-play"},
+    {"model": "visionbook P55 LTE", "codename": "visionbook_P55_LTE", "name": "UMAX", "source": "google-play"},
+    {"model": "VB_10Q_Plus", "codename": "VB_10Q_Plus", "name": "VisionBook10Q", "source": "google-play"},
+    {"model": "VisionBook_P50Plus_LTE", "codename": "P50Plus_LTE", "name": "VisionBook P50 Plus LTE", "source": "google-play"},
+    {"model": "VisionBook P55 X2 LTE", "codename": "VisionBook_P55_X2_LTE", "name": "VisionBook P55 X2 LTE", "source": "google-play"},
+    {"model": "Visionbook_10Q_Pro", "codename": "Visionbook_10Q_Pro", "name": "Visionbook_10Q_Pro", "source": "google-play"},
+    {"model": "VisionBook P55 LTE Pro", "codename": "VisionBook_P55_LTE_Pro", "name": "VisionBook_P55_LTE_Pro", "source": "google-play"}
+  ]
+}

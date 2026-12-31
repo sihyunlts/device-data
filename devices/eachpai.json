@@ -1,0 +1,8 @@
+{
+  "brand": "EACHPAI",
+  "devices": [
+    {"model": "86v", "codename": "86v", "name": "86v", "source": "google-play"},
+    {"model": "706", "codename": "706", "name": "706", "source": "google-play"},
+    {"model": "Q8", "codename": "Q8", "name": "Q8", "source": "google-play"}
+  ]
+}

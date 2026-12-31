@@ -1,0 +1,8 @@
+{
+  "brand": "Scanfrost",
+  "devices": [
+    {"model": "Scanfrost 2K Android TV", "codename": "martin", "name": "Nigeria", "source": "google-play"},
+    {"model": "Scanfrost TV", "codename": "marina", "name": "Nigeria", "source": "google-play"},
+    {"model": "Scanfrost TV", "codename": "nagata", "name": "Scanfrost TV", "source": "google-play"}
+  ]
+}

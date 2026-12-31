@@ -1,0 +1,11 @@
+{
+  "brand": "CHCNAV",
+  "devices": [
+    {"model": "HCE600", "codename": "HCE600", "name": "HCE600", "source": "google-play"},
+    {"model": "LT60", "codename": "LT60", "name": "LT60", "source": "google-play"},
+    {"model": "LT60", "codename": "LT60", "name": "LT60H", "source": "google-play"},
+    {"model": "LT700", "codename": "LT700", "name": "LT700", "source": "google-play"},
+    {"model": "LT800", "codename": "LT800", "name": "LT800", "source": "google-play"},
+    {"model": "LT800", "codename": "LT800", "name": "LT800H", "source": "google-play"}
+  ]
+}

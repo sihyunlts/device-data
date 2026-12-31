@@ -1,0 +1,12 @@
+{
+  "brand": "JoyStar",
+  "devices": [
+    {"model": "Joystar J6", "codename": "J6", "name": "J6", "source": "google-play"},
+    {"model": "A310 4G", "codename": "JoyStar_J10", "name": "JoyStar_J10", "source": "google-play"},
+    {"model": "JoyStar_J10", "codename": "JoyStar_J10", "name": "JoyStar_J10", "source": "google-play"},
+    {"model": "Joystar J16", "codename": "Joystar_J16", "name": "Joystar_J16", "source": "google-play"},
+    {"model": "Joystar_J16", "codename": "Joystar_J16", "name": "Joystar_J16", "source": "google-play"},
+    {"model": "K10", "codename": "Joystar_J16", "name": "Joystar_J16", "source": "google-play"},
+    {"model": "Pad12ultra", "codename": "Joystar_J16", "name": "Joystar_J16", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Most Computers",
+  "devices": [
+    {"model": "RevoYou", "codename": "RevoYou", "name": "Revo You", "source": "google-play"}
+  ]
+}

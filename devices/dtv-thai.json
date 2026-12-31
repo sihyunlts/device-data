@@ -1,0 +1,6 @@
+{
+  "brand": "DTV (Thai)",
+  "devices": [
+    {"model": "P3", "codename": "Digital_Life_P3", "name": "P3", "source": "google-play"}
+  ]
+}

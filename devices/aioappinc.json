@@ -1,0 +1,7 @@
+{
+  "brand": "AIOAPPInc",
+  "devices": [
+    {"model": "Kiosk", "codename": "Kiosk", "name": "k22", "source": "google-play"},
+    {"model": "T7", "codename": "T7", "name": "TSAI", "source": "google-play"}
+  ]
+}

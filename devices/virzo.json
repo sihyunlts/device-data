@@ -1,0 +1,12 @@
+{
+  "brand": "Virzo",
+  "devices": [
+    {"model": "V501C", "codename": "V501C", "name": "V501C", "source": "google-play"},
+    {"model": "V505c", "codename": "V505c", "name": "V505c", "source": "google-play"},
+    {"model": "V511", "codename": "V511", "name": "V511", "source": "google-play"},
+    {"model": "V608C", "codename": "V608_C", "name": "V608C", "source": "google-play"},
+    {"model": "V608C", "codename": "V608C", "name": "V608C", "source": "google-play"},
+    {"model": "VT701", "codename": "VT701", "name": "VT701", "source": "google-play"},
+    {"model": "VT1001", "codename": "VT1001", "name": "VT1001", "source": "google-play"}
+  ]
+}

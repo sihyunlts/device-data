@@ -1,0 +1,13 @@
+{
+  "brand": "Trifone",
+  "devices": [
+    {"model": "Passion1", "codename": "Passion1", "name": "Passion1", "source": "google-play"},
+    {"model": "Passion-1S", "codename": "Passion-1S", "name": "Passion-1S", "source": "google-play"},
+    {"model": "Passion-Plus", "codename": "Passion-Plus", "name": "Passion-Plus", "source": "google-play"},
+    {"model": "Passion_Pro", "codename": "Passion_Pro", "name": "Passion_Pro", "source": "google-play"},
+    {"model": "T-FASHION", "codename": "T-FASHION", "name": "T-FASHION", "source": "google-play"},
+    {"model": "TRI_POWER", "codename": "TRIFONE_TRI_POWER", "name": "TRI_POWER", "source": "google-play"},
+    {"model": "Trifone_X7", "codename": "Trifone_X7", "name": "Trifone_X7", "source": "google-play"},
+    {"model": "X701", "codename": "X701", "name": "X701", "source": "google-play"}
+  ]
+}

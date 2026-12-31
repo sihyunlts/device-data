@@ -1,0 +1,24 @@
+{
+  "brand": "Jinga",
+  "devices": [
+    {"model": "GoalPlus", "codename": "GoalPlus", "name": "GoalPlus", "source": "google-play"},
+    {"model": "Hit", "codename": "Hit", "name": "Jinga Hit", "source": "google-play"},
+    {"model": "Hit4G", "codename": "Hit4G", "name": "Jinga Hit4G", "source": "google-play"},
+    {"model": "Joy", "codename": "JI55A_189BW", "name": "Jinga Joy", "source": "google-play"},
+    {"model": "Pass4G", "codename": "JI50AG2_189HP", "name": "Jinga Pass4G", "source": "google-play"},
+    {"model": "JoyPRO", "codename": "JI55B_189BW", "name": "JoyPRO", "source": "google-play"},
+    {"model": "Neon", "codename": "Neon", "name": "Neon", "source": "google-play"},
+    {"model": "Optim4G", "codename": "Optim4G", "name": "Optim4G", "source": "google-play"},
+    {"model": "Optim4G", "codename": "Optim4G", "name": "Optim 4G", "source": "google-play"},
+    {"model": "Pass", "codename": "Pass", "name": "Pass", "source": "google-play"},
+    {"model": "Pass3G", "codename": "JI50AG1_189HP", "name": "Pass3G", "source": "google-play"},
+    {"model": "PassPlus", "codename": "JI55AG_189ID", "name": "Pass Plus", "source": "google-play"},
+    {"model": "PicassoNote", "codename": "PicassoNote", "name": "Picasso Note", "source": "google-play"},
+    {"model": "SmartPRO", "codename": "JI55_216M", "name": "SmartPRO", "source": "google-play"},
+    {"model": "Start", "codename": "JI50AG2_169HP", "name": "Start", "source": "google-play"},
+    {"model": "Start3G", "codename": "Start3G", "name": "Start 3G", "source": "google-play"},
+    {"model": "StartLTE", "codename": "JI50AG1_169HP", "name": "StartLTE", "source": "google-play"},
+    {"model": "Touch4G", "codename": "Touch4G", "name": "Touch 4G", "source": "google-play"},
+    {"model": "WinPRO", "codename": "WinPRO", "name": "WinPRO", "source": "google-play"}
+  ]
+}

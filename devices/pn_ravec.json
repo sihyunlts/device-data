@@ -1,0 +1,6 @@
+{
+  "brand": "PN_RAVEC",
+  "devices": [
+    {"model": "UTAB R1030", "codename": "PN_RAVEC_TABLETTE", "name": "PN_RAVEC_TABLETTE", "source": "google-play"}
+  ]
+}

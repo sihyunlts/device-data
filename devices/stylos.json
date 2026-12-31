@@ -1,0 +1,14 @@
+{
+  "brand": "Stylos",
+  "devices": [
+    {"model": "STTCE37", "codename": "STTCE37", "name": "STTCE37", "source": "google-play"},
+    {"model": "Tab2", "codename": "Tab2", "name": "Tab2", "source": "google-play"},
+    {"model": "Tab8", "codename": "Tab8", "name": "Tab8", "source": "google-play"},
+    {"model": "TAB8", "codename": "TAB8B", "name": "TAB8B", "source": "google-play"},
+    {"model": "Tab3", "codename": "TAB8F", "name": "TAB8F", "source": "google-play"},
+    {"model": "Tab104", "codename": "Tab104", "name": "Tab104", "source": "google-play"},
+    {"model": "TARISTAB2", "codename": "TARISTAB2", "name": "TARISTAB2", "source": "google-play"},
+    {"model": "TARISTAB3", "codename": "TARISTAB3", "name": "TARISTAB3", "source": "google-play"},
+    {"model": "TARISTAB4", "codename": "TARISTAB4", "name": "TARISTAB4", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "JMTMEDIA",
+  "devices": [
+    {"model": "e_Smart", "codename": "e_Smart", "name": "e_Smart", "source": "google-play"}
+  ]
+}

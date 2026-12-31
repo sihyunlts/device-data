@@ -1,0 +1,6 @@
+{
+  "brand": "Timor Telecom",
+  "devices": [
+    {"model": "V500", "codename": "V500", "name": "V500", "source": "google-play"}
+  ]
+}

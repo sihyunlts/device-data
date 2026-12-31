@@ -1,0 +1,23 @@
+{
+  "brand": "iRulu",
+  "devices": [
+    {"model": "X10", "codename": "octopus-masu", "name": "Irulu", "source": "google-play"},
+    {"model": "G36", "codename": "iRULU_G36", "name": "iRULU_G36", "source": "google-play"},
+    {"model": "L20", "codename": "L20", "name": "L20", "source": "google-play"},
+    {"model": "L21", "codename": "L21", "name": "L21", "source": "google-play"},
+    {"model": "P10", "codename": "P10", "name": "P10", "source": "google-play"},
+    {"model": "X4", "codename": "iRULU_X4", "name": "X4", "source": "google-play"},
+    {"model": "X18", "codename": "X18", "name": "X18", "source": "google-play"},
+    {"model": "X27", "codename": "X27", "name": "X27", "source": "google-play"},
+    {"model": "X37", "codename": "iRULU-X37", "name": "X37", "source": "google-play"},
+    {"model": "X40", "codename": "iRULU-X40", "name": "X40", "source": "google-play"},
+    {"model": "X47", "codename": "X47", "name": "X47", "source": "google-play"},
+    {"model": "X57", "codename": "iRULU_X57", "name": "X57", "source": "google-play"},
+    {"model": "X58", "codename": "iRULU-X58", "name": "X58", "source": "google-play"},
+    {"model": "X67", "codename": "iRULU_X67", "name": "X67", "source": "google-play"},
+    {"model": "X77", "codename": "X77", "name": "X77", "source": "google-play"},
+    {"model": "Y57", "codename": "iRULU_Y57", "name": "Y57", "source": "google-play"},
+    {"model": "Y57", "codename": "Y57", "name": "Y57", "source": "google-play"},
+    {"model": "Y57P", "codename": "Y57P", "name": "Y57P_EEA", "source": "google-play"}
+  ]
+}

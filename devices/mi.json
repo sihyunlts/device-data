@@ -1,0 +1,6 @@
+{
+  "brand": "Mi",
+  "devices": [
+    {"model": "M2012K11AI", "codename": "aliothin", "name": "Mi 11 X", "source": "google-play"}
+  ]
+}

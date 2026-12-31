@@ -1,0 +1,8 @@
+{
+  "brand": "CJHelloVision",
+  "devices": [
+    {"model": "GX-CJ680CL", "codename": "cj680cl", "name": "CJ680CL", "source": "google-play"},
+    {"model": "SX930C_CJ", "codename": "SX930C_CJ", "name": "Hello TV Smart", "source": "google-play"},
+    {"model": "kr101", "codename": "kr101", "name": "viewing", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Royaltek",
+  "devices": [
+    {"model": "FGAD", "codename": "FGAD", "name": "FGAD", "source": "google-play"}
+  ]
+}

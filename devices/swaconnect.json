@@ -1,0 +1,9 @@
+{
+  "brand": "SWACONNECT",
+  "devices": [
+    {"model": "SWA310", "codename": "SWA310", "name": "SWA310", "source": "google-play"},
+    {"model": "BCGA92", "codename": "SWA310", "name": "SWA310_NEU", "source": "google-play"},
+    {"model": "GMS_TAB10", "codename": "SWA310", "name": "SWA310_NEU", "source": "google-play"},
+    {"model": "SWA310", "codename": "SWA310", "name": "SWA310_NEU", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "brand": "Kiano",
+  "devices": [
+    {"model": "Elegance61P_EEA", "codename": "Elegance61P_EEA", "name": "Elegance61P_EEA", "source": "google-play"},
+    {"model": "Elegance_4_0_black", "codename": "Elegance_4_0_black", "name": "Elegance 4.0 black", "source": "google-play"},
+    {"model": "Elegance_5_1", "codename": "Elegance_5_1", "name": "Elegance 5.1", "source": "google-play"},
+    {"model": "ELEGANCE_5_1_PRO", "codename": "ELEGANCE_5_1_PRO", "name": "Elegance 5.1 Pro", "source": "google-play"},
+    {"model": "Elegance_5_5", "codename": "Elegance_5_5", "name": "Elegance 5.5", "source": "google-play"},
+    {"model": "Elegance_5_5_Pro", "codename": "Elegance_5_5_Pro", "name": "Elegance 5.5 Pro", "source": "google-play"},
+    {"model": "ELEGANCE 6", "codename": "ELEGANCE_6", "name": "ELEGANCE 6", "source": "google-play"},
+    {"model": "Slim_Tab_8", "codename": "Slim_Tab_8", "name": "Slim_Tab_8", "source": "google-play"}
+  ]
+}

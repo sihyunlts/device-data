@@ -1,0 +1,8 @@
+{
+  "brand": "Briotouch",
+  "devices": [
+    {"model": "BrioTouch", "codename": "t7_an400", "name": "IFP_ADPM", "source": "google-play"},
+    {"model": "BrioTouch_BR", "codename": "Interactive_Flat_Panel_ADPM", "name": "Interactive_Flat_Panel_ADPM", "source": "google-play"},
+    {"model": "ULTRA-PLUS-BR", "codename": "ULTRA-PLUS-BR", "name": "ULTRA-PLUS-BR", "source": "google-play"}
+  ]
+}

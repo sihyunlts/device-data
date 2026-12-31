@@ -1,0 +1,7 @@
+{
+  "brand": "ANFU",
+  "devices": [
+    {"model": "AF930", "codename": "AF930", "name": "AF930", "source": "google-play"},
+    {"model": "AF980", "codename": "AF980", "name": "AF980", "source": "google-play"}
+  ]
+}

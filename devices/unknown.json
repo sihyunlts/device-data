@@ -1,0 +1,8 @@
+{
+  "brand": "",
+  "devices": [
+    {"model": "FJL21", "codename": "FJL21", "name": "", "source": "google-play"},
+    {"model": "MediaPad 7 Youth 2", "codename": "hws7721g", "name": "", "source": "google-play"},
+    {"model": "Smartfren Andromax AD681H", "codename": "AD681H", "name": "", "source": "google-play"}
+  ]
+}

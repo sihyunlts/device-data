@@ -1,0 +1,7 @@
+{
+  "brand": "Fiesta Duo",
+  "devices": [
+    {"model": "iX", "codename": "iX", "name": "iX", "source": "google-play"},
+    {"model": "S6", "codename": "S6", "name": "S6", "source": "google-play"}
+  ]
+}

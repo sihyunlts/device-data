@@ -1,0 +1,6 @@
+{
+  "brand": "Nextbit",
+  "devices": [
+    {"model": "Robin", "codename": "ether", "name": "Robin", "source": "google-play"}
+  ]
+}

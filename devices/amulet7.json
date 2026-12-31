@@ -1,0 +1,7 @@
+{
+  "brand": "amulet7",
+  "devices": [
+    {"model": "P10SU_Plus", "codename": "P10SU_Plus", "name": "P10SU_Plus", "source": "google-play"},
+    {"model": "P10SU_Pro", "codename": "P10SU_Pro", "name": "P10SU_Pro", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "LEVIRTU",
+  "devices": [
+    {"model": "M128-EEA", "codename": "M128-EEA", "name": "M128-EEA", "source": "google-play"},
+    {"model": "M309-EEA", "codename": "M309-EEA", "name": "M309-EEA", "source": "google-play"},
+    {"model": "M893-EEA", "codename": "M893-EEA", "name": "M893-EEA", "source": "google-play"}
+  ]
+}

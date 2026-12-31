@@ -1,0 +1,8 @@
+{
+  "brand": "EZYSMART",
+  "devices": [
+    {"model": "Nexus", "codename": "Nexus", "name": "Nexus", "source": "google-play"},
+    {"model": "Vision 1", "codename": "Vision_1", "name": "Vision 1", "source": "google-play"},
+    {"model": "Vision_Pro", "codename": "Vision_Pro", "name": "Zechin - Windriver", "source": "google-play"}
+  ]
+}

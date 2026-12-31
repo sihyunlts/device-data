@@ -1,0 +1,9 @@
+{
+  "brand": "DOUNDY",
+  "devices": [
+    {"model": "DA10", "codename": "DA10", "name": "DA10", "source": "google-play"},
+    {"model": "DH10Kids", "codename": "DH10XS", "name": "DH10XS", "source": "google-play"},
+    {"model": "DH10XS", "codename": "DH10XS", "name": "DH10XS", "source": "google-play"},
+    {"model": "DK10", "codename": "rk3562_ugo", "name": "DK10", "source": "google-play"}
+  ]
+}

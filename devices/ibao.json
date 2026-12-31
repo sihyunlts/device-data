@@ -1,0 +1,6 @@
+{
+  "brand": "iBao",
+  "devices": [
+    {"model": "iS1", "codename": "iS1", "name": "iS1", "source": "google-play"}
+  ]
+}

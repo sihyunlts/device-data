@@ -1,0 +1,13 @@
+{
+  "brand": "Dtac",
+  "devices": [
+    {"model": "dtac_Phone_S2", "codename": "dtacPhoneS2", "name": "dtac_Phone_S2", "source": "google-play"},
+    {"model": "dtacPhoneS3", "codename": "dtacPhoneS3", "name": "dtacPhoneS3", "source": "google-play"},
+    {"model": "dtacPhoneT3", "codename": "dtacPhoneT3", "name": "dtacPhoneT3", "source": "google-play"},
+    {"model": "dtacPhoneM2", "codename": "dtacPhoneM2", "name": "Phone M2", "source": "google-play"},
+    {"model": "dtac_Phone_S2", "codename": "dtacPhoneS2", "name": "Phone S2", "source": "google-play"},
+    {"model": "dtacPhoneS3", "codename": "dtacPhoneS3", "name": "Phone S3", "source": "google-play"},
+    {"model": "dtacPhoneT2", "codename": "dtacPhoneT2", "name": "Phone T2", "source": "google-play"},
+    {"model": "dtacPhoneX3", "codename": "dtacPhoneX3", "name": "Phone X3", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "AQHH",
+  "devices": [
+    {"model": "A75", "codename": "A75", "name": "A75", "source": "google-play"}
+  ]
+}

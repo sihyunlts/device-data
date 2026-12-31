@@ -1,0 +1,7 @@
+{
+  "brand": "carp(IN)",
+  "devices": [
+    {"model": "carp 2K Android TV", "codename": "lasalle", "name": "carp 2K Android TV", "source": "google-play"},
+    {"model": "carp 4K Android TV", "codename": "kenton", "name": "carp 4K Android TV", "source": "google-play"}
+  ]
+}

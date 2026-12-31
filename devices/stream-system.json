@@ -1,0 +1,12 @@
+{
+  "brand": "Stream System",
+  "devices": [
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R3G", "codename": "R3_GTV", "name": "R3_GTV", "source": "google-play"},
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"},
+    {"model": "R4G", "codename": "R4_GTV", "name": "R4_GTV", "source": "google-play"},
+    {"model": "R6G", "codename": "vileparle", "name": "vileparle", "source": "google-play"}
+  ]
+}

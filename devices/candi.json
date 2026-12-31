@@ -1,0 +1,8 @@
+{
+  "brand": "Candi",
+  "devices": [
+    {"model": "Blaze", "codename": "Blaze", "name": "Blaze", "source": "google-play"},
+    {"model": "M671M3", "codename": "Candi_M671M3", "name": "Cola S", "source": "google-play"},
+    {"model": "M671M4", "codename": "Candi_M671M4", "name": "Cola S 4G", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "brand": "Fero",
+  "devices": [
+    {"model": "Fero A4001 Plus 2019", "codename": "A4001_Plus_2019", "name": "A4001 Plus 2019", "source": "google-play"},
+    {"model": "A5000", "codename": "A5000", "name": "A5000", "source": "google-play"},
+    {"model": "A5003", "codename": "A5003", "name": "A5003", "source": "google-play"},
+    {"model": "A5003", "codename": "A5003_512", "name": "A5003", "source": "google-play"},
+    {"model": "A5500", "codename": "A5500", "name": "A5500", "source": "google-play"},
+    {"model": "Royale Y2", "codename": "Royale_Y2", "name": "FERO ROYALE Y2", "source": "google-play"},
+    {"model": "Fero Vibe", "codename": "Fero_Vibe", "name": "Fero Vibe", "source": "google-play"},
+    {"model": "Power 3", "codename": "Power_3", "name": "POWER 3", "source": "google-play"},
+    {"model": "Royale A1", "codename": "Royale_A1", "name": "Royale A1", "source": "google-play"},
+    {"model": "Royale_X2", "codename": "Royale_X2", "name": "Royale X2", "source": "google-play"},
+    {"model": "Royale Y2 Lite", "codename": "Royale_Y2_Lite", "name": "Royale Y2 Lite", "source": "google-play"}
+  ]
+}

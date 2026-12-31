@@ -1,0 +1,7 @@
+{
+  "brand": "EJBOARD",
+  "devices": [
+    {"model": "EB-Q_series", "codename": "oversea_v", "name": "EJ_IFPD", "source": "google-play"},
+    {"model": "EP_Series", "codename": "rk3588_t", "name": "EJ_IFPD", "source": "google-play"}
+  ]
+}

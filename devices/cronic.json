@@ -1,0 +1,8 @@
+{
+  "brand": "CRONIC",
+  "devices": [
+    {"model": "CT-M11", "codename": "CT-M11", "name": "CT-M11", "source": "google-play"},
+    {"model": "CT-T15G", "codename": "CT-T15G", "name": "CT-T15G", "source": "google-play"},
+    {"model": "Tab 20 Kids", "codename": "Tab_20_Kids", "name": "Tab_20_Kids", "source": "google-play"}
+  ]
+}

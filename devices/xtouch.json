@@ -1,0 +1,22 @@
+{
+  "brand": "xTouch",
+  "devices": [
+    {"model": "A4", "codename": "XTOUCH_A4", "name": "A4", "source": "google-play"},
+    {"model": "XTOUCH_A5", "codename": "A5", "name": "A5", "source": "google-play"},
+    {"model": "E4", "codename": "E4", "name": "E4", "source": "google-play"},
+    {"model": "E5", "codename": "E5", "name": "E5", "source": "google-play"},
+    {"model": "S10", "codename": "S10", "name": "S10", "source": "google-play"},
+    {"model": "S20", "codename": "S20", "name": "S20", "source": "google-play"},
+    {"model": "S40", "codename": "S40", "name": "S40", "source": "google-play"},
+    {"model": "X9_16GB", "codename": "X9_16GB", "name": "X9", "source": "google-play"},
+    {"model": "X10", "codename": "X10", "name": "X10", "source": "google-play"},
+    {"model": "X40", "codename": "X40", "name": "X40", "source": "google-play"},
+    {"model": "XBot Junior", "codename": "XBot_Junior", "name": "XBot Junior", "source": "google-play"},
+    {"model": "X Bot Senior", "codename": "XBot_Senior", "name": "XBOT_SENIOR", "source": "google-play"},
+    {"model": "XBot_Senior", "codename": "XBot_Senior", "name": "XBOT_SENIOR", "source": "google-play"},
+    {"model": "XP10_4G", "codename": "XP10_4G", "name": "XP10_4G", "source": "google-play"},
+    {"model": "XP10_Wifi", "codename": "XP10_Wifi", "name": "XP10_Wifi", "source": "google-play"},
+    {"model": "XTouch X", "codename": "XTouch_X", "name": "XTOUCH X", "source": "google-play"},
+    {"model": "XTOUCH X10", "codename": "XTOUCH_X10", "name": "XTOUCH X10", "source": "google-play"}
+  ]
+}

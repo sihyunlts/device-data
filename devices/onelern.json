@@ -1,0 +1,7 @@
+{
+  "brand": "OneLern",
+  "devices": [
+    {"model": "OneLernDB009", "codename": "OneLernDB009", "name": "OneLernDB009", "source": "google-play"},
+    {"model": "OneLernDB010", "codename": "OneLernDB010", "name": "OneLernDB010", "source": "google-play"}
+  ]
+}

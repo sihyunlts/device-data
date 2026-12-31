@@ -1,0 +1,13 @@
+{
+  "brand": "IKALL",
+  "devices": [
+    {"model": "Z13", "codename": "I_KALL_Z13", "name": "I KALL Z13", "source": "google-play"},
+    {"model": "IKALL", "codename": "IKALL", "name": "IKALL", "source": "google-play"},
+    {"model": "K510", "codename": "K510", "name": "K510", "source": "google-play"},
+    {"model": "N4", "codename": "N4", "name": "N4", "source": "google-play"},
+    {"model": "N5", "codename": "N5", "name": "N5", "source": "google-play"},
+    {"model": "S3", "codename": "S3", "name": "S3", "source": "google-play"},
+    {"model": "Z19", "codename": "Z19", "name": "Z19", "source": "google-play"},
+    {"model": "Z20", "codename": "Z20", "name": "Z20", "source": "google-play"}
+  ]
+}

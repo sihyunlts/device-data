@@ -1,0 +1,8 @@
+{
+  "brand": "Brandcode",
+  "devices": [
+    {"model": "L1f-pluss", "codename": "L1f_pluss", "name": "L1f-pluss", "source": "google-play"},
+    {"model": "L1Fa", "codename": "L1Fa", "name": "L1Fa", "source": "google-play"},
+    {"model": "L5F_pro", "codename": "L5F_pro", "name": "L5F_pro", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "LIAONING YIYATONG",
+  "devices": [
+    {"model": "DS2310-70LP", "codename": "DISNEY_Tablet_PC", "name": "DISNEY_Tablet_PC", "source": "google-play"},
+    {"model": "X10", "codename": "IRULU_MID", "name": "IRULU_MID", "source": "google-play"}
+  ]
+}

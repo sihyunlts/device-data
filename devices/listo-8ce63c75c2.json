@@ -1,0 +1,7 @@
+{
+  "brand": "LISTO",
+  "devices": [
+    {"model": "LISTO Android TV", "codename": "yeongdeungpo", "name": "France, Belgium, Germany, The Netherlands, Italy, Spain, Portugal", "source": "google-play"},
+    {"model": "LISTO Android TV", "codename": "tamachi", "name": "Rumania", "source": "google-play"}
+  ]
+}

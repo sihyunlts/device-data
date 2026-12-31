@@ -1,0 +1,14 @@
+{
+  "brand": "LUCOMS",
+  "devices": [
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "LUCMOS", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "LUCOMS", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "LUCOMS", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "LUCOMS", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "LUCOMS", "source": "google-play"},
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "sindorim", "name": "UHD Android TV", "source": "google-play"}
+  ]
+}

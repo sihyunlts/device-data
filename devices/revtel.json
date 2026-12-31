@@ -1,0 +1,6 @@
+{
+  "brand": "Revtel",
+  "devices": [
+    {"model": "R45", "codename": "Revel_R45", "name": "R45", "source": "google-play"}
+  ]
+}

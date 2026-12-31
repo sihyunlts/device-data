@@ -1,0 +1,7 @@
+{
+  "brand": "ATOL",
+  "devices": [
+    {"model": "Smart_Slim_Plus", "codename": "t50p", "name": "Smart.Slim Plus", "source": "google-play"},
+    {"model": "Smart_Prime", "codename": "t150", "name": "Smart_Prime", "source": "google-play"}
+  ]
+}

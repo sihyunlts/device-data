@@ -1,0 +1,9 @@
+{
+  "brand": "V7",
+  "devices": [
+    {"model": "BUV7TBLT10A", "codename": "BUV7TBLT10A", "name": "BUV7TBLT10A", "source": "google-play"},
+    {"model": "IFP03V7PRO", "codename": "rk3588_t", "name": "IFPXX03-V7PRO", "source": "google-play"},
+    {"model": "IFPO3V7PRO", "codename": "rk3588_t", "name": "IFPXX03-V7PRO", "source": "google-play"},
+    {"model": "V7 Zyro", "codename": "zyro", "name": "Zyro", "source": "google-play"}
+  ]
+}

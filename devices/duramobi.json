@@ -1,0 +1,6 @@
+{
+  "brand": "duraMOBI",
+  "devices": [
+    {"model": "DK66", "codename": "DK66", "name": "DK66", "source": "google-play"}
+  ]
+}

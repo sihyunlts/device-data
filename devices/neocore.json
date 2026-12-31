@@ -1,0 +1,9 @@
+{
+  "brand": "neocore",
+  "devices": [
+    {"model": "NEOCORE-E2S", "codename": "NEOCORE-E2S", "name": "NEOCORE-E2S", "source": "google-play"},
+    {"model": "neocore E1-2", "codename": "neocore_E1_2_eea", "name": "neocore_E1_2", "source": "google-play"},
+    {"model": "NEOCORE_E2", "codename": "NEOCORE_E2", "name": "NEOCORE_E2", "source": "google-play"},
+    {"model": "neocore_N1G1", "codename": "neocore_N1G1", "name": "neocore_N1G1", "source": "google-play"}
+  ]
+}

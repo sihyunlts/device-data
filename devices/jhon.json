@@ -1,0 +1,6 @@
+{
+  "brand": "jHon",
+  "devices": [
+    {"model": "H800", "codename": "H800", "name": "H800", "source": "google-play"}
+  ]
+}

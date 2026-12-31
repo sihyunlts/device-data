@@ -1,0 +1,7 @@
+{
+  "brand": "Weimei",
+  "devices": [
+    {"model": "WEIMEI_NEON2", "codename": "WEIMEI_NEON2", "name": "WEIMEI NEON2", "source": "google-play"},
+    {"model": "weplus_3", "codename": "weplus_3", "name": "weplus 3", "source": "google-play"}
+  ]
+}

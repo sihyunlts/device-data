@@ -1,0 +1,6 @@
+{
+  "brand": "Life mobile",
+  "devices": [
+    {"model": "LM1", "codename": "LM1", "name": "LM1", "source": "google-play"}
+  ]
+}

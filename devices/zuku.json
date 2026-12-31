@@ -1,0 +1,7 @@
+{
+  "brand": "ZUKU",
+  "devices": [
+    {"model": "A151", "codename": "A155", "name": "A151", "source": "google-play"},
+    {"model": "DV8330-T2", "codename": "DV8330-T2", "name": "DV8330-T2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "brand": "X-View",
+  "devices": [
+    {"model": "AMBER_KIDS", "codename": "AMBER_KIDS", "name": "AMBER_KIDS", "source": "google-play"},
+    {"model": "Bears", "codename": "Bears", "name": "Bears", "source": "google-play"},
+    {"model": "FTB13", "codename": "FTB13", "name": "FTB13", "source": "google-play"},
+    {"model": "Kids10", "codename": "Kids10", "name": "Kids10", "source": "google-play"},
+    {"model": "PRO_BOOK", "codename": "PRO_BOOK", "name": "PRO_BOOK", "source": "google-play"},
+    {"model": "Probook_E_L-10", "codename": "Probook_E_L-10", "name": "Probook_E_L-10", "source": "google-play"},
+    {"model": "Probook_E_M-10", "codename": "Probook_E_M-10", "name": "Probook_E_M-10", "source": "google-play"},
+    {"model": "Proton_Amber_HD", "codename": "Proton_Amber_HD", "name": "PROTON_AMBER_HD", "source": "google-play"},
+    {"model": "Proton_Helium_Max", "codename": "Proton_Helium_Max", "name": "Proton_Helium_Max", "source": "google-play"},
+    {"model": "Proton_Neon", "codename": "Proton_Neon", "name": "Proton_Neon", "source": "google-play"},
+    {"model": "Proton_Tungsten_Max", "codename": "Proton_Tungsten_Max", "name": "Proton_Tungsten_Max", "source": "google-play"},
+    {"model": "Q7", "codename": "Q7", "name": "Q7", "source": "google-play"},
+    {"model": "Q10", "codename": "Q10", "name": "Q10", "source": "google-play"},
+    {"model": "Q11", "codename": "Q11", "name": "Q11", "source": "google-play"},
+    {"model": "Quantum_Q7s", "codename": "Quantum_Q7s", "name": "Quantum_Q7s", "source": "google-play"},
+    {"model": "Quantum_Q7s_Plus", "codename": "Quantum_Q7s_Plus", "name": "Quantum_Q7s_Plus", "source": "google-play"},
+    {"model": "QUANTUM_Q10X", "codename": "QUANTUM_Q10X", "name": "QUANTUM_Q10X", "source": "google-play"},
+    {"model": "Tablet7_X_View", "codename": "Tablet7_X_View", "name": "Tablet7_X_View", "source": "google-play"},
+    {"model": "Tablet10_X-View", "codename": "Tablet10_X_View", "name": "Tablet10_X-View", "source": "google-play"},
+    {"model": "X-ViewTablet7", "codename": "X-ViewTablet7", "name": "X-View", "source": "google-play"},
+    {"model": "X-ViewGamer10", "codename": "X-ViewGamer10", "name": "X-ViewGamer10", "source": "google-play"},
+    {"model": "X-ViewTablet10", "codename": "X-ViewTablet10", "name": "X-ViewTablet10", "source": "google-play"},
+    {"model": "X-ViewTablet", "codename": "X_ViewTablet10", "name": "X_ViewTablet10", "source": "google-play"},
+    {"model": "XRB15", "codename": "XRB15", "name": "XRB15", "source": "google-play"},
+    {"model": "Xview_tablet_7", "codename": "Xview_tablet_7", "name": "Xview_tablet_7", "source": "google-play"},
+    {"model": "ZPB17", "codename": "ZPB17", "name": "ZPB17", "source": "google-play"},
+    {"model": "ZPB18", "codename": "ZPB18", "name": "ZPB18", "source": "google-play"}
+  ]
+}

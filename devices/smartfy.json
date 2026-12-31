@@ -1,0 +1,10 @@
+{
+  "brand": "Smartfy",
+  "devices": [
+    {"model": "T101S", "codename": "T101S", "name": "T101S", "source": "google-play"},
+    {"model": "T701", "codename": "T701", "name": "T701", "source": "google-play"},
+    {"model": "T701S", "codename": "T701S", "name": "T701S", "source": "google-play"},
+    {"model": "T702", "codename": "T702", "name": "T702", "source": "google-play"},
+    {"model": "T702S", "codename": "T702S", "name": "T702S", "source": "google-play"}
+  ]
+}

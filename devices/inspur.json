@@ -1,0 +1,6 @@
+{
+  "brand": "Inspur",
+  "devices": [
+    {"model": "start.ca IPBS9510", "codename": "S905", "name": "start.ca IPBS9510", "source": "google-play"}
+  ]
+}

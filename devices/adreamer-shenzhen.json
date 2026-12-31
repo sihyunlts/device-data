@@ -1,0 +1,13 @@
+{
+  "brand": "Adreamer (Shenzhen)",
+  "devices": [
+    {"model": "KidsPad10X", "codename": "KidsPad10X", "name": "KidsPad10X", "source": "google-play"},
+    {"model": "KidsPad_7", "codename": "KidsPad_7", "name": "KidsPad_7", "source": "google-play"},
+    {"model": "LeoPad20", "codename": "LeoPad20", "name": "LeoPad20", "source": "google-play"},
+    {"model": "LeoPad 10X", "codename": "LeoPad_10X", "name": "LeoPad 10X", "source": "google-play"},
+    {"model": "Libra PAD", "codename": "Libra_PAD", "name": "Libra PAD", "source": "google-play"},
+    {"model": "TH10", "codename": "TH10", "name": "TH10", "source": "google-play"},
+    {"model": "TH10_Tab", "codename": "TH10_Tab", "name": "TH10_Tab", "source": "google-play"},
+    {"model": "VirgoPad 10 Plus", "codename": "VirgoPad_10_Plus", "name": "VirgoPad 10 Plus", "source": "google-play"}
+  ]
+}

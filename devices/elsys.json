@@ -1,0 +1,7 @@
+{
+  "brand": "Elsys",
+  "devices": [
+    {"model": "ETRI01", "codename": "SEI103", "name": "ETRI01", "source": "google-play"},
+    {"model": "ETRI02", "codename": "tai", "name": "ETRI02", "source": "google-play"}
+  ]
+}

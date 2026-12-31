@@ -1,0 +1,8 @@
+{
+  "brand": "Uniqcell",
+  "devices": [
+    {"model": "UNI 10X", "codename": "UNI_10X", "name": "UNI 10X", "source": "google-play"},
+    {"model": "UNI_GO", "codename": "UNI_GO", "name": "UNI GO", "source": "google-play"},
+    {"model": "UNI X", "codename": "UNI_X", "name": "UNI X", "source": "google-play"}
+  ]
+}

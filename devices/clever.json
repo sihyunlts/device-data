@@ -1,0 +1,7 @@
+{
+  "brand": "CLEVER",
+  "devices": [
+    {"model": "C45", "codename": "C45", "name": "C45", "source": "google-play"},
+    {"model": "T45", "codename": "T45", "name": "T45", "source": "google-play"}
+  ]
+}

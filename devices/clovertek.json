@@ -1,0 +1,7 @@
+{
+  "brand": "CLOVERTEK",
+  "devices": [
+    {"model": "G65", "codename": "G65", "name": "G65", "source": "google-play"},
+    {"model": "P101", "codename": "P101", "name": "P101", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "Telia",
+  "devices": [
+    {"model": "DV8919X-EE", "codename": "DV8919X-KET", "name": "DV8919X-KET", "source": "google-play"},
+    {"model": "DV8919X-LT", "codename": "DV8919-KLT", "name": "DV8919X-LT", "source": "google-play"},
+    {"model": "Telia Nordic STB", "codename": "DV8919-KST", "name": "Telia Nordic STB", "source": "google-play"},
+    {"model": "Telia Play Box", "codename": "DV9865-KST", "name": "Telia Nordic STB", "source": "google-play"}
+  ]
+}

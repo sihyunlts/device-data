@@ -1,0 +1,11 @@
+{
+  "brand": "MULTYNET",
+  "devices": [
+    {"model": "MULTYNET TV G2K", "codename": "dongnae", "name": "MULTYNET TV G2K", "source": "google-play"},
+    {"model": "MULTYNET 2K SMART TV", "codename": "nagata", "name": "Pakistan", "source": "google-play"},
+    {"model": "MULTYNET 4K SMART TV", "codename": "marina", "name": "Pakistan", "source": "google-play"},
+    {"model": "MULTYNET FHD Android TV", "codename": "tamachi", "name": "Pakistan", "source": "google-play"},
+    {"model": "MULTYNET UHD Android TV", "codename": "yeongdeungpo", "name": "Pakistan", "source": "google-play"},
+    {"model": "MULTYNET TV G4K", "codename": "sepolia", "name": "Parkistan", "source": "google-play"}
+  ]
+}

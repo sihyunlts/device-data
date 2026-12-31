@@ -1,0 +1,12 @@
+{
+  "brand": "Win (VE)",
+  "devices": [
+    {"model": "M3", "codename": "M3", "name": "M3", "source": "google-play"},
+    {"model": "M5", "codename": "M5", "name": "M5", "source": "google-play"},
+    {"model": "M5plus", "codename": "M5plus", "name": "M5plus", "source": "google-play"},
+    {"model": "N4", "codename": "N4", "name": "N4", "source": "google-play"},
+    {"model": "N4plus", "codename": "N4plus", "name": "N4plus", "source": "google-play"},
+    {"model": "Q7", "codename": "Q7", "name": "Q7", "source": "google-play"},
+    {"model": "Q9", "codename": "Q9", "name": "Q9", "source": "google-play"}
+  ]
+}

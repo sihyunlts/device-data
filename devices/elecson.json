@@ -1,0 +1,7 @@
+{
+  "brand": "Elecson",
+  "devices": [
+    {"model": "Meeplus_1", "codename": "Meeplus_1", "name": "Meeplus_1", "source": "google-play"},
+    {"model": "Prime X", "codename": "PrimeX1", "name": "Prime X", "source": "google-play"}
+  ]
+}

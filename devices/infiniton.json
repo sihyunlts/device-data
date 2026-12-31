@@ -1,0 +1,12 @@
+{
+  "brand": "INFINITON",
+  "devices": [
+    {"model": "Infiniton2KAndroidTV", "codename": "bruno", "name": "Infiniton", "source": "google-play"},
+    {"model": "Infiniton4KAndroidTV", "codename": "shilin", "name": "Infiniton", "source": "google-play"},
+    {"model": "INFINITON 2K Smart TV", "codename": "nagata", "name": "INFINITON 2K SMART TV", "source": "google-play"},
+    {"model": "INFINITON Google TV", "codename": "dongnae", "name": "INFINITON Google TV", "source": "google-play"},
+    {"model": "INFINITON 4K Smart TV", "codename": "marina", "name": "INITON 4K SMART TV", "source": "google-play"},
+    {"model": "INFINITON Android TV", "codename": "tamachi", "name": "SPAIN, MOROCCO, PORTUGAL", "source": "google-play"},
+    {"model": "INFINITON Android TV", "codename": "yeongdeungpo", "name": "SPAIN, MOROCCO, PORTUGAL", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "NOVOJOY",
+  "devices": [
+    {"model": "NV10", "codename": "NV10", "name": "NV10", "source": "google-play"}
+  ]
+}

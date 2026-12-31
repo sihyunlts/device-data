@@ -1,0 +1,7 @@
+{
+  "brand": "MiiA",
+  "devices": [
+    {"model": "TA10CA1", "codename": "TA10CA1_2", "name": "MiiA", "source": "google-play"},
+    {"model": "MT-733G", "codename": "MT-733G", "name": "MT-733G", "source": "google-play"}
+  ]
+}

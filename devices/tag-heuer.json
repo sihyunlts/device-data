@@ -1,0 +1,12 @@
+{
+  "brand": "TAG Heuer",
+  "devices": [
+    {"model": "TAG Heuer", "codename": "glacier", "name": "Connected", "source": "google-play"},
+    {"model": "TAG Heuer", "codename": "orbital", "name": "Connected 2020", "source": "google-play"},
+    {"model": "TAG Heuer", "codename": "oxygen42", "name": "Connected Calibre E4 42mm", "source": "google-play"},
+    {"model": "TAG Heuer", "codename": "oxygen45", "name": "Connected Calibre E4 45mm", "source": "google-play"},
+    {"model": "TAG Heuer", "codename": "spectralite", "name": "Connected Modular 41", "source": "google-play"},
+    {"model": "TAG Heuer", "codename": "anthracite", "name": "Connected Modular 45", "source": "google-play"},
+    {"model": "TAG Heuer", "codename": "anthracite", "name": "Connected Modular 45 (China)", "source": "google-play"}
+  ]
+}

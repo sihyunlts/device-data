@@ -1,0 +1,7 @@
+{
+  "brand": "Maxzz",
+  "devices": [
+    {"model": "TA-04", "codename": "TA-04", "name": "TA-04", "source": "google-play"},
+    {"model": "TA-05", "codename": "TA-05", "name": "TA-05", "source": "google-play"}
+  ]
+}

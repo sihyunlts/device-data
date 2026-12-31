@@ -1,0 +1,7 @@
+{
+  "brand": "PARTNER MOBILE",
+  "devices": [
+    {"model": "E22", "codename": "E22", "name": "E22", "source": "google-play"},
+    {"model": "EV1 PRO", "codename": "EV1_PRO", "name": "EV1_PRO", "source": "google-play"}
+  ]
+}

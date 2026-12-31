@@ -1,0 +1,12 @@
+{
+  "brand": "Winmax",
+  "devices": [
+    {"model": "PolarH4", "codename": "PolarH4", "name": "PolarH4", "source": "google-play"},
+    {"model": "TIGER X4", "codename": "TIGER_X4", "name": "Tiger X4", "source": "google-play"},
+    {"model": "TIGER X7", "codename": "TIGER_X7", "name": "TIGER X7", "source": "google-play"},
+    {"model": "Tiger X12", "codename": "Tiger_X12", "name": "Tiger X12", "source": "google-play"},
+    {"model": "TIGER_X10", "codename": "TIGER_X10", "name": "Tiger_X10", "source": "google-play"},
+    {"model": "X40", "codename": "X40", "name": "x40", "source": "google-play"},
+    {"model": "X50", "codename": "X50", "name": "X50", "source": "google-play"}
+  ]
+}

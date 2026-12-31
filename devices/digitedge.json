@@ -1,0 +1,9 @@
+{
+  "brand": "DigitEdge",
+  "devices": [
+    {"model": "Pad12_pro", "codename": "Pad12_pro", "name": "Pad12_pro", "source": "google-play"},
+    {"model": "Pad12_ultra", "codename": "Pad12_ultra", "name": "Pad12_ultra", "source": "google-play"},
+    {"model": "Pad12pro", "codename": "Pad12pro", "name": "Pad12pro", "source": "google-play"},
+    {"model": "Pad12ultra", "codename": "Pad12ultra", "name": "Pad12ultra", "source": "google-play"}
+  ]
+}

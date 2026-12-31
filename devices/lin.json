@@ -1,0 +1,6 @@
+{
+  "brand": "Lin",
+  "devices": [
+    {"model": "LINTAB_TB701", "codename": "LINTAB_TB701", "name": "LIN", "source": "google-play"}
+  ]
+}

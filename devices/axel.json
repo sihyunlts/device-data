@@ -1,0 +1,6 @@
+{
+  "brand": "AXEL",
+  "devices": [
+    {"model": "AX_PRO", "codename": "AX_PRO", "name": "AX_PRO", "source": "google-play"}
+  ]
+}

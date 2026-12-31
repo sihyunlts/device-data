@@ -1,0 +1,13 @@
+{
+  "brand": "Wings",
+  "devices": [
+    {"model": "W1", "codename": "W1", "name": "W1", "source": "google-play"},
+    {"model": "W4", "codename": "W4", "name": "W4", "source": "google-play"},
+    {"model": "W4", "codename": "W4", "name": "W4 EEA", "source": "google-play"},
+    {"model": "W6", "codename": "W6", "name": "W6", "source": "google-play"},
+    {"model": "W7", "codename": "W7", "name": "W7", "source": "google-play"},
+    {"model": "W7", "codename": "W7_Q", "name": "W7 Q", "source": "google-play"},
+    {"model": "W7", "codename": "W7_Q", "name": "W7_Q_EEA", "source": "google-play"},
+    {"model": "WX", "codename": "WX", "name": "WX", "source": "google-play"}
+  ]
+}

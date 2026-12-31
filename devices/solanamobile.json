@@ -1,0 +1,6 @@
+{
+  "brand": "solanamobile",
+  "devices": [
+    {"model": "Seeker", "codename": "seeker", "name": "Seeker", "source": "google-play"}
+  ]
+}

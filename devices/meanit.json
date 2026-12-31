@@ -1,0 +1,27 @@
+{
+  "brand": "MeanIT",
+  "devices": [
+    {"model": "C4", "codename": "C4", "name": "C4", "source": "google-play"},
+    {"model": "K17", "codename": "K17", "name": "K17", "source": "google-play"},
+    {"model": "meanIT_C80C81", "codename": "meanIT_C80C81", "name": "meanIT C80C81", "source": "google-play"},
+    {"model": "meanIT X4", "codename": "meanIT_X4", "name": "meanIT X4", "source": "google-play"},
+    {"model": "meanIT X10", "codename": "meanIT-X10", "name": "meanIT-X10", "source": "google-play"},
+    {"model": "meanIT_C10C11", "codename": "meanIT_C10C11", "name": "meanIT_C10C11", "source": "google-play"},
+    {"model": "meanIT_K7", "codename": "meanIT_K7", "name": "meanIT_K7", "source": "google-play"},
+    {"model": "meanIT_K20", "codename": "meanIT_K20", "name": "meanIT_K20", "source": "google-play"},
+    {"model": "meanit K28", "codename": "meanit_K28_EEA", "name": "meanit_K28_EEA", "source": "google-play"},
+    {"model": "meanIT_X1", "codename": "meanIT_X1", "name": "meanIT_X1", "source": "google-play"},
+    {"model": "meanIT_X6", "codename": "meanIT_X6", "name": "meanIT_X6", "source": "google-play"},
+    {"model": "meanIT_X20", "codename": "meanIT_X20", "name": "meanIT_X20", "source": "google-play"},
+    {"model": "MeanIt_X30", "codename": "MeanIt_X30_EEA", "name": "MeanIt_X30", "source": "google-play"},
+    {"model": "meanIT_X40", "codename": "meanIT_X40_EEA", "name": "meanIT_X40", "source": "google-play"},
+    {"model": "meanit X50", "codename": "meanit_X50_EEA", "name": "meanit_X50_EEA", "source": "google-play"},
+    {"model": "meanIT K10", "codename": "MTAB32_EEA", "name": "MTAB32_EEA", "source": "google-play"},
+    {"model": "MeanIT PK81", "codename": "PK81", "name": "PK81", "source": "google-play"},
+    {"model": "PK81", "codename": "PK81", "name": "PK81", "source": "google-play"},
+    {"model": "PP101", "codename": "PP101", "name": "PP101", "source": "google-play"},
+    {"model": "START_S5", "codename": "START_S5", "name": "START_S5", "source": "google-play"},
+    {"model": "X3", "codename": "X3", "name": "X3", "source": "google-play"},
+    {"model": "Smartphone_X5", "codename": "Smartphone_X5", "name": "X5", "source": "google-play"}
+  ]
+}

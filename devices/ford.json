@@ -1,0 +1,6 @@
+{
+  "brand": "Ford",
+  "devices": [
+    {"model": "Omni8", "codename": "Omni8", "name": "Omni 8", "source": "google-play"}
+  ]
+}

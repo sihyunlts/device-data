@@ -1,0 +1,11 @@
+{
+  "brand": "Syco",
+  "devices": [
+    {"model": "RS-403", "codename": "RS-403", "name": "RS-403_EEA", "source": "google-play"},
+    {"model": "SYCO RS-442", "codename": "RS-442_EEA", "name": "RS-442_EEA", "source": "google-play"},
+    {"model": "SYCO RT_402", "codename": "RT_402", "name": "RT-402", "source": "google-play"},
+    {"model": "SYCO RS-404", "codename": "GQ3112SH3", "name": "SYCO RS-404", "source": "google-play"},
+    {"model": "SYCO RS-441", "codename": "SYCO_RS-441", "name": "SYCO_RS-441", "source": "google-play"},
+    {"model": "SYCO RT-401", "codename": "SYCO_RT-401", "name": "SYCO_RT-401", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "LINNEX",
+  "devices": [
+    {"model": "LI22", "codename": "LI22", "name": "LI22", "source": "google-play"},
+    {"model": "LX18 Pro Max", "codename": "LX18_Pro_Max", "name": "LX18_Pro_Max", "source": "google-play"},
+    {"model": "LX18 Pro Max", "codename": "LX18_Pro_Max", "name": "LX18_Pro_Max_BD", "source": "google-play"}
+  ]
+}

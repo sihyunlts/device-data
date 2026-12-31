@@ -1,0 +1,24 @@
+{
+  "brand": "Telenor",
+  "devices": [
+    {"model": "Elite57", "codename": "Elite57", "name": "Elite57", "source": "google-play"},
+    {"model": "Infinity_a2", "codename": "b3680", "name": "Infinity a2", "source": "google-play"},
+    {"model": "Infinity_e2", "codename": "i6379", "name": "Infinity e2", "source": "google-play"},
+    {"model": "Infinity_e3", "codename": "Infinity_e3", "name": "Infinity e3", "source": "google-play"},
+    {"model": "Infinity_K", "codename": "Infinity_K", "name": "Infinity K", "source": "google-play"},
+    {"model": "Infinity_k2", "codename": "Infinity_k2", "name": "Infinity k2", "source": "google-play"},
+    {"model": "Infinity_a", "codename": "Telenor_Infinity_a", "name": "Infinity_a", "source": "google-play"},
+    {"model": "Infinity_e", "codename": "Telenor_Infinity_e", "name": "Infinity_e", "source": "google-play"},
+    {"model": "Infinity i", "codename": "TELENOR_Infinity_i", "name": "Infinity_i", "source": "google-play"},
+    {"model": "Telenor K530", "codename": "Telenor_K530", "name": "K530", "source": "google-play"},
+    {"model": "Telenor N940", "codename": "Telenor_N940", "name": "N940", "source": "google-play"},
+    {"model": "Telenor_Smart", "codename": "Telenor_Smart", "name": "Smart", "source": "google-play"},
+    {"model": "Telenor_Smart_4G", "codename": "Telenor_Smart_4G", "name": "Smart4G", "source": "google-play"},
+    {"model": "SmartII", "codename": "SmartII", "name": "Smart II", "source": "google-play"},
+    {"model": "SmartPlusII", "codename": "SmartPlusII", "name": "Smart plus II", "source": "google-play"},
+    {"model": "Streaming Dongle", "codename": "DV6113Z-KST", "name": "Stream Dongle", "source": "google-play"},
+    {"model": "T-We Boks III", "codename": "KSTB7277", "name": "T-We Boks III", "source": "google-play"},
+    {"model": "Telenor Mediahubb", "codename": "vip5702w_tn", "name": "Telenor Mediahubb", "source": "google-play"},
+    {"model": "Infinity_i4", "codename": "V51", "name": "V51", "source": "google-play"}
+  ]
+}

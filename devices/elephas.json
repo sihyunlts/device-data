@@ -1,0 +1,6 @@
+{
+  "brand": "ELEPHAS",
+  "devices": [
+    {"model": "K350", "codename": "himalaya", "name": "K350", "source": "google-play"}
+  ]
+}

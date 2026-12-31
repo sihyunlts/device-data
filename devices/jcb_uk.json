@@ -1,0 +1,6 @@
+{
+  "brand": "JCB_UK",
+  "devices": [
+    {"model": "JCB TP231", "codename": "JCB_TP231", "name": "JCB_TP231", "source": "google-play"}
+  ]
+}

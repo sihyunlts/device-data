@@ -1,0 +1,16 @@
+{
+  "brand": "FOLG",
+  "devices": [
+    {"model": "FOLG GT 10", "codename": "FOLG_GT_10", "name": "FOLG_GT_10", "source": "google-play"},
+    {"model": "S20", "codename": "FOLG_Tab_10s", "name": "FOLG_Tab_10s", "source": "google-play"},
+    {"model": "Folg Sky 1", "codename": "FT01", "name": "FT01", "source": "google-play"},
+    {"model": "FT02", "codename": "FT02", "name": "FT02", "source": "google-play"},
+    {"model": "FOLG GT 12 PRO", "codename": "FOLG_GT_12_PRO", "name": "GT_1201", "source": "google-play"},
+    {"model": "FOLG GT 12", "codename": "FOLG_GT_12", "name": "GT_1202", "source": "google-play"},
+    {"model": "KidS Prime 1", "codename": "KS20", "name": "KS20", "source": "google-play"},
+    {"model": "S18", "codename": "S18", "name": "S18", "source": "google-play"},
+    {"model": "S19", "codename": "S19", "name": "S19", "source": "google-play"},
+    {"model": "FOLG TAB 10", "codename": "FOLG_TAB_10", "name": "S20", "source": "google-play"},
+    {"model": "S30", "codename": "S30", "name": "S30", "source": "google-play"}
+  ]
+}

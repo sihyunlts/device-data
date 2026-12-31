@@ -1,0 +1,11 @@
+{
+  "brand": "Grunhelm",
+  "devices": [
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "GT9HD32", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "GT9UHD", "source": "google-play"},
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "Geniatech",
+  "devices": [
+    {"model": "ATV495MAX", "codename": "enjoytv", "name": "ATV495MAX", "source": "google-play"},
+    {"model": "Enjoy TV Quad-Core Box", "codename": "ATV581", "name": "Enjoy TV Quad-Core Box", "source": "google-play"},
+    {"model": "ATV495MAX", "codename": "enjoytv", "name": "EnjoyTV", "source": "google-play"},
+    {"model": "ATV598MAX", "codename": "enjoytv_hybrid", "name": "Enjoytv_hybrid", "source": "google-play"}
+  ]
+}

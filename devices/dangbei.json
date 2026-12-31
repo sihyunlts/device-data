@@ -1,0 +1,10 @@
+{
+  "brand": "Dangbei",
+  "devices": [
+    {"model": "DBD04A", "codename": "karjat", "name": "D7", "source": "google-play"},
+    {"model": "DBD05A", "codename": "munnar", "name": "D7 Pro", "source": "google-play"},
+    {"model": "DBOD02", "codename": "himalaya", "name": "DBOD02", "source": "google-play"},
+    {"model": "DBOX02", "codename": "khandala", "name": "DBOX02", "source": "google-play"},
+    {"model": "DBPADGO1", "codename": "DBPADGO1", "name": "DBPADGO1", "source": "google-play"}
+  ]
+}

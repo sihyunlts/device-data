@@ -1,0 +1,6 @@
+{
+  "brand": "Mobily",
+  "devices": [
+    {"model": "MDB342X", "codename": "qnbml", "name": "MDB342X", "source": "google-play"}
+  ]
+}

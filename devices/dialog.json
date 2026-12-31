@@ -1,0 +1,9 @@
+{
+  "brand": "Dialog",
+  "devices": [
+    {"model": "4K Android Hybrid", "codename": "DV8829_Dialog", "name": "4K Android Hybrid", "source": "google-play"},
+    {"model": "N9106H_B", "codename": "N9106H_B_Dialog", "name": "N9106H_B", "source": "google-play"},
+    {"model": "SEI103DL", "codename": "SEI103", "name": "SEI103DL", "source": "google-play"},
+    {"model": "N9106H_B", "codename": "N9106H_B_Dialog", "name": "Sri Lanka", "source": "google-play"}
+  ]
+}

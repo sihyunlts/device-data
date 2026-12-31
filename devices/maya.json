@@ -1,0 +1,6 @@
+{
+  "brand": "MAYA",
+  "devices": [
+    {"model": "P4", "codename": "P4", "name": "P4", "source": "google-play"}
+  ]
+}

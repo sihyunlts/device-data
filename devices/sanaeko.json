@@ -1,0 +1,6 @@
+{
+  "brand": "Sanaeko",
+  "devices": [
+    {"model": "FX9", "codename": "SANAEKO", "name": "FX9", "source": "google-play"}
+  ]
+}

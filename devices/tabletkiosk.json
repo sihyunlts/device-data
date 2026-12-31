@@ -1,0 +1,6 @@
+{
+  "brand": "TabletKiosk",
+  "devices": [
+    {"model": "TK80", "codename": "TK80", "name": "TK80", "source": "google-play"}
+  ]
+}

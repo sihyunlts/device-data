@@ -1,0 +1,6 @@
+{
+  "brand": "SMART +",
+  "devices": [
+    {"model": "Smartplus", "codename": "S40_PLUS", "name": "S40_PLUS", "source": "google-play"}
+  ]
+}

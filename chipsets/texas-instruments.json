@@ -1,0 +1,9 @@
+{
+  "brand": "Texas Instruments",
+  "chipsets": [
+    {"model": "OMAP4430", "name": "OMAP 4430", "source": "manual"},
+    {"model": "OMAP4440", "name": "OMAP 4440", "source": "manual"},
+    {"model": "OMAP4460", "name": "OMAP 4460", "source": "manual"},
+    {"model": "OMAP4470", "name": "OMAP 4470", "source": "manual"}
+  ]
+}

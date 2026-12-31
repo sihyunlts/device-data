@@ -1,0 +1,10 @@
+{
+  "brand": "K-Lite,",
+  "devices": [
+    {"model": "K-Lite F1+4G", "codename": "K_Lite_F1_4G", "name": "F1+4G", "source": "google-play"},
+    {"model": "K-LITE_NEXT_M1", "codename": "K-LITE_NEXT_M1", "name": "K-LITE NEXT M1", "source": "google-play"},
+    {"model": "K-Lite TAB X", "codename": "KLITE_TAB_Z", "name": "KLITE_TAB_Z", "source": "google-play"},
+    {"model": "K-Lite TAB Z", "codename": "KLITE_TAB_Z", "name": "TAB Z", "source": "google-play"},
+    {"model": "TAB_ALPHA", "codename": "TAB_ALPHA", "name": "TAB_ALPHA", "source": "google-play"}
+  ]
+}

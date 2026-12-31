@@ -1,0 +1,15 @@
+{
+  "brand": "MASTERTECH",
+  "devices": [
+    {"model": "77-EV", "codename": "77-EV", "name": "77-EV", "source": "google-play"},
+    {"model": "M2M-3T", "codename": "M2M-3T", "name": "M2M-3T", "source": "google-play"},
+    {"model": "MASTERTECH GOOGLE TV", "codename": "elliniko", "name": "MASTERTECH", "source": "google-play"},
+    {"model": "MASTERTECH GOOGLE TV", "codename": "jagalchi", "name": "MASTERTECH", "source": "google-play"},
+    {"model": "MASTERTECH GOOGLE TV", "codename": "lavender", "name": "MASTERTECH", "source": "google-play"},
+    {"model": "MASTERTECH GOOGLE TV", "codename": "mountbaker", "name": "MASTERTECH", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"},
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"}
+  ]
+}

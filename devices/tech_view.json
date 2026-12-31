@@ -1,0 +1,6 @@
+{
+  "brand": "TECH_VIEW",
+  "devices": [
+    {"model": "Tab_80_pro", "codename": "Tab_80_pro", "name": "Tab_80_pro", "source": "google-play"}
+  ]
+}

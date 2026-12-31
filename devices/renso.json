@@ -1,0 +1,6 @@
+{
+  "brand": "RENSO",
+  "devices": [
+    {"model": "NEP N1", "codename": "NEP_N1", "name": "NEP N1", "source": "google-play"}
+  ]
+}

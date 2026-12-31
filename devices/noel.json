@@ -1,0 +1,6 @@
+{
+  "brand": "Noel",
+  "devices": [
+    {"model": "MBW100", "codename": "MBW100", "name": "MBW100", "source": "google-play"}
+  ]
+}

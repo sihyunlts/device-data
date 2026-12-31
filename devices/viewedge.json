@@ -1,0 +1,7 @@
+{
+  "brand": "VIEWEDGE",
+  "devices": [
+    {"model": "Viewedge Tab 11", "codename": "V11", "name": "V11", "source": "google-play"},
+    {"model": "Viewedge Tab 11", "codename": "V11", "name": "V11_EEA", "source": "google-play"}
+  ]
+}

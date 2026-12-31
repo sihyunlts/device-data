@@ -1,0 +1,7 @@
+{
+  "brand": "Volt Mobile",
+  "devices": [
+    {"model": "v7", "codename": "v7", "name": "v7", "source": "google-play"},
+    {"model": "VOLT_SV451_Vision", "codename": "VOLT_SV451_Vision", "name": "VOLT_SV451_Vision", "source": "google-play"}
+  ]
+}

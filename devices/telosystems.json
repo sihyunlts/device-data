@@ -1,0 +1,13 @@
+{
+  "brand": "TeloSystems",
+  "devices": [
+    {"model": "TE580P", "codename": "TE580P", "name": "TE580P", "source": "google-play"},
+    {"model": "TE580PS", "codename": "TE580PS", "name": "TE580PS", "source": "google-play"},
+    {"model": "TE590P", "codename": "TE590P_U", "name": "TE590P", "source": "google-play"},
+    {"model": "TE590P_E", "codename": "TE590P_E", "name": "TE590P", "source": "google-play"},
+    {"model": "TE590P_O", "codename": "TE590P_O", "name": "TE590P", "source": "google-play"},
+    {"model": "TE590P", "codename": "TE590P_U", "name": "Telo_TE590P", "source": "google-play"},
+    {"model": "TELO_TE610", "codename": "TELO_TE610", "name": "TELO_TE610", "source": "google-play"},
+    {"model": "TELO_TE610_O", "codename": "TELO_TE610_O", "name": "TELO_TE610_O", "source": "google-play"}
+  ]
+}

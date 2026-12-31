@@ -1,0 +1,11 @@
+{
+  "brand": "MLINK",
+  "devices": [
+    {"model": "M707", "codename": "M707", "name": "M707", "source": "google-play"},
+    {"model": "M761", "codename": "M761", "name": "M761", "source": "google-play"},
+    {"model": "M808", "codename": "M808", "name": "M808", "source": "google-play"},
+    {"model": "M809", "codename": "M809", "name": "M809", "source": "google-play"},
+    {"model": "M5013", "codename": "M5013", "name": "M5013", "source": "google-play"},
+    {"model": "M6501", "codename": "M6501B", "name": "M6501B", "source": "google-play"}
+  ]
+}

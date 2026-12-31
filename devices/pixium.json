@@ -1,0 +1,7 @@
+{
+  "brand": "PIXIUM",
+  "devices": [
+    {"model": "X7", "codename": "PIXIUM_X7", "name": "PIXIUM_X7", "source": "google-play"},
+    {"model": "X6", "codename": "PIXIUM_X6", "name": "X6", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "PeopleLink",
+  "devices": [
+    {"model": "AILiveBoard-Core", "codename": "AILiveBoard-Core", "name": "AILiveBoard-Core", "source": "google-play"},
+    {"model": "Pro Series", "codename": "AILiveBoard-Pro", "name": "AILiveBoard-Pro", "source": "google-play"}
+  ]
+}

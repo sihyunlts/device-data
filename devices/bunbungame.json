@@ -1,0 +1,7 @@
+{
+  "brand": "Bunbungame",
+  "devices": [
+    {"model": "KALOS", "codename": "FG6Q_N", "name": "KALOS", "source": "google-play"},
+    {"model": "MiSS", "codename": "MiSS", "name": "MiSS", "source": "google-play"}
+  ]
+}

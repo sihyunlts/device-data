@@ -1,0 +1,7 @@
+{
+  "brand": "ENDO Lighting",
+  "devices": [
+    {"model": "FX438NA", "codename": "FX438NA", "name": "FX438NA", "source": "google-play"},
+    {"model": "FX-438N", "codename": "FX_438N", "name": "FX_438N", "source": "google-play"}
+  ]
+}

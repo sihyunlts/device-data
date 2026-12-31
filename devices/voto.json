@@ -1,0 +1,11 @@
+{
+  "brand": "Voto",
+  "devices": [
+    {"model": "V9", "codename": "VOTO_V9", "name": "V9", "source": "google-play"},
+    {"model": "VOTO V2", "codename": "VOTO_V2", "name": "VOTO V2", "source": "google-play"},
+    {"model": "VOTO V2i", "codename": "VOTO_V2i", "name": "VOTO V2i`", "source": "google-play"},
+    {"model": "VOTO V3", "codename": "VOTO_V3", "name": "VOTO V3", "source": "google-play"},
+    {"model": "VOTO V5X", "codename": "VOTO_V5X", "name": "Voto V5X", "source": "google-play"},
+    {"model": "VX", "codename": "VX", "name": "VX", "source": "google-play"}
+  ]
+}

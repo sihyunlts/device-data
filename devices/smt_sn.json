@@ -1,0 +1,7 @@
+{
+  "brand": "SMT_SN",
+  "devices": [
+    {"model": "CRUSH_X565", "codename": "CRUSH_X565", "name": "CRUSH X565", "source": "google-play"},
+    {"model": "CRUSH_X565", "codename": "CRUSH_X565", "name": "CRUSH_X565", "source": "google-play"}
+  ]
+}

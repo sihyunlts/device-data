@@ -1,0 +1,8 @@
+{
+  "brand": "Evermyth",
+  "devices": [
+    {"model": "KB1008", "codename": "KB1008", "name": "KB1008_EEA", "source": "google-play"},
+    {"model": "KB1009", "codename": "KB1009", "name": "KB1009", "source": "google-play"},
+    {"model": "KB1009", "codename": "KB1009", "name": "KB1009_EEA", "source": "google-play"}
+  ]
+}

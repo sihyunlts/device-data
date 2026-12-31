@@ -1,0 +1,32 @@
+{
+  "brand": "Laser",
+  "devices": [
+    {"model": "GRAND", "codename": "GRAND", "name": "GRAND", "source": "google-play"},
+    {"model": "MID-10A16B-404", "codename": "MID-10A16B-404", "name": "MID-10A16B-404", "source": "google-play"},
+    {"model": "MID-104GB-968", "codename": "MID-104GB-968", "name": "MID-104GB-968", "source": "google-play"},
+    {"model": "MID-787", "codename": "MID-787", "name": "MID-787", "source": "google-play"},
+    {"model": "MID-787V8", "codename": "MID-787V8", "name": "MID-787V8", "source": "google-play"},
+    {"model": "MID-790IPS", "codename": "MID-790IPS", "name": "MID-790IPS", "source": "google-play"},
+    {"model": "MID-1087", "codename": "MID-1087", "name": "MID-1087", "source": "google-play"},
+    {"model": "MID-1090IPS", "codename": "MID-1090IPS", "name": "MID-1090IPS", "source": "google-play"},
+    {"model": "MID-7A15", "codename": "MID-7A15", "name": "MID_7A15", "source": "google-play"},
+    {"model": "MID_785", "codename": "MID_785", "name": "MID_785", "source": "google-play"},
+    {"model": "MID_785A100", "codename": "MID-785A100", "name": "MID_785A100", "source": "google-play"},
+    {"model": "MID_787V9", "codename": "MID_787V9", "name": "MID_787V9", "source": "google-play"},
+    {"model": "MID_789", "codename": "MID_789", "name": "MID_789", "source": "google-play"},
+    {"model": "MID_789A100", "codename": "MID_789A100", "name": "MID_789A100", "source": "google-play"},
+    {"model": "MID_789IPS", "codename": "MID_789IPS", "name": "MID_789IPS", "source": "google-play"},
+    {"model": "MID_789IPSA100", "codename": "MID_789IPSA100", "name": "MID_789IPSA100", "source": "google-play"},
+    {"model": "MID_799IPS", "codename": "MID_799IPS", "name": "MID_799IPS", "source": "google-play"},
+    {"model": "MID_799IPS", "codename": "MID_799IPS_V13", "name": "MID_799IPS_V13", "source": "google-play"},
+    {"model": "MID_899IPS", "codename": "MID_899IPS", "name": "MID_899IPS", "source": "google-play"},
+    {"model": "MID_1085", "codename": "MID_1085", "name": "MID_1085", "source": "google-play"},
+    {"model": "MID_1085A100", "codename": "MID-1085A100", "name": "MID_1085A100", "source": "google-play"},
+    {"model": "MID_1087V9", "codename": "MID_1087V9", "name": "MID_1087V9", "source": "google-play"},
+    {"model": "MID_1089IPS", "codename": "MID_1089IPS", "name": "MID_1089IPS", "source": "google-play"},
+    {"model": "MID_1089IPS", "codename": "MID_1089IPS", "name": "MID_1089IPS_EEA", "source": "google-play"},
+    {"model": "MID_1089IPSA100", "codename": "MID_1089IPSA100", "name": "MID_1089IPSA100", "source": "google-play"},
+    {"model": "MID_1090IPSV9", "codename": "MID_1090IPSV9", "name": "MID_1090IPSV9", "source": "google-play"},
+    {"model": "MID_1099IPS", "codename": "MID_1099IPS_V13", "name": "MID_1099IPS_V13", "source": "google-play"}
+  ]
+}

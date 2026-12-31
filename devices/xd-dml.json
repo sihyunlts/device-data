@@ -1,0 +1,7 @@
+{
+  "brand": "XD-DML",
+  "devices": [
+    {"model": "XD 4K Andriod TV", "codename": "guandu", "name": "ITALY", "source": "google-play"},
+    {"model": "XD 2K Andriod TV", "codename": "martin", "name": "XD", "source": "google-play"}
+  ]
+}

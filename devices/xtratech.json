@@ -1,0 +1,17 @@
+{
+  "brand": "Xtratech",
+  "devices": [
+    {"model": "BRIO_X31", "codename": "BRIO_X31", "name": "BRIO_X31", "source": "google-play"},
+    {"model": "IGUANAPAD_X11MK87", "codename": "IGUANAPAD_X11MK87", "name": "IGUANAPAD_X11MK87", "source": "google-play"},
+    {"model": "XTRATECH Android TV", "codename": "martin", "name": "South America,Ecuador", "source": "google-play"},
+    {"model": "XTRATECH Android TV", "codename": "patrick", "name": "South America,Ecuador", "source": "google-play"},
+    {"model": "X8MT16", "codename": "X8MT16", "name": "X8MT16", "source": "google-play"},
+    {"model": "X8MT87", "codename": "X8MT87", "name": "X8MT87", "source": "google-play"},
+    {"model": "X10MT16", "codename": "X10MT16", "name": "X10MT16", "source": "google-play"},
+    {"model": "X10MT87", "codename": "X10MT87", "name": "X10MT87", "source": "google-play"},
+    {"model": "X11MK16", "codename": "X11MK16", "name": "X11MK16", "source": "google-play"},
+    {"model": "X739Q", "codename": "bnd8163_tb_n", "name": "X739Q", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "dawu", "name": "XTRATECH", "source": "google-play"},
+    {"model": "KT-755M", "codename": "KT-755M", "name": "XTRATECH", "source": "google-play"}
+  ]
+}

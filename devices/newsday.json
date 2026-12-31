@@ -1,0 +1,10 @@
+{
+  "brand": "Newsday",
+  "devices": [
+    {"model": "Newsday_A1", "codename": "Newsday_A1", "name": "A1", "source": "google-play"},
+    {"model": "Newsday_A2", "codename": "Newsday_A2", "name": "A2", "source": "google-play"},
+    {"model": "Newsday_E1", "codename": "Newsday_E1", "name": "E1", "source": "google-play"},
+    {"model": "Newsday_N2+", "codename": "Newsday_N2_", "name": "Newsday_N2+", "source": "google-play"},
+    {"model": "U5", "codename": "GIGI_U5", "name": "U5", "source": "google-play"}
+  ]
+}

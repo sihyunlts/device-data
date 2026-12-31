@@ -1,0 +1,8 @@
+{
+  "brand": "Elisa",
+  "devices": [
+    {"model": "B866V2F01", "codename": "STB_ELISA_B866V2F01", "name": "B866V2F01", "source": "google-play"},
+    {"model": "Elisa Elamus", "codename": "SEI804EL", "name": "Elisa Elamus", "source": "google-play"},
+    {"model": "Helo3", "codename": "HP4AD-Elisa", "name": "Viihde Sound", "source": "google-play"}
+  ]
+}

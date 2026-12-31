@@ -1,0 +1,8 @@
+{
+  "brand": "Swosh",
+  "devices": [
+    {"model": "AI PONT", "codename": "samseong", "name": "AndroidTV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "Smart TV", "source": "google-play"}
+  ]
+}

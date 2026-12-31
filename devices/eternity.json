@@ -1,0 +1,8 @@
+{
+  "brand": "ETERNITY",
+  "devices": [
+    {"model": "HERO-SP001", "codename": "HERO-SP001", "name": "HERO-SP001", "source": "google-play"},
+    {"model": "SP-001", "codename": "HEROSP001", "name": "HEROSP001", "source": "google-play"},
+    {"model": "ZEUSs68", "codename": "UWS68", "name": "ZEUSs68", "source": "google-play"}
+  ]
+}

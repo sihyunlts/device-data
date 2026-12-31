@@ -1,0 +1,6 @@
+{
+  "brand": "Enerpres",
+  "devices": [
+    {"model": "SMIG_V", "codename": "SMIG_V", "name": "SMIG_V", "source": "google-play"}
+  ]
+}

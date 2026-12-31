@@ -1,0 +1,6 @@
+{
+  "brand": "chocoZAP",
+  "devices": [
+    {"model": "RZ2408", "codename": "RZ2408", "name": "RZ2408", "source": "google-play"}
+  ]
+}

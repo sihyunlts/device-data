@@ -1,0 +1,7 @@
+{
+  "brand": "British Telecom",
+  "devices": [
+    {"model": "E81", "codename": "BT_Home_SmartPhone_III", "name": "BT Home SmartPhone III", "source": "google-play"},
+    {"model": "BT Home SmartPhone S II", "codename": "d800", "name": "HomeSmartphone d800", "source": "google-play"}
+  ]
+}

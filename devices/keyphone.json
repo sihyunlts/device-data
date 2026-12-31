@@ -1,0 +1,6 @@
+{
+  "brand": "Keyphone",
+  "devices": [
+    {"model": "KP523", "codename": "KP523", "name": "KP523", "source": "google-play"}
+  ]
+}

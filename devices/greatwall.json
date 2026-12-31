@@ -1,0 +1,14 @@
+{
+  "brand": "Greatwall",
+  "devices": [
+    {"model": "100011886", "codename": "tablet", "name": "100011886", "source": "google-play"},
+    {"model": "100011886_GTW", "codename": "tablet", "name": "100011886_GTW", "source": "google-play"},
+    {"model": "GW Pad S11", "codename": "GWPad-S11", "name": "GWPad-S11", "source": "google-play"},
+    {"model": "GWPad-S11", "codename": "GWPad-S11", "name": "GWPad-S11", "source": "google-play"},
+    {"model": "GWPad-S11-1", "codename": "GWPad-S11-1", "name": "GWPad-S11-1", "source": "google-play"},
+    {"model": "K701", "codename": "K701", "name": "K701", "source": "google-play"},
+    {"model": "LM1105S-D", "codename": "LM1105S-D", "name": "LM1105S-D", "source": "google-play"},
+    {"model": "Great Wall T709", "codename": "T709GW", "name": "T709GW", "source": "google-play"},
+    {"model": "W710", "codename": "W710", "name": "W710", "source": "google-play"}
+  ]
+}

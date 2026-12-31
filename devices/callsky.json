@@ -1,0 +1,12 @@
+{
+  "brand": "Callsky",
+  "devices": [
+    {"model": "Callsky_Cpad8", "codename": "Callsky_Cpad8", "name": "Callsky_Cpad8", "source": "google-play"},
+    {"model": "Callsky_Ctab8", "codename": "Callsky_Ctab8", "name": "Callsky_Ctab8", "source": "google-play"},
+    {"model": "Cpad10", "codename": "Cpad10", "name": "Cpad10", "source": "google-play"},
+    {"model": "Ctab-10Pro", "codename": "Ctab-10Pro", "name": "Cpad-10", "source": "google-play"},
+    {"model": "Cpad-10", "codename": "Cpad-10", "name": "Ctab-10Pro", "source": "google-play"},
+    {"model": "Ctab 12", "codename": "Ctab_12", "name": "Ctab_12", "source": "google-play"},
+    {"model": "SMART PRO 12", "codename": "Ctab_12", "name": "Ctab_12", "source": "google-play"}
+  ]
+}

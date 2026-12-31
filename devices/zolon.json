@@ -1,0 +1,19 @@
+{
+  "brand": "ZOLON",
+  "devices": [
+    {"model": "E0113", "codename": "E0113", "name": "E0113", "source": "google-play"},
+    {"model": "E0214", "codename": "E0214", "name": "E0214", "source": "google-play"},
+    {"model": "E0514", "codename": "E0514", "name": "E0514", "source": "google-play"},
+    {"model": "L16XX", "codename": "L16XX", "name": "L16XX", "source": "google-play"},
+    {"model": "L161X", "codename": "L161X", "name": "L161x", "source": "google-play"},
+    {"model": "M30", "codename": "M30", "name": "M30", "source": "google-play"},
+    {"model": "M50", "codename": "M50", "name": "M50", "source": "google-play"},
+    {"model": "M11", "codename": "M11", "name": "M0315", "source": "google-play"},
+    {"model": "M8100", "codename": "M8100", "name": "M8100", "source": "google-play"},
+    {"model": "M8100", "codename": "M8100", "name": "M8100_EEA", "source": "google-play"},
+    {"model": "M9200", "codename": "M9200", "name": "M9200", "source": "google-play"},
+    {"model": "M9200", "codename": "M9200", "name": "M9200_ZLEEA", "source": "google-play"},
+    {"model": "MP1x", "codename": "MP1x", "name": "MP1x", "source": "google-play"},
+    {"model": "MP1x", "codename": "MP1x", "name": "MP1x_EEA", "source": "google-play"}
+  ]
+}

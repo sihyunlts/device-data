@@ -1,0 +1,8 @@
+{
+  "brand": "AKOR",
+  "devices": [
+    {"model": "TG1016", "codename": "TG1016", "name": "AKOR", "source": "google-play"},
+    {"model": "TG797", "codename": "TG797", "name": "TG797", "source": "google-play"},
+    {"model": "TG996", "codename": "TG996", "name": "TG996", "source": "google-play"}
+  ]
+}

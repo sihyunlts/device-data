@@ -1,0 +1,7 @@
+{
+  "brand": "Moov_Africa",
+  "devices": [
+    {"model": "S50", "codename": "S50", "name": "S50", "source": "google-play"},
+    {"model": "S100", "codename": "S100", "name": "S100", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "Cloud_Mobile",
+  "devices": [
+    {"model": "Stratus C9", "codename": "Stratus_C9", "name": "C9", "source": "google-play"},
+    {"model": "Stratus C9 Prime", "codename": "Stratus_C9_Prime", "name": "C9 Prime", "source": "google-play"},
+    {"model": "MC8B654B", "codename": "MC8B654B", "name": "Stratus C8 Prime", "source": "google-play"},
+    {"model": "Stratus C8", "codename": "Stratus_C8", "name": "Stratus_C8", "source": "google-play"},
+    {"model": "Stratus C9", "codename": "Stratus_C9", "name": "Stratus_C9", "source": "google-play"},
+    {"model": "Sunshine_T2_Elite", "codename": "Sunshine_T2_Elite", "name": "Sunshine_T2_Elite", "source": "google-play"}
+  ]
+}

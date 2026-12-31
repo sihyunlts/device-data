@@ -1,0 +1,16 @@
+{
+  "brand": "Nano",
+  "devices": [
+    {"model": "nano 4K AI Smart TV", "codename": "gangbyeon", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "Nano Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "Nano 2K Smart TV", "codename": "dongnae", "name": "Nano 2K Smart TV", "source": "google-play"},
+    {"model": "2K PA Smart TV", "codename": "mateo", "name": "Smart TV", "source": "google-play"},
+    {"model": "nano 2K AI Smart TV", "codename": "osaki", "name": "Smart TV", "source": "google-play"},
+    {"model": "Nano 2K SMART TV", "codename": "nagata", "name": "Thailand", "source": "google-play"},
+    {"model": "Nano 4K SMART TV", "codename": "marina", "name": "Thailand", "source": "google-play"},
+    {"model": "Nano 4K Smart TV", "codename": "sepolia", "name": "Thailand", "source": "google-play"},
+    {"model": "Nano Android TV", "codename": "guandu", "name": "Thailand", "source": "google-play"},
+    {"model": "Nano FHD Android TV", "codename": "tamachi", "name": "Thailand", "source": "google-play"},
+    {"model": "Nano UHD Android TV", "codename": "yeongdeungpo", "name": "Thailand", "source": "google-play"}
+  ]
+}

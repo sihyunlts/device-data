@@ -1,0 +1,8 @@
+{
+  "brand": "ZKTeco",
+  "devices": [
+    {"model": "SC02-I5", "codename": "oversea_v", "name": "Interactive_Whiteboard", "source": "google-play"},
+    {"model": "ZKTeco_I2", "codename": "ZKTeco_I2", "name": "ZKTeco_I2", "source": "google-play"},
+    {"model": "ZKTeco_I3", "codename": "ZKTeco_I3", "name": "ZKTeco_I3", "source": "google-play"}
+  ]
+}

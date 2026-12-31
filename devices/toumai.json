@@ -1,0 +1,6 @@
+{
+  "brand": "TOUMAI",
+  "devices": [
+    {"model": "MI_1", "codename": "MI_1", "name": "MI_1", "source": "google-play"}
+  ]
+}

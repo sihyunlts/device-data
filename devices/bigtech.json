@@ -1,0 +1,7 @@
+{
+  "brand": "Bigtech",
+  "devices": [
+    {"model": "Bigtech_A_RU", "codename": "Bigtech_A_RU", "name": "Bigtech_A_RU", "source": "google-play"},
+    {"model": "BigTech D2", "codename": "BigTech_D2", "name": "BigTech_D2", "source": "google-play"}
+  ]
+}

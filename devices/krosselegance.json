@@ -1,0 +1,9 @@
+{
+  "brand": "KrossElegance",
+  "devices": [
+    {"model": "SOSPIRO-AS10LXPro", "codename": "AS10LXPro", "name": "AS10LXPro", "source": "google-play"},
+    {"model": "KE-TB815", "codename": "KE-TB815", "name": "KE-TB815", "source": "google-play"},
+    {"model": "KE-TB816OF", "codename": "KE-TB816OF", "name": "KE-TB816OF", "source": "google-play"},
+    {"model": "KE-TB1032OF", "codename": "KE-TB1032OF", "name": "KE-TB1032OF", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "RoadQuest",
+  "devices": [
+    {"model": "RQ-G", "codename": "RQ-G", "name": "RoadQuest", "source": "google-play"}
+  ]
+}

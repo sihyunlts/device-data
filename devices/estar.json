@@ -1,0 +1,26 @@
+{
+  "brand": "Estar",
+  "devices": [
+    {"model": "MID1021W", "codename": "1021W_URBAN", "name": "1021W_URBAN", "source": "google-play"},
+    {"model": "eSTAR BEAUTY 2 HD Quad core", "codename": "MID7378", "name": "BEAUTY 2 HD Quad core", "source": "google-play"},
+    {"model": "Digni-Smart", "codename": "Digni-Smart", "name": "Digni-Smart", "source": "google-play"},
+    {"model": "eSTAR 2K Smart TV", "codename": "dongnae", "name": "eSTAR 2K Smart TV", "source": "google-play"},
+    {"model": "eSTAR BEAUTY 2 HD Quad core", "codename": "MID7388", "name": "eSTAR BEAUTY 2 HD Quad core", "source": "google-play"},
+    {"model": "eSTAR GRAND HD Quad core", "codename": "MID1298", "name": "eSTAR GRAND HD Quad Core", "source": "google-play"},
+    {"model": "eSTAR_PAD_B8", "codename": "eSTAR_PAD_B8", "name": "eSTAR_PAD_B8", "source": "google-play"},
+    {"model": "eSTAR 4K Smart TV", "codename": "sepolia", "name": "Europe", "source": "google-play"},
+    {"model": "eSTAR 2K Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "eSTAR GO HD Quad core 3G", "codename": "MID7438G", "name": "GO! HD Quad core 3G", "source": "google-play"},
+    {"model": "eSTAR GO! IPS Quad core 3G", "codename": "MID7458G", "name": "GO! IPS Quad core 3G", "source": "google-play"},
+    {"model": "eSTAR GRAND HD Quad core", "codename": "MID1198", "name": "GRAND HD Quad Core", "source": "google-play"},
+    {"model": "eSTAR Grand IPS Quad core 3G", "codename": "MID1258G", "name": "Grand IPS Quad core 3G", "source": "google-play"},
+    {"model": "eSTAR FHD Android TV", "codename": "tamachi", "name": "Lithuania", "source": "google-play"},
+    {"model": "eSTAR UHD Android TV", "codename": "yeongdeungpo", "name": "Lithuania", "source": "google-play"},
+    {"model": "MID1020L", "codename": "MID1020L", "name": "MID1020L", "source": "google-play"},
+    {"model": "eSTAR BEAUTY 3 HD Quad core", "codename": "MID7399", "name": "MID7399", "source": "google-play"},
+    {"model": "MID7399_BM", "codename": "MID7399_BM", "name": "MID7399_BM", "source": "google-play"},
+    {"model": "MID7399_HP", "codename": "MID7399_HP", "name": "MID7399_HP", "source": "google-play"},
+    {"model": "MID7399_SD", "codename": "MID7399_SD", "name": "MID7399_SD", "source": "google-play"},
+    {"model": "MID7399_WW", "codename": "MID7399_WW", "name": "MID7399_WW", "source": "google-play"}
+  ]
+}

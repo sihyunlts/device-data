@@ -1,0 +1,12 @@
+{
+  "brand": "YOSATOO",
+  "devices": [
+    {"model": "K15", "codename": "K15", "name": "K15", "source": "google-play"},
+    {"model": "K15-B", "codename": "K15-B", "name": "K15-B", "source": "google-play"},
+    {"model": "KIDS07A", "codename": "KIDS07A", "name": "KIDS07A", "source": "google-play"},
+    {"model": "P10", "codename": "P10", "name": "P10", "source": "google-play"},
+    {"model": "Y10", "codename": "Y10", "name": "Y10", "source": "google-play"},
+    {"model": "Y101", "codename": "Y101", "name": "Y101", "source": "google-play"},
+    {"model": "Y102", "codename": "Y102", "name": "Y102", "source": "google-play"}
+  ]
+}

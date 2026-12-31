@@ -1,0 +1,8 @@
+{
+  "brand": "Legamaster",
+  "devices": [
+    {"model": "ETX", "codename": "ETX", "name": "EVOLVE2", "source": "google-play"},
+    {"model": "EVX", "codename": "EVX", "name": "EVOLVE3", "source": "google-play"},
+    {"model": "NAV", "codename": "NAV_RK", "name": "NAVIGATOR", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "brand": "DBM Maroc",
+  "devices": [
+    {"model": "Speed-Y2", "codename": "Speed-Y2", "name": "Accent Speed Y2", "source": "google-play"},
+    {"model": "Speed-Y3", "codename": "Speed-Y3", "name": "Accent Speed Y3", "source": "google-play"},
+    {"model": "SURF1000", "codename": "SURF1000", "name": "ACCENT SURF 1000", "source": "google-play"},
+    {"model": "FAST7_4G", "codename": "FAST7_4G", "name": "FAST7 4G", "source": "google-play"},
+    {"model": "FAST A6", "codename": "FAST_A6", "name": "FAST A6", "source": "google-play"},
+    {"model": "PEARL_A2", "codename": "PEARL_A2", "name": "Pearl A2", "source": "google-play"},
+    {"model": "Speed-X2", "codename": "Speed-X2", "name": "Speed X2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "IUSA",
+  "devices": [
+    {"model": "TR10CS1", "codename": "TR10CS1_7", "name": "TR10CS1", "source": "google-play"},
+    {"model": "TR10CS1", "codename": "TR10CS1_8", "name": "TR10CS1", "source": "google-play"}
+  ]
+}

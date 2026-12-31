@@ -1,0 +1,8 @@
+{
+  "brand": "Akino",
+  "devices": [
+    {"model": "Smart TV", "codename": "hamamatsucho", "name": "fushan_akino", "source": "google-play"},
+    {"model": "AkinoTV", "codename": "shibuya", "name": "IN-32SE9", "source": "google-play"},
+    {"model": "HAT4KDTV", "codename": "laoshan", "name": "laoshan-Akino", "source": "google-play"}
+  ]
+}

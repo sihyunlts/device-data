@@ -1,0 +1,8 @@
+{
+  "brand": "Move",
+  "devices": [
+    {"model": "MOVE OTT-Box 1", "codename": "DV8919-KSM", "name": "MOVE OTT-Box 1", "source": "google-play"},
+    {"model": "MOVE OTT-Box 4", "codename": "SEID00TKSB", "name": "MOVE OTT-Box 4", "source": "google-play"},
+    {"model": "MOVE OTT-Box 5", "codename": "MOVE_B866V6N2", "name": "MOVE OTT-Box 5", "source": "google-play"}
+  ]
+}

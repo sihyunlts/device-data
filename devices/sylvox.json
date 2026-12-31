@@ -1,0 +1,18 @@
+{
+  "brand": "SYLVOX",
+  "devices": [
+    {"model": "Smart TV 2K", "codename": "lasalle", "name": "Smart TV 2K", "source": "google-play"},
+    {"model": "Smart TV 2K-A", "codename": "lasalle", "name": "Smart TV 2K-A", "source": "google-play"},
+    {"model": "Smart TV 2K-B", "codename": "lasalle", "name": "Smart TV 2K-B", "source": "google-play"},
+    {"model": "Smart TV 4K", "codename": "kenton", "name": "Smart TV 4K", "source": "google-play"},
+    {"model": "Smart TV 4K-A", "codename": "kenton", "name": "Smart TV 4K-A", "source": "google-play"},
+    {"model": "Smart TV 4K-B", "codename": "kenton", "name": "Smart TV 4K-B", "source": "google-play"},
+    {"model": "SYLVOX  2K Google TV", "codename": "capitolhill", "name": "SYLVOX 2K Google TV", "source": "google-play"},
+    {"model": "SYLVOX 4K Google TV-A", "codename": "keoneae", "name": "SYLVOX 4K Google TV-A", "source": "google-play"},
+    {"model": "SYLVOX 4K Google TV-B", "codename": "keoneae", "name": "SYLVOX 4K Google TV-B", "source": "google-play"},
+    {"model": "SYLVOX 4K Google TV-D", "codename": "keoneae", "name": "SYLVOX 4K Google TV-D", "source": "google-play"},
+    {"model": "SYLVOX 4K Google TV-E", "codename": "keoneae", "name": "SYLVOX 4K Google TV-E", "source": "google-play"},
+    {"model": "SYLVOX Google TV", "codename": "bandra", "name": "SYLVOX Google TV", "source": "google-play"},
+    {"model": "SYLVOX Google TV-A", "codename": "bandra", "name": "SYLVOX Google TV-A", "source": "google-play"}
+  ]
+}

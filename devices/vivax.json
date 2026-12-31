@@ -1,0 +1,26 @@
+{
+  "brand": "Vivax",
+  "devices": [
+    {"model": "FUN_S20", "codename": "FUN_S20", "name": "FUN S20", "source": "google-play"},
+    {"model": "Point X502", "codename": "Point_X502", "name": "Point X502", "source": "google-play"},
+    {"model": "Point_X2", "codename": "Point_X2", "name": "Point_X2", "source": "google-play"},
+    {"model": "Point_X503", "codename": "Point_X503", "name": "Point_X503", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "VIVAX TV", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "VIVAX TPC-102 4G", "codename": "TPC-102_4G", "name": "TPC-102_4G_eea", "source": "google-play"},
+    {"model": "TPC-704-3G", "codename": "TPC-704-3G", "name": "TPC-704-3G", "source": "google-play"},
+    {"model": "TPC_8043G", "codename": "TPC_8043G", "name": "TPC_8043G", "source": "google-play"},
+    {"model": "TPC_8053G", "codename": "TPC_8053G", "name": "TPC_8053G", "source": "google-play"},
+    {"model": "TPC_8063G", "codename": "TPC_8063G", "name": "TPC_8063G", "source": "google-play"},
+    {"model": "TPC_8074G", "codename": "TPC_8074G", "name": "TPC_8074G", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "VIVAX", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "VIVAX", "source": "google-play"},
+    {"model": "VIVAX SMART TV", "codename": "elliniko", "name": "VIVAX", "source": "google-play"},
+    {"model": "VIVAX Fly6", "codename": "VIVAX_Fly6", "name": "VIVAX Fly6", "source": "google-play"},
+    {"model": "FUN S1", "codename": "FUN_S1", "name": "VIVAX Fun_S1", "source": "google-play"},
+    {"model": "VIVAX_Point_X2_Lite", "codename": "VIVAX_Point_X2_Lite", "name": "VIVAX Point X2 Lite", "source": "google-play"},
+    {"model": "VIVAX_Fly_V1", "codename": "VIVAX_Fly_V1", "name": "VIVAX_Fly_V1", "source": "google-play"},
+    {"model": "VIVAX_PRO3", "codename": "VIVAX_PRO3", "name": "VIVAX_PRO3", "source": "google-play"},
+    {"model": "VIVAX_TPC-105_4G", "codename": "VIVAX_TPC-105_4G", "name": "VIVAX_TPC-105_4G", "source": "google-play"}
+  ]
+}

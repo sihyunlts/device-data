@@ -1,0 +1,16 @@
+{
+  "brand": "Evoo",
+  "devices": [
+    {"model": "EV-A-81-7-1", "codename": "EV-A-81-7-1", "name": "EV-A-81-7-1", "source": "google-play"},
+    {"model": "EV-A-81-8-1", "codename": "EV-A-81-8-1", "name": "EV-A-81-8-1", "source": "google-play"},
+    {"model": "EV-A-81-8-2", "codename": "EV-A-81-8-2", "name": "EV-A-81-8-2", "source": "google-play"},
+    {"model": "EV-A-101-1", "codename": "EV-A-101-1", "name": "EV-A-101-1", "source": "google-play"},
+    {"model": "EV-A-101-3", "codename": "EV-A-101-3", "name": "EV-A-101-3", "source": "google-play"},
+    {"model": "EV-A-116-1", "codename": "EV-A-116-1", "name": "EV-A-116-1", "source": "google-play"},
+    {"model": "EV-A-133-1", "codename": "EV-A-133-1", "name": "EV-A-133-1", "source": "google-play"},
+    {"model": "EV-A-156-1", "codename": "EV-A-156-1", "name": "EV-A-156-1", "source": "google-play"},
+    {"model": "EVM4G3", "codename": "EVM4G3", "name": "EVM4G3", "source": "google-play"},
+    {"model": "EVM4G6", "codename": "EVM4G6", "name": "EVM4G6", "source": "google-play"},
+    {"model": "EVMFV2", "codename": "EVMFV2", "name": "EVMFV2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "COMPAX",
+  "devices": [
+    {"model": "A3-1510P", "codename": "ACE_1s_Pro", "name": "ACE 1s Pro", "source": "google-play"}
+  ]
+}

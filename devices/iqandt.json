@@ -1,0 +1,9 @@
+{
+  "brand": "iQandT",
+  "devices": [
+    {"model": "G3", "codename": "G3", "name": "G3", "source": "google-play"},
+    {"model": "N3", "codename": "N3", "name": "N3", "source": "google-play"},
+    {"model": "N6", "codename": "N6", "name": "N6", "source": "google-play"},
+    {"model": "iQ&T N8", "codename": "iQT_N8", "name": "N8", "source": "google-play"}
+  ]
+}

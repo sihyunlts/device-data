@@ -1,0 +1,11 @@
+{
+  "brand": "DishTV-NZ",
+  "devices": [
+    {"model": "A7070", "codename": "STB", "name": "A7070", "source": "google-play"},
+    {"model": "A7080", "codename": "SEI730BSVU", "name": "A7080", "source": "google-play"},
+    {"model": "SVPro1", "codename": "tianshan", "name": "SmartVU Freeview Projector | Google TV", "source": "google-play"},
+    {"model": "SV10", "codename": "HiCast", "name": "SV10", "source": "google-play"},
+    {"model": "SV11", "codename": "ICN", "name": "SV11", "source": "google-play"},
+    {"model": "SV11HD", "codename": "IAD", "name": "SV11HD", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Odotpad",
+  "devices": [
+    {"model": "FIRE_V7", "codename": "FIRE_V7", "name": "FIRE_V7", "source": "google-play"}
+  ]
+}

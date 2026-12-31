@@ -1,0 +1,7 @@
+{
+  "brand": "TazTag",
+  "devices": [
+    {"model": "TazPad-FAP30", "codename": "TazPad-FAP30", "name": "TazPad-FAP30", "source": "google-play"},
+    {"model": "Tazpad-FAP60", "codename": "Tazpad-FAP60", "name": "Tazpad-FAP60", "source": "google-play"}
+  ]
+}

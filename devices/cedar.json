@@ -1,0 +1,7 @@
+{
+  "brand": "Cedar",
+  "devices": [
+    {"model": "CT8X2", "codename": "CT8X2", "name": "Cedar CT8X2", "source": "google-play"},
+    {"model": "CT8XEU", "codename": "CT8XEU", "name": "Cedar CT8X2", "source": "google-play"}
+  ]
+}

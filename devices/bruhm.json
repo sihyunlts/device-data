@@ -1,0 +1,7 @@
+{
+  "brand": "BRUHM",
+  "devices": [
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "BTF-43SG", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "BTF-75TG", "source": "google-play"}
+  ]
+}

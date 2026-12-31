@@ -1,0 +1,8 @@
+{
+  "brand": "Aimson",
+  "devices": [
+    {"model": "7C08S", "codename": "7C08S", "name": "7C08S", "source": "google-play"},
+    {"model": "Q88X", "codename": "AINOL_Q88X", "name": "AINOL_Q88X", "source": "google-play"},
+    {"model": "Q88", "codename": "Q88", "name": "Q88", "source": "google-play"}
+  ]
+}

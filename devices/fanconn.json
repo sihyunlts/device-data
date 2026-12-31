@@ -1,0 +1,7 @@
+{
+  "brand": "Fanconn",
+  "devices": [
+    {"model": "SC228", "codename": "GMJ", "name": "DC685", "source": "google-play"},
+    {"model": "DC695", "codename": "Tablet", "name": "DC695", "source": "google-play"}
+  ]
+}

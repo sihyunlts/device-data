@@ -1,0 +1,7 @@
+{
+  "brand": "AXON",
+  "devices": [
+    {"model": "Axon Radiance 1", "codename": "Axon_Radiance_1", "name": "Axon Radiance 1", "source": "google-play"},
+    {"model": "Evolution", "codename": "Evolution", "name": "Evolution", "source": "google-play"}
+  ]
+}

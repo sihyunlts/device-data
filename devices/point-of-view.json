@@ -1,0 +1,12 @@
+{
+  "brand": "Point of view",
+  "devices": [
+    {"model": "PVT-R78-3288", "codename": "PVT-R78-3288", "name": "PVT-R78-3288", "source": "google-play"},
+    {"model": "TAB-7232-3G-V2", "codename": "TAB_7232_3G_EEA", "name": "TAB-7232-3G", "source": "google-play"},
+    {"model": "TAB-P10232-3G", "codename": "TAB-P10232-3G", "name": "TAB-P10232-3G", "source": "google-play"},
+    {"model": "TAB-PTDF-116", "codename": "TAB-PTDF-116", "name": "TAB-PTDF-116", "source": "google-play"},
+    {"model": "TAB_7232_3G_A", "codename": "TAB_7232_3G_A", "name": "TAB_7232_3G_A", "source": "google-play"},
+    {"model": "TAB_ASR_7232_3G_SERIES", "codename": "TABLET_PC", "name": "TAB_ASR_7232_3G_SERIES", "source": "google-play"},
+    {"model": "TAB_TS101S_LTE", "codename": "TAB_TS101S_LTE", "name": "TAB_TS101S_LTE", "source": "google-play"}
+  ]
+}

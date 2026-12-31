@@ -1,0 +1,8 @@
+{
+  "brand": "Ooredoo",
+  "devices": [
+    {"model": "DIW387_UHD_OOR", "codename": "diw387oor", "name": "Ooredoo TV", "source": "google-play"},
+    {"model": "SKW-HP44J-OTV", "codename": "HP44J", "name": "Ooredoo tv", "source": "google-play"},
+    {"model": "Smart10_Pro", "codename": "Smart10_Pro", "name": "Smart10_Pro", "source": "google-play"}
+  ]
+}

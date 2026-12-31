@@ -1,0 +1,10 @@
+{
+  "brand": "YUMKEM",
+  "devices": [
+    {"model": "N10-EEA", "codename": "N10-EEA", "name": "N10-EEA", "source": "google-play"},
+    {"model": "U221", "codename": "U221", "name": "U221", "source": "google-play"},
+    {"model": "U221-EEA", "codename": "U221-EEA", "name": "U221-EEA", "source": "google-play"},
+    {"model": "U320", "codename": "U320", "name": "U320", "source": "google-play"},
+    {"model": "U320-EEA", "codename": "U320-EEA", "name": "U320-EEA", "source": "google-play"}
+  ]
+}

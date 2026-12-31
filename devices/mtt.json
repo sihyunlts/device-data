@@ -1,0 +1,7 @@
+{
+  "brand": "MTT",
+  "devices": [
+    {"model": "M.T.T. Master", "codename": "Master", "name": "Master", "source": "google-play"},
+    {"model": "M.T.T. Smart Fun", "codename": "SmartFun", "name": "Smart Fun", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "UWIN",
+  "devices": [
+    {"model": "Aquarius", "codename": "Aquarius", "name": "Aquarius", "source": "google-play"},
+    {"model": "Draco", "codename": "Draco", "name": "Draco", "source": "google-play"}
+  ]
+}

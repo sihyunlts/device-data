@@ -1,0 +1,6 @@
+{
+  "brand": "VigorPhone",
+  "devices": [
+    {"model": "Vigor17", "codename": "eraser", "name": "Vigor17", "source": "google-play"}
+  ]
+}

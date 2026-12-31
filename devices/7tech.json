@@ -1,0 +1,6 @@
+{
+  "brand": "7TECH",
+  "devices": [
+    {"model": "CONNECT U7", "codename": "CONNECT_U7", "name": "M01", "source": "google-play"}
+  ]
+}

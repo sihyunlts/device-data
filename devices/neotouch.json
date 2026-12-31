@@ -1,0 +1,6 @@
+{
+  "brand": "Neotouch",
+  "devices": [
+    {"model": "MT-xxMU", "codename": "MT-xxMU", "name": "MT-xxMU", "source": "google-play"}
+  ]
+}

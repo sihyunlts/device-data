@@ -1,0 +1,10 @@
+{
+  "brand": "Dreamstar",
+  "devices": [
+    {"model": "Dreamstar 2K SMART TV", "codename": "nagata", "name": "Dreamstar 2K SMART TV", "source": "google-play"},
+    {"model": "Dreamstar 4K SMART TV", "codename": "marina", "name": "Dreamstar 4K SMART TV", "source": "google-play"},
+    {"model": "Dreamstar Smart TV", "codename": "dongnae", "name": "Dreamstar Smart TV", "source": "google-play"},
+    {"model": "Nova", "codename": "YYZ", "name": "Nova", "source": "google-play"},
+    {"model": "Dreamstar Smart TV", "codename": "sepolia", "name": "Turkey", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "KUU-Tech",
+  "devices": [
+    {"model": "UPad", "codename": "UPAD2021", "name": "UPAD2021_EEA", "source": "google-play"}
+  ]
+}

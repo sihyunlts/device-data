@@ -1,0 +1,6 @@
+{
+  "brand": "Qwerty",
+  "devices": [
+    {"model": "QW-800", "codename": "QW-800", "name": "QW-800", "source": "google-play"}
+  ]
+}

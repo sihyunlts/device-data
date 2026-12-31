@@ -1,0 +1,15 @@
+{
+  "brand": "Echo Mobiles",
+  "devices": [
+    {"model": "ECHO_HOLI", "codename": "HOLI", "name": "ECHO_HOLI", "source": "google-play"},
+    {"model": "FEELING", "codename": "FEELING", "name": "FEELING", "source": "google-play"},
+    {"model": "ECHO_FUSION", "codename": "ECHO_FUSION", "name": "FUSION", "source": "google-play"},
+    {"model": "HORIZON", "codename": "HORIZON", "name": "HORIZON", "source": "google-play"},
+    {"model": "ECHO_HORIZON_LITE", "codename": "ECHO_HORIZON_LITE", "name": "HORIZON LITE", "source": "google-play"},
+    {"model": "LOOK", "codename": "LOOK", "name": "LOOK", "source": "google-play"},
+    {"model": "HORIZON_M", "codename": "HORIZON_M", "name": "MODELABS MOBILES", "source": "google-play"},
+    {"model": "MOON", "codename": "MOON", "name": "Moon", "source": "google-play"},
+    {"model": "Stellar 4G", "codename": "Stellar_4G", "name": "Stellar 4G", "source": "google-play"},
+    {"model": "SURF", "codename": "SURF", "name": "SURF", "source": "google-play"}
+  ]
+}

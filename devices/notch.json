@@ -1,0 +1,6 @@
+{
+  "brand": "Notch",
+  "devices": [
+    {"model": "Notch_A100", "codename": "Notch_A100", "name": "Notch_A100", "source": "google-play"}
+  ]
+}

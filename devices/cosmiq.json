@@ -1,0 +1,7 @@
+{
+  "brand": "COSMIQ",
+  "devices": [
+    {"model": "COSMIQ_IFP_Series", "codename": "COSMIQ_IFP_Series", "name": "COSMIQ IFP Series", "source": "google-play"},
+    {"model": "COSMIQ_GLIDE_SERIES", "codename": "COSMIQ_GLIDE_SERIES", "name": "GLIDE_SERIES", "source": "google-play"}
+  ]
+}

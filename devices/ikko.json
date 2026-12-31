@@ -1,0 +1,6 @@
+{
+  "brand": "iKKO",
+  "devices": [
+    {"model": "MindOne", "codename": "MindOne", "name": "MindOne", "source": "google-play"}
+  ]
+}

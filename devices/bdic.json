@@ -1,0 +1,7 @@
+{
+  "brand": "BDIC",
+  "devices": [
+    {"model": "lgyuev-T11", "codename": "lgyuev-T11", "name": "lgyuev-T11", "source": "google-play"},
+    {"model": "lgyuev-T11Pro", "codename": "lgyuev-T11Pro", "name": "lgyuev-T11Pro", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "OrbitWorld",
+  "devices": [
+    {"model": "OrbitWorld_Tablet", "codename": "OrbitHome_Tablet", "name": "OrbitHome_Tablet", "source": "google-play"},
+    {"model": "OrbitWorld_Tablet", "codename": "OrbitWorld_Tablet", "name": "OrbitWorld_Tablet", "source": "google-play"},
+    {"model": "Orbit GOOGLE TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"}
+  ]
+}

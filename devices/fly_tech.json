@@ -1,0 +1,6 @@
+{
+  "brand": "Fly_Tech",
+  "devices": [
+    {"model": "T101", "codename": "T101", "name": "T101", "source": "google-play"}
+  ]
+}

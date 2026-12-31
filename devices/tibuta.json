@@ -1,0 +1,21 @@
+{
+  "brand": "Tibuta",
+  "devices": [
+    {"model": "A10_A16_EU", "codename": "A10_A16_EU", "name": "A10_A16_EU", "source": "google-play"},
+    {"model": "A10_M_EU", "codename": "A10_M_EU", "name": "A10_M_EU", "source": "google-play"},
+    {"model": "A30", "codename": "A30", "name": "A30", "source": "google-play"},
+    {"model": "A40", "codename": "A40", "name": "A40", "source": "google-play"},
+    {"model": "A70W_A_EU", "codename": "A70W_A_EU", "name": "A70W_A_EU", "source": "google-play"},
+    {"model": "E100_25EU", "codename": "E100_25EU", "name": "E100_25EU", "source": "google-play"},
+    {"model": "E100_25US", "codename": "E100_25US", "name": "E100_25US", "source": "google-play"},
+    {"model": "E100_R25_EU", "codename": "E100_R25_EU", "name": "E100_R25_EU", "source": "google-play"},
+    {"model": "E101", "codename": "E101", "name": "E101", "source": "google-play"},
+    {"model": "E220_M_EU", "codename": "E220_M_EU", "name": "E220_M_EU", "source": "google-play"},
+    {"model": "SmartPad_E220", "codename": "SmartPad_E220", "name": "SmartPad_E220", "source": "google-play"},
+    {"model": "TAB_868_PRO", "codename": "TAB_868_PRO", "name": "TAB_868_PRO", "source": "google-play"},
+    {"model": "Tibuta_MasterPad-E100", "codename": "Tibuta_MasterPad-E100", "name": "Tibuta_MasterPad-E100", "source": "google-play"},
+    {"model": "Tibuta_MasterPad-T100", "codename": "Tibuta_MasterPad-T100", "name": "Tibuta_MasterPad-T100", "source": "google-play"},
+    {"model": "Tibuta_MasterPad-W200", "codename": "MasterPad-W200", "name": "Tibuta_MasterPad-W200", "source": "google-play"},
+    {"model": "Tibuta_MasterPad_K100", "codename": "Tibuta_MasterPad_K100", "name": "Tibuta_MasterPad_K100", "source": "google-play"}
+  ]
+}

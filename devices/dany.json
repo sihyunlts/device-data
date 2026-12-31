@@ -1,0 +1,7 @@
+{
+  "brand": "Dany",
+  "devices": [
+    {"model": "MAXX_05", "codename": "MAXX_05", "name": "MAXX_05", "source": "google-play"},
+    {"model": "Signature-S8", "codename": "Signature-S8", "name": "Signature-S8", "source": "google-play"}
+  ]
+}

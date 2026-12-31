@@ -1,0 +1,17 @@
+{
+  "brand": "Alba",
+  "devices": [
+    {"model": "Alba7Nou", "codename": "Alba7Nou", "name": "Alba7Nou", "source": "google-play"},
+    {"model": "Alba7Pie", "codename": "Alba7Pie", "name": "Alba7Pie", "source": "google-play"},
+    {"model": "Alba7Q", "codename": "Alba7Q", "name": "Alba7Q", "source": "google-play"},
+    {"model": "Alba8Nou", "codename": "Alba8Nou", "name": "Alba8Nou", "source": "google-play"},
+    {"model": "Alba8Pie", "codename": "Alba8Pie", "name": "Alba8Pie", "source": "google-play"},
+    {"model": "Alba10Nou", "codename": "Alba10Nou", "name": "Alba10Nou", "source": "google-play"},
+    {"model": "Alba10Pie", "codename": "Alba10Pie", "name": "Alba10Pie", "source": "google-play"},
+    {"model": "Alba10Q", "codename": "Alba10Q", "name": "Alba10Q", "source": "google-play"},
+    {"model": "Alba 4G Plus", "codename": "ac57crs", "name": "Alba 4G Plus", "source": "google-play"},
+    {"model": "Alba 6", "codename": "ac60crs", "name": "Alba 6", "source": "google-play"},
+    {"model": "ALBA 7 TABLET", "codename": "ac70plv6", "name": "ALBA 7 TABLET", "source": "google-play"},
+    {"model": "Alba_8in", "codename": "Alba_8in", "name": "Alba_8in", "source": "google-play"}
+  ]
+}

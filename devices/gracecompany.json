@@ -1,0 +1,6 @@
+{
+  "brand": "GraceCompany",
+  "devices": [
+    {"model": "QuiltMotion Tablet 8", "codename": "Tablet_8", "name": "QuiltMotion_Tablet_8", "source": "google-play"}
+  ]
+}

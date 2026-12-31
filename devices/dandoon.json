@@ -1,0 +1,6 @@
+{
+  "brand": "DANDOON",
+  "devices": [
+    {"model": "A2", "codename": "A2", "name": "A2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Tetratab",
+  "devices": [
+    {"model": "CASEBOOK_3", "codename": "TF10EA2_Medical_1", "name": "TF10EA2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Msource",
+  "devices": [
+    {"model": "BRO S", "codename": "BRO_S", "name": "BRO S", "source": "google-play"}
+  ]
+}

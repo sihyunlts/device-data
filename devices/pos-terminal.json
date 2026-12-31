@@ -1,0 +1,10 @@
+{
+  "brand": "POS Terminal",
+  "devices": [
+    {"model": "pCloud", "codename": "POS", "name": "ACT", "source": "google-play"},
+    {"model": "pCloud", "codename": "POS", "name": "MINT", "source": "google-play"},
+    {"model": "pCloud", "codename": "POS", "name": "mPOS", "source": "google-play"},
+    {"model": "pCloud", "codename": "POS", "name": "mPOS-R", "source": "google-play"},
+    {"model": "pCloud", "codename": "PAI", "name": "PPGLOM81", "source": "google-play"}
+  ]
+}

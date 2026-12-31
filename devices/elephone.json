@@ -1,0 +1,28 @@
+{
+  "brand": "Elephone",
+  "devices": [
+    {"model": "A2", "codename": "A2", "name": "A2", "source": "google-play"},
+    {"model": "A3_Pro", "codename": "A3_Pro", "name": "A3_Pro", "source": "google-play"},
+    {"model": "A4", "codename": "A4", "name": "A4", "source": "google-play"},
+    {"model": "A4_Pro", "codename": "A4_Pro", "name": "A4_Pro", "source": "google-play"},
+    {"model": "A5", "codename": "A5", "name": "A5", "source": "google-play"},
+    {"model": "A6_Max", "codename": "A6_Max", "name": "A6_Max", "source": "google-play"},
+    {"model": "A6_mini", "codename": "A6_mini", "name": "A6_mini", "source": "google-play"},
+    {"model": "A7H", "codename": "A7H", "name": "A7H", "source": "google-play"},
+    {"model": "E10", "codename": "E10", "name": "E10", "source": "google-play"},
+    {"model": "E10_Pro", "codename": "E10_Pro", "name": "E10_Pro", "source": "google-play"},
+    {"model": "S8", "codename": "S8", "name": "Elephone S8", "source": "google-play"},
+    {"model": "P8_3D", "codename": "P8_3D", "name": "P8 3D", "source": "google-play"},
+    {"model": "P8_Max", "codename": "P8_Max", "name": "P8 Max", "source": "google-play"},
+    {"model": "P11", "codename": "P11", "name": "P11", "source": "google-play"},
+    {"model": "PX", "codename": "PX", "name": "PX", "source": "google-play"},
+    {"model": "PX_Pro", "codename": "PX_Pro", "name": "PX_Pro", "source": "google-play"},
+    {"model": "Soldier", "codename": "Soldier", "name": "Soldier", "source": "google-play"},
+    {"model": "U", "codename": "Elephone_U", "name": "U", "source": "google-play"},
+    {"model": "U2", "codename": "U2", "name": "U2", "source": "google-play"},
+    {"model": "U3H", "codename": "U3H", "name": "U3H", "source": "google-play"},
+    {"model": "U5", "codename": "U5", "name": "U5", "source": "google-play"},
+    {"model": "U_Pro", "codename": "U_Pro", "name": "U_Pro", "source": "google-play"},
+    {"model": "W3", "codename": "W3", "name": "W3", "source": "google-play"}
+  ]
+}

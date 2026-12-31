@@ -1,0 +1,10 @@
+{
+  "brand": "AIDATA",
+  "devices": [
+    {"model": "ADT1012L", "codename": "ADT1012L", "name": "ADT1012L", "source": "google-play"},
+    {"model": "ADT1061", "codename": "ADT1061", "name": "ADT1061", "source": "google-play"},
+    {"model": "ADT1061_1", "codename": "ADT1061_1", "name": "ADT1061_1", "source": "google-play"},
+    {"model": "ADT-R10TME", "codename": "ADT-R10TME", "name": "ADT-R10TME", "source": "google-play"},
+    {"model": "ADT_1061", "codename": "ADT_1061", "name": "ADT_1061", "source": "google-play"}
+  ]
+}

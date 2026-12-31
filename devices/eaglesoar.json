@@ -1,0 +1,15 @@
+{
+  "brand": "Eaglesoar",
+  "devices": [
+    {"model": "E10A_EEA", "codename": "E10A_EEA", "name": "E10A_A15_EEA", "source": "google-play"},
+    {"model": "E10A_EEA", "codename": "E10A_EEA", "name": "E10A_EEA", "source": "google-play"},
+    {"model": "E-764-EEA", "codename": "E-764-EEA", "name": "E-764-EEA", "source": "google-play"},
+    {"model": "E_764_EEA", "codename": "E_764_EEA", "name": "E_764_EEA", "source": "google-play"},
+    {"model": "EE10A", "codename": "EE10A", "name": "EE10A", "source": "google-play"},
+    {"model": "EE1010_EEA", "codename": "EE1010_EEA", "name": "EE1010_EEA", "source": "google-play"},
+    {"model": "EE-35_EEA", "codename": "EE-35_EEA", "name": "EE-35_EEA", "source": "google-play"},
+    {"model": "EE-P30_EEA", "codename": "EE-P30_EEA", "name": "EE-P30_EEA", "source": "google-play"},
+    {"model": "EE_35_EEA", "codename": "EE_35_EEA", "name": "EE_35_EEA", "source": "google-play"},
+    {"model": "Z_766_EEA", "codename": "Z_766_EEA", "name": "Z_766_EEA", "source": "google-play"}
+  ]
+}

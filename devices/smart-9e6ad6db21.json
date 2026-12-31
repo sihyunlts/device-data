@@ -1,0 +1,24 @@
+{
+  "brand": "Smart",
+  "devices": [
+    {"model": "Advance Pro", "codename": "Advance_Pro", "name": "Advance Pro", "source": "google-play"},
+    {"model": "SMART AM60", "codename": "komodo", "name": "am60k", "source": "google-play"},
+    {"model": "ATV", "codename": "tcl_eu", "name": "ATV device", "source": "google-play"},
+    {"model": "B790", "codename": "B790", "name": "B790", "source": "google-play"},
+    {"model": "Coral 4", "codename": "Coral_4", "name": "Coral 4", "source": "google-play"},
+    {"model": "e-PAD", "codename": "e-PAD", "name": "e-PAD", "source": "google-play"},
+    {"model": "FW503KH", "codename": "FW503KH", "name": "FW503KH", "source": "google-play"},
+    {"model": "Grand", "codename": "Grand", "name": "Grand", "source": "google-play"},
+    {"model": "hero A1", "codename": "hero_A1", "name": "hero A1", "source": "google-play"},
+    {"model": "M20", "codename": "M20", "name": "M20", "source": "google-play"},
+    {"model": "M30", "codename": "M30", "name": "M30", "source": "google-play"},
+    {"model": "M50", "codename": "M50", "name": "M50", "source": "google-play"},
+    {"model": "Max", "codename": "Max", "name": "Max", "source": "google-play"},
+    {"model": "Expresso", "codename": "Mouridiyya_Phone", "name": "Mouridiyya_Phone", "source": "google-play"},
+    {"model": "Notrino", "codename": "Notrino", "name": "Notrino", "source": "google-play"},
+    {"model": "SK3401", "codename": "SK3401", "name": "SK3401", "source": "google-play"},
+    {"model": "Slide Lite", "codename": "Slide_Lite", "name": "Slide Lite", "source": "google-play"},
+    {"model": "Smart PRIME II", "codename": "Smart_PRIME_II", "name": "Smart PRIME II", "source": "google-play"},
+    {"model": "Smart_Hero_II", "codename": "Smart_Hero_II", "name": "Smart_Hero_II", "source": "google-play"}
+  ]
+}

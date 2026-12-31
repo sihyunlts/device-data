@@ -1,0 +1,6 @@
+{
+  "brand": "Spark",
+  "devices": [
+    {"model": "Spark Plus 3", "codename": "Spark_Plus_3", "name": "Spark_Plus_3", "source": "google-play"}
+  ]
+}

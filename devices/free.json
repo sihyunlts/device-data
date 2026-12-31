@@ -1,0 +1,8 @@
+{
+  "brand": "Free",
+  "devices": [
+    {"model": "Free_Liberty_Plus", "codename": "Free_Liberty_Plus", "name": "Free_Liberty_Plus", "source": "google-play"},
+    {"model": "Liberty", "codename": "Liberty", "name": "Liberty", "source": "google-play"},
+    {"model": "Liberty 4G", "codename": "Liberty_4G", "name": "Liberty 4G", "source": "google-play"}
+  ]
+}

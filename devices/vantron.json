@@ -1,0 +1,9 @@
+{
+  "brand": "Vantron",
+  "devices": [
+    {"model": "HMI04_RK3326S", "codename": "HMI04_RK3326S", "name": "HMI04-RK3326S", "source": "google-play"},
+    {"model": "IBOX66", "codename": "IBOX66", "name": "IBOX66", "source": "google-play"},
+    {"model": "M10Pro", "codename": "M10Pro", "name": "M10 Pro", "source": "google-play"},
+    {"model": "M10Pro", "codename": "M10Pro", "name": "M10_Pro", "source": "google-play"}
+  ]
+}

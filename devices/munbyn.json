@@ -1,0 +1,7 @@
+{
+  "brand": "MUNBYN",
+  "devices": [
+    {"model": "AS01", "codename": "AS01", "name": "AS01", "source": "google-play"},
+    {"model": "AS01", "codename": "AS01", "name": "AS01_EEA", "source": "google-play"}
+  ]
+}

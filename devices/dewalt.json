@@ -1,0 +1,6 @@
+{
+  "brand": "DeWALT",
+  "devices": [
+    {"model": "md501", "codename": "md501", "name": "DeWalt md501", "source": "google-play"}
+  ]
+}

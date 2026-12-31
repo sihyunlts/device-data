@@ -1,0 +1,18 @@
+{
+  "brand": "Elevate",
+  "devices": [
+    {"model": "G50", "codename": "G50", "name": "G50", "source": "google-play"},
+    {"model": "G55 LITE", "codename": "G55_LITE", "name": "G55_LITE", "source": "google-play"},
+    {"model": "LUNA G5", "codename": "G5", "name": "LUNA G5", "source": "google-play"},
+    {"model": "LUNA G50", "codename": "LUNA_G50", "name": "LUNA G50", "source": "google-play"},
+    {"model": "LUNA G58", "codename": "G58", "name": "LUNA G58", "source": "google-play"},
+    {"model": "LUNA G60", "codename": "G60", "name": "LUNA G60", "source": "google-play"},
+    {"model": "LUNA G60X", "codename": "G60X", "name": "LUNA G60X", "source": "google-play"},
+    {"model": "LUNA G62", "codename": "G62", "name": "LUNA G62", "source": "google-play"},
+    {"model": "LUNA V55", "codename": "V55", "name": "LUNA V55", "source": "google-play"},
+    {"model": "LUNA V55A", "codename": "V55A", "name": "LUNA V55A", "source": "google-play"},
+    {"model": "LUNA V57", "codename": "V57", "name": "LUNA V57", "source": "google-play"},
+    {"model": "R50A", "codename": "R50A", "name": "R50A", "source": "google-play"},
+    {"model": "V55C", "codename": "V55C", "name": "V55C", "source": "google-play"}
+  ]
+}

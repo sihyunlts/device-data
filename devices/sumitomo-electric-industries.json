@@ -1,0 +1,8 @@
+{
+  "brand": "Sumitomo Electric Industries",
+  "devices": [
+    {"model": "ST4173", "codename": "ST4173", "name": "ST4173", "source": "google-play"},
+    {"model": "ST-4500", "codename": "ST4500", "name": "ST4500", "source": "google-play"},
+    {"model": "ST-4500", "codename": "ST4500", "name": "ST-4500", "source": "google-play"}
+  ]
+}

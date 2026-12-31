@@ -1,0 +1,7 @@
+{
+  "brand": "Erito",
+  "devices": [
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "Vietnam", "source": "google-play"}
+  ]
+}

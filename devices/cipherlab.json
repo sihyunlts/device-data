@@ -1,0 +1,23 @@
+{
+  "brand": "Cipherlab",
+  "devices": [
+    {"model": "RK25", "codename": "RK25", "name": "Cipherlab RK25", "source": "google-play"},
+    {"model": "Hera51", "codename": "Hera51", "name": "Hera51", "source": "google-play"},
+    {"model": "RK25", "codename": "RK25", "name": "RK25", "source": "google-play"},
+    {"model": "RK25WO", "codename": "RK25WO", "name": "RK25WO", "source": "google-play"},
+    {"model": "RK26", "codename": "RK26", "name": "RK26", "source": "google-play"},
+    {"model": "RK26", "codename": "RK26PLUS", "name": "RK26 U", "source": "google-play"},
+    {"model": "RK95", "codename": "RK95", "name": "RK95", "source": "google-play"},
+    {"model": "RK96", "codename": "RK96", "name": "RK96", "source": "google-play"},
+    {"model": "RS10", "codename": "RS10", "name": "RS10", "source": "google-play"},
+    {"model": "RS20", "codename": "RS20", "name": "RS20", "source": "google-play"},
+    {"model": "CipherLab RS30", "codename": "Mercury", "name": "RS30", "source": "google-play"},
+    {"model": "RS31", "codename": "RS31", "name": "RS31", "source": "google-play"},
+    {"model": "RS35", "codename": "RS35", "name": "RS35", "source": "google-play"},
+    {"model": "RS36", "codename": "RS36", "name": "RS36", "source": "google-play"},
+    {"model": "RS36", "codename": "RS36PLUS", "name": "RS36 U", "source": "google-play"},
+    {"model": "RS38", "codename": "RS38", "name": "RS38", "source": "google-play"},
+    {"model": "RS51_HS", "codename": "RS51_HS", "name": "RS51_HS", "source": "google-play"},
+    {"model": "RS50", "codename": "RS50", "name": "Saturn", "source": "google-play"}
+  ]
+}

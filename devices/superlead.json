@@ -1,0 +1,8 @@
+{
+  "brand": "SuperLead",
+  "devices": [
+    {"model": "P3S", "codename": "P3S", "name": "P3S", "source": "google-play"},
+    {"model": "P3S", "codename": "P3S", "name": "P3S_EEA", "source": "google-play"},
+    {"model": "P3S", "codename": "P3S", "name": "P3S_RU", "source": "google-play"}
+  ]
+}

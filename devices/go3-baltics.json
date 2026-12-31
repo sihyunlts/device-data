@@ -1,0 +1,6 @@
+{
+  "brand": "Go3 Baltics",
+  "devices": [
+    {"model": "Go3 BOX", "codename": "HP44H", "name": "Skyworth", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "YouSee",
+  "devices": [
+    {"model": "YouSee Streamer", "codename": "VIP7020_YouSee", "name": "YouSee Streamer", "source": "google-play"}
+  ]
+}

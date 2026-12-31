@@ -1,0 +1,11 @@
+{
+  "brand": "MAXHUB",
+  "devices": [
+    {"model": "maxhub_bytello_edla", "codename": "E3", "name": "E3", "source": "google-play"},
+    {"model": "E3_Series", "codename": "E3_Series", "name": "E3_Series", "source": "google-play"},
+    {"model": "S2", "codename": "S2", "name": "S2", "source": "google-play"},
+    {"model": "S_Line", "codename": "S_Line", "name": "S_Line", "source": "google-play"},
+    {"model": "U4", "codename": "oversea_v", "name": "U4", "source": "google-play"},
+    {"model": "U30", "codename": "rk3588_t", "name": "U30", "source": "google-play"}
+  ]
+}

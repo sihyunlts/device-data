@@ -1,0 +1,17 @@
+{
+  "brand": "Touchmate",
+  "devices": [
+    {"model": "TM-MID792SB", "codename": "TM_MID792SB", "name": "TM-MID792SB", "source": "google-play"},
+    {"model": "TM-MID794", "codename": "TM-MID794", "name": "TM-MID794", "source": "google-play"},
+    {"model": "TM-MID795", "codename": "TM-MID795", "name": "TM-MID795", "source": "google-play"},
+    {"model": "TM-MID880PRO", "codename": "TM-MID880PRO", "name": "TM-MID880PRO", "source": "google-play"},
+    {"model": "TM-MID1010", "codename": "TM-MID1010", "name": "TM-MID1010", "source": "google-play"},
+    {"model": "TM-MID1010NB", "codename": "TM-MID1010NB", "name": "TM-MID1010NB", "source": "google-play"},
+    {"model": "TM-MID1050B", "codename": "TM-MID1050B", "name": "TM-MID1050B", "source": "google-play"},
+    {"model": "TM-MID1065", "codename": "TM-MID1065", "name": "TM-MID1065", "source": "google-play"},
+    {"model": "TM-MID1080", "codename": "TM-MID1080", "name": "TM-MID1080", "source": "google-play"},
+    {"model": "TM-TAB1085", "codename": "TM-TAB1085", "name": "TM-TAB1085", "source": "google-play"},
+    {"model": "TM-MID792WP", "codename": "TM_MID792WP", "name": "TM_MID792WP", "source": "google-play"},
+    {"model": "TOUCHMATE-TM-MID811A", "codename": "TM-MID811A", "name": "TOUCHMATE-TM-MID811A", "source": "google-play"}
+  ]
+}

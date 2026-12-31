@@ -1,0 +1,7 @@
+{
+  "brand": "Speedmind",
+  "devices": [
+    {"model": "AM801", "codename": "AM801", "name": "AM801", "source": "google-play"},
+    {"model": "Pr6145", "codename": "Pr6145", "name": "Pr6145", "source": "google-play"}
+  ]
+}

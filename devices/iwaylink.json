@@ -1,0 +1,13 @@
+{
+  "brand": "iWaylink",
+  "devices": [
+    {"model": "MC401_GWL", "codename": "MC401_GWL", "name": "MC401", "source": "google-play"},
+    {"model": "MC432A_GWL", "codename": "MC432A_GWL", "name": "MC432", "source": "google-play"},
+    {"model": "MC432A_GWL", "codename": "MC432A_GWL", "name": "MC432A_W", "source": "google-play"},
+    {"model": "TC601_GWL", "codename": "TC601_GWL", "name": "TC601", "source": "google-play"},
+    {"model": "TC601A_GWL", "codename": "TC601A_GWL", "name": "TC601A", "source": "google-play"},
+    {"model": "TC601B_GWL", "codename": "TC601B_GWL", "name": "TC601B", "source": "google-play"},
+    {"model": "TC603B_GWL", "codename": "TC603B_GWL", "name": "TC603B", "source": "google-play"},
+    {"model": "TC603B_GWL", "codename": "TC603B_GWL", "name": "TC603B_P", "source": "google-play"}
+  ]
+}

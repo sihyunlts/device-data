@@ -1,0 +1,6 @@
+{
+  "brand": "HYMA",
+  "devices": [
+    {"model": "HYMA A10", "codename": "PNX", "name": "HYMA A10", "source": "google-play"}
+  ]
+}

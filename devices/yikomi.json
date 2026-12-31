@@ -1,0 +1,7 @@
+{
+  "brand": "yikomi",
+  "devices": [
+    {"model": "T7_US", "codename": "T7_US", "name": "T7_US", "source": "google-play"},
+    {"model": "T7Ultra", "codename": "T7Ultra", "name": "T7Ultra", "source": "google-play"}
+  ]
+}

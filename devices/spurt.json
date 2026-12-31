@@ -1,0 +1,6 @@
+{
+  "brand": "SPURT",
+  "devices": [
+    {"model": "Spurt K800", "codename": "Spurt_K800", "name": "Spurt_K800", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "KUMI",
+  "devices": [
+    {"model": "HONOR CHOICE Pad 3", "codename": "KM-TC02", "name": "KM-TC02_EEA", "source": "google-play"},
+    {"model": "HONOR CHOICE Pad 3", "codename": "KM-TC02", "name": "KM-TC02_ROW", "source": "google-play"},
+    {"model": "HONOR CHOICE Pad 3", "codename": "KM-TC02", "name": "KM-TC02_RU", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "brand": "Mito",
+  "devices": [
+    {"model": "4K PA Smart TV", "codename": "pioneer", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "MITO A10", "codename": "A10_sprout", "name": "A10", "source": "google-play"},
+    {"model": "MITO_A10", "codename": "A10_sprout", "name": "A10", "source": "google-play"},
+    {"model": "A62", "codename": "A62", "name": "A62", "source": "google-play"},
+    {"model": "Mito A67", "codename": "A67", "name": "A67", "source": "google-play"},
+    {"model": "MITO A880", "codename": "A880", "name": "A880", "source": "google-play"},
+    {"model": "MITO A17", "codename": "MITO_A17", "name": "MITO A17", "source": "google-play"},
+    {"model": "MITO A21", "codename": "A21", "name": "MITO A21", "source": "google-play"},
+    {"model": "mito A39", "codename": "A39", "name": "MITO A39", "source": "google-play"},
+    {"model": "MITO T8", "codename": "MITO_T8", "name": "MITO T8", "source": "google-play"},
+    {"model": "MITO T85", "codename": "T85", "name": "MITO T85", "source": "google-play"},
+    {"model": "MITO_A19_1GB", "codename": "MITO_A19_1GB", "name": "MITO_A19_1GB", "source": "google-play"},
+    {"model": "MITO_A19_2GB", "codename": "MITO_A19_2GB", "name": "MITO_A19_2GB", "source": "google-play"},
+    {"model": "Mito_A35", "codename": "Mito_A35", "name": "Mito_A35", "source": "google-play"},
+    {"model": "MITO_A36_W1", "codename": "MITO_A36_W1", "name": "Mito_A36_W1", "source": "google-play"},
+    {"model": "MITO_A37_Z1", "codename": "MITO_A37_Z1", "name": "Mito_A37_Z1", "source": "google-play"},
+    {"model": "MITO_A37_Z1plus", "codename": "MITO_A37_Z1plus", "name": "Mito_A37_Z1", "source": "google-play"},
+    {"model": "MITO_T7", "codename": "MITO_T7", "name": "MITO_T7", "source": "google-play"},
+    {"model": "MITO_T18", "codename": "MITO_T18", "name": "MITO_T18", "source": "google-play"},
+    {"model": "2K PA Smart TV", "codename": "mateo", "name": "Smart TV", "source": "google-play"},
+    {"model": "T8", "codename": "T8", "name": "T8", "source": "google-play"},
+    {"model": "MITO A16", "codename": "MITO_A16", "name": "T5091A", "source": "google-play"}
+  ]
+}

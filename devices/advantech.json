@@ -1,0 +1,16 @@
+{
+  "brand": "Advantech",
+  "devices": [
+    {"model": "AIM75-LTE", "codename": "AIM75-LTE", "name": "AIM75-LTE", "source": "google-play"},
+    {"model": "AIM75-WIFI", "codename": "AIM75-WIFI", "name": "AIM75-WIFI", "source": "google-play"},
+    {"model": "AIM-75", "codename": "AIM75-LTE", "name": "AIM-75", "source": "google-play"},
+    {"model": "AIM-76S", "codename": "aim76s", "name": "AIM-76S", "source": "google-play"},
+    {"model": "DLT-V7310AP", "codename": "dlt_v7310", "name": "DLT-V7310AP", "source": "google-play"},
+    {"model": "DLT-V7310AP FL", "codename": "dltv7310_fl", "name": "DLT-V7310AP FL", "source": "google-play"},
+    {"model": "DLT-V7312AP", "codename": "dlt_v7312", "name": "DLT-V7312AP", "source": "google-play"},
+    {"model": "DLT-V7312AP FL", "codename": "dltv7312_fl", "name": "DLT-V7312AP FL", "source": "google-play"},
+    {"model": "DLT-V7312AP+", "codename": "dlt_v7312plus", "name": "DLT-V7312AP+", "source": "google-play"},
+    {"model": "DLT-V7312AP+ FL", "codename": "dltv7312plus_fl", "name": "DLT-V7312AP+ FL", "source": "google-play"},
+    {"model": "UBX-010RC", "codename": "ubx010rc", "name": "UBX-010RC", "source": "google-play"}
+  ]
+}

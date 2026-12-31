@@ -1,0 +1,9 @@
+{
+  "brand": "REDTONE",
+  "devices": [
+    {"model": "RTSP-A64B", "codename": "RTSP-A64B", "name": "RTSP-A64B", "source": "google-play"},
+    {"model": "RTSP-A124ML", "codename": "RTSP-A124ML", "name": "RTSP-A124ML", "source": "google-play"},
+    {"model": "RTSP-A258HM", "codename": "RTSP-A258HM", "name": "RTSP-A258HM", "source": "google-play"},
+    {"model": "E30", "codename": "RTSP-C64B", "name": "RTSP-C64B", "source": "google-play"}
+  ]
+}

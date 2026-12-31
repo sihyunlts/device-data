@@ -1,0 +1,10 @@
+{
+  "brand": "Movado",
+  "devices": [
+    {"model": "BOSS Touch", "codename": "weever", "name": "Boss Touch / TH 24/7 YOU", "source": "google-play"},
+    {"model": "TH 24/7 YOU", "codename": "weever", "name": "Boss Touch / TH 24/7 YOU", "source": "google-play"},
+    {"model": "Movado Connect", "codename": "stargazer", "name": "Movado Connect", "source": "google-play"},
+    {"model": "Stargazer", "codename": "stargazer", "name": "Movado Connect", "source": "google-play"},
+    {"model": "Movado Connect 2", "codename": "tilefish", "name": "Movado Connect 2.0", "source": "google-play"}
+  ]
+}

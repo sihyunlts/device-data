@@ -1,0 +1,7 @@
+{
+  "brand": "Xphoenix",
+  "devices": [
+    {"model": "OneTabPro2", "codename": "OneTabPro2", "name": "OneTabPro2", "source": "google-play"},
+    {"model": "OneTabProMate", "codename": "OneTabProMate", "name": "OneTabProMate", "source": "google-play"}
+  ]
+}

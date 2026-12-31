@@ -1,0 +1,9 @@
+{
+  "brand": "Engel",
+  "devices": [
+    {"model": "4K PA Smart TV", "codename": "pioneer", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "Engel 4K Android TV", "codename": "bangbae", "name": "ENGEL", "source": "google-play"},
+    {"model": "2K AI Smart TV", "codename": "osaki", "name": "Smart TV", "source": "google-play"},
+    {"model": "2K PA Smart TV", "codename": "mateo", "name": "Smart TV", "source": "google-play"}
+  ]
+}

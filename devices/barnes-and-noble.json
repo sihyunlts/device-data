@@ -1,0 +1,12 @@
+{
+  "brand": "Barnes and Noble",
+  "devices": [
+    {"model": "BNTV460", "codename": "st18c7bnn", "name": "BNTV460", "source": "google-play"},
+    {"model": "BNTV650", "codename": "st18c10bnn", "name": "BNTV650", "source": "google-play"},
+    {"model": "BNTV400", "codename": "hummingbird", "name": "HD", "source": "google-play"},
+    {"model": "BNTV600", "codename": "ovation", "name": "HD+", "source": "google-play"},
+    {"model": "BNTV450", "codename": "st16c7bnn", "name": "Nook Tablet 7”", "source": "google-play"},
+    {"model": "BNTV400", "codename": "hummingbird", "name": "NOOK® HD", "source": "google-play"},
+    {"model": "BNTV600", "codename": "ovation", "name": "NOOK® HD+", "source": "google-play"}
+  ]
+}

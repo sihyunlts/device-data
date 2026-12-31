@@ -1,0 +1,15 @@
+{
+  "brand": "Kiowa",
+  "devices": [
+    {"model": "A5_CRISTAL", "codename": "A5_CRISTAL", "name": "A5_CRISTAL", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "KIOWA", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "KIOWA", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "KIOWA", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "lavender", "name": "KIOWA", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "KIOWA", "source": "google-play"},
+    {"model": "S5_CRISTAL", "codename": "S5_CRISTAL", "name": "S5_CRISTAL", "source": "google-play"},
+    {"model": "X4_Plus", "codename": "X4_Plus", "name": "X4 Plus", "source": "google-play"},
+    {"model": "X4_CRISTAL", "codename": "X4_CRISTAL", "name": "X4_CRISTAL", "source": "google-play"},
+    {"model": "X4_LTE", "codename": "X4_LTE", "name": "X4_LTE", "source": "google-play"}
+  ]
+}

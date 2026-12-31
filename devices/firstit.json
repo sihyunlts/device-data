@@ -1,0 +1,7 @@
+{
+  "brand": "firstIT",
+  "devices": [
+    {"model": "FIT_Series", "codename": "rk3588_t", "name": "FIRSTIT_IFPD", "source": "google-play"},
+    {"model": "FIT_G8613TCVR", "codename": "FIT_G8613TCVR", "name": "Interactive_whiteboard", "source": "google-play"}
+  ]
+}

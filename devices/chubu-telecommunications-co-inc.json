@@ -1,0 +1,7 @@
+{
+  "brand": "CHUBU TELECOMMUNICATIONS CO.,INC",
+  "devices": [
+    {"model": "STI6130C", "codename": "sti6130d353", "name": "STI6130C", "source": "google-play"},
+    {"model": "STI6130C", "codename": "sti6130d353", "name": "STI6130d353", "source": "google-play"}
+  ]
+}

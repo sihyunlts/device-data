@@ -1,0 +1,6 @@
+{
+  "brand": "HAPPYNET",
+  "devices": [
+    {"model": "HPN-QA15", "codename": "HPN-QA15", "name": "HPN-QA15", "source": "google-play"}
+  ]
+}

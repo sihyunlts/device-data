@@ -1,0 +1,17 @@
+{
+  "brand": "Dahua",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "DAHUA", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "DAHUA", "source": "google-play"},
+    {"model": "4K SA SMART TV", "codename": "elliniko", "name": "DAHUA", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "DAHUA", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "DAHUA", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "DAHUA", "source": "google-play"},
+    {"model": "40DSA", "codename": "stanford", "name": "DAHUA", "source": "google-play"},
+    {"model": "43FCOL", "codename": "zhongshan", "name": "DAHUA", "source": "google-play"},
+    {"model": "43FSA", "codename": "zhongshan", "name": "DAHUA", "source": "google-play"},
+    {"model": "DAHUA 2K SMART TV", "codename": "jagalchi", "name": "DAHUA", "source": "google-play"},
+    {"model": "EcoTV FHD", "codename": "mountbaker", "name": "DAHUA", "source": "google-play"},
+    {"model": "EcoTV Plus A", "codename": "hongkong", "name": "DAHUA", "source": "google-play"}
+  ]
+}

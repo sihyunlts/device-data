@@ -1,0 +1,10 @@
+{
+  "brand": "ELEXIA",
+  "devices": [
+    {"model": "2K ELEXIA Google TV", "codename": "tennoji", "name": "ELEXIA", "source": "google-play"},
+    {"model": "4K ELEXIA Google TV", "codename": "expo", "name": "ELEXIA", "source": "google-play"},
+    {"model": "ELEXIA2KAndroidTV", "codename": "bruno", "name": "ELEXIA", "source": "google-play"},
+    {"model": "ELEXIA 2K Android TV", "codename": "komagome", "name": "ELEXIA", "source": "google-play"},
+    {"model": "ELEXIA 4K Android TV", "codename": "bangbae", "name": "ELEXIA", "source": "google-play"}
+  ]
+}

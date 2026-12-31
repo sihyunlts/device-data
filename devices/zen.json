@@ -1,0 +1,24 @@
+{
+  "brand": "Zen",
+  "devices": [
+    {"model": "ADMIRE_BEAT", "codename": "ZEN_ADMIRE_BEAT", "name": "Admire Beat", "source": "google-play"},
+    {"model": "Admire Blaze", "codename": "ZEN_ADMIRE_BLAZE", "name": "Admire Blaze", "source": "google-play"},
+    {"model": "ADMIRE_CURVE_NEO", "codename": "ZEN_ADMIRE_CURVE_NEO", "name": "ADMIRE CURVE NEO", "source": "google-play"},
+    {"model": "ADMIRE_INFINITY_NEO", "codename": "ADMIRE_INFINITY_NEO", "name": "Admire Infinity Neo", "source": "google-play"},
+    {"model": "ADMIRE SHINE", "codename": "ADMIRE_SHINE", "name": "ADMIRE SHINE", "source": "google-play"},
+    {"model": "CINEMAX_INFINITY_BLAZE", "codename": "CIN_INFINITY_BLAZE", "name": "Blaze", "source": "google-play"},
+    {"model": "CINEMAX INFINITY+", "codename": "CIN_INFINITY_PLUS", "name": "Cinemax Infinity +", "source": "google-play"},
+    {"model": "ADMIRE_CURVE+", "codename": "ZEN_ADMIRE_CURVE_PLUS", "name": "Zen Admire Curve +", "source": "google-play"},
+    {"model": "ADMIRE_DUO", "codename": "ZEN_ADMIRE_DUO", "name": "Zen Admire Duo", "source": "google-play"},
+    {"model": "ADMIRE GLORY+", "codename": "ADMIRE_GLORY_PLUS", "name": "Zen Admire Glory+", "source": "google-play"},
+    {"model": "ADMIRE NEO+", "codename": "ZEN_ADMIRE_NEO_PLUS", "name": "ZEN ADMIRE NEO PLUS", "source": "google-play"},
+    {"model": "ADMIRE_SENSE+", "codename": "ZEN_ADMIRE_SENSE_PLUS", "name": "Zen Admire Sense+", "source": "google-play"},
+    {"model": "ADMIRE STRONG", "codename": "ZEN_ADMIRE_STRONG", "name": "Zen Admire Strong", "source": "google-play"},
+    {"model": "ADMIRE SWADESH+", "codename": "ADMIRE_SWADESH_PLUS", "name": "Zen Admire Swadesh+", "source": "google-play"},
+    {"model": "ADMIRE_UNITY", "codename": "ZEN_ADMIRE_UNITY", "name": "ZEN ADMIRE UNITY", "source": "google-play"},
+    {"model": "CINEMAX_PRIME", "codename": "ZEN_CINEMAX_PRIME", "name": "Zen Cinemax Prime", "source": "google-play"},
+    {"model": "M72 Smart", "codename": "M72_Smart", "name": "Zen M72 Smart", "source": "google-play"},
+    {"model": "ADMIRE_INFINITY", "codename": "ZEN_ADMIRE_INFINITY", "name": "ZEN_ADMIRE_INFINITY", "source": "google-play"},
+    {"model": "CINEMAX_INFINITY", "codename": "ZEN_CINEMAX_INFINITY", "name": "ZEN_CINEMAX_INFINITY", "source": "google-play"}
+  ]
+}

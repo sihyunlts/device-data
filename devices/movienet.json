@@ -1,0 +1,6 @@
+{
+  "brand": "Movienet",
+  "devices": [
+    {"model": "M7", "codename": "SFO", "name": "M7", "source": "google-play"}
+  ]
+}

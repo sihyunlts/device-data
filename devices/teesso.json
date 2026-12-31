@@ -1,0 +1,7 @@
+{
+  "brand": "Teesso",
+  "devices": [
+    {"model": "X2", "codename": "X2", "name": "X2", "source": "google-play"},
+    {"model": "Teesso X3", "codename": "Teesso_X3", "name": "X3", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "Geanee",
+  "devices": [
+    {"model": "ADP-503G", "codename": "ADP-503G", "name": "ADP-503G", "source": "google-play"},
+    {"model": "FXC-5A", "codename": "FXC-5A", "name": "FXC-5A", "source": "google-play"},
+    {"model": "HT-001", "codename": "HT-001", "name": "HT-001", "source": "google-play"},
+    {"model": "JT07-90", "codename": "JT07-90", "name": "JT07-90", "source": "google-play"},
+    {"model": "JT10-90", "codename": "JT10-90", "name": "JT10-90", "source": "google-play"}
+  ]
+}

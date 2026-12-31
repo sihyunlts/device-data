@@ -1,0 +1,10 @@
+{
+  "brand": "Smooth",
+  "devices": [
+    {"model": "S2", "codename": "S2", "name": "S2", "source": "google-play"},
+    {"model": "S2 Advance", "codename": "SSmooth_S2_Advance", "name": "S2_Advance", "source": "google-play"},
+    {"model": "Smooth 5.5", "codename": "SSmooth5_5", "name": "Smooth5_5", "source": "google-play"},
+    {"model": "Smooth626", "codename": "Smooth626", "name": "Smooth626", "source": "google-play"},
+    {"model": "Smooth 5.0", "codename": "SSmooth_5_HD", "name": "Smooth_5_HD", "source": "google-play"}
+  ]
+}

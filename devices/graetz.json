@@ -1,0 +1,9 @@
+{
+  "brand": "Graetz",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "GRAETZ", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "GRAETZ", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "khardi", "name": "Graetz", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "lavender", "name": "GRAETZ", "source": "google-play"}
+  ]
+}

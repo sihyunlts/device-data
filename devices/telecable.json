@@ -1,0 +1,7 @@
+{
+  "brand": "Telecable",
+  "devices": [
+    {"model": "Telecable ATV", "codename": "dtiw384", "name": "tedi", "source": "google-play"},
+    {"model": "Telecable Smart Box", "codename": "SEI700TC", "name": "Telecable Smart Box", "source": "google-play"}
+  ]
+}

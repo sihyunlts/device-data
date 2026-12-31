@@ -1,0 +1,8 @@
+{
+  "brand": "SAWINK",
+  "devices": [
+    {"model": "M8_Max", "codename": "M8_Max", "name": "M8_Max", "source": "google-play"},
+    {"model": "S8_Ultra", "codename": "S8_Ultra", "name": "S8_Ultra", "source": "google-play"},
+    {"model": "T10", "codename": "T10", "name": "T10", "source": "google-play"}
+  ]
+}

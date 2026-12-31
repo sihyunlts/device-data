@@ -1,0 +1,19 @@
+{
+  "brand": "Oangcc",
+  "devices": [
+    {"model": "A6_EEA", "codename": "A6_EEA", "name": "A6_EEA", "source": "google-play"},
+    {"model": "A6_US", "codename": "A6_US", "name": "A6_US", "source": "google-play"},
+    {"model": "A9-EEA", "codename": "A9-EEA", "name": "A9-EEA", "source": "google-play"},
+    {"model": "A9_EEA", "codename": "A9_EEA", "name": "A9_EEA", "source": "google-play"},
+    {"model": "A9_US", "codename": "A9_US", "name": "A9_US", "source": "google-play"},
+    {"model": "A13_EEA", "codename": "A13_EEA", "name": "A13_EEA", "source": "google-play"},
+    {"model": "A13_US", "codename": "A13_US", "name": "A13_US", "source": "google-play"},
+    {"model": "A15_EEA", "codename": "A15_EEA", "name": "A15_EEA", "source": "google-play"},
+    {"model": "Tab-A8", "codename": "Tab-A8", "name": "Tab-A8", "source": "google-play"},
+    {"model": "Tab-A8_EEA", "codename": "Tab-A8_EEA", "name": "Tab-A8_EEA", "source": "google-play"},
+    {"model": "Tab_A6", "codename": "Tab_A6", "name": "Tab_A6", "source": "google-play"},
+    {"model": "Tab_A6_EEA", "codename": "Tab_A6_EEA", "name": "Tab_A6_EEA", "source": "google-play"},
+    {"model": "TAB_A8_EEA", "codename": "TAB_A8_EEA_T", "name": "TAB_A8_EEA_T", "source": "google-play"},
+    {"model": "TAB_A8_US", "codename": "TAB_A8_T", "name": "TAB_A8_T", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Sico SmartPhone",
+  "devices": [
+    {"model": "sico pro", "codename": "GBC_bravo", "name": "SSR1-5-8M", "source": "google-play"},
+    {"model": "SSR1-5-8M", "codename": "GBC_bravo", "name": "SSR1-5-8M", "source": "google-play"}
+  ]
+}

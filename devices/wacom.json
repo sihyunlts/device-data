@@ -1,0 +1,8 @@
+{
+  "brand": "Wacom",
+  "devices": [
+    {"model": "Cintiq Companion Hybrid 13HD", "codename": "CintiqCompanionHybrid13HD", "name": "Cintiq Companion Hybrid 13HD", "source": "google-play"},
+    {"model": "DTHA116", "codename": "RosePlus", "name": "DTHA116", "source": "google-play"},
+    {"model": "DTHA140", "codename": "Wacom_MovinkPad_14", "name": "DTHA140", "source": "google-play"}
+  ]
+}

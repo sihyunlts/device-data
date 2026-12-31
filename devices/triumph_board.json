@@ -1,0 +1,7 @@
+{
+  "brand": "TRIUMPH_BOARD",
+  "devices": [
+    {"model": "TRIUMPH_BOARD_BLACK", "codename": "rk3576_u", "name": "TRIUMPH BOARD", "source": "google-play"},
+    {"model": "TRIUMPH_BOARD_BLACK", "codename": "mt9679_u", "name": "TRIUMPH_IFP_BLACK_G", "source": "google-play"}
+  ]
+}

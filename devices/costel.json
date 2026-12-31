@@ -1,0 +1,6 @@
+{
+  "brand": "COSTEL",
+  "devices": [
+    {"model": "M16", "codename": "M16", "name": "M16", "source": "google-play"}
+  ]
+}

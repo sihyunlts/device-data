@@ -1,0 +1,21 @@
+{
+  "brand": "Tele2",
+  "devices": [
+    {"model": "Tele2_Maxi", "codename": "Tele2_Maxi", "name": "Maxi", "source": "google-play"},
+    {"model": "TELE2_Maxi_1_1", "codename": "TELE2_Maxi_1_1", "name": "Maxi 1.1", "source": "google-play"},
+    {"model": "Tele2_Maxi_Plus", "codename": "Tele2_Maxi_Plus", "name": "Maxi_Plus", "source": "google-play"},
+    {"model": "Tele2", "codename": "Tele2_Midi", "name": "Midi", "source": "google-play"},
+    {"model": "Tele2_Midi_1_1", "codename": "Tele2_Midi_1_1", "name": "Midi 1.1", "source": "google-play"},
+    {"model": "Tele2_Midi_LTE", "codename": "Tele2_Midi_LTE", "name": "Midi LTE", "source": "google-play"},
+    {"model": "Tele2_Mini", "codename": "Tele2_Mini", "name": "Mini", "source": "google-play"},
+    {"model": "Tele2_Mini_1.1", "codename": "Tele2_Mini_1_1", "name": "Mini 1.1", "source": "google-play"},
+    {"model": "Tele2_Mini_1_1", "codename": "Tele2_Mini_1_1", "name": "Mini 1.1", "source": "google-play"},
+    {"model": "T2 Mediabox", "codename": "SEI800TEL2", "name": "T2 Mediabox", "source": "google-play"},
+    {"model": "Tele2_Midi_2_0", "codename": "Tele2_Midi_2_0", "name": "Tele2_Midi_2_0", "source": "google-play"},
+    {"model": "Tele2fon v4", "codename": "Tele2fon_v4", "name": "Tele2fon V4", "source": "google-play"},
+    {"model": "Tele2fon v5", "codename": "Tele2fon_v5", "name": "Tele2fon V5", "source": "google-play"},
+    {"model": "Tele2_Maxi_LTE", "codename": "Tele2_Maxi_LTE", "name": "Tele 2 Maxi LTE", "source": "google-play"},
+    {"model": "Tv Hub 2", "codename": "KSTB4231", "name": "Tv Hub 2", "source": "google-play"},
+    {"model": "Tv Hub Mini", "codename": "SEI700TE", "name": "Tv Hub Mini", "source": "google-play"}
+  ]
+}

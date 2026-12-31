@@ -1,0 +1,10 @@
+{
+  "brand": "Freeski",
+  "devices": [
+    {"model": "C12", "codename": "C12", "name": "C12", "source": "google-play"},
+    {"model": "C12", "codename": "C12", "name": "C12_EEA", "source": "google-play"},
+    {"model": "C12", "codename": "C12", "name": "C12A", "source": "google-play"},
+    {"model": "C12", "codename": "C12", "name": "C12A_EEA", "source": "google-play"},
+    {"model": "C109", "codename": "C109", "name": "C109_EEA", "source": "google-play"}
+  ]
+}

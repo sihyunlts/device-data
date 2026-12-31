@@ -1,0 +1,11 @@
+{
+  "brand": "Punos",
+  "devices": [
+    {"model": "X8 Tablet", "codename": "PTX822G", "name": "Punos X8 PTX822G", "source": "google-play"},
+    {"model": "X10 Tablet", "codename": "PTX1022G", "name": "Punos X10", "source": "google-play"},
+    {"model": "Punos 7", "codename": "Punos_7", "name": "Punos_7", "source": "google-play"},
+    {"model": "Punos 10", "codename": "Punos_10", "name": "Punos_10", "source": "google-play"},
+    {"model": "XR8 Tablet", "codename": "PTXR824B", "name": "XR8_Tablet", "source": "google-play"},
+    {"model": "XR10 Tablet", "codename": "PTXR1024B", "name": "XR10_Tablet", "source": "google-play"}
+  ]
+}

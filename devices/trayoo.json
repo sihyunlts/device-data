@@ -1,0 +1,6 @@
+{
+  "brand": "Trayoo",
+  "devices": [
+    {"model": "K13", "codename": "K13", "name": "K13", "source": "google-play"}
+  ]
+}

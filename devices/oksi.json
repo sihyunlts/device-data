@@ -1,0 +1,7 @@
+{
+  "brand": "OKSI",
+  "devices": [
+    {"model": "GEN-10", "codename": "GEN-10", "name": "GEN-10", "source": "google-play"},
+    {"model": "GT1001", "codename": "GT1001", "name": "GT1001", "source": "google-play"}
+  ]
+}

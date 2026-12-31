@@ -1,0 +1,10 @@
+{
+  "brand": "Bittium",
+  "devices": [
+    {"model": "Bittium Tough Mobile", "codename": "granite", "name": "Air-Lynx ALS14000", "source": "google-play"},
+    {"model": "Bittium Tough Mobile 2", "codename": "craton", "name": "Bittium Tough Mobile 2", "source": "google-play"},
+    {"model": "Bittium Tough Mobile", "codename": "granite", "name": "granite", "source": "google-play"},
+    {"model": "Mx Smart", "codename": "adakite_sm", "name": "Mx Smart", "source": "google-play"},
+    {"model": "Bittium Tough Mobile", "codename": "granite", "name": "Tough Mobile", "source": "google-play"}
+  ]
+}

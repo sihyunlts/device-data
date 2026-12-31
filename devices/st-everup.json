@@ -1,0 +1,6 @@
+{
+  "brand": "ST(everup)",
+  "devices": [
+    {"model": "CP31M-4T", "codename": "CP31M-4T", "name": "CP31M-4T", "source": "google-play"}
+  ]
+}

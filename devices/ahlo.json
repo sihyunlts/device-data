@@ -1,0 +1,7 @@
+{
+  "brand": "ahlo",
+  "devices": [
+    {"model": "Ahlo 1", "codename": "CAV", "name": "1", "source": "google-play"},
+    {"model": "T807J", "codename": "Ahlo_2", "name": "Ahlo 2", "source": "google-play"}
+  ]
+}

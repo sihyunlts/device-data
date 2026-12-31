@@ -1,0 +1,6 @@
+{
+  "brand": "ROLLCALL",
+  "devices": [
+    {"model": "DT", "codename": "DT", "name": "DT", "source": "google-play"}
+  ]
+}

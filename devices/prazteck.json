@@ -1,0 +1,11 @@
+{
+  "brand": "PRAZteck",
+  "devices": [
+    {"model": "PT10EduPad21", "codename": "PT10EduPad21", "name": "2-IN-1_Tablet_PC", "source": "google-play"},
+    {"model": "PT10EduPad21-4G", "codename": "PT10EduPad21-4G", "name": "10_Tablet_PC", "source": "google-play"},
+    {"model": "PT11EduPad21-4G", "codename": "PT11EduPad21-4G", "name": "11_Tablet_PC", "source": "google-play"},
+    {"model": "PT7EduPad", "codename": "PT7EduPad", "name": "PT7EduPad", "source": "google-play"},
+    {"model": "PT73G1", "codename": "PT73G1", "name": "PT73G1", "source": "google-play"},
+    {"model": "PT116LPREduPad", "codename": "Laptop", "name": "PT116LPREduPad", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "brand": "Homatics",
+  "devices": [
+    {"model": "Box HD", "codename": "MIA", "name": "Box HD", "source": "google-play"},
+    {"model": "Box Q", "codename": "HND", "name": "Box Q", "source": "google-play"},
+    {"model": "Box R 4K", "codename": "YVR", "name": "Box R 4K", "source": "google-play"},
+    {"model": "Box R 4K Plus", "codename": "YYJ", "name": "Box R 4K Plus", "source": "google-play"},
+    {"model": "Box R Lite 4K", "codename": "YYZ", "name": "Box R Lite 4K", "source": "google-play"},
+    {"model": "CTV 4K BOX", "codename": "SEI700CG", "name": "CTV 4K BOX", "source": "google-play"},
+    {"model": "Dongle 4K Plus", "codename": "SEID00DBYG", "name": "Dongle 4K Plus", "source": "google-play"},
+    {"model": "Dongle Q", "codename": "ICN", "name": "Dongle Q", "source": "google-play"},
+    {"model": "Dongle R 4K", "codename": "YQB", "name": "Dongle R 4K", "source": "google-play"},
+    {"model": "G Series", "codename": "HPH", "name": "G Series", "source": "google-play"},
+    {"model": "Dongle G 4K", "codename": "YQX", "name": "Global", "source": "google-play"},
+    {"model": "Dongle R 4K", "codename": "YQB", "name": "Global", "source": "google-play"},
+    {"model": "KP1", "codename": "YYZ", "name": "Kickpi", "source": "google-play"},
+    {"model": "MB730", "codename": "emStream730", "name": "MB730", "source": "google-play"},
+    {"model": "Box Q", "codename": "HND", "name": "SEI600HM", "source": "google-play"},
+    {"model": "Dongle 4K", "codename": "SEI700HMG", "name": "SEI700HMG", "source": "google-play"},
+    {"model": "Stick 4K", "codename": "YZF", "name": "Stick 4K", "source": "google-play"},
+    {"model": "Stick HD", "codename": "IAD", "name": "Stick HD", "source": "google-play"},
+    {"model": "TG STREAM 2", "codename": "TL_4KOA", "name": "TG STREAM 2", "source": "google-play"},
+    {"model": "XR Theater G", "codename": "SEI700GHMG", "name": "XG Glasses", "source": "google-play"}
+  ]
+}

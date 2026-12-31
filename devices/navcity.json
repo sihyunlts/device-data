@@ -1,0 +1,14 @@
+{
+  "brand": "Navcity",
+  "devices": [
+    {"model": "NP-752", "codename": "NP_752", "name": "NAVCITY NP-752", "source": "google-play"},
+    {"model": "NP-852", "codename": "NP-852", "name": "NAVCITY NP-852", "source": "google-play"},
+    {"model": "NP-855", "codename": "NP_855", "name": "NAVCITY NP-855", "source": "google-play"},
+    {"model": "NP-752", "codename": "NP752", "name": "NP752", "source": "google-play"},
+    {"model": "NP-752Go", "codename": "NP-752Go", "name": "NP-752GO", "source": "google-play"},
+    {"model": "NP-852", "codename": "NP-852", "name": "NP-852", "source": "google-play"},
+    {"model": "NP-855", "codename": "NP-855", "name": "NP-855", "source": "google-play"},
+    {"model": "NT-1714", "codename": "NT1714", "name": "NT-1714", "source": "google-play"},
+    {"model": "NT-1716", "codename": "NT-1716", "name": "NT-1716", "source": "google-play"}
+  ]
+}

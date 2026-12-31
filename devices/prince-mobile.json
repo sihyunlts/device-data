@@ -1,0 +1,6 @@
+{
+  "brand": "Prince Mobile",
+  "devices": [
+    {"model": "PC9", "codename": "PC9", "name": "PC9", "source": "google-play"}
+  ]
+}

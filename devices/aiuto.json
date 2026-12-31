@@ -1,0 +1,9 @@
+{
+  "brand": "Aiuto",
+  "devices": [
+    {"model": "AT701", "codename": "AT701", "name": "AT701", "source": "google-play"},
+    {"model": "AT702", "codename": "AT702", "name": "AT702", "source": "google-play"},
+    {"model": "AT1001", "codename": "AT1001", "name": "AT1001", "source": "google-play"},
+    {"model": "AT1002", "codename": "AT1002", "name": "AT1002", "source": "google-play"}
+  ]
+}

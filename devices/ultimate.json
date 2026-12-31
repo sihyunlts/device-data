@@ -1,0 +1,6 @@
+{
+  "brand": "Ultimate",
+  "devices": [
+    {"model": "Ultimate FU", "codename": "Ultimate_FU", "name": "Ultimate FU", "source": "google-play"}
+  ]
+}

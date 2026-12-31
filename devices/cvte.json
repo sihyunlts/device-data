@@ -1,0 +1,15 @@
+{
+  "brand": "CVTE",
+  "devices": [
+    {"model": "SA12 series", "codename": "rk3588_t", "name": "CVTE SA12", "source": "google-play"},
+    {"model": "bytello_edla", "codename": "oversea_b", "name": "general_3576", "source": "google-play"},
+    {"model": "bytello_edla", "codename": "oversea_neutral", "name": "general_3576_camera", "source": "google-play"},
+    {"model": "bytello_edla", "codename": "oversea_neutral", "name": "general_3576_gf_camera", "source": "google-play"},
+    {"model": "bytello_edla", "codename": "oversea_neutral", "name": "general_3576_no_mic", "source": "google-play"},
+    {"model": "general_edu_v2", "codename": "rk3576_u", "name": "general_camera_broad", "source": "google-play"},
+    {"model": "edu_v2", "codename": "rk3576_u", "name": "Guangzhou Shirui Electronics Co., Ltd", "source": "google-play"},
+    {"model": "edu_v2", "codename": "rk3588_t", "name": "Guangzhou Shirui Electronics Co., Ltd", "source": "google-play"},
+    {"model": "mensa", "codename": "mensa", "name": "mensa_an64", "source": "google-play"},
+    {"model": "SA12 series", "codename": "rk3588_t", "name": "SA12", "source": "google-play"}
+  ]
+}

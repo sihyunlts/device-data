@@ -1,0 +1,13 @@
+{
+  "brand": "Mafe",
+  "devices": [
+    {"model": "M8", "codename": "M8", "name": "M8", "source": "google-play"},
+    {"model": "M8_Plus", "codename": "M8_Plus", "name": "M8_Plus", "source": "google-play"},
+    {"model": "M825", "codename": "M825", "name": "M825", "source": "google-play"},
+    {"model": "P2_Power", "codename": "P2_Power", "name": "P2_Power", "source": "google-play"},
+    {"model": "V9", "codename": "V9", "name": "V9", "source": "google-play"},
+    {"model": "Z1", "codename": "Z1", "name": "Z1", "source": "google-play"},
+    {"model": "Z2", "codename": "Z2", "name": "Z2", "source": "google-play"},
+    {"model": "Z7", "codename": "Z7", "name": "Z7", "source": "google-play"}
+  ]
+}

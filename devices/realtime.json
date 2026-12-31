@@ -1,0 +1,11 @@
+{
+  "brand": "Realtime",
+  "devices": [
+    {"model": "Realtime_T503F_L1", "codename": "Realtime_T503F_L1", "name": "Realtime_T503F_L1", "source": "google-play"},
+    {"model": "RS405", "codename": "RS405", "name": "RS405", "source": "google-play"},
+    {"model": "RT8", "codename": "RT8", "name": "RT8", "source": "google-play"},
+    {"model": "RT503", "codename": "RT503", "name": "RT503", "source": "google-play"},
+    {"model": "T503F", "codename": "T503F", "name": "T503F", "source": "google-play"},
+    {"model": "T503F_L1", "codename": "T503F_L1", "name": "T503F_L1", "source": "google-play"}
+  ]
+}

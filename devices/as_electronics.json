@@ -1,0 +1,6 @@
+{
+  "brand": "AS_ELECTRONICS",
+  "devices": [
+    {"model": "AS1", "codename": "AS1", "name": "AS1", "source": "google-play"}
+  ]
+}

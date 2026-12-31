@@ -1,0 +1,9 @@
+{
+  "brand": "iFLYTEK",
+  "devices": [
+    {"model": "AI_Board_75", "codename": "AI_Board_75", "name": "AI_Board_75", "source": "google-play"},
+    {"model": "AI_Board_86", "codename": "AI_Board_86", "name": "AI_Board_86", "source": "google-play"},
+    {"model": "AI_Board_Ultra", "codename": "AI_Board_Ultra", "name": "AI_Board_Ultra", "source": "google-play"},
+    {"model": "GOV-AI251", "codename": "SMART-BLACKBOARD", "name": "GOV-AI", "source": "google-play"}
+  ]
+}

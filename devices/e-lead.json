@@ -1,0 +1,8 @@
+{
+  "brand": "E-LEAD",
+  "devices": [
+    {"model": "_712_TAM1A_RSE", "codename": "_712_TAM1A_RSE", "name": "_712_TAM1A_RSE", "source": "google-play"},
+    {"model": "EL-712", "codename": "RSE", "name": "RSE", "source": "google-play"},
+    {"model": "EL-719", "codename": "RSE", "name": "RSE", "source": "google-play"}
+  ]
+}

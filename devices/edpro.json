@@ -1,0 +1,6 @@
+{
+  "brand": "EdPro",
+  "devices": [
+    {"model": "EdPro_Series_S", "codename": "RK3576", "name": "EdPro_Series_S", "source": "google-play"}
+  ]
+}

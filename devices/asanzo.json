@@ -1,0 +1,14 @@
+{
+  "brand": "Asanzo",
+  "devices": [
+    {"model": "A1", "codename": "A1", "name": "A1", "source": "google-play"},
+    {"model": "ASG 4K TV", "codename": "SW4H", "name": "Asanzo", "source": "google-play"},
+    {"model": "ASANZO 2K TV", "codename": "shibuya", "name": "ASANZO 2K TV", "source": "google-play"},
+    {"model": "ASANZO A2", "codename": "ASANZO_A2", "name": "ASANZO A2", "source": "google-play"},
+    {"model": "E Series", "codename": "umeda", "name": "E Series", "source": "google-play"},
+    {"model": "EX FF Series", "codename": "SW6H", "name": "EX FF Series", "source": "google-play"},
+    {"model": "EX Series", "codename": "SW6H", "name": "EX Series", "source": "google-play"},
+    {"model": "ASANZO_S3_PLUS", "codename": "ASANZO_S3_PLUS", "name": "S3 Plus", "source": "google-play"},
+    {"model": "S6", "codename": "S6", "name": "S6", "source": "google-play"}
+  ]
+}

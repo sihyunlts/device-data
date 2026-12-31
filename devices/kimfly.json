@@ -1,0 +1,9 @@
+{
+  "brand": "Kimfly",
+  "devices": [
+    {"model": "E1", "codename": "E1", "name": "E1", "source": "google-play"},
+    {"model": "ES", "codename": "ES", "name": "KIMFLY ES", "source": "google-play"},
+    {"model": "MC", "codename": "MC", "name": "Kimfly MC", "source": "google-play"},
+    {"model": "MX", "codename": "MX", "name": "MX", "source": "google-play"}
+  ]
+}

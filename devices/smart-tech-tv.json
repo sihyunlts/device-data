@@ -1,0 +1,21 @@
+{
+  "brand": "Smart-Tech TV",
+  "devices": [
+    {"model": "AiHRR4K", "codename": "ashfield", "name": "AiHRR4K", "source": "google-play"},
+    {"model": "Aiplus4K", "codename": "guandu", "name": "Aiplus4K", "source": "google-play"},
+    {"model": "AiPro2K", "codename": "dongnae", "name": "AiPro2K", "source": "google-play"},
+    {"model": "Apollo Premium4K TV", "codename": "marina", "name": "Apollo Premium4K TV", "source": "google-play"},
+    {"model": "Contex TV", "codename": "cottongreen", "name": "Contex TV", "source": "google-play"},
+    {"model": "Contex TV", "codename": "nagata", "name": "Contex TV", "source": "google-play"},
+    {"model": "Gameplay", "codename": "cottongreen", "name": "EU", "source": "google-play"},
+    {"model": "AiPro4K", "codename": "sepolia", "name": "Europe", "source": "google-play"},
+    {"model": "AiPlus2K", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "WALTON Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "AiPlus2K", "codename": "tamachi", "name": "France", "source": "google-play"},
+    {"model": "AiPlus4K", "codename": "yeongdeungpo", "name": "Germany", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "SMART TEcHNOLGY", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "SMART TECHNOLOGY", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "SMART TECHNOLOGY", "source": "google-play"},
+    {"model": "AiPlus4K", "codename": "yeongdeungpo", "name": "SmartTech", "source": "google-play"}
+  ]
+}

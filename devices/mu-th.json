@@ -1,0 +1,9 @@
+{
+  "brand": "MU (TH)",
+  "devices": [
+    {"model": "3", "codename": "3", "name": "3", "source": "google-play"},
+    {"model": "8", "codename": "8", "name": "8", "source": "google-play"},
+    {"model": "mu6", "codename": "mu6", "name": "mu6", "source": "google-play"},
+    {"model": "1", "codename": "mu_1", "name": "mu 1", "source": "google-play"}
+  ]
+}

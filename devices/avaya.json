@@ -1,0 +1,9 @@
+{
+  "brand": "Avaya",
+  "devices": [
+    {"model": "Avaya Vantage", "codename": "K175", "name": "Vantage", "source": "google-play"},
+    {"model": "Avaya Vantage", "codename": "Vantage", "name": "Vantage", "source": "google-play"},
+    {"model": "K165", "codename": "Vantage", "name": "Vantage", "source": "google-play"},
+    {"model": "K175", "codename": "K175", "name": "Vantage", "source": "google-play"}
+  ]
+}

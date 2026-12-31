@@ -1,0 +1,7 @@
+{
+  "brand": "bbox",
+  "devices": [
+    {"model": "bbox-M752A", "codename": "bbox-M752A", "name": "bbox", "source": "google-play"},
+    {"model": "IMTM741", "codename": "IMTM741", "name": "bbox", "source": "google-play"}
+  ]
+}

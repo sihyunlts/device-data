@@ -1,0 +1,7 @@
+{
+  "brand": "Voger",
+  "devices": [
+    {"model": "X100", "codename": "X100", "name": "X100", "source": "google-play"},
+    {"model": "X100_EEA", "codename": "X100_EEA", "name": "X100_EEA", "source": "google-play"}
+  ]
+}

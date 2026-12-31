@@ -1,0 +1,7 @@
+{
+  "brand": "Ainol",
+  "devices": [
+    {"model": "7C08X", "codename": "7C08X", "name": "7C08X", "source": "google-play"},
+    {"model": "Q88A", "codename": "Q88A_EEA", "name": "Q88A_EEA", "source": "google-play"}
+  ]
+}

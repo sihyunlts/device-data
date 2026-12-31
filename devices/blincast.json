@@ -1,0 +1,6 @@
+{
+  "brand": "Blincast",
+  "devices": [
+    {"model": "1319D", "codename": "TRNE8_1319D_Hybrid", "name": "BLC-1600TF", "source": "google-play"}
+  ]
+}

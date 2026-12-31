@@ -1,0 +1,8 @@
+{
+  "brand": "iTab XPLUS",
+  "devices": [
+    {"model": "iTAB-A1", "codename": "iTAB-A1", "name": "iTAB-A1", "source": "google-play"},
+    {"model": "ITAB_X38T", "codename": "ITAB_X38T", "name": "ITAB_X38T", "source": "google-play"},
+    {"model": "iTab_XPLUS_10_1", "codename": "iTab_XPLUS_10_1", "name": "iTab_XPLUS_10_1", "source": "google-play"}
+  ]
+}

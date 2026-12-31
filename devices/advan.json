@@ -1,0 +1,20 @@
+{
+  "brand": "ADVAN",
+  "devices": [
+    {"model": "1202", "codename": "ADVAN_SKETSA5", "name": "ADVAN_SKETSA5", "source": "google-play"},
+    {"model": "1013", "codename": "ADVAN_TAB_A10", "name": "ADVAN_TAB_A10", "source": "google-play"},
+    {"model": "A10", "codename": "ADVAN_TAB_A10", "name": "ADVAN_TAB_A10", "source": "google-play"},
+    {"model": "1013", "codename": "ADVAN_TAB_A10S", "name": "ADVAN_TAB_A10S", "source": "google-play"},
+    {"model": "ADVAN_V11", "codename": "ADVAN_V11", "name": "ADVAN_V11", "source": "google-play"},
+    {"model": "6781", "codename": "ADVAN_X1", "name": "ADVAN_X1", "source": "google-play"},
+    {"model": "ADVANNASAPro", "codename": "ADVANNASAPro", "name": "ADVANNASAPro", "source": "google-play"},
+    {"model": "NASA ONE", "codename": "ADVAN_NASA_ONE", "name": "NASA ONE", "source": "google-play"},
+    {"model": "S50", "codename": "ADVAN_MACHA", "name": "S50", "source": "google-play"},
+    {"model": "1013", "codename": "ADVAN_SKETSA3", "name": "Sketsa3", "source": "google-play"},
+    {"model": "8004", "codename": "ADVAN_TAB_A8", "name": "TAB A8", "source": "google-play"},
+    {"model": "1013", "codename": "ADVAN_VX_NEO", "name": "VX NEO", "source": "google-play"},
+    {"model": "VX Nova", "codename": "ADVAN_VX_Nova", "name": "VX Nova", "source": "google-play"},
+    {"model": "1013", "codename": "ADVAN_TAB_VX_LITE", "name": "VX_LITE", "source": "google-play"},
+    {"model": "X1 NEO", "codename": "ADVAN_X1_NEO", "name": "X1 NEO", "source": "google-play"}
+  ]
+}

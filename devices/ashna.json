@@ -1,0 +1,8 @@
+{
+  "brand": "Ashna",
+  "devices": [
+    {"model": "X55", "codename": "X55", "name": "X55", "source": "google-play"},
+    {"model": "X66", "codename": "X66", "name": "X66", "source": "google-play"},
+    {"model": "Z600", "codename": "Z600", "name": "Z600", "source": "google-play"}
+  ]
+}

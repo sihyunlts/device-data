@@ -1,0 +1,7 @@
+{
+  "brand": "Grolier",
+  "devices": [
+    {"model": "GSR", "codename": "GSR", "name": "GSR", "source": "google-play"},
+    {"model": "GSR2", "codename": "GSR2", "name": "GSR2", "source": "google-play"}
+  ]
+}

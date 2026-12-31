@@ -1,0 +1,12 @@
+{
+  "brand": "Arknikko",
+  "devices": [
+    {"model": "MemoPad_T3", "codename": "MemoPad_T3_EEA", "name": "MemoPad_T3", "source": "google-play"},
+    {"model": "Memopad_T4", "codename": "Memopad_T4", "name": "Memopad_T4", "source": "google-play"},
+    {"model": "SophPad_X11", "codename": "SophPad_X11", "name": "SophPad_X11", "source": "google-play"},
+    {"model": "Sophpad_X21", "codename": "Sophpad_X21", "name": "Sophpad_X21", "source": "google-play"},
+    {"model": "SophPad_X22", "codename": "SophPad_X22_EEA", "name": "SophPad_X22", "source": "google-play"},
+    {"model": "SophPad_Z11", "codename": "SophPad_Z11", "name": "SophPad_Z11", "source": "google-play"},
+    {"model": "Sophpad_Z21", "codename": "Sophpad_Z21", "name": "Sophpad_Z21", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "brand": "Vernee",
+  "devices": [
+    {"model": "V1", "codename": "V1", "name": "Active", "source": "google-play"},
+    {"model": "M3", "codename": "M3", "name": "M3", "source": "google-play"},
+    {"model": "vernee_M5", "codename": "vernee_M5", "name": "M5", "source": "google-play"},
+    {"model": "M6", "codename": "M6", "name": "M6", "source": "google-play"},
+    {"model": "M7_EEA", "codename": "M7_EEA", "name": "M7_EEA", "source": "google-play"},
+    {"model": "M8 Pro", "codename": "M8_Pro", "name": "M8 Pro", "source": "google-play"},
+    {"model": "M2", "codename": "M2", "name": "MIX 2", "source": "google-play"},
+    {"model": "M2", "codename": "M2_PRO", "name": "MIX 2", "source": "google-play"},
+    {"model": "note", "codename": "note", "name": "note", "source": "google-play"},
+    {"model": "T3", "codename": "T3", "name": "T3", "source": "google-play"},
+    {"model": "T3 Pro", "codename": "T3_Pro", "name": "T3 Pro", "source": "google-play"},
+    {"model": "Thor E", "codename": "Thor_E", "name": "Thor E", "source": "google-play"},
+    {"model": "Thor Plus", "codename": "Thor_Plus", "name": "Thor Plus", "source": "google-play"},
+    {"model": "V2 Pro", "codename": "V2_Pro", "name": "V2 Pro", "source": "google-play"},
+    {"model": "V3", "codename": "V3", "name": "V3", "source": "google-play"},
+    {"model": "X1", "codename": "X1", "name": "X1", "source": "google-play"},
+    {"model": "X1", "codename": "X1_PRO", "name": "X1", "source": "google-play"},
+    {"model": "X2", "codename": "X2", "name": "X2", "source": "google-play"},
+    {"model": "X2_euro", "codename": "X2_euro", "name": "X2_euro", "source": "google-play"}
+  ]
+}

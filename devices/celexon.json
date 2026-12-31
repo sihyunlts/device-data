@@ -1,0 +1,6 @@
+{
+  "brand": "celexon",
+  "devices": [
+    {"model": "Pamir", "codename": "Pamir", "name": "CELEXON_INTERACTIVE_DISPLAY", "source": "google-play"}
+  ]
+}

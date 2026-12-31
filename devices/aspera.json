@@ -1,0 +1,29 @@
+{
+  "brand": "Aspera",
+  "devices": [
+    {"model": "A4G", "codename": "A4G", "name": "A4G", "source": "google-play"},
+    {"model": "A45", "codename": "A45", "name": "A45", "source": "google-play"},
+    {"model": "A45", "codename": "A45_1", "name": "A45", "source": "google-play"},
+    {"model": "AS5", "codename": "AS5", "name": "AS5", "source": "google-play"},
+    {"model": "AS6", "codename": "AS6", "name": "AS6", "source": "google-play"},
+    {"model": "AS7", "codename": "AS7", "name": "AS7", "source": "google-play"},
+    {"model": "AS8", "codename": "AS8", "name": "AS8", "source": "google-play"},
+    {"model": "AS9", "codename": "AS9", "name": "AS9", "source": "google-play"},
+    {"model": "AS57", "codename": "AS57", "name": "AS57", "source": "google-play"},
+    {"model": "AS-10", "codename": "AS-10", "name": "AS-10", "source": "google-play"},
+    {"model": "ASPERA_R9", "codename": "R9", "name": "ASPERA R9", "source": "google-play"},
+    {"model": "Swift", "codename": "Aspera_Swift", "name": "Aspera Swift", "source": "google-play"},
+    {"model": "Nitro", "codename": "Aspera_Nitro", "name": "Aspera_Nitro", "source": "google-play"},
+    {"model": "ASPERA_R10", "codename": "ASPERA_R10", "name": "ASPERA_R10", "source": "google-play"},
+    {"model": "Breeze", "codename": "Breeze", "name": "Breeze", "source": "google-play"},
+    {"model": "Buzz", "codename": "Buzz", "name": "Buzz", "source": "google-play"},
+    {"model": "e-Chat", "codename": "e-Chat", "name": "e-Chat", "source": "google-play"},
+    {"model": "GEM", "codename": "GEM", "name": "GEM", "source": "google-play"},
+    {"model": "Halo", "codename": "Halo", "name": "Halo", "source": "google-play"},
+    {"model": "Jazz", "codename": "Jazz", "name": "JAZZ", "source": "google-play"},
+    {"model": "Jazz 2", "codename": "Jazz_2", "name": "Jazz_2", "source": "google-play"},
+    {"model": "Nitro2", "codename": "Nitro2", "name": "Nitro2", "source": "google-play"},
+    {"model": "Aspera Verve", "codename": "Verve", "name": "Verve", "source": "google-play"},
+    {"model": "Wren", "codename": "Wren", "name": "Wren", "source": "google-play"}
+  ]
+}

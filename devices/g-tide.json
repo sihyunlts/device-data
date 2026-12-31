@@ -1,0 +1,30 @@
+{
+  "brand": "G-TiDE",
+  "devices": [
+    {"model": "EX750", "codename": "EX750", "name": "EX750", "source": "google-play"},
+    {"model": "EXTREME X9", "codename": "EXTREME_X9", "name": "EXTREME X9", "source": "google-play"},
+    {"model": "G-TiDE FANS7", "codename": "FANS7", "name": "FANS7", "source": "google-play"},
+    {"model": "G-TiDE_H1", "codename": "G-TiDE_H1_1", "name": "G-TiDE_H1_1", "source": "google-play"},
+    {"model": "G-TiDE_H1", "codename": "G-TiDE_H1_2", "name": "G-TiDE_H1_2", "source": "google-play"},
+    {"model": "G-TiDE_H1", "codename": "G-TiDE_H1_3", "name": "G-TiDE_H1_3", "source": "google-play"},
+    {"model": "G-TiDE_H1_3G", "codename": "G-TiDE_H1_3G", "name": "G-TiDE_H1_3G", "source": "google-play"},
+    {"model": "G-TiDE_H1", "codename": "G-TiDE_H1_4", "name": "G-TiDE_H1_4", "source": "google-play"},
+    {"model": "G-TiDE_H1_4G", "codename": "G-TiDE_H1_4G", "name": "G-TiDE_H1_4G", "source": "google-play"},
+    {"model": "G-TiDE_H1_EEA", "codename": "G-TiDE_H1_EEA", "name": "G-TiDE_H1_EEA", "source": "google-play"},
+    {"model": "G-TiDE_P1", "codename": "G-TiDE_P1", "name": "G-TiDE_P1", "source": "google-play"},
+    {"model": "G-TiDE_P1", "codename": "G-TiDE_P1_1", "name": "G-TiDE_P1_1", "source": "google-play"},
+    {"model": "G-TiDE_P1", "codename": "G-TiDE_P1_2", "name": "G-TiDE_P1_2", "source": "google-play"},
+    {"model": "G-TiDE_P1", "codename": "G-TiDE_P1_3", "name": "G-TiDE_P1_3", "source": "google-play"},
+    {"model": "G-TiDE_P1_3G", "codename": "G-TiDE_P1_3G", "name": "G-TiDE_P1_3G", "source": "google-play"},
+    {"model": "G-TiDE_P1", "codename": "G-TiDE_P1_4", "name": "G-TiDE_P1_4", "source": "google-play"},
+    {"model": "G-TiDE_P1_4G", "codename": "G-TiDE_P1_4G", "name": "G-TiDE_P1_4G", "source": "google-play"},
+    {"model": "H2R", "codename": "H2R", "name": "H2R", "source": "google-play"},
+    {"model": "Klap_S1", "codename": "Klap_S1", "name": "Klap_S1", "source": "google-play"},
+    {"model": "Klap_S1", "codename": "Klap_S1_EEA", "name": "Klap_S1_EEA", "source": "google-play"},
+    {"model": "G-TiDE_H1_4G", "codename": "G-TiDE_H1_4G_EEA", "name": "PL1080", "source": "google-play"},
+    {"model": "V1", "codename": "V1", "name": "V1", "source": "google-play"},
+    {"model": "V1_3G", "codename": "V1_3G", "name": "V1_3G", "source": "google-play"},
+    {"model": "V1_4G", "codename": "V1_4G", "name": "V1_4G", "source": "google-play"},
+    {"model": "Zeal1", "codename": "Zeal1", "name": "Zeal1", "source": "google-play"}
+  ]
+}

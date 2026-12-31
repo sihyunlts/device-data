@@ -1,0 +1,23 @@
+{
+  "brand": "NOA Mobile",
+  "devices": [
+    {"model": "Forte_se", "codename": "Forte_se", "name": "Forte_se", "source": "google-play"},
+    {"model": "Fresh_4G", "codename": "Fresh_4G", "name": "Fresh 4G", "source": "google-play"},
+    {"model": "Hummer", "codename": "Hummer", "name": "Hummer", "source": "google-play"},
+    {"model": "Hummer_2019_R", "codename": "Hummer_2019_R", "name": "Hummer_2019_R", "source": "google-play"},
+    {"model": "N1", "codename": "N1", "name": "N1", "source": "google-play"},
+    {"model": "N7", "codename": "NOA_N7", "name": "N7", "source": "google-play"},
+    {"model": "NOA_N8", "codename": "NOA_N8", "name": "N8", "source": "google-play"},
+    {"model": "N10", "codename": "NOA_N10", "name": "N10", "source": "google-play"},
+    {"model": "N20", "codename": "NOA_N20", "name": "N20", "source": "google-play"},
+    {"model": "NextSE", "codename": "NextSE", "name": "NextSE", "source": "google-play"},
+    {"model": "F10 Pro", "codename": "NOA_F10_Pro", "name": "NOA_F10_Pro_EEA", "source": "google-play"},
+    {"model": "N20", "codename": "NOA_N20", "name": "NOA_N20", "source": "google-play"},
+    {"model": "P1", "codename": "NOA_P1", "name": "NOA_P1", "source": "google-play"},
+    {"model": "P1", "codename": "NOA_P1", "name": "P1", "source": "google-play"},
+    {"model": "Primo_4G", "codename": "Primo_4G", "name": "Primo_4G", "source": "google-play"},
+    {"model": "SparkSE", "codename": "SparkSE", "name": "SparkSE", "source": "google-play"},
+    {"model": "SPRINT4G", "codename": "SPRINT4G", "name": "SPRINT 4G", "source": "google-play"},
+    {"model": "Vivo 4G_r", "codename": "Vivo4G_r", "name": "Vivo 4G_r", "source": "google-play"}
+  ]
+}

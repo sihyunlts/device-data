@@ -1,0 +1,8 @@
+{
+  "brand": "Moviltelco Trade S.L",
+  "devices": [
+    {"model": "A58B", "codename": "A58B", "name": "A58B", "source": "google-play"},
+    {"model": "A76", "codename": "A76", "name": "A76", "source": "google-play"},
+    {"model": "A86", "codename": "A86", "name": "A86", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "HUAVI",
+  "devices": [
+    {"model": "KHATAR H-10 mini", "codename": "KHATARH10mini", "name": "Eastaeon - Mediatek", "source": "google-play"},
+    {"model": "GOLD 80 PRO", "codename": "GOLD_80_PRO", "name": "GOLD 80 PRO", "source": "google-play"},
+    {"model": "KHATAR H-20 PRO", "codename": "KHATARH20PRO", "name": "KHATAR H-20 PRO", "source": "google-play"},
+    {"model": "GOLD_77", "codename": "GOLD_77", "name": "SH_700", "source": "google-play"}
+  ]
+}

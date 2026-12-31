@@ -1,0 +1,15 @@
+{
+  "brand": "Mio Tab",
+  "devices": [
+    {"model": "MI86", "codename": "MI86", "name": "MI86", "source": "google-play"},
+    {"model": "MI106", "codename": "MI106", "name": "MI106", "source": "google-play"},
+    {"model": "MI706", "codename": "MI706", "name": "MI706", "source": "google-play"},
+    {"model": "Mio_Tab_2019", "codename": "Mio_Tab_2019", "name": "Mio_Tab_2019", "source": "google-play"},
+    {"model": "MioTab 2016", "codename": "MioTab2016", "name": "MioTab", "source": "google-play"},
+    {"model": "MioTab2017", "codename": "MioTab2017", "name": "MioTab2017", "source": "google-play"},
+    {"model": "MP0101635", "codename": "MP0101635", "name": "MioTab MP0101635", "source": "google-play"},
+    {"model": "MP0101632", "codename": "MP0101632", "name": "MP0101632", "source": "google-play"},
+    {"model": "MP0101788", "codename": "MP0101788", "name": "MP0101788", "source": "google-play"},
+    {"model": "MP0101789", "codename": "MP0101789", "name": "MP0101789", "source": "google-play"}
+  ]
+}

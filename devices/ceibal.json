@@ -1,0 +1,24 @@
+{
+  "brand": "Ceibal",
+  "devices": [
+    {"model": "A81G_Ibi", "codename": "A81G_Ibi", "name": "A81G_Ibi", "source": "google-play"},
+    {"model": "A102", "codename": "A102", "name": "A102", "source": "google-play"},
+    {"model": "ACRUX", "codename": "ACRUX", "name": "ACRUX", "source": "google-play"},
+    {"model": "Alfard", "codename": "Alfard", "name": "Alfard", "source": "google-play"},
+    {"model": "Alnilam", "codename": "H9190L", "name": "Alnilam", "source": "google-play"},
+    {"model": "BETELGEUSE", "codename": "BETELGEUSE", "name": "BETELGEUSE", "source": "google-play"},
+    {"model": "CEIBAL_HFP_LT", "codename": "CEIBAL_HFP_LT", "name": "CEIBAL_HFP_LT", "source": "google-play"},
+    {"model": "CEIBAL_HFP_LTH", "codename": "CEIBAL_HFP_LTH", "name": "CEIBAL_HFP_LTH", "source": "google-play"},
+    {"model": "GACRUX", "codename": "GACRUX", "name": "GACRUX", "source": "google-play"},
+    {"model": "Heze", "codename": "H9190L", "name": "Heze", "source": "google-play"},
+    {"model": "A81F", "codename": "A81F", "name": "Ibirapita", "source": "google-play"},
+    {"model": "Kil-82WFDC", "codename": "Kil-82WFDC", "name": "Kil-82WFDC", "source": "google-play"},
+    {"model": "KIL-TAB82WIFI", "codename": "KIL-TAB82WIFI", "name": "KIL-TAB82WIFI", "source": "google-play"},
+    {"model": "bnd", "codename": "Minchir", "name": "Minchir", "source": "google-play"},
+    {"model": "Minchir", "codename": "Minchir", "name": "Minchir", "source": "google-play"},
+    {"model": "RIGEL", "codename": "RIGEL", "name": "RIGEL", "source": "google-play"},
+    {"model": "TC80RA1", "codename": "TC80RA1_3", "name": "TC80RA1", "source": "google-play"},
+    {"model": "TC80RA6", "codename": "TC80RA6_1", "name": "TC80RA6", "source": "google-play"},
+    {"model": "U800B", "codename": "U800B", "name": "U800B", "source": "google-play"}
+  ]
+}

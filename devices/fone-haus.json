@@ -1,0 +1,8 @@
+{
+  "brand": "Fone Haus",
+  "devices": [
+    {"model": "Blaze", "codename": "Blaze", "name": "Blaze", "source": "google-play"},
+    {"model": "Bolt", "codename": "Bolt", "name": "Bolt", "source": "google-play"},
+    {"model": "CoolMinttTribe", "codename": "CoolMinttTribe", "name": "CoolminttTribe", "source": "google-play"}
+  ]
+}

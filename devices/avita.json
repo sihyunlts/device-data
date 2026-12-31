@@ -1,0 +1,7 @@
+{
+  "brand": "AVITA",
+  "devices": [
+    {"model": "T101", "codename": "T101", "name": "T101", "source": "google-play"},
+    {"model": "TS11A1", "codename": "TS11A1", "name": "TS11A1", "source": "google-play"}
+  ]
+}

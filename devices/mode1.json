@@ -1,0 +1,11 @@
+{
+  "brand": "Mode1",
+  "devices": [
+    {"model": "MD06P", "codename": "MD06P", "name": "MD06P", "source": "google-play"},
+    {"model": "MD-03P", "codename": "MD-03P", "name": "MD-03P", "source": "google-play"},
+    {"model": "MD-04P", "codename": "MD-04P", "name": "MD-04P", "source": "google-play"},
+    {"model": "MD-05P", "codename": "MD-05P", "name": "MD-05P", "source": "google-play"},
+    {"model": "MD-07P", "codename": "MD-07P", "name": "Mode1Pocket", "source": "google-play"},
+    {"model": "MD_G1212U", "codename": "MP1", "name": "MP1", "source": "google-play"}
+  ]
+}

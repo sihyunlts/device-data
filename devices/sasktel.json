@@ -1,0 +1,8 @@
+{
+  "brand": "Sasktel",
+  "devices": [
+    {"model": "HMB2213PW22WA", "codename": "HMB2213PW22WA", "name": "HMB2213PW22WA", "source": "google-play"},
+    {"model": "maxTV Stream", "codename": "uiw4054sas", "name": "maxTV Stream", "source": "google-play"},
+    {"model": "HMB2213PW22WA", "codename": "HMB2213PW22WA", "name": "SaskTel maxTV Stream", "source": "google-play"}
+  ]
+}

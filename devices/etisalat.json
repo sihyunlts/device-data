@@ -1,0 +1,6 @@
+{
+  "brand": "Etisalat",
+  "devices": [
+    {"model": "KSTB6076", "codename": "KSTB6076", "name": "eLife TV", "source": "google-play"}
+  ]
+}

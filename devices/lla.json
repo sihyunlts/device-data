@@ -1,0 +1,8 @@
+{
+  "brand": "LLA",
+  "devices": [
+    {"model": "Orion", "codename": "SEI500L", "name": "Orion", "source": "google-play"},
+    {"model": "VIP6102W", "codename": "vip6102w", "name": "VIP6102W LLA-PA", "source": "google-play"},
+    {"model": "VIP6102W", "codename": "vip6102w", "name": "VIP6102W-LLA", "source": "google-play"}
+  ]
+}

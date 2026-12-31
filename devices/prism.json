@@ -1,0 +1,9 @@
+{
+  "brand": "Prism",
+  "devices": [
+    {"model": "AI PONT NA", "codename": "longshan", "name": "Android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "sindorim", "name": "UHD Android TV", "source": "google-play"}
+  ]
+}

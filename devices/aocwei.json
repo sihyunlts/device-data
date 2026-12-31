@@ -1,0 +1,18 @@
+{
+  "brand": "Aocwei",
+  "devices": [
+    {"model": "X300", "codename": "X300", "name": "X300", "source": "google-play"},
+    {"model": "X300_EEA", "codename": "X300_EEA", "name": "X300_EEA", "source": "google-play"},
+    {"model": "X300_EEA", "codename": "X300_EEA_T", "name": "X300_EEA_T", "source": "google-play"},
+    {"model": "X300_US", "codename": "X300_T", "name": "X300_T", "source": "google-play"},
+    {"model": "X500_EEA", "codename": "X500_EEA", "name": "X500_EEA", "source": "google-play"},
+    {"model": "X500_T_EEA", "codename": "X500_T_EEA", "name": "X500_T_EEA", "source": "google-play"},
+    {"model": "X500_US", "codename": "X500_US", "name": "X500_US", "source": "google-play"},
+    {"model": "X700_EEA", "codename": "X700_EEA", "name": "X700_EEA", "source": "google-play"},
+    {"model": "X800_EEA", "codename": "X800_EEA", "name": "X800_EEA", "source": "google-play"},
+    {"model": "X800_US", "codename": "X800_US", "name": "X800_US", "source": "google-play"},
+    {"model": "X900-US", "codename": "X900-US", "name": "X900-US", "source": "google-play"},
+    {"model": "X900_EEA", "codename": "X900_EEA", "name": "X900_EEA", "source": "google-play"},
+    {"model": "X900_US", "codename": "X900_US", "name": "X900_US", "source": "google-play"}
+  ]
+}

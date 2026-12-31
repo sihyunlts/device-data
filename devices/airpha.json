@@ -1,0 +1,12 @@
+{
+  "brand": "Airpha",
+  "devices": [
+    {"model": "Halo3", "codename": "Halo3", "name": "Halo3_Pro", "source": "google-play"},
+    {"model": "Halo3_Pro", "codename": "Halo3_Pro", "name": "Halo3_Pro", "source": "google-play"},
+    {"model": "Halo4", "codename": "Halo4", "name": "Halo4", "source": "google-play"},
+    {"model": "Halo4 Pro", "codename": "Halo4_Pro", "name": "Halo4 Pro", "source": "google-play"},
+    {"model": "Mega3_Pro", "codename": "Mega3_Pro", "name": "Mega3_Pro", "source": "google-play"},
+    {"model": "Sense2", "codename": "Sense2", "name": "Sense2", "source": "google-play"},
+    {"model": "Sense2_Pro", "codename": "Sense2_Pro", "name": "Sense2_Pro", "source": "google-play"}
+  ]
+}

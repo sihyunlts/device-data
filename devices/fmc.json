@@ -1,0 +1,7 @@
+{
+  "brand": "FMC",
+  "devices": [
+    {"model": "Infotainment-system", "codename": "belford", "name": "Digital Experience", "source": "google-play"},
+    {"model": "SYNC", "codename": "belford", "name": "Digital Experience", "source": "google-play"}
+  ]
+}

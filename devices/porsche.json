@@ -1,0 +1,8 @@
+{
+  "brand": "Porsche",
+  "devices": [
+    {"model": "Porsche Rear Seat Entertainment", "codename": "sdis1", "name": "Porsche", "source": "google-play"},
+    {"model": "Porsche Rear Seat Entertainment", "codename": "sdis1", "name": "Rear  Seat  Entertainment", "source": "google-play"},
+    {"model": "Porsche Rear Seat Entertainment", "codename": "sdis1", "name": "SDIS1", "source": "google-play"}
+  ]
+}

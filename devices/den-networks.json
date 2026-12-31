@@ -1,0 +1,6 @@
+{
+  "brand": "Den Networks",
+  "devices": [
+    {"model": "GL7220", "codename": "GK7661C", "name": "GL7220", "source": "google-play"}
+  ]
+}

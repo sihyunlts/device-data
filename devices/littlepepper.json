@@ -1,0 +1,6 @@
+{
+  "brand": "Littlepepper",
+  "devices": [
+    {"model": "XTM10", "codename": "XTM10", "name": "XTM10", "source": "google-play"}
+  ]
+}

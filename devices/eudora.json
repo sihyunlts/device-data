@@ -1,0 +1,11 @@
+{
+  "brand": "EUDORA",
+  "devices": [
+    {"model": "E10Pro", "codename": "E10Pro", "name": "E10Pro", "source": "google-play"},
+    {"model": "E62 Plus", "codename": "E62Plus", "name": "E62 Plus", "source": "google-play"},
+    {"model": "Eudora E66F", "codename": "Eudora_E66F", "name": "Eudora E66F", "source": "google-play"},
+    {"model": "E55_PLUS", "codename": "EUDORA_E55_PLUS", "name": "EUDORA_E55_PLUS", "source": "google-play"},
+    {"model": "E65 Pro", "codename": "E65Pro", "name": "EudoraE65Pro", "source": "google-play"},
+    {"model": "R10 Pro", "codename": "R10_Pro", "name": "R10 Pro", "source": "google-play"}
+  ]
+}

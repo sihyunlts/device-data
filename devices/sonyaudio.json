@@ -1,0 +1,7 @@
+{
+  "brand": "SonyAudio",
+  "devices": [
+    {"model": "NW-A100Series", "codename": "icx1293", "name": "NW-A100", "source": "google-play"},
+    {"model": "NW-ZX500Series", "codename": "icx1295", "name": "NW-ZX500", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Caravan",
+  "devices": [
+    {"model": "RSE", "codename": "RSE_Caravan", "name": "RSE_Caravan", "source": "google-play"}
+  ]
+}

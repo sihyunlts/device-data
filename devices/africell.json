@@ -1,0 +1,6 @@
+{
+  "brand": "AFRICELL",
+  "devices": [
+    {"model": "afriphone S10", "codename": "S10", "name": "S10", "source": "google-play"}
+  ]
+}

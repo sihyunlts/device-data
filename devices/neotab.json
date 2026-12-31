@@ -1,0 +1,6 @@
+{
+  "brand": "NEOTAB",
+  "devices": [
+    {"model": "SP1068A", "codename": "SP1068A", "name": "SP1068A", "source": "google-play"}
+  ]
+}

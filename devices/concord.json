@@ -1,0 +1,16 @@
+{
+  "brand": "Concord",
+  "devices": [
+    {"model": "A10", "codename": "A10", "name": "A10", "source": "google-play"},
+    {"model": "C-708", "codename": "C-708", "name": "C-708", "source": "google-play"},
+    {"model": "Concord M15", "codename": "Concord_M15", "name": "Concord M15", "source": "google-play"},
+    {"model": "Concord_RANGE_HS", "codename": "Concord_RANGE_HS", "name": "Concord_RANGE_HS", "source": "google-play"},
+    {"model": "Concord_Range_S9", "codename": "Concord_Range_S9", "name": "Concord_Range_S9", "source": "google-play"},
+    {"model": "Dream_Edition_C-754", "codename": "Dream_Edition_C-754", "name": "Dream_Edition_C-754", "source": "google-play"},
+    {"model": "Concord_M20", "codename": "Concord_M20", "name": "M20 TERMINAL", "source": "google-play"},
+    {"model": "Plus-7_C777", "codename": "Plus-7_C777", "name": "Plus-7_C777", "source": "google-play"},
+    {"model": "Plus-9_C778", "codename": "Plus-9_C778", "name": "Plus-9_C778", "source": "google-play"},
+    {"model": "Plus_M19_C779", "codename": "Plus_M19_C779", "name": "Plus_M19_C779", "source": "google-play"},
+    {"model": "SmartPad-3G_C-708", "codename": "SmartPad_3G", "name": "SmartPad-3G_C-708", "source": "google-play"}
+  ]
+}

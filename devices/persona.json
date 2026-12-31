@@ -1,0 +1,9 @@
+{
+  "brand": "PERSONA",
+  "devices": [
+    {"model": "86KTA_PRO_FULL", "codename": "86KTA_PRO_FULL", "name": "86KTA_PRO_FULL", "source": "google-play"},
+    {"model": "86KTA_PRO_PIS", "codename": "86KTA_PRO_PIS", "name": "86KTA_PRO_PIS-AMLT982", "source": "google-play"},
+    {"model": "KTA_PRO_100W", "codename": "KTA_PRO_100W", "name": "KTA_PRO_100W", "source": "google-play"},
+    {"model": "MyTab_A8", "codename": "MyTab_A8", "name": "MyTab_A8", "source": "google-play"}
+  ]
+}

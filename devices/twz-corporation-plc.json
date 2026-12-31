@@ -1,0 +1,13 @@
+{
+  "brand": "TWZ Corporation PLC",
+  "devices": [
+    {"model": "2", "codename": "2", "name": "2", "source": "google-play"},
+    {"model": "OX_X1", "codename": "OX_X1", "name": "OX_X1", "source": "google-play"},
+    {"model": "T10", "codename": "T10", "name": "T10", "source": "google-play"},
+    {"model": "T11", "codename": "T11", "name": "T11", "source": "google-play"},
+    {"model": "T12", "codename": "T12", "name": "T12", "source": "google-play"},
+    {"model": "Tab-PLAY125", "codename": "Tab-PLAY125", "name": "Tab-PLAY125", "source": "google-play"},
+    {"model": "U18", "codename": "U18", "name": "U18", "source": "google-play"},
+    {"model": "V10", "codename": "V10", "name": "V10", "source": "google-play"}
+  ]
+}

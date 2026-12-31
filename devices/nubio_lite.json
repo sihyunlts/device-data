@@ -1,0 +1,7 @@
+{
+  "brand": "Nubio_Lite",
+  "devices": [
+    {"model": "LS032I", "codename": "LS032I", "name": "N2 Lite", "source": "google-play"},
+    {"model": "LS032M", "codename": "LS032M", "name": "N2 Lite", "source": "google-play"}
+  ]
+}

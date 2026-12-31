@@ -1,0 +1,22 @@
+{
+  "brand": "Sico",
+  "devices": [
+    {"model": "Diamond 2", "codename": "Diamond_2", "name": "Diamond 2", "source": "google-play"},
+    {"model": "Infinity", "codename": "Infinity", "name": "Infinity", "source": "google-play"},
+    {"model": "Infinity Max", "codename": "InfinityMax", "name": "Infinity Max", "source": "google-play"},
+    {"model": "Infinity 2", "codename": "Infinity_2", "name": "Infinity_2", "source": "google-play"},
+    {"model": "Infinity 2 MAX", "codename": "Infinity_2_MAX", "name": "Infinity_2_MAX", "source": "google-play"},
+    {"model": "Mega2", "codename": "Mega2", "name": "Mega2", "source": "google-play"},
+    {"model": "Mega2max", "codename": "Mega2max", "name": "Mega2max", "source": "google-play"},
+    {"model": "More_3", "codename": "More_3", "name": "More_3", "source": "google-play"},
+    {"model": "Nile X", "codename": "Nile_X", "name": "Nile X", "source": "google-play"},
+    {"model": "Plus2", "codename": "Plus2", "name": "PLUS2", "source": "google-play"},
+    {"model": "SICO_Plus2", "codename": "Plus2", "name": "PLUS2", "source": "google-play"},
+    {"model": "Plus2 4G", "codename": "Plus2_4G", "name": "PLUS2 4G", "source": "google-play"},
+    {"model": "Plus3_4G", "codename": "Plus3_4G", "name": "Plus3_4G", "source": "google-play"},
+    {"model": "Express3", "codename": "SICO_Express3", "name": "Sico Express 3", "source": "google-play"},
+    {"model": "Sico Mega2", "codename": "sp9832a_2h11", "name": "SICO Mega2", "source": "google-play"},
+    {"model": "Sapphire", "codename": "Sapphire", "name": "Sico Sapphire", "source": "google-play"},
+    {"model": "SICO Topaz", "codename": "Topaz", "name": "Sico Topaz", "source": "google-play"}
+  ]
+}

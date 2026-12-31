@@ -1,0 +1,7 @@
+{
+  "brand": "BMSE",
+  "devices": [
+    {"model": "A10", "codename": "A10_WIFI", "name": "A10_WIFI", "source": "google-play"},
+    {"model": "A80", "codename": "A80_WIFI", "name": "A80_WIFI", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "brand": "Nothing",
+  "devices": [
+    {"model": "A063", "codename": "Spacewar", "name": "Nothing Phone (1)", "source": "google-play"},
+    {"model": "A065", "codename": "Pong", "name": "Nothing Phone (2)", "source": "google-play"},
+    {"model": "AIN065", "codename": "Pong", "name": "Nothing Phone (2)", "source": "google-play"},
+    {"model": "A142", "codename": "Pacman", "name": "Nothing Phone (2a)", "source": "google-play"},
+    {"model": "A142P", "codename": "PacmanPro", "name": "Nothing Phone (2a) Plus", "source": "google-play"},
+    {"model": "A024", "codename": "Metroid", "name": "Nothing Phone (3)", "source": "google-play"},
+    {"model": "A059", "codename": "Asteroids", "name": "Nothing Phone (3a)", "source": "google-play"},
+    {"model": "A059P", "codename": "Asteroids", "name": "Nothing Phone (3a) Pro", "source": "google-play"},
+    {"model": "A069", "codename": "Frogger", "name": "Nothing Phone (4a)", "source": "google-play"},
+    {"model": "A069P", "codename": "FroggerPro", "name": "Nothing Phone (4a) Pro", "source": "google-play"},
+    {"model": "A009P", "codename": "SuperContra", "name": "Nothing Phone (4b)", "source": "google-play"},
+    {"model": "A036", "codename": "Mappy", "name": "Nothing Phone (4c)", "source": "google-play"},
+    {"model": "A001T", "codename": "Galaxian", "name": "Phone (3a) Lite", "source": "google-play"}
+  ]
+}

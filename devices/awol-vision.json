@@ -1,0 +1,7 @@
+{
+  "brand": "AWOL Vision",
+  "devices": [
+    {"model": "Aetherion", "codename": "yanshan", "name": "Aetherion", "source": "google-play"},
+    {"model": "AWOL Valerion", "codename": "fushishan", "name": "AWOL Valerion", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Manta",
+  "devices": [
+    {"model": "MSP4507", "codename": "MSP4507", "name": "MSP4507", "source": "google-play"}
+  ]
+}

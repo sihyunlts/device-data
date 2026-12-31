@@ -1,0 +1,9 @@
+{
+  "brand": "Audi AG",
+  "devices": [
+    {"model": "Audi tablet", "codename": "sdis1", "name": "Audi Tab CN", "source": "google-play"},
+    {"model": "Audi tablet", "codename": "sdis1", "name": "Audi tablet", "source": "google-play"},
+    {"model": "RSEIII", "codename": "RSEIII", "name": "RSE-III", "source": "google-play"},
+    {"model": "Audi tablet", "codename": "sdis1", "name": "SDIS1", "source": "google-play"}
+  ]
+}

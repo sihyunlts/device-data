@@ -1,0 +1,7 @@
+{
+  "brand": "Tanoshi",
+  "devices": [
+    {"model": "Tanoshi 2-in-1", "codename": "TTBKB10-01", "name": "TTBKB10-01", "source": "google-play"},
+    {"model": "TTBKB10-A1", "codename": "TTBKB10-A1", "name": "TTBKB10-A1", "source": "google-play"}
+  ]
+}

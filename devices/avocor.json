@@ -1,0 +1,10 @@
+{
+  "brand": "AVOCOR",
+  "devices": [
+    {"model": "A_Series", "codename": "A_Series", "name": "A_Series", "source": "google-play"},
+    {"model": "AVT-U_Series", "codename": "AVT-U_Series", "name": "AVT-U_Series", "source": "google-play"},
+    {"model": "AVT-V_Series", "codename": "AVT-V_Series", "name": "AVT-V_Series", "source": "google-play"},
+    {"model": "S_Series", "codename": "S_Series", "name": "Commercial_Display", "source": "google-play"},
+    {"model": "S_Series", "codename": "S_Series", "name": "S_Series", "source": "google-play"}
+  ]
+}

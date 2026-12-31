@@ -1,0 +1,29 @@
+{
+  "brand": "CloudFone",
+  "devices": [
+    {"model": "Excite Prime 2", "codename": "Excite_Prime_2", "name": "CloudFone Excite Prime 2", "source": "google-play"},
+    {"model": "Next Infinity Plus", "codename": "Next_Infinity_Plus", "name": "CloudFone Next Infinity Plus", "source": "google-play"},
+    {"model": "Next Infinity Pro", "codename": "Next_Infinity_Pro", "name": "CloudFone Next Infinity Pro", "source": "google-play"},
+    {"model": "Thrill Boost 3", "codename": "Thrill_Boost_3", "name": "CloudFone Thrill Boost 3", "source": "google-play"},
+    {"model": "Thrill Plus 2", "codename": "Thrill_Plus_2", "name": "CloudFone Thrill Plus 2", "source": "google-play"},
+    {"model": "Thrill Snap", "codename": "Thrill_Snap", "name": "CloudFone Thrill Snap", "source": "google-play"},
+    {"model": "one695_1", "codename": "one695_1_coho", "name": "Cloudpad One 6.95", "source": "google-play"},
+    {"model": "one695_1_coho", "codename": "one695_1_coho", "name": "Cloudpad One 6.95", "source": "google-play"},
+    {"model": "one7_0_4", "codename": "one7_0_4_coho", "name": "Cloudpad One 7.0", "source": "google-play"},
+    {"model": "one7_0_4_coho", "codename": "one7_0_4_coho", "name": "Cloudpad One 7.0", "source": "google-play"},
+    {"model": "one8_0_1", "codename": "one8_0_1_coho", "name": "Cloudpad One 8.0", "source": "google-play"},
+    {"model": "one8_0_1_coho", "codename": "one8_0_1_coho", "name": "Cloudpad One 8.0", "source": "google-play"},
+    {"model": "Excite Prime 2", "codename": "Excite_Prime_2", "name": "Excite Prime 2", "source": "google-play"},
+    {"model": "Excite Prime 2 Pro", "codename": "Excite_Prime_2_Pro", "name": "Excite Prime 2 Pro", "source": "google-play"},
+    {"model": "Go Connect Lite 2", "codename": "Go_Connect_Lite_2", "name": "Go Connect Lite 2", "source": "google-play"},
+    {"model": "Go SP 2", "codename": "Go_SP_2", "name": "Go SP 2", "source": "google-play"},
+    {"model": "Next Infinity", "codename": "Next_Infinity", "name": "Next Infinity", "source": "google-play"},
+    {"model": "Next Infinity Quattro", "codename": "Next_Infinity_4", "name": "Next Infinity Quattro", "source": "google-play"},
+    {"model": "Thrill Boost 2", "codename": "Thrill_Boost_2", "name": "Thrill Boost 2", "source": "google-play"},
+    {"model": "Thrill Plus 2", "codename": "Thrill_Plus_2", "name": "Thrill Plus 2", "source": "google-play"},
+    {"model": "Thrill Power N", "codename": "Thrill_Power_N", "name": "Thrill Power N", "source": "google-play"},
+    {"model": "Thrill Snap", "codename": "Thrill_Snap", "name": "Thrill Snap", "source": "google-play"},
+    {"model": "Thrill View", "codename": "Thrill_View", "name": "Thrill View", "source": "google-play"},
+    {"model": "Thrill Boost 2 Plus", "codename": "ThrillBoost2Plus", "name": "ThrillBoost2Plus", "source": "google-play"}
+  ]
+}

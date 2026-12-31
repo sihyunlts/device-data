@@ -1,0 +1,6 @@
+{
+  "brand": "AgileTV",
+  "devices": [
+    {"model": "DV9157-T2", "codename": "DV9157-T2-KIA", "name": "DV9157-T2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Secureye",
+  "devices": [
+    {"model": "S-SAB220", "codename": "S-SAB220", "name": "S-SAB220", "source": "google-play"},
+    {"model": "S-SAB5000", "codename": "S-SAB5000", "name": "S-SAB5000", "source": "google-play"},
+    {"model": "SAB200_001", "codename": "SAB200_001", "name": "SAB200_001", "source": "google-play"}
+  ]
+}

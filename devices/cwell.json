@@ -1,0 +1,6 @@
+{
+  "brand": "CWELL",
+  "devices": [
+    {"model": "CWELL M10", "codename": "M10", "name": "M10", "source": "google-play"}
+  ]
+}

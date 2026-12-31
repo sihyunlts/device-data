@@ -1,0 +1,6 @@
+{
+  "brand": "GYRO",
+  "devices": [
+    {"model": "GYRO S6001", "codename": "S6001", "name": "S6001", "source": "google-play"}
+  ]
+}

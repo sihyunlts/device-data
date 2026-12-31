@@ -1,0 +1,13 @@
+{
+  "brand": "Dreame",
+  "devices": [
+    {"model": "DREAME SMART 2KTV", "codename": "beomil", "name": "DREAME SMART 2KTV", "source": "google-play"},
+    {"model": "DREAME SMART 4KTV", "codename": "anaheim", "name": "DREAME SMART 4KTV", "source": "google-play"},
+    {"model": "DREAME SMART 4KTV", "codename": "byculla", "name": "DREAME SMART 4KTV", "source": "google-play"},
+    {"model": "DREAME SMART 4KTV", "codename": "eleonas", "name": "DREAME SMART 4KTV", "source": "google-play"},
+    {"model": "DREAME SMART 4KTV EU", "codename": "sapporo", "name": "DREAME SMART 4KTV EU", "source": "google-play"},
+    {"model": "DREAME SMART 4KTV SA", "codename": "eleonas", "name": "DREAME SMART 4KTV SA", "source": "google-play"},
+    {"model": "DREAME SMART 4KTV SA", "codename": "sapporo", "name": "DREAME SMART 4KTV SA", "source": "google-play"},
+    {"model": "W5110", "codename": "DREAME_W1", "name": "Dreame Smartphone E1", "source": "google-play"}
+  ]
+}

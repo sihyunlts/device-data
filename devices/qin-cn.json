@@ -1,0 +1,6 @@
+{
+  "brand": "QIN(cn)",
+  "devices": [
+    {"model": "F22Pro", "codename": "F22Pro", "name": "F22 Pro", "source": "google-play"}
+  ]
+}

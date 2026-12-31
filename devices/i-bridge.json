@@ -1,0 +1,8 @@
+{
+  "brand": "I-Bridge",
+  "devices": [
+    {"model": "IBT01H", "codename": "IBT01H", "name": "South Korea", "source": "google-play"},
+    {"model": "IBT01H", "codename": "IBT01H_BDS", "name": "South Korea", "source": "google-play"},
+    {"model": "IBT02H", "codename": "IBT02H", "name": "South Korea", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "CALME",
+  "devices": [
+    {"model": "LT5", "codename": "LT5", "name": "LT5", "source": "google-play"}
+  ]
+}

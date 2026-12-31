@@ -1,0 +1,15 @@
+{
+  "brand": "BPL",
+  "devices": [
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "Android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "Android TV", "source": "google-play"},
+    {"model": "BPL FHD TV", "codename": "takao", "name": "BPL FHD TV", "source": "google-play"},
+    {"model": "BPL UHD TV", "codename": "OD0M_EA_T32", "name": "BPL UHD TV", "source": "google-play"},
+    {"model": "R4G", "codename": "R4_GTV", "name": "R4_GTV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"}
+  ]
+}

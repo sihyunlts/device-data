@@ -1,0 +1,7 @@
+{
+  "brand": "KYDOS",
+  "devices": [
+    {"model": "KYDOS Smart TV", "codename": "sepolia", "name": "Europe", "source": "google-play"},
+    {"model": "KYDOS Smart TV", "codename": "dongnae", "name": "KYDOS Smart TV", "source": "google-play"}
+  ]
+}

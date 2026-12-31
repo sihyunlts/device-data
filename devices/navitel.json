@@ -1,0 +1,14 @@
+{
+  "brand": "Navitel",
+  "devices": [
+    {"model": "NAVITEL T700 3G NAVI", "codename": "NAVITEL_T700_3G_NAVI", "name": "Navitel T700 3G Navi", "source": "google-play"},
+    {"model": "NAVITEL_T757LTE", "codename": "NAVITEL_T757LTE", "name": "NAVITEL_T757LTE_EEA", "source": "google-play"},
+    {"model": "NAVITEL_T797_4G", "codename": "NAVITEL_T797_4G", "name": "NAVITEL_T797_4G", "source": "google-play"},
+    {"model": "T500 3G", "codename": "T500_3G", "name": "T500 3G", "source": "google-play"},
+    {"model": "T505PRO", "codename": "T505PRO", "name": "T505PRO", "source": "google-play"},
+    {"model": "NAVITEL T700 3G PRO", "codename": "T700_3G_Pro", "name": "T700_3G_Pro", "source": "google-play"},
+    {"model": "NAVITEL T707 3G", "codename": "T707_3G", "name": "T707_3G", "source": "google-play"},
+    {"model": "T737PRO", "codename": "T737PRO", "name": "T737PRO", "source": "google-play"},
+    {"model": "T787-4G", "codename": "T787-4G", "name": "T787-4G", "source": "google-play"}
+  ]
+}

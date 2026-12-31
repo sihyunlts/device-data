@@ -1,0 +1,6 @@
+{
+  "brand": "Caltta",
+  "devices": [
+    {"model": "e720", "codename": "e720", "name": "e720", "source": "google-play"}
+  ]
+}

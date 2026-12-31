@@ -1,0 +1,6 @@
+{
+  "brand": "Goally",
+  "devices": [
+    {"model": "P3_8", "codename": "P3_8", "name": "P3_8", "source": "google-play"}
+  ]
+}

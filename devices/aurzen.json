@@ -1,0 +1,11 @@
+{
+  "brand": "AURZEN",
+  "devices": [
+    {"model": "AURZEN BOOM MINI", "codename": "yandangshan", "name": "BOOM MINI", "source": "google-play"},
+    {"model": "BOOMAIR", "codename": "himalaya", "name": "BOOMAIR", "source": "google-play"},
+    {"model": "AURZEN D1G", "codename": "yandangshan", "name": "D1G", "source": "google-play"},
+    {"model": "D1MAX", "codename": "coorg", "name": "D1MAX", "source": "google-play"},
+    {"model": "TB-AS100A", "codename": "TB-AS100A", "name": "TB-AS100A", "source": "google-play"},
+    {"model": "TB-AS110A", "codename": "TB-AS110A", "name": "TB-AS110A", "source": "google-play"}
+  ]
+}

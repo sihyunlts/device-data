@@ -1,0 +1,8 @@
+{
+  "brand": "Quantic",
+  "devices": [
+    {"model": "CM4805", "codename": "CM4805", "name": "CM4805", "source": "google-play"},
+    {"model": "CM4806", "codename": "CM4806", "name": "CM4806", "source": "google-play"},
+    {"model": "CM4861", "codename": "CM4861", "name": "CM4861", "source": "google-play"}
+  ]
+}

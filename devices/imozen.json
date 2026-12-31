@@ -1,0 +1,7 @@
+{
+  "brand": "imozen",
+  "devices": [
+    {"model": "TC605", "codename": "TC605", "name": "TC605AN", "source": "google-play"},
+    {"model": "TC605", "codename": "TC605", "name": "TC605AW", "source": "google-play"}
+  ]
+}

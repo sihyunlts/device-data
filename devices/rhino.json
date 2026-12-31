@@ -1,0 +1,30 @@
+{
+  "brand": "Rhino",
+  "devices": [
+    {"model": "C10", "codename": "Rhino_C10", "name": "C10", "source": "google-play"},
+    {"model": "EVOTAB", "codename": "armor", "name": "EVOTAB", "source": "google-play"},
+    {"model": "C6", "codename": "nova", "name": "RHINO C6", "source": "google-play"},
+    {"model": "C6", "codename": "novax", "name": "RHINO C6", "source": "google-play"},
+    {"model": "C6D", "codename": "novad", "name": "RHINO C6D", "source": "google-play"},
+    {"model": "C6R", "codename": "novar", "name": "RHINO C6R", "source": "google-play"},
+    {"model": "C10", "codename": "Rhino_C10", "name": "RHINO C10", "source": "google-play"},
+    {"model": "M10p", "codename": "Rhino_M10p", "name": "RHINO M10p", "source": "google-play"},
+    {"model": "PACE A1", "codename": "pace", "name": "RHINO PACE", "source": "google-play"},
+    {"model": "PACE A1", "codename": "portal", "name": "RHINO PACE A1", "source": "google-play"},
+    {"model": "T5se", "codename": "atom", "name": "RHINO T5se", "source": "google-play"},
+    {"model": "T8", "codename": "Rhino_T8", "name": "RHINO T8", "source": "google-play"},
+    {"model": "T80", "codename": "scout", "name": "RHINO T80", "source": "google-play"},
+    {"model": "T80", "codename": "scoutx", "name": "RHINO T80", "source": "google-play"},
+    {"model": "T100", "codename": "scoutxl", "name": "RHINO T100", "source": "google-play"},
+    {"model": "T100", "codename": "scoutxlx", "name": "RHINO T100", "source": "google-play"},
+    {"model": "T105", "codename": "stratos", "name": "RHINO T105", "source": "google-play"},
+    {"model": "T85", "codename": "sentinel", "name": "sentinel", "source": "google-play"},
+    {"model": "C65", "codename": "supernova", "name": "supernova", "source": "google-play"},
+    {"model": "T5SE-001", "codename": "Rhino_T5SE", "name": "T5SE", "source": "google-play"},
+    {"model": "T8", "codename": "Rhino_T8", "name": "T8", "source": "google-play"},
+    {"model": "T80", "codename": "scoutx", "name": "T80", "source": "google-play"},
+    {"model": "T100", "codename": "scoutxlx", "name": "T100", "source": "google-play"},
+    {"model": "Vision 7", "codename": "Vision_7", "name": "Vision_7", "source": "google-play"},
+    {"model": "Vision 12", "codename": "Vision_12", "name": "Vision_12", "source": "google-play"}
+  ]
+}

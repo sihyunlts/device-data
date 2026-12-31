@@ -1,0 +1,6 @@
+{
+  "brand": "ANXONIT",
+  "devices": [
+    {"model": "AnPad_U2", "codename": "AnPad_U2", "name": "AnPad_U2", "source": "google-play"}
+  ]
+}

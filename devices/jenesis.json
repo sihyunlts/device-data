@@ -1,0 +1,8 @@
+{
+  "brand": "Jenesis",
+  "devices": [
+    {"model": "A94GT_Plus", "codename": "A94GT_Plus", "name": "A94GT_Plus", "source": "google-play"},
+    {"model": "JT07-81B", "codename": "JT07-81B", "name": "JT07-81B", "source": "google-play"},
+    {"model": "JT10-81B", "codename": "JT10-81B", "name": "JT10-81B", "source": "google-play"}
+  ]
+}

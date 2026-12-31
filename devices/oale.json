@@ -1,0 +1,18 @@
+{
+  "brand": "Oale",
+  "devices": [
+    {"model": "Apex1", "codename": "Apex1", "name": "APEX1", "source": "google-play"},
+    {"model": "Apex2", "codename": "Apex2", "name": "Apex2", "source": "google-play"},
+    {"model": "Apex3", "codename": "Apex3", "name": "Apex3", "source": "google-play"},
+    {"model": "dbx", "codename": "dbx", "name": "dbx", "source": "google-play"},
+    {"model": "P1", "codename": "P1", "name": "P1", "source": "google-play"},
+    {"model": "P2", "codename": "P2", "name": "P2", "source": "google-play"},
+    {"model": "P3", "codename": "P3", "name": "P3", "source": "google-play"},
+    {"model": "P4", "codename": "P4", "name": "P4", "source": "google-play"},
+    {"model": "P5", "codename": "P5", "name": "P5", "source": "google-play"},
+    {"model": "P5S", "codename": "P5S", "name": "P5S", "source": "google-play"},
+    {"model": "P6", "codename": "P6", "name": "P6", "source": "google-play"},
+    {"model": "P6S", "codename": "P6S", "name": "P6S", "source": "google-play"},
+    {"model": "XS2_LTE", "codename": "XS2_LTE", "name": "XS2_LTE", "source": "google-play"}
+  ]
+}

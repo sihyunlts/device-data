@@ -1,0 +1,10 @@
+{
+  "brand": "Dual",
+  "devices": [
+    {"model": "BDL0948", "codename": "BDL0948", "name": "BDL0948", "source": "google-play"},
+    {"model": "Dual 2K Android TV", "codename": "komagome", "name": "Dual", "source": "google-play"},
+    {"model": "Dual 4K Android TV", "codename": "bangbae", "name": "Dual", "source": "google-play"},
+    {"model": "Dual 2K Android TV", "codename": "lasalle", "name": "Dual 2K Android TV", "source": "google-play"},
+    {"model": "Dual 4K Android TV", "codename": "kenton", "name": "Dual 4K Android TV", "source": "google-play"}
+  ]
+}

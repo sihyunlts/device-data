@@ -1,0 +1,9 @@
+{
+  "brand": "Mascom",
+  "devices": [
+    {"model": "MASCOM SS289", "codename": "MASCOM_SS289", "name": "MASCOM SS289", "source": "google-play"},
+    {"model": "MASCOM WS517", "codename": "MASCOM_WS517", "name": "MASCOM WS517", "source": "google-play"},
+    {"model": "Mascom_L850", "codename": "Mascom_L850", "name": "Mascom_L850", "source": "google-play"},
+    {"model": "Mascom S750", "codename": "Mascom_S750", "name": "Mascom_S750", "source": "google-play"}
+  ]
+}

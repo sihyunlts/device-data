@@ -1,0 +1,9 @@
+{
+  "brand": "RugOne",
+  "devices": [
+    {"model": "Xever 7", "codename": "GR1000BF2", "name": "Xever 7", "source": "google-play"},
+    {"model": "Xever 7 Pro", "codename": "GR1000BF1", "name": "Xever 7 Pro", "source": "google-play"},
+    {"model": "Xever 8", "codename": "GR1001TF1", "name": "Xever 8", "source": "google-play"},
+    {"model": "Xsnap 7 Pro", "codename": "GR1002AF1", "name": "Xsnap 7 Pro", "source": "google-play"}
+  ]
+}

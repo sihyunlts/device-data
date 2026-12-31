@@ -1,0 +1,13 @@
+{
+  "brand": "Cobalt",
+  "devices": [
+    {"model": "Cobalt_T10_wifi", "codename": "Cobalt_T10_wifi", "name": "Cobalt T10 wifi", "source": "google-play"},
+    {"model": "Cobalt-T7_3G", "codename": "Cobalt-T7_3G", "name": "Cobalt-T7_3G", "source": "google-play"},
+    {"model": "Cobalt_T7_wifi", "codename": "Cobalt_T7_wifi", "name": "Cobalt_T7_wifi", "source": "google-play"},
+    {"model": "Cobalt_T10_3G", "codename": "Cobalt_T10_3G", "name": "Cobalt_T10_3G", "source": "google-play"},
+    {"model": "CP101P", "codename": "POS", "name": "CP101P", "source": "google-play"},
+    {"model": "Cobalt_SM_5", "codename": "Cobalt_SM_5", "name": "SM5", "source": "google-play"},
+    {"model": "Cobalt_SM_6", "codename": "Cobalt_SM_6", "name": "SM6", "source": "google-play"},
+    {"model": "Cobalt_SM_55", "codename": "Cobalt_SM_55", "name": "SM55", "source": "google-play"}
+  ]
+}

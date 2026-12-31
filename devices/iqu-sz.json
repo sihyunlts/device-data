@@ -1,0 +1,7 @@
+{
+  "brand": "IQU(SZ)",
+  "devices": [
+    {"model": "IQU SmartEasy T10w", "codename": "IQUSMARTEASYT10W", "name": "IQUSMARTEASYT10W", "source": "google-play"},
+    {"model": "IQUSMARTEASYT10W", "codename": "IQUSMARTEASYT10W", "name": "IQUSMARTEASYT10W", "source": "google-play"}
+  ]
+}

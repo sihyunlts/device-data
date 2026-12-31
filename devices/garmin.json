@@ -1,0 +1,15 @@
+{
+  "brand": "Garmin",
+  "devices": [
+    {"model": "Garmin-Asus A10", "codename": "a10", "name": "", "source": "google-play"},
+    {"model": "Monterra", "codename": "monterra", "name": "Monterra", "source": "google-play"},
+    {"model": "nuvi 3590", "codename": "scorpio", "name": "nuvi 3590", "source": "google-play"},
+    {"model": "nuvi 3592", "codename": "scorpio", "name": "nuvi 3592", "source": "google-play"},
+    {"model": "nuvi 3595", "codename": "scorpio", "name": "Nuvi 3595", "source": "google-play"},
+    {"model": "nuvi 3595", "codename": "scorpio", "name": "nuvi 3595", "source": "google-play"},
+    {"model": "Garmin-Asus A50", "codename": "a50", "name": "Nuvifone", "source": "google-play"},
+    {"model": "Garminfone", "codename": "a50", "name": "Nuvifone", "source": "google-play"},
+    {"model": "nuvifone A50", "codename": "a50", "name": "Nuvifone", "source": "google-play"},
+    {"model": "nüvifone A50", "codename": "a50", "name": "Nuvifone", "source": "google-play"}
+  ]
+}

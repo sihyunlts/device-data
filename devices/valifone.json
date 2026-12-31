@@ -1,0 +1,15 @@
+{
+  "brand": "VALIFONE",
+  "devices": [
+    {"model": "M790", "codename": "M790", "name": "M790", "source": "google-play"},
+    {"model": "V200", "codename": "V200", "name": "V200_EEA", "source": "google-play"},
+    {"model": "V210", "codename": "V210", "name": "V210", "source": "google-play"},
+    {"model": "V350", "codename": "V350", "name": "V350", "source": "google-play"},
+    {"model": "V700", "codename": "V700", "name": "V700", "source": "google-play"},
+    {"model": "V710", "codename": "V710", "name": "V710", "source": "google-play"},
+    {"model": "V730", "codename": "V730", "name": "V730", "source": "google-play"},
+    {"model": "V950", "codename": "V950", "name": "V950", "source": "google-play"},
+    {"model": "W888", "codename": "W888", "name": "W888", "source": "google-play"},
+    {"model": "W999", "codename": "W999", "name": "W999", "source": "google-play"}
+  ]
+}

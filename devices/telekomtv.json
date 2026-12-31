@@ -1,0 +1,7 @@
+{
+  "brand": "TelekomTV",
+  "devices": [
+    {"model": "SmartBox", "codename": "SEI800DT-Telekom", "name": "SmartBox", "source": "google-play"},
+    {"model": "TelekomTV-STB", "codename": "DV8519B-Telekom", "name": "TelekomTV-STB", "source": "google-play"}
+  ]
+}

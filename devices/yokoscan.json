@@ -1,0 +1,8 @@
+{
+  "brand": "Yokoscan",
+  "devices": [
+    {"model": "TC60", "codename": "TC60", "name": "TC60", "source": "google-play"},
+    {"model": "TC60_EEA", "codename": "TC60_EEA", "name": "TC60_EEA", "source": "google-play"},
+    {"model": "TC100pro", "codename": "TC100pro", "name": "TC100pro", "source": "google-play"}
+  ]
+}

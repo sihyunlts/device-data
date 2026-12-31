@@ -1,0 +1,6 @@
+{
+  "brand": "iNanny",
+  "devices": [
+    {"model": "NC1000", "codename": "NC1000", "name": "NC1000", "source": "google-play"}
+  ]
+}

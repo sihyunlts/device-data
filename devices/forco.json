@@ -1,0 +1,8 @@
+{
+  "brand": "FORCO",
+  "devices": [
+    {"model": "K8T", "codename": "K8T", "name": "K8T", "source": "google-play"},
+    {"model": "CQS1084LKA01", "codename": "K1028G", "name": "K1028G", "source": "google-play"},
+    {"model": "K1028G", "codename": "K1028G", "name": "K1028G", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "CAST",
+  "devices": [
+    {"model": "CAST", "codename": "CAST", "name": "CAST", "source": "google-play"},
+    {"model": "CT-V200", "codename": "CAST2_CAST-BLACKBOX", "name": "CAST2_CAST-BLACKBOX", "source": "google-play"}
+  ]
+}

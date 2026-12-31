@@ -1,0 +1,6 @@
+{
+  "brand": "Relink",
+  "devices": [
+    {"model": "RLP8T", "codename": "RLP8T", "name": "RLP8T", "source": "google-play"}
+  ]
+}

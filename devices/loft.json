@@ -1,0 +1,6 @@
+{
+  "brand": "LOFT",
+  "devices": [
+    {"model": "D4_Interactive_Display", "codename": "D4", "name": "D4xx", "source": "google-play"}
+  ]
+}

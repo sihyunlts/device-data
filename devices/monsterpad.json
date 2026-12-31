@@ -1,0 +1,6 @@
+{
+  "brand": "Monsterpad",
+  "devices": [
+    {"model": "Monsterpad7", "codename": "Monsterpad7", "name": "Monsterpad7", "source": "google-play"}
+  ]
+}

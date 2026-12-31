@@ -1,0 +1,8 @@
+{
+  "brand": "YIKEMI",
+  "devices": [
+    {"model": "Pad6 PLUS", "codename": "Pad6_Plus_EEA", "name": "Pad6_Plus_EEA", "source": "google-play"},
+    {"model": "Pad6_Plus", "codename": "pad7_Ultra_EEA", "name": "pad7_Ultra_EEA", "source": "google-play"},
+    {"model": "S7P", "codename": "S7P_EEA", "name": "S7P_EEA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Next Learning",
+  "devices": [
+    {"model": "N3", "codename": "N3", "name": "Nexttab N3", "source": "google-play"}
+  ]
+}

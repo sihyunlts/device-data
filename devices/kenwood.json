@@ -1,0 +1,16 @@
+{
+  "brand": "Kenwood",
+  "devices": [
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "Kenwood", "source": "google-play"},
+    {"model": "KENWOOD 2K TV", "codename": "mountbaker", "name": "KENWOOD", "source": "google-play"},
+    {"model": "KENWOOD ATSC 2K TV", "codename": "mountbaker", "name": "Kenwood", "source": "google-play"},
+    {"model": "KENWOOD ATSC 4K TV", "codename": "hongkong", "name": "Kenwood", "source": "google-play"},
+    {"model": "KENWOOD DVB 2K TV", "codename": "mountbaker", "name": "Kenwood", "source": "google-play"},
+    {"model": "KENWOOD DVB 4K TV", "codename": "hongkong", "name": "Kenwood", "source": "google-play"},
+    {"model": "KENWOOD DVB 4K TV", "codename": "lavender", "name": "Kenwood", "source": "google-play"},
+    {"model": "KENWOOD ISDB 2K TV", "codename": "mountbaker", "name": "Kenwood", "source": "google-play"},
+    {"model": "KENWOOD ISDB 4K TV", "codename": "hongkong", "name": "Kenwood", "source": "google-play"},
+    {"model": "KENWOOD ISDB 4K TV", "codename": "lavender", "name": "Kenwood", "source": "google-play"},
+    {"model": "KWSA80K", "codename": "XP8800", "name": "KWSA80K", "source": "google-play"}
+  ]
+}

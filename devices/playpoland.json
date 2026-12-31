@@ -1,0 +1,11 @@
+{
+  "brand": "PlayPoland",
+  "devices": [
+    {"model": "PLAY BOX TV 4B", "codename": "PLAY_BOX_TV_4B", "name": "PLAY BOX TV 4B", "source": "google-play"},
+    {"model": "DCTIW362_PLAY", "codename": "dctiw362p", "name": "Play Now", "source": "google-play"},
+    {"model": "PLAY NOW TV BOX 2", "codename": "DV8545-PLAY", "name": "PLAY NOW TV BOX 2", "source": "google-play"},
+    {"model": "PLAY NOW TV BOX 3", "codename": "DV8945-KPP", "name": "PLAY NOW TV BOX 3", "source": "google-play"},
+    {"model": "PLAY TV BOX 4A", "codename": "DV8990-KPP", "name": "PLAY TV BOX 4A", "source": "google-play"},
+    {"model": "DCTIW362_PLAY", "codename": "dctiw362p", "name": "play_dctiw362", "source": "google-play"}
+  ]
+}

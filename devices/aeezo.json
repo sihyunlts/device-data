@@ -1,0 +1,15 @@
+{
+  "brand": "AEEZO",
+  "devices": [
+    {"model": "TK701", "codename": "TK701", "name": "TK701", "source": "google-play"},
+    {"model": "TK701_EEA", "codename": "TK701_EEA", "name": "TK701_EEA", "source": "google-play"},
+    {"model": "TK801", "codename": "TK801", "name": "TK801", "source": "google-play"},
+    {"model": "TK806", "codename": "TK806", "name": "TK806", "source": "google-play"},
+    {"model": "TK806_EEA", "codename": "TK806_EEA", "name": "TK806_EEA", "source": "google-play"},
+    {"model": "TK809", "codename": "TK809", "name": "TK809", "source": "google-play"},
+    {"model": "TK809_EEA", "codename": "TK809_EEA", "name": "TK809_EEA", "source": "google-play"},
+    {"model": "TP901", "codename": "TP901", "name": "TP901", "source": "google-play"},
+    {"model": "TP1001", "codename": "TP1001", "name": "TP1001", "source": "google-play"},
+    {"model": "X6B", "codename": "X6B", "name": "X6B_E", "source": "google-play"}
+  ]
+}

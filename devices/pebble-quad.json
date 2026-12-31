@@ -1,0 +1,7 @@
+{
+  "brand": "Pebble Quad",
+  "devices": [
+    {"model": "Pebble_Quad", "codename": "PTPC01", "name": "PTPC01", "source": "google-play"},
+    {"model": "PTPC02", "codename": "PTPC02", "name": "PTPC02", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Sandata",
+  "devices": [
+    {"model": "T5", "codename": "Sandata_T5", "name": "Sandata", "source": "google-play"},
+    {"model": "T5", "codename": "Sandata_T5", "name": "Sandata_T5", "source": "google-play"}
+  ]
+}

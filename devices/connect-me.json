@@ -1,0 +1,10 @@
+{
+  "brand": "CONNECT-ME",
+  "devices": [
+    {"model": "C-710_PRO", "codename": "C-710_PRO", "name": "C-710_PRO", "source": "google-play"},
+    {"model": "C-710_PRO", "codename": "C-710_PRO", "name": "C-710_PRO_EEA", "source": "google-play"},
+    {"model": "C-710_PRO_MAX", "codename": "C-710_PRO_MAX", "name": "C-710_PRO_MAX", "source": "google-play"},
+    {"model": "C-710_R", "codename": "C-710_R", "name": "C-710_R", "source": "google-play"},
+    {"model": "C-710_R", "codename": "C-710_R", "name": "C-710_R_EEA", "source": "google-play"}
+  ]
+}

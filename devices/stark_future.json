@@ -1,0 +1,7 @@
+{
+  "brand": "STARK_FUTURE",
+  "devices": [
+    {"model": "ARKENSTONE", "codename": "ARKENSTONE", "name": "ARKENSTONE", "source": "google-play"},
+    {"model": "VARG", "codename": "VARG", "name": "VARG", "source": "google-play"}
+  ]
+}

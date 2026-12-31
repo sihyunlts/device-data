@@ -1,0 +1,6 @@
+{
+  "brand": "digITS",
+  "devices": [
+    {"model": "T1", "codename": "T1", "name": "T1", "source": "google-play"}
+  ]
+}

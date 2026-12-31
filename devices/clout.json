@@ -1,0 +1,8 @@
+{
+  "brand": "Clout",
+  "devices": [
+    {"model": "Hind 5.1", "codename": "Hind_5_1", "name": "Hind 5.1", "source": "google-play"},
+    {"model": "X425 Shavit", "codename": "X425_Shavit", "name": "X425 Shavit", "source": "google-play"},
+    {"model": "X428 Astute", "codename": "X428_Astute", "name": "X428 Astute", "source": "google-play"}
+  ]
+}

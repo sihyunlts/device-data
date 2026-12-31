@@ -1,0 +1,6 @@
+{
+  "brand": "myAvro",
+  "devices": [
+    {"model": "A1", "codename": "Agate", "name": "myAvro A1", "source": "google-play"}
+  ]
+}

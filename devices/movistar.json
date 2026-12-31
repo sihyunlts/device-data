@@ -1,0 +1,7 @@
+{
+  "brand": "Movistar",
+  "devices": [
+    {"model": "Jappy_Kids", "codename": "Jappy_Kids", "name": "Jappy_Kids", "source": "google-play"},
+    {"model": "VIP5242A", "codename": "vip5242a", "name": "Telefonica ATV", "source": "google-play"}
+  ]
+}

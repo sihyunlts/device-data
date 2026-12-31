@@ -1,0 +1,11 @@
+{
+  "brand": "VL Wireless Inc",
+  "devices": [
+    {"model": "VL10", "codename": "VL10", "name": "VL10", "source": "google-play"},
+    {"model": "VL68", "codename": "VL68", "name": "VL68", "source": "google-play"},
+    {"model": "VL68", "codename": "VL68_Lite", "name": "VL68_Lite", "source": "google-play"},
+    {"model": "VL68 Lite", "codename": "VL68_Lite", "name": "VL68_Lite", "source": "google-play"},
+    {"model": "VL68_Lite", "codename": "VL68_Lite", "name": "VL68_Lite", "source": "google-play"},
+    {"model": "VL68 Pro", "codename": "VL68_Pro", "name": "VL68_Pro", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Advantage",
+  "devices": [
+    {"model": "I101MTK", "codename": "I101MTK", "name": "I101MTK", "source": "google-play"}
+  ]
+}

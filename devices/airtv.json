@@ -1,0 +1,7 @@
+{
+  "brand": "AirTV",
+  "devices": [
+    {"model": "AirTV Mini", "codename": "kunlun", "name": "AirTV Mini", "source": "google-play"},
+    {"model": "DV8535", "codename": "DV8535", "name": "DV8535", "source": "google-play"}
+  ]
+}

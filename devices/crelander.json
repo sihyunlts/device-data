@@ -1,0 +1,22 @@
+{
+  "brand": "Crelander",
+  "devices": [
+    {"model": "A101", "codename": "A101", "name": "A101", "source": "google-play"},
+    {"model": "A102", "codename": "A102", "name": "A102", "source": "google-play"},
+    {"model": "E101", "codename": "E101", "name": "E101", "source": "google-play"},
+    {"model": "E102", "codename": "E102", "name": "E102", "source": "google-play"},
+    {"model": "E105", "codename": "E105", "name": "E105", "source": "google-play"},
+    {"model": "T66", "codename": "T66", "name": "T66", "source": "google-play"},
+    {"model": "T88-EEA", "codename": "T88-EEA", "name": "T88-EEA", "source": "google-play"},
+    {"model": "T88-ROW", "codename": "T88-ROW", "name": "T88-ROW", "source": "google-play"},
+    {"model": "T118", "codename": "T118", "name": "T118", "source": "google-play"},
+    {"model": "crelander_android15", "codename": "W30", "name": "W30", "source": "google-play"},
+    {"model": "crelander_android16", "codename": "W30", "name": "W30", "source": "google-play"},
+    {"model": "W30", "codename": "W30", "name": "W30", "source": "google-play"},
+    {"model": "W30-EEA", "codename": "W30-EEA", "name": "W30-EEA", "source": "google-play"},
+    {"model": "W30", "codename": "W30_NEU", "name": "W30_NEU", "source": "google-play"},
+    {"model": "W30", "codename": "W30B", "name": "W30B", "source": "google-play"},
+    {"model": "W87-EEA", "codename": "W87-EEA", "name": "W87-EEA", "source": "google-play"},
+    {"model": "Z103", "codename": "Z103", "name": "Z103", "source": "google-play"}
+  ]
+}

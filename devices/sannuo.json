@@ -1,0 +1,8 @@
+{
+  "brand": "SANNUO",
+  "devices": [
+    {"model": "K101", "codename": "K101", "name": "K101", "source": "google-play"},
+    {"model": "K102", "codename": "K102", "name": "K102", "source": "google-play"},
+    {"model": "K108", "codename": "K108", "name": "K108", "source": "google-play"}
+  ]
+}

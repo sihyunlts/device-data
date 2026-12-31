@@ -1,0 +1,9 @@
+{
+  "brand": "inefi",
+  "devices": [
+    {"model": "Android M11", "codename": "Android_M11", "name": "Android M11", "source": "google-play"},
+    {"model": "Android_G17", "codename": "Android_G17", "name": "Android_G17", "source": "google-play"},
+    {"model": "Android_G18", "codename": "Android_G18", "name": "Android_G18", "source": "google-play"},
+    {"model": "SlimPOS319", "codename": "SlimPOS319", "name": "SlimPOS319", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "Croma",
+  "devices": [
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "43FDVRCHG5SP", "source": "google-play"},
+    {"model": "Croma TV", "codename": "beomil", "name": "Croma TV", "source": "google-play"},
+    {"model": "Croma TV", "codename": "eleonas", "name": "Croma TV", "source": "google-play"},
+    {"model": "Croma TV", "codename": "katehaki", "name": "Croma TV", "source": "google-play"},
+    {"model": "Croma TV FF", "codename": "eleonas", "name": "Croma TV FF", "source": "google-play"}
+  ]
+}

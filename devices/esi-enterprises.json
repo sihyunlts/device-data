@@ -1,0 +1,14 @@
+{
+  "brand": "ESI Enterprises",
+  "devices": [
+    {"model": "CKT3", "codename": "CKT3", "name": "CKT3", "source": "google-play"},
+    {"model": "DT7v51B", "codename": "DT7v51B", "name": "DT7v51B", "source": "google-play"},
+    {"model": "DT101Bv51", "codename": "DT101Bv51", "name": "DT101Bv51", "source": "google-play"},
+    {"model": "ELT0801", "codename": "ELT0801", "name": "EPIK Learning Tab 8\\'\\'", "source": "google-play"},
+    {"model": "ELT0702", "codename": "ELT0702", "name": "EPIK Learning Tab Jr.", "source": "google-play"},
+    {"model": "ELT0703", "codename": "ELT0703", "name": "EPIK_ELT0703", "source": "google-play"},
+    {"model": "M7", "codename": "MONSTERM7", "name": "Monster M7 Tablet", "source": "google-play"},
+    {"model": "Trinity T101", "codename": "Trinity_T101", "name": "Trinity T101", "source": "google-play"},
+    {"model": "Trinity T900", "codename": "Trinity_T900", "name": "Trinity T900", "source": "google-play"}
+  ]
+}

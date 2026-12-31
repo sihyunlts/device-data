@@ -1,0 +1,8 @@
+{
+  "brand": "MapleSystems",
+  "devices": [
+    {"model": "RT1308B", "codename": "RT1308B", "name": "RT1308B", "source": "google-play"},
+    {"model": "RT1310B", "codename": "RT1310B", "name": "RT1310B", "source": "google-play"},
+    {"model": "RT1310B", "codename": "RT1310B_HD", "name": "RT1310B_US", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Linkvil",
+  "devices": [
+    {"model": "CP90", "codename": "CP90", "name": "CP90", "source": "google-play"},
+    {"model": "Linkvil_Display", "codename": "Linkvil_Display", "name": "Linkvil_Display", "source": "google-play"}
+  ]
+}

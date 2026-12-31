@@ -1,0 +1,8 @@
+{
+  "brand": "HEATZ",
+  "devices": [
+    {"model": "HZ9950", "codename": "HZ9950", "name": "HZ9950", "source": "google-play"},
+    {"model": "Z9910", "codename": "Z9910A", "name": "Z9910A", "source": "google-play"},
+    {"model": "Z9950", "codename": "Z9950", "name": "Z9950", "source": "google-play"}
+  ]
+}

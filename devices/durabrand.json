@@ -1,0 +1,10 @@
+{
+  "brand": "Durabrand",
+  "devices": [
+    {"model": "Durabrand 2K Android TV", "codename": "nippori", "name": "Central America", "source": "google-play"},
+    {"model": "DB Android TV 2K", "codename": "broadway", "name": "DB Android TV 2K", "source": "google-play"},
+    {"model": "DB Android TV 4K", "codename": "dupont", "name": "DB Android TV 4K", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "DURABRAND", "source": "google-play"},
+    {"model": "Durabrand 4K Android TV", "codename": "hanyang", "name": "Durabrand android TV", "source": "google-play"}
+  ]
+}

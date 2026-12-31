@@ -1,0 +1,14 @@
+{
+  "brand": "Nubia",
+  "devices": [
+    {"model": "Z2455", "codename": "P616F03", "name": "nubia Focus", "source": "google-play"},
+    {"model": "A502ZT", "codename": "Z9900S", "name": "nubia Fold", "source": "google-play"},
+    {"model": "nubia_NB1001", "codename": "nubia_NB1001-UN", "name": "nubia_NB1001", "source": "google-play"},
+    {"model": "NX401", "codename": "NX40X", "name": "NX401", "source": "google-play"},
+    {"model": "NX501", "codename": "NX501", "name": "NX501", "source": "google-play"},
+    {"model": "NX503A", "codename": "NX503A", "name": "NX503A", "source": "google-play"},
+    {"model": "NX779J", "codename": "PQ83A06", "name": "REDMAGIC 10 Air", "source": "google-play"},
+    {"model": "Z2472", "codename": "P606F20", "name": "Z2472", "source": "google-play"},
+    {"model": "NX779J", "codename": "PQ83A06", "name": "红魔10 Air", "source": "google-play"}
+  ]
+}

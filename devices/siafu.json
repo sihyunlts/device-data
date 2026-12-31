@@ -1,0 +1,6 @@
+{
+  "brand": "SIAFU",
+  "devices": [
+    {"model": "M5855", "codename": "M5855", "name": "M5855", "source": "google-play"}
+  ]
+}

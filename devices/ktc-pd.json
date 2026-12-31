@@ -1,0 +1,7 @@
+{
+  "brand": "KTC (PD)",
+  "devices": [
+    {"model": "BLISS503", "codename": "BLISS503", "name": "BLISS503", "source": "google-play"},
+    {"model": "BLISS_8", "codename": "BLISS_8", "name": "BLISS_8", "source": "google-play"}
+  ]
+}

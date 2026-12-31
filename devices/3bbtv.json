@@ -1,0 +1,7 @@
+{
+  "brand": "3BBTV",
+  "devices": [
+    {"model": "S3000-T0C08", "codename": "S3000", "name": "3BBTV", "source": "google-play"},
+    {"model": "TBBTV01", "codename": "TBBTV01", "name": "TBBTV01", "source": "google-play"}
+  ]
+}

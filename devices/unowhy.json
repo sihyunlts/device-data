@@ -1,0 +1,17 @@
+{
+  "brand": "UNOWHY",
+  "devices": [
+    {"model": "QOOQ", "codename": "QOOQ", "name": "QOOQ", "source": "google-play"},
+    {"model": "QOOQ-V41", "codename": "QOOQ-V41", "name": "QOOQ", "source": "google-play"},
+    {"model": "S10G001S4M", "codename": "S10G001S4M", "name": "S10G001S4M", "source": "google-play"},
+    {"model": "S10G001S4M_EEA", "codename": "S10G001S4M_EEA", "name": "S10G001S4M_EEA", "source": "google-play"},
+    {"model": "SQOOL-V4", "codename": "SQOOL-V4", "name": "SQOOL-V4", "source": "google-play"},
+    {"model": "QOOQ-V50", "codename": "QOOQ-V50", "name": "UNOWHY", "source": "google-play"},
+    {"model": "SQOOL-V41", "codename": "SQOOL-V41", "name": "UNOWHY", "source": "google-play"},
+    {"model": "Y10 Premium", "codename": "Y10_Premium", "name": "Y10_Premium", "source": "google-play"},
+    {"model": "Y10G001S4M_EEA", "codename": "Y10G001S4M", "name": "Y10G001S4M_EEA", "source": "google-play"},
+    {"model": "Y10G007S4M_EEA", "codename": "Y10G007S4M_EEA", "name": "Y10G007S4M_EEA", "source": "google-play"},
+    {"model": "Y10G007S4MI_EEA", "codename": "Y10G007S4MI_EEA", "name": "Y10G007S4MI_EEA", "source": "google-play"},
+    {"model": "Y10G652S8M", "codename": "Y10PG2_EEA", "name": "Y10PG2", "source": "google-play"}
+  ]
+}

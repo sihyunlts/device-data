@@ -1,0 +1,6 @@
+{
+  "brand": "Formuler",
+  "devices": [
+    {"model": "GTV", "codename": "GTV", "name": "GTV", "source": "google-play"}
+  ]
+}

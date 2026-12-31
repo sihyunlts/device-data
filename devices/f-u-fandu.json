@@ -1,0 +1,12 @@
+{
+  "brand": "F&U (Fandu)",
+  "devices": [
+    {"model": "FU Smart TV", "codename": "sepolia", "name": "Europe", "source": "google-play"},
+    {"model": "FandU Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "FU 2K SMART TV", "codename": "nagata", "name": "FU 2K SMART TV", "source": "google-play"},
+    {"model": "FU 4K SMART TV", "codename": "marina", "name": "FU 4K SMART TV", "source": "google-play"},
+    {"model": "FU Smart TV", "codename": "dongnae", "name": "FU Smart TV", "source": "google-play"},
+    {"model": "F and U Android TV", "codename": "tamachi", "name": "Greece", "source": "google-play"},
+    {"model": "F and U Android TV", "codename": "yeongdeungpo", "name": "Greece", "source": "google-play"}
+  ]
+}

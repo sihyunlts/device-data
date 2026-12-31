@@ -1,0 +1,9 @@
+{
+  "brand": "Avoca",
+  "devices": [
+    {"model": "STB7012", "codename": "STB7012", "name": "STB7012", "source": "google-play"},
+    {"model": "STB7013", "codename": "AVOCA", "name": "STB7013", "source": "google-play"},
+    {"model": "STB8098", "codename": "STB8098", "name": "STB8098", "source": "google-play"},
+    {"model": "STB9097", "codename": "STB9097", "name": "STB9097", "source": "google-play"}
+  ]
+}

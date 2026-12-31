@@ -1,0 +1,6 @@
+{
+  "brand": "Orpyx",
+  "devices": [
+    {"model": "OSIDDV1", "codename": "OSIDDV1", "name": "OSIDDV1", "source": "google-play"}
+  ]
+}

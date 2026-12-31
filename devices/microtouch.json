@@ -1,0 +1,11 @@
+{
+  "brand": "MicroTouch",
+  "devices": [
+    {"model": "IDC_Series", "codename": "IDC_Series", "name": "IDC_Series", "source": "google-play"},
+    {"model": "M1-101RT-A1", "codename": "X10", "name": "M1-101RT-A1", "source": "google-play"},
+    {"model": "MACH_10", "codename": "MACH_10", "name": "M1_IC0_N702", "source": "google-play"},
+    {"model": "MACH_MP", "codename": "MACH_MP", "name": "M1_IC0_N702_MP", "source": "google-play"},
+    {"model": "IDC_Series_4G", "codename": "IDC_Series_4G", "name": "M1_IC1_N700_4G", "source": "google-play"},
+    {"model": "MACH_POS", "codename": "MACH_POS", "name": "MACH_POS", "source": "google-play"}
+  ]
+}

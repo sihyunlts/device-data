@@ -1,0 +1,8 @@
+{
+  "brand": "Moolah Mobile",
+  "devices": [
+    {"model": "T10", "codename": "T10", "name": "T10", "source": "google-play"},
+    {"model": "T10_Pro", "codename": "T10_Pro", "name": "T10_Pro", "source": "google-play"},
+    {"model": "T100", "codename": "T100", "name": "T100", "source": "google-play"}
+  ]
+}

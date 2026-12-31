@@ -1,0 +1,14 @@
+{
+  "brand": "IMPEX",
+  "devices": [
+    {"model": "GRANDE FHD TV", "codename": "takao", "name": "Grande FHD TV", "source": "google-play"},
+    {"model": "GRANDE UHD TV", "codename": "OD0M_EA_T32", "name": "GRANDE UHD TV", "source": "google-play"},
+    {"model": "IMPEX evoQ 2K", "codename": "nagata", "name": "IMPEX evoQ 2K", "source": "google-play"},
+    {"model": "IMPEX evoQ 4K", "codename": "marina", "name": "IMPEX evoQ 4K", "source": "google-play"},
+    {"model": "Impex Smart TV", "codename": "dongnae", "name": "Impex Smart TV", "source": "google-play"},
+    {"model": "Impex Smart TV", "codename": "sepolia", "name": "Saudi Arabia", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "IMPEX evoQ 2K", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "IMPEX evoQ 4K", "codename": "alimos", "name": "Smart TV", "source": "google-play"}
+  ]
+}

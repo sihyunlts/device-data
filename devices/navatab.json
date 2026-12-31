@@ -1,0 +1,6 @@
+{
+  "brand": "NAVATAB",
+  "devices": [
+    {"model": "N18 Pro", "codename": "N18_Pro", "name": "N18_Pro", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "SILVER MAX",
+  "devices": [
+    {"model": "ST-710G", "codename": "ST_710G", "name": "ST-710G", "source": "google-play"},
+    {"model": "ST-810", "codename": "ST_810A", "name": "ST-810", "source": "google-play"}
+  ]
+}

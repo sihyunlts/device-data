@@ -1,0 +1,7 @@
+{
+  "brand": "ZONMAI",
+  "devices": [
+    {"model": "MX2", "codename": "MX2", "name": "MX2", "source": "google-play"},
+    {"model": "MX2_EEA", "codename": "MX2_EEA", "name": "MX2_EEA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Senter",
+  "devices": [
+    {"model": "S917V9", "codename": "S917V9", "name": "S917V9", "source": "google-play"},
+    {"model": "S917V18", "codename": "bengal_515", "name": "S917V18", "source": "google-play"},
+    {"model": "SD917R", "codename": "SD917R_Tablet", "name": "SD917R", "source": "google-play"}
+  ]
+}

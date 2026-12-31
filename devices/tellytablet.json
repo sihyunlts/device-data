@@ -1,0 +1,6 @@
+{
+  "brand": "TellyTablet",
+  "devices": [
+    {"model": "VM_MD_001", "codename": "VM_MD_001", "name": "VM_MD_001", "source": "google-play"}
+  ]
+}

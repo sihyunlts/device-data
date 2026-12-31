@@ -1,0 +1,6 @@
+{
+  "brand": "Soultech",
+  "devices": [
+    {"model": "TB001", "codename": "TB001", "name": "TB001", "source": "google-play"}
+  ]
+}

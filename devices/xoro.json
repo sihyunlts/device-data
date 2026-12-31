@@ -1,0 +1,9 @@
+{
+  "brand": "XORO",
+  "devices": [
+    {"model": "Megapad_1333", "codename": "XORO", "name": "Megapad_1333", "source": "google-play"},
+    {"model": "Megapad_1333_Pro", "codename": "Megapad_1333_Pro", "name": "Megapad_1333_Pro", "source": "google-play"},
+    {"model": "MegaPAD 1333 Pro 2", "codename": "MegaPAD_1333_Pro_2", "name": "MegaPAD_1333_Pro_2", "source": "google-play"},
+    {"model": "MegaPAD Medline 1854", "codename": "MP1854ML", "name": "MegaPAD_Medline_1854", "source": "google-play"}
+  ]
+}

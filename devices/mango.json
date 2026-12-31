@@ -1,0 +1,11 @@
+{
+  "brand": "Mango",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "jagalchi", "name": "MANGO", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "Mango", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "MANGO", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "MANGO", "source": "google-play"},
+    {"model": "Mango S5", "codename": "Mango_S5", "name": "Mango_S5", "source": "google-play"},
+    {"model": "Mango_SQ7", "codename": "Mango_SQ7", "name": "Mango_SQ7", "source": "google-play"}
+  ]
+}

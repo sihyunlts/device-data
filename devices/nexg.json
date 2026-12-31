@@ -1,0 +1,7 @@
+{
+  "brand": "NEXG",
+  "devices": [
+    {"model": "N78", "codename": "NEXG_N78", "name": "N78", "source": "google-play"},
+    {"model": "N28 Pro", "codename": "NEXG_N28_Pro", "name": "NEXG N28 Pro", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "INGSCREEN",
+  "devices": [
+    {"model": "IS-Series", "codename": "Interactive_Flat_Panel", "name": "Interactive_Panel", "source": "google-play"},
+    {"model": "IS-Pro-Series", "codename": "IS_Panel", "name": "IS-Pro-Series", "source": "google-play"},
+    {"model": "IS_6518", "codename": "IS_Panel", "name": "IS_6518_Pro", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "AVATEL",
+  "devices": [
+    {"model": "DV8547_Avatel", "codename": "DV8547-KSA", "name": "DV8547_Avatel", "source": "google-play"}
+  ]
+}

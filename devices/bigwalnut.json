@@ -1,0 +1,8 @@
+{
+  "brand": "BIGWALNUT",
+  "devices": [
+    {"model": "BIGWALNUT_B3", "codename": "BIGWALNUT_B3", "name": "BIGWALNUT_B3", "source": "google-play"},
+    {"model": "BIGWALNUT_B5", "codename": "BIGWALNUT_B5", "name": "BIGWALNUT_B5", "source": "google-play"},
+    {"model": "BIGWALNUT_B7", "codename": "BIGWALNUT_B7", "name": "BIGWALNUT_B7", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "TouchBoard",
+  "devices": [
+    {"model": "TBP_V6_PRO", "codename": "TouchBoard_V6_EDLA", "name": "TBP_V6_PRO", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "Tonino Lamborghini",
+  "devices": [
+    {"model": "Antares", "codename": "TL_Antares", "name": "Antares", "source": "google-play"},
+    {"model": "TL66", "codename": "TL66", "name": "Antares", "source": "google-play"},
+    {"model": "TL99", "codename": "ailsa_ii", "name": "TL99", "source": "google-play"},
+    {"model": "TL99G", "codename": "ailsa_ii", "name": "TL99G", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Home Planet",
+  "devices": [
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"}
+  ]
+}

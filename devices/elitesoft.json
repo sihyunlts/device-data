@@ -1,0 +1,6 @@
+{
+  "brand": "ELITESOFT",
+  "devices": [
+    {"model": "Tab101", "codename": "Tab101", "name": "Tab101", "source": "google-play"}
+  ]
+}

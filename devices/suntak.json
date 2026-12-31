@@ -1,0 +1,8 @@
+{
+  "brand": "SUNTAK",
+  "devices": [
+    {"model": "CHIPPY", "codename": "CHIPPY", "name": "CHIPPY_S", "source": "google-play"},
+    {"model": "MOJO", "codename": "MOJO", "name": "MOJO", "source": "google-play"},
+    {"model": "MOX_2", "codename": "MOX_2", "name": "MOX  2", "source": "google-play"}
+  ]
+}

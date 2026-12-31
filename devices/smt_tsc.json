@@ -1,0 +1,8 @@
+{
+  "brand": "SMT_TSC",
+  "devices": [
+    {"model": "BLAZE_X500", "codename": "BLAZE_X500", "name": "BLAZE X500", "source": "google-play"},
+    {"model": "CRUSH_X565", "codename": "CRUSH_X565", "name": "CRUSH_X565", "source": "google-play"},
+    {"model": "FLAME_X555", "codename": "FLAME_X555", "name": "FLAME X555", "source": "google-play"}
+  ]
+}

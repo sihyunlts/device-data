@@ -1,0 +1,18 @@
+{
+  "brand": "Freetel",
+  "devices": [
+    {"model": "FTU18A00", "codename": "Cricket_Wave", "name": "Cricket Wave", "source": "google-play"},
+    {"model": "FUN PLUS", "codename": "FUNPLUS", "name": "FUN PLUS", "source": "google-play"},
+    {"model": "FTE161E", "codename": "ICE2", "name": "ICE2", "source": "google-play"},
+    {"model": "FTE161G", "codename": "ICE2plus", "name": "ICE2plus", "source": "google-play"},
+    {"model": "FTE171A", "codename": "ICE3", "name": "ICE3", "source": "google-play"},
+    {"model": "FTJ17B00", "codename": "Miyabi2_Dual", "name": "Miyabi 2 Dual", "source": "google-play"},
+    {"model": "FT162D", "codename": "Priori4", "name": "Priori4", "source": "google-play"},
+    {"model": "FTJ162D", "codename": "Priori4", "name": "Priori4", "source": "google-play"},
+    {"model": "FTJ17C00", "codename": "Priori5", "name": "Priori 5", "source": "google-play"},
+    {"model": "FTJ162E", "codename": "RAIJIN", "name": "RAIJIN", "source": "google-play"},
+    {"model": "SAKURA_FTE1", "codename": "SAKURA_FTE1", "name": "SAKURA_FTE1", "source": "google-play"},
+    {"model": "FTJ161B", "codename": "FTJ161B", "name": "SAMURAI REI", "source": "google-play"},
+    {"model": "FTJ17A00", "codename": "SAMURAI_REI2", "name": "SAMURAI REI 2", "source": "google-play"}
+  ]
+}

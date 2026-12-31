@@ -1,0 +1,7 @@
+{
+  "brand": "Oteeto",
+  "devices": [
+    {"model": "OE1", "codename": "OE1", "name": "OE1", "source": "google-play"},
+    {"model": "OE1", "codename": "OE1_EEA", "name": "OE1_EEA", "source": "google-play"}
+  ]
+}

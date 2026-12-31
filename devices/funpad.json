@@ -1,0 +1,8 @@
+{
+  "brand": "FUNPAD",
+  "devices": [
+    {"model": "LP4", "codename": "Kiosk_LP4", "name": "KISOK", "source": "google-play"},
+    {"model": "LP", "codename": "KIOSK", "name": "KISOK LP", "source": "google-play"},
+    {"model": "POS_MP1", "codename": "POS_MP1", "name": "POS_MP1", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "brand": "Beneve",
+  "devices": [
+    {"model": "M51", "codename": "M51", "name": "M51", "source": "google-play"},
+    {"model": "M51_EEA", "codename": "M51_EEA", "name": "M51_EEA", "source": "google-play"},
+    {"model": "M51S", "codename": "M51S", "name": "M51S", "source": "google-play"},
+    {"model": "M51S_EEA", "codename": "M51S_EEA", "name": "M51S_EEA", "source": "google-play"},
+    {"model": "M53", "codename": "M53", "name": "M53", "source": "google-play"},
+    {"model": "M53_EEA", "codename": "M53_EEA", "name": "M53_EEA", "source": "google-play"},
+    {"model": "M55", "codename": "M55", "name": "M55", "source": "google-play"},
+    {"model": "M55_EEA", "codename": "M55_EEA", "name": "M55_EEA", "source": "google-play"},
+    {"model": "M755", "codename": "M755", "name": "M755", "source": "google-play"},
+    {"model": "M1036", "codename": "M1036", "name": "M1036", "source": "google-play"},
+    {"model": "M1037", "codename": "M1038_EEA", "name": "M1038_EEA", "source": "google-play"},
+    {"model": "M7133", "codename": "M7133", "name": "M7133", "source": "google-play"},
+    {"model": "M7133E", "codename": "M7133E", "name": "M7133E", "source": "google-play"},
+    {"model": "M7133E3", "codename": "M7133E3", "name": "M7133E3", "source": "google-play"},
+    {"model": "M7152", "codename": "M7152", "name": "M7152", "source": "google-play"},
+    {"model": "M7152D1", "codename": "M7152D1", "name": "M7152D1", "source": "google-play"},
+    {"model": "M7152D1_EEA", "codename": "M7152D1_EEA", "name": "M7152D1_EEA", "source": "google-play"},
+    {"model": "M7152P", "codename": "M7152P", "name": "M7152P", "source": "google-play"},
+    {"model": "M7152P_EEA", "codename": "M7152P_EEA", "name": "M7152P_EEA", "source": "google-play"}
+  ]
+}

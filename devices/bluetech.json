@@ -1,0 +1,6 @@
+{
+  "brand": "BlueTech",
+  "devices": [
+    {"model": "MID1016BT001", "codename": "MID1016BT001", "name": "MID1016BT001", "source": "google-play"}
+  ]
+}

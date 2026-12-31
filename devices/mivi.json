@@ -1,0 +1,6 @@
+{
+  "brand": "Mivi",
+  "devices": [
+    {"model": "MVNOE", "codename": "MVNOE", "name": "MVNOE", "source": "google-play"}
+  ]
+}

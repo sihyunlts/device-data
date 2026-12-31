@@ -1,0 +1,6 @@
+{
+  "brand": "Tigorr",
+  "devices": [
+    {"model": "Z7", "codename": "Z7", "name": "Z7", "source": "google-play"}
+  ]
+}

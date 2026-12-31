@@ -1,0 +1,6 @@
+{
+  "brand": "SATCO",
+  "devices": [
+    {"model": "Y-20", "codename": "Y-20", "name": "SATCO_Y-20", "source": "google-play"}
+  ]
+}

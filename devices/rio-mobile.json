@@ -1,0 +1,9 @@
+{
+  "brand": "RIO Mobile",
+  "devices": [
+    {"model": "R7MAX", "codename": "R7MAX", "name": "R7MAX", "source": "google-play"},
+    {"model": "RIOPAD_S10_Pro", "codename": "RIOPAD_S10_Pro", "name": "RIOPAD_S10_Pro", "source": "google-play"},
+    {"model": "RW8", "codename": "RW8", "name": "RW8", "source": "google-play"},
+    {"model": "RW10", "codename": "RW10", "name": "RW10", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "XATOM",
+  "devices": [
+    {"model": "TANK", "codename": "XATOM_TANK", "name": "TANK", "source": "google-play"}
+  ]
+}

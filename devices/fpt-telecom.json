@@ -1,0 +1,11 @@
+{
+  "brand": "FPT Telecom",
+  "devices": [
+    {"model": "FPT ATV Play Box", "codename": "DV8236", "name": "FPT ATV Play Box", "source": "google-play"},
+    {"model": "FPT Play Box +", "codename": "DV8536-KVF", "name": "FPT Play Box +", "source": "google-play"},
+    {"model": "FPT Play Box +", "codename": "SEI500FPT", "name": "FPT Play Box +", "source": "google-play"},
+    {"model": "FPT Play Box S", "codename": "SEI610FPT", "name": "FPT Play Box S", "source": "google-play"},
+    {"model": "FPT Play Box +", "codename": "SEI500FPT", "name": "SEI500FPT", "source": "google-play"},
+    {"model": "FPT Play Box S", "codename": "SEI610FPT", "name": "SEI610FPT", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "brand": "Comio",
+  "devices": [
+    {"model": "AD7003", "codename": "AD7003", "name": "AD7003", "source": "google-play"},
+    {"model": "COMIO C1", "codename": "ComioC1", "name": "COMIO C1", "source": "google-play"},
+    {"model": "Comio C1 Pro", "codename": "ComioC1Pro", "name": "COMIO C1 Pro", "source": "google-play"},
+    {"model": "COMIO C2", "codename": "ComioC2", "name": "COMIO C2", "source": "google-play"},
+    {"model": "Comio C2 Lite", "codename": "ComioC2Lite", "name": "COMIO C2 Lite", "source": "google-play"},
+    {"model": "COMIO P1", "codename": "ComioP1", "name": "COMIO P1", "source": "google-play"},
+    {"model": "COMIO S1", "codename": "ComioS1", "name": "COMIO S1", "source": "google-play"},
+    {"model": "COMIO S1 Lite", "codename": "ComioS1Lite", "name": "COMIO S1 Lite", "source": "google-play"},
+    {"model": "Comio X1", "codename": "ComioX1", "name": "COMIO X1", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "shoudum",
+  "devices": [
+    {"model": "X50", "codename": "X50", "name": "X50", "source": "google-play"},
+    {"model": "X50US", "codename": "X50US", "name": "X50US", "source": "google-play"},
+    {"model": "X_50", "codename": "X_50", "name": "X_50", "source": "google-play"},
+    {"model": "X_50_EEA", "codename": "X_50_EEA", "name": "X_50_EEA", "source": "google-play"},
+    {"model": "X_50US", "codename": "X_50US", "name": "X_50US", "source": "google-play"}
+  ]
+}

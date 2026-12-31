@@ -1,0 +1,6 @@
+{
+  "brand": "Nextbase",
+  "devices": [
+    {"model": "NBCGGP01", "codename": "NBCGGP01", "name": "GoPlayer", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Jide",
+  "devices": [
+    {"model": "Remix Mini", "codename": "rm1g", "name": "Remix Mini", "source": "google-play"}
+  ]
+}

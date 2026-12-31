@@ -1,0 +1,6 @@
+{
+  "brand": "Marvie",
+  "devices": [
+    {"model": "CT4", "codename": "MARVIE-CT4", "name": "MARVIE_CT4", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "CITZEN",
+  "devices": [
+    {"model": "CZ701", "codename": "CZ701", "name": "CZ701", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "STE (A)",
+  "devices": [
+    {"model": "S11", "codename": "S11", "name": "S11", "source": "google-play"}
+  ]
+}

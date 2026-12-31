@@ -1,0 +1,8 @@
+{
+  "brand": "Infinity",
+  "devices": [
+    {"model": "Infinity-10.1-v2", "codename": "Infinity-101-v2", "name": "10.1-v2", "source": "google-play"},
+    {"model": "Infinity-10.1-v3", "codename": "Infinity_101_v3", "name": "10.1-v3", "source": "google-play"},
+    {"model": "Infinity", "codename": "Infinity", "name": "Infinity", "source": "google-play"}
+  ]
+}

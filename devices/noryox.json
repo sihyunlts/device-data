@@ -1,0 +1,8 @@
+{
+  "brand": "Noryox",
+  "devices": [
+    {"model": "CommercialTerminal", "codename": "CommercialTerminal", "name": "CommercialTerminal", "source": "google-play"},
+    {"model": "Handheld-POS", "codename": "Handheld-POS", "name": "Handheld-POS-EEA", "source": "google-play"},
+    {"model": "NB55", "codename": "Handheld_POS", "name": "Handheld_POS", "source": "google-play"}
+  ]
+}

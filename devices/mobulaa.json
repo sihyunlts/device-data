@@ -1,0 +1,13 @@
+{
+  "brand": "MOBULAA",
+  "devices": [
+    {"model": "K1", "codename": "K1", "name": "K1", "source": "google-play"},
+    {"model": "K6", "codename": "K6", "name": "K6", "source": "google-play"},
+    {"model": "Note4", "codename": "Note4", "name": "MOBULAA Note4", "source": "google-play"},
+    {"model": "NOTE1", "codename": "NOTE1", "name": "NOTE1", "source": "google-play"},
+    {"model": "NOTE2", "codename": "NOTE2", "name": "NOTE2", "source": "google-play"},
+    {"model": "S6", "codename": "S6", "name": "S6", "source": "google-play"},
+    {"model": "S11", "codename": "S11", "name": "S11", "source": "google-play"},
+    {"model": "Tab-1", "codename": "Tab-1", "name": "Tab-1", "source": "google-play"}
+  ]
+}

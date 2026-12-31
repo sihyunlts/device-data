@@ -1,0 +1,18 @@
+{
+  "brand": "Changhong",
+  "devices": [
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "Android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "sindorim", "name": "Android TV", "source": "google-play"},
+    {"model": "AI PONT PLUS", "codename": "hapjeong", "name": "G7P", "source": "google-play"},
+    {"model": "GIU6060", "codename": "GIU6060", "name": "GIU6060", "source": "google-play"},
+    {"model": "GIU6860", "codename": "GIU6860", "name": "GIU6860", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "H7", "source": "google-play"},
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "L32H7", "source": "google-play"},
+    {"model": "CHiQ AI Center", "codename": "ikebukuro", "name": "L32H7", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "evvoli Google TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "U50H7", "source": "google-play"},
+    {"model": "CHiQ AI Center", "codename": "samseong", "name": "U50H7", "source": "google-play"},
+    {"model": "AI PONT", "codename": "sindorim", "name": "UHD Android TV", "source": "google-play"}
+  ]
+}

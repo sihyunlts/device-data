@@ -1,0 +1,6 @@
+{
+  "brand": "BTOUCH",
+  "devices": [
+    {"model": "LKT_HUB", "codename": "LKT_HUB", "name": "HUB 2", "source": "google-play"}
+  ]
+}

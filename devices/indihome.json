@@ -1,0 +1,8 @@
+{
+  "brand": "IndiHome",
+  "devices": [
+    {"model": "B860H V5.0", "codename": "B860HV5_Telkom", "name": "B860H V5.0", "source": "google-play"},
+    {"model": "B866F V1.1", "codename": "B866FV1_1", "name": "B866F V1.1", "source": "google-play"},
+    {"model": "HG680_FJ", "codename": "HG680", "name": "HG680_FJ", "source": "google-play"}
+  ]
+}

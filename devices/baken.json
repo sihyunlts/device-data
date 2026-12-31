@@ -1,0 +1,7 @@
+{
+  "brand": "BAKEN",
+  "devices": [
+    {"model": "L10", "codename": "M10_A03_EEA", "name": "L10", "source": "google-play"},
+    {"model": "M10", "codename": "M10_A03", "name": "M10", "source": "google-play"}
+  ]
+}

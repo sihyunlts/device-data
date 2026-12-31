@@ -1,0 +1,10 @@
+{
+  "brand": "Topicon",
+  "devices": [
+    {"model": "mdt865", "codename": "mdt865", "name": "mdt865_gms", "source": "google-play"},
+    {"model": "mdt865", "codename": "mdt865", "name": "mdt865_row", "source": "google-play"},
+    {"model": "mdt880", "codename": "mdt880", "name": "mdt880_gms", "source": "google-play"},
+    {"model": "mdt880", "codename": "mdt880", "name": "mdt880_row", "source": "google-play"},
+    {"model": "mdt1060", "codename": "mdt1060", "name": "Topicon MDT1060", "source": "google-play"}
+  ]
+}

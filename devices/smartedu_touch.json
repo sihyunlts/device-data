@@ -1,0 +1,6 @@
+{
+  "brand": "Smartedu_Touch",
+  "devices": [
+    {"model": "Smartedu_WTC_Series", "codename": "WTC_Pro", "name": "WTC Series", "source": "google-play"}
+  ]
+}

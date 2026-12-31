@@ -1,0 +1,16 @@
+{
+  "brand": "MSI",
+  "devices": [
+    {"model": "Google Monitor", "codename": "caoya", "name": "Google Monitor", "source": "google-play"},
+    {"model": "MS-5575", "codename": "MS-5575", "name": "MS-5575", "source": "google-play"},
+    {"model": "MS-NDB3", "codename": "MS-NDB3", "name": "MS-NDB3", "source": "google-play"},
+    {"model": "NB32-Gen2", "codename": "NB32-Gen2", "name": "NB32-Gen2", "source": "google-play"},
+    {"model": "ND52-Gen2", "codename": "ND52-Gen2", "name": "ND52-Gen2", "source": "google-play"},
+    {"model": "Primo73", "codename": "N71J", "name": "Primo73", "source": "google-play"},
+    {"model": "Primo76", "codename": "N728", "name": "Primo76", "source": "google-play"},
+    {"model": "Primo81", "codename": "N821", "name": "Primo81", "source": "google-play"},
+    {"model": "Primo81", "codename": "Primo81", "name": "Primo81", "source": "google-play"},
+    {"model": "Primo 81", "codename": "N821", "name": "Primo81", "source": "google-play"},
+    {"model": "MS-NDB2", "codename": "Summit13AI", "name": "Summit13AI", "source": "google-play"}
+  ]
+}

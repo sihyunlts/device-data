@@ -1,0 +1,7 @@
+{
+  "brand": "Gen2Wave",
+  "devices": [
+    {"model": "G2W-RS55HD", "codename": "Prime_RS01", "name": "Prime RS01", "source": "google-play"},
+    {"model": "RP70A", "codename": "RP70A", "name": "RP70A", "source": "google-play"}
+  ]
+}

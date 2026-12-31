@@ -1,0 +1,6 @@
+{
+  "brand": "KPHONE",
+  "devices": [
+    {"model": "S1", "codename": "S1", "name": "S1", "source": "google-play"}
+  ]
+}

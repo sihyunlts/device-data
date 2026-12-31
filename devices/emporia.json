@@ -1,0 +1,19 @@
+{
+  "brand": "Emporia",
+  "devices": [
+    {"model": "E5mini", "codename": "E5mini", "name": "E5mini", "source": "google-play"},
+    {"model": "E6", "codename": "E6", "name": "E6_EEA", "source": "google-play"},
+    {"model": "E6mini", "codename": "E6mini", "name": "E6mini", "source": "google-play"},
+    {"model": "E8-5G-v1", "codename": "E8-5G-v1", "name": "E8-5G-v1_EEA", "source": "google-play"},
+    {"model": "S3", "codename": "S3", "name": "Emporia SMART 3", "source": "google-play"},
+    {"model": "S4", "codename": "S4", "name": "emporiaSMART.4", "source": "google-play"},
+    {"model": "E7LT", "codename": "E7LT", "name": "emporiaSMART.7lite", "source": "google-play"},
+    {"model": "S3mini", "codename": "S3mini", "name": "S3mini", "source": "google-play"},
+    {"model": "S4", "codename": "S4", "name": "S4i", "source": "google-play"},
+    {"model": "S5", "codename": "S5", "name": "S5_EEA", "source": "google-play"},
+    {"model": "SE", "codename": "SE", "name": "SE", "source": "google-play"},
+    {"model": "SE", "codename": "SE", "name": "SEi", "source": "google-play"},
+    {"model": "TAB1", "codename": "TAB1", "name": "TAB1", "source": "google-play"},
+    {"model": "TAB1A", "codename": "TAB1A", "name": "TAB1A", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "brand": "COOPERS",
+  "devices": [
+    {"model": "CP10", "codename": "CP10", "name": "CP10", "source": "google-play"},
+    {"model": "CP20", "codename": "CP20", "name": "CP20", "source": "google-play"},
+    {"model": "CP20_EEA", "codename": "CP20_EEA", "name": "CP20_EEA", "source": "google-play"},
+    {"model": "CP70K", "codename": "CP70K", "name": "CP70K", "source": "google-play"},
+    {"model": "CP70K_EEA", "codename": "CP70K_EEA", "name": "CP70K_EEA", "source": "google-play"},
+    {"model": "CP70KS", "codename": "CP70KS", "name": "CP70KS", "source": "google-play"},
+    {"model": "CP80", "codename": "CP80", "name": "CP80", "source": "google-play"},
+    {"model": "CP81", "codename": "CP81", "name": "CP81", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "Teleepoch",
+  "devices": [
+    {"model": "Chaser", "codename": "chaser-921", "name": "", "source": "google-play"},
+    {"model": "PMI920", "codename": "MaxBravo", "name": "", "source": "google-play"},
+    {"model": "U670C", "codename": "U670C", "name": "", "source": "google-play"},
+    {"model": "SmartTAB 1002", "codename": "T9660R", "name": "Essentiel B SmartTab 1002", "source": "google-play"},
+    {"model": "U675", "codename": "U675", "name": "U675", "source": "google-play"},
+    {"model": "U680C", "codename": "U680C", "name": "UMX U680C", "source": "google-play"}
+  ]
+}

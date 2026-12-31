@@ -1,0 +1,13 @@
+{
+  "brand": "Altus",
+  "devices": [
+    {"model": "2K Pro TV", "codename": "awaza", "name": "2K Pro TV", "source": "google-play"},
+    {"model": "2K Pro TV", "codename": "millbrae", "name": "2K Pro TV", "source": "google-play"},
+    {"model": "4K Pro TV", "codename": "kunyang", "name": "Altus Android TV", "source": "google-play"},
+    {"model": "4K Pro TV", "codename": "sinchon", "name": "Altus Android TV", "source": "google-play"},
+    {"model": "Altus Android TV", "codename": "shinagawa", "name": "Altus Android TV", "source": "google-play"},
+    {"model": "UHD Pro TV", "codename": "kunyang", "name": "Altus UHD Android TV", "source": "google-play"},
+    {"model": "Altus UHD Pro TV", "codename": "marina", "name": "Altus UHD Pro TV", "source": "google-play"},
+    {"model": "Altus Android TV", "codename": "martin", "name": "Turkey", "source": "google-play"}
+  ]
+}

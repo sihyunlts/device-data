@@ -1,0 +1,7 @@
+{
+  "brand": "UJoyFeel",
+  "devices": [
+    {"model": "KIDS705-701A", "codename": "KIDS705_701A", "name": "KIDS705-701A", "source": "google-play"},
+    {"model": "KIDS705-701", "codename": "KIDS705-701", "name": "KIDS705_701", "source": "google-play"}
+  ]
+}

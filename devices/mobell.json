@@ -1,0 +1,16 @@
+{
+  "brand": "Mobell",
+  "devices": [
+    {"model": "4K PA Smart TV", "codename": "pioneer", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "MBL Tab 8.1", "codename": "MBLTab81", "name": "MBLTab81", "source": "google-play"},
+    {"model": "Mobell S50", "codename": "Mobell_S50", "name": "Mobell S50", "source": "google-play"},
+    {"model": "NOVA P3", "codename": "NOVA_P3", "name": "NOVA P3", "source": "google-play"},
+    {"model": "P41", "codename": "P41", "name": "P41", "source": "google-play"},
+    {"model": "S40", "codename": "S40", "name": "S40", "source": "google-play"},
+    {"model": "S41", "codename": "S41", "name": "S41", "source": "google-play"},
+    {"model": "S47", "codename": "S47", "name": "S47", "source": "google-play"},
+    {"model": "S51", "codename": "S51", "name": "S51", "source": "google-play"},
+    {"model": "S60", "codename": "mobell_S60", "name": "S60", "source": "google-play"},
+    {"model": "S61", "codename": "S61", "name": "S61", "source": "google-play"}
+  ]
+}

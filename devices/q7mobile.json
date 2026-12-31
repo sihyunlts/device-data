@@ -1,0 +1,7 @@
+{
+  "brand": "Q7mobile",
+  "devices": [
+    {"model": "S11", "codename": "S11", "name": "S11", "source": "google-play"},
+    {"model": "S25", "codename": "S25", "name": "S25", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "Dinax",
+  "devices": [
+    {"model": "DX_TA7001", "codename": "DX_TA7001", "name": "DX_TA7001", "source": "google-play"},
+    {"model": "DX_TA_7001", "codename": "DX_TA_7001", "name": "DX_TA_7001", "source": "google-play"},
+    {"model": "DX_TA_SL83", "codename": "DX_TA_SL83", "name": "DX_TA_SL83", "source": "google-play"},
+    {"model": "DX_TABDELTA1", "codename": "DX_TABDELTA1", "name": "DX_TABDELTA1", "source": "google-play"},
+    {"model": "DX_TASL83", "codename": "DX_TASL83", "name": "DX_TASL83", "source": "google-play"}
+  ]
+}

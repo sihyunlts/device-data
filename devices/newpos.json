@@ -1,0 +1,7 @@
+{
+  "brand": "NEWPOS",
+  "devices": [
+    {"model": "NEW9310Pro", "codename": "NEW9310Pro", "name": "NEW9310Pro", "source": "google-play"},
+    {"model": "NEW9830", "codename": "NEW9830", "name": "NEW9830", "source": "google-play"}
+  ]
+}

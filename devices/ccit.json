@@ -1,0 +1,6 @@
+{
+  "brand": "CCIT",
+  "devices": [
+    {"model": "Xedition", "codename": "Xedition", "name": "Xedition", "source": "google-play"}
+  ]
+}

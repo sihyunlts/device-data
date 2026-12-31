@@ -1,0 +1,6 @@
+{
+  "brand": "KWUMSY",
+  "devices": [
+    {"model": "G1", "codename": "G1", "name": "G1", "source": "google-play"}
+  ]
+}

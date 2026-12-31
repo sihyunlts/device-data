@@ -1,0 +1,6 @@
+{
+  "brand": "VIBE Z",
+  "devices": [
+    {"model": "Lenovo K910", "codename": "kitonw", "name": "K910", "source": "google-play"}
+  ]
+}

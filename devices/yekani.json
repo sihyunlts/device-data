@@ -1,0 +1,6 @@
+{
+  "brand": "Yekani",
+  "devices": [
+    {"model": "Trend", "codename": "T3A_Trend", "name": "T3A  Trend", "source": "google-play"}
+  ]
+}

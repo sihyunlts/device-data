@@ -1,0 +1,9 @@
+{
+  "brand": "SpectraPrecision",
+  "devices": [
+    {"model": "Ranger5", "codename": "workhorse_wifi", "name": "Ranger 5 Handheld", "source": "google-play"},
+    {"model": "Ranger8", "codename": "pelican", "name": "Ranger 8 Handheld", "source": "google-play"},
+    {"model": "Ranger8", "codename": "pelican_wifi", "name": "Ranger 8 Handheld", "source": "google-play"},
+    {"model": "Ranger5", "codename": "workhorse", "name": "Spectra Ranger 5", "source": "google-play"}
+  ]
+}

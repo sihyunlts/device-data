@@ -1,0 +1,11 @@
+{
+  "brand": "Dwsummus",
+  "devices": [
+    {"model": "QK6535P", "codename": "DS_RK3588", "name": "DWsummus", "source": "google-play"},
+    {"model": "QK7535P", "codename": "DS_RK3588", "name": "DWsummus", "source": "google-play"},
+    {"model": "QK8635P", "codename": "DS_RK3588", "name": "DWsummus", "source": "google-play"},
+    {"model": "DWSUMMUS Google TV", "codename": "halandri", "name": "DWSUMMUS Google TV", "source": "google-play"},
+    {"model": "DWSUMMUS Smart TV", "codename": "dongnae", "name": "DWSUMMUS Smart TV", "source": "google-play"},
+    {"model": "DWSUMMUS Smart TV", "codename": "sepolia", "name": "Korea", "source": "google-play"}
+  ]
+}

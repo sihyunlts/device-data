@@ -1,0 +1,7 @@
+{
+  "brand": "CYX Group",
+  "devices": [
+    {"model": "A7008", "codename": "A7008", "name": "A7008", "source": "google-play"},
+    {"model": "A7009", "codename": "A7009", "name": "Retailer Stores", "source": "google-play"}
+  ]
+}

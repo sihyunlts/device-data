@@ -1,0 +1,7 @@
+{
+  "brand": "Einstein",
+  "devices": [
+    {"model": "EinsteinT3", "codename": "ENTAB3", "name": "ENTAB3", "source": "google-play"},
+    {"model": "Tablet3Pro", "codename": "Tablet3Pro", "name": "Tablet3Pro", "source": "google-play"}
+  ]
+}

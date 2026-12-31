@@ -1,0 +1,9 @@
+{
+  "brand": "NELATECH",
+  "devices": [
+    {"model": "TAB8V", "codename": "TAB8V1", "name": "TAB8V1", "source": "google-play"},
+    {"model": "TAB8V1", "codename": "TAB8V1", "name": "TAB8V1", "source": "google-play"},
+    {"model": "V22S", "codename": "V22S1", "name": "V22S1", "source": "google-play"},
+    {"model": "X1", "codename": "X1_Pro", "name": "X1", "source": "google-play"}
+  ]
+}

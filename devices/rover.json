@@ -1,0 +1,8 @@
+{
+  "brand": "ROVER",
+  "devices": [
+    {"model": "CHIPPY", "codename": "CHIPPY", "name": "CHIPPY", "source": "google-play"},
+    {"model": "R8", "codename": "R8", "name": "R8", "source": "google-play"},
+    {"model": "R10_M", "codename": "R10_M", "name": "R10_M", "source": "google-play"}
+  ]
+}

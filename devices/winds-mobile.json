@@ -1,0 +1,7 @@
+{
+  "brand": "Winds Mobile",
+  "devices": [
+    {"model": "MT7001", "codename": "MT7001", "name": "MT7001", "source": "google-play"},
+    {"model": "T3", "codename": "WINDS-T3", "name": "WINDS-T3", "source": "google-play"}
+  ]
+}

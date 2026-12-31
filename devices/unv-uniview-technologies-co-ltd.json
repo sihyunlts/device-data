@@ -1,0 +1,6 @@
+{
+  "brand": "unv(Uniview Technologies Co.,Ltd)",
+  "devices": [
+    {"model": "MW3565-U-CE", "codename": "rk3588_t", "name": "rk3588_t", "source": "google-play"}
+  ]
+}

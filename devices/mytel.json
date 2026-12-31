@@ -1,0 +1,11 @@
+{
+  "brand": "mytel",
+  "devices": [
+    {"model": "M9501", "codename": "M9501", "name": "M9501", "source": "google-play"},
+    {"model": "M9502", "codename": "M9502", "name": "M9502", "source": "google-play"},
+    {"model": "M9503", "codename": "M9503", "name": "M9503", "source": "google-play"},
+    {"model": "M9602", "codename": "M9602", "name": "M9602", "source": "google-play"},
+    {"model": "Msuper", "codename": "Msuper", "name": "Msuper", "source": "google-play"},
+    {"model": "M9601", "codename": "Mytel_M9601", "name": "Mytel M9601", "source": "google-play"}
+  ]
+}

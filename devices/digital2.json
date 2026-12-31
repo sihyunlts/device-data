@@ -1,0 +1,8 @@
+{
+  "brand": "Digital2",
+  "devices": [
+    {"model": "Digital2-Deluxe", "codename": "nuclear-D2_Deluxe", "name": "Deluxe", "source": "google-play"},
+    {"model": "Digital2 Platinum", "codename": "D2-963G", "name": "Platinum", "source": "google-play"},
+    {"model": "Digital2 Plus", "codename": "Digital2Plus", "name": "Plus", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "CALUS",
+  "devices": [
+    {"model": "Note_16_Pro", "codename": "Note_16_Pro", "name": "Note 16 Pro", "source": "google-play"}
+  ]
+}

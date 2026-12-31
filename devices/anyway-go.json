@@ -1,0 +1,7 @@
+{
+  "brand": "anyway-go",
+  "devices": [
+    {"model": "Anya S5U", "codename": "Anya_S5U", "name": "Anya_S5U", "source": "google-play"},
+    {"model": "TP1040", "codename": "TP1040", "name": "TP1040", "source": "google-play"}
+  ]
+}

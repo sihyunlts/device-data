@@ -1,0 +1,16 @@
+{
+  "brand": "8849",
+  "devices": [
+    {"model": "A101", "codename": "A101", "name": "A101", "source": "google-play"},
+    {"model": "OB-A98", "codename": "OB-A98", "name": "OB-A98", "source": "google-play"},
+    {"model": "OB-A99", "codename": "OB-A99", "name": "OB-A99", "source": "google-play"},
+    {"model": "OB-P08", "codename": "OB-P08", "name": "OB-P08", "source": "google-play"},
+    {"model": "OB-P10", "codename": "OB-P10", "name": "OB-P10", "source": "google-play"},
+    {"model": "OB-P12", "codename": "OB-P10", "name": "OB-P12", "source": "google-play"},
+    {"model": "TANK2", "codename": "TANK2", "name": "TANK2", "source": "google-play"},
+    {"model": "TANK 2 PRO", "codename": "TANK2PRO", "name": "TANK2pro", "source": "google-play"},
+    {"model": "TANK 3", "codename": "TANK3", "name": "TANK3", "source": "google-play"},
+    {"model": "TANK MINI 1", "codename": "TANK_MINI_1", "name": "TANK MINI 1", "source": "google-play"},
+    {"model": "TANK X", "codename": "TANK3", "name": "TANK X", "source": "google-play"}
+  ]
+}

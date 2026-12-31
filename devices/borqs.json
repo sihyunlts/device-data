@@ -1,0 +1,6 @@
+{
+  "brand": "Borqs",
+  "devices": [
+    {"model": "falcon", "codename": "falcon", "name": "Falcon", "source": "google-play"}
+  ]
+}

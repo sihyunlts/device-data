@@ -1,0 +1,10 @@
+{
+  "brand": "Green House",
+  "devices": [
+    {"model": "4K SA Smart TV", "codename": "pioneer", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "2525PRE_GHTB", "codename": "2525PRE_GHTB", "name": "2525PRE_GHTB", "source": "google-play"},
+    {"model": "GREEN HOUSE 2K SMART", "codename": "umeda", "name": "GREEN HOUSE 2K SMART", "source": "google-play"},
+    {"model": "GREEN HOUSE TV", "codename": "SW6H", "name": "GREEN HOUSE TV", "source": "google-play"},
+    {"model": "2K SA Smart TV", "codename": "mateo", "name": "Smart TV", "source": "google-play"}
+  ]
+}

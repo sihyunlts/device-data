@@ -1,0 +1,9 @@
+{
+  "brand": "Kult",
+  "devices": [
+    {"model": "Gladiator", "codename": "Gladiator", "name": "Gladiator", "source": "google-play"},
+    {"model": "KT05", "codename": "KT05", "name": "KT05", "source": "google-play"},
+    {"model": "Ambition", "codename": "Ambition", "name": "Kult Ambition", "source": "google-play"},
+    {"model": "Beyond", "codename": "Beyond", "name": "Kult Beyond", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "ASTEX",
+  "devices": [
+    {"model": "ASTEX 2K Android", "codename": "lasalle", "name": "ASTEX 2K Android", "source": "google-play"},
+    {"model": "ASTEX 2K Google TV", "codename": "capitolhill", "name": "ASTEX 2K Google TV", "source": "google-play"},
+    {"model": "ASTEX 4K Android", "codename": "kenton", "name": "ASTEX 4K Android", "source": "google-play"},
+    {"model": "ASTEX 4K Google TV", "codename": "keoneae", "name": "ASTEX 4K Google TV", "source": "google-play"},
+    {"model": "ASTEX Google TV", "codename": "bandra", "name": "ASTEX Google TV", "source": "google-play"},
+    {"model": "ASTEX JT Google TV", "codename": "ksr", "name": "KKRTK2851FJTGTV_ASTEX", "source": "google-play"}
+  ]
+}

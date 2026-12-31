@@ -1,0 +1,8 @@
+{
+  "brand": "Sky+",
+  "devices": [
+    {"model": "Sky+", "codename": "B866VH", "name": "Sky+", "source": "google-play"},
+    {"model": "Sky+", "codename": "KSTB3226", "name": "Sky+", "source": "google-play"},
+    {"model": "Sky+", "codename": "SEI800SKM", "name": "Sky+", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "HiStone",
+  "devices": [
+    {"model": "HK566", "codename": "HK566", "name": "HK566", "source": "google-play"}
+  ]
+}

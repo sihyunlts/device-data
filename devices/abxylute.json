@@ -1,0 +1,7 @@
+{
+  "brand": "abxylute",
+  "devices": [
+    {"model": "abxylute_one", "codename": "abxylute_one", "name": "abxylute_one", "source": "google-play"},
+    {"model": "abxylute_one_EEA", "codename": "abxylute_one", "name": "abxylute_one", "source": "google-play"}
+  ]
+}

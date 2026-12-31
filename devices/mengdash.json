@@ -1,0 +1,10 @@
+{
+  "brand": "Mengdash",
+  "devices": [
+    {"model": "M_Q58", "codename": "M_Q58", "name": "M_Q58", "source": "google-play"},
+    {"model": "M_Q58EEA", "codename": "M_Q58_EEA", "name": "M_Q58_EEA", "source": "google-play"},
+    {"model": "M_Q58Pro", "codename": "M_Q58Pro", "name": "M_Q58Pro", "source": "google-play"},
+    {"model": "M_Q59", "codename": "M_Q59", "name": "M_Q59", "source": "google-play"},
+    {"model": "M_Q59Pro", "codename": "M_Q59Pro", "name": "M_Q59Pro", "source": "google-play"}
+  ]
+}

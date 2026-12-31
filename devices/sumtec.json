@@ -1,0 +1,6 @@
+{
+  "brand": "Sumtec",
+  "devices": [
+    {"model": "DV9061", "codename": "ATL", "name": "DV9061", "source": "google-play"}
+  ]
+}

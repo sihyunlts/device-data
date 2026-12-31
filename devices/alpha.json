@@ -1,0 +1,11 @@
+{
+  "brand": "Alpha",
+  "devices": [
+    {"model": "ALPHA 2K", "codename": "hayward", "name": "ALPHA 2K", "source": "google-play"},
+    {"model": "ALPHA 4K", "codename": "lushan", "name": "ALPHA 4K", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "Alpha 43G7NUA", "source": "google-play"},
+    {"model": "Alpha S6", "codename": "Alpha_S6", "name": "Alpha S6", "source": "google-play"},
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "M8T", "source": "google-play"},
+    {"model": "T1_pro", "codename": "T1_pro", "name": "T1_Pro", "source": "google-play"}
+  ]
+}

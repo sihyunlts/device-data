@@ -1,0 +1,6 @@
+{
+  "brand": "URANYX",
+  "devices": [
+    {"model": "S5", "codename": "S5", "name": "S5_BR", "source": "google-play"}
+  ]
+}

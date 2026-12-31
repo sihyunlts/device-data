@@ -1,0 +1,6 @@
+{
+  "brand": "PORTFOLIO",
+  "devices": [
+    {"model": "P9001", "codename": "P9001", "name": "P9001", "source": "google-play"}
+  ]
+}

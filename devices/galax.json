@@ -1,0 +1,6 @@
+{
+  "brand": "Galax",
+  "devices": [
+    {"model": "F5", "codename": "F5", "name": "F5", "source": "google-play"}
+  ]
+}

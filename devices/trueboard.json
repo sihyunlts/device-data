@@ -1,0 +1,6 @@
+{
+  "brand": "TrueBoard",
+  "devices": [
+    {"model": "750TAIO", "codename": "TAIO", "name": "750TAIO", "source": "google-play"}
+  ]
+}

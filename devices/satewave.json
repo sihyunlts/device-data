@@ -1,0 +1,6 @@
+{
+  "brand": "Satewave",
+  "devices": [
+    {"model": "HPAD-IP8045", "codename": "HPAD-IP8045", "name": "HPAD-IP8045", "source": "google-play"}
+  ]
+}

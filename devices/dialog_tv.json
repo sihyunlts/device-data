@@ -1,0 +1,7 @@
+{
+  "brand": "Dialog_TV",
+  "devices": [
+    {"model": "Dialog ViU Mini", "codename": "Dialog_ViU_Mini", "name": "Dialog ViU Mini", "source": "google-play"},
+    {"model": "Viu Mini", "codename": "DV6067H-Dialog", "name": "Viu Mini", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Subaru",
+  "devices": [
+    {"model": "MY22ADA", "codename": "balticaBA", "name": "A-DA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Zitab",
+  "devices": [
+    {"model": "ZC-100J", "codename": "Zitab01", "name": "Zitab01", "source": "google-play"}
+  ]
+}

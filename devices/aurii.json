@@ -1,0 +1,8 @@
+{
+  "brand": "AURII",
+  "devices": [
+    {"model": "AURII ULTRA", "codename": "AURII_ULTRA", "name": "AURII ULTRA", "source": "google-play"},
+    {"model": "AURII_AMUSE_4G", "codename": "AURII_AMUSE_4G", "name": "AURII_AMUSE_4G", "source": "google-play"},
+    {"model": "AURII_FAME", "codename": "AURII_FAME", "name": "AURII_FAME", "source": "google-play"}
+  ]
+}

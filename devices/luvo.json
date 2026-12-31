@@ -1,0 +1,7 @@
+{
+  "brand": "LUVO",
+  "devices": [
+    {"model": "Luvo 001", "codename": "luvo_001", "name": "001", "source": "google-play"},
+    {"model": "LUVO 001L", "codename": "LUVO-001L", "name": "001L", "source": "google-play"}
+  ]
+}

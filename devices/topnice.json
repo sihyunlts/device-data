@@ -1,0 +1,7 @@
+{
+  "brand": "TOPNICE",
+  "devices": [
+    {"model": "TOPNICE_H66", "codename": "mensa_an64", "name": "H66", "source": "google-play"},
+    {"model": "TOPNICE-H66", "codename": "IFPD", "name": "IFPD-H66", "source": "google-play"}
+  ]
+}

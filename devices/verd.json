@@ -1,0 +1,7 @@
+{
+  "brand": "VerD",
+  "devices": [
+    {"model": "E1", "codename": "E1", "name": "E1", "source": "google-play"},
+    {"model": "E2", "codename": "E2", "name": "E2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Kapsys",
+  "devices": [
+    {"model": "KAP11000", "codename": "r889", "name": "SmartVision2", "source": "google-play"},
+    {"model": "SmartVision3", "codename": "SmartVision3", "name": "SmartVision3", "source": "google-play"},
+    {"model": "SmartVision3", "codename": "SmartVision3us", "name": "SmartVision3", "source": "google-play"}
+  ]
+}

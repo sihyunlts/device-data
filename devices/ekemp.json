@@ -1,0 +1,6 @@
+{
+  "brand": "EKEMP",
+  "devices": [
+    {"model": "T80", "codename": "T80", "name": "T80 EEA", "source": "google-play"}
+  ]
+}

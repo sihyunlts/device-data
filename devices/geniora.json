@@ -1,0 +1,6 @@
+{
+  "brand": "Geniora",
+  "devices": [
+    {"model": "GEN1", "codename": "GEN1", "name": "GEN1", "source": "google-play"}
+  ]
+}

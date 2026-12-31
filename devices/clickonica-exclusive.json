@@ -1,0 +1,7 @@
+{
+  "brand": "Clickonica Exclusive",
+  "devices": [
+    {"model": "iTabS10", "codename": "iTabS10", "name": "iTabS10", "source": "google-play"},
+    {"model": "itabx", "codename": "itabx", "name": "itabx", "source": "google-play"}
+  ]
+}

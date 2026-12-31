@@ -1,0 +1,28 @@
+{
+  "brand": "Denso Wave",
+  "devices": [
+    {"model": "BHT1600", "codename": "BHT1600", "name": "BHT-1600", "source": "google-play"},
+    {"model": "BHT-1700BWB-1-A7", "codename": "BHT-1700BWB-1-A7", "name": "BHT-1700BWB-A7", "source": "google-play"},
+    {"model": "BHT-1700QLWB-P-A7", "codename": "BHT-1700QLWB-P-A7", "name": "BHT-1700QLWB-A7-P", "source": "google-play"},
+    {"model": "BHT-1700QWB-1-A7", "codename": "BHT-1700QWB-1-A7", "name": "BHT-1700QWB-1-A7", "source": "google-play"},
+    {"model": "BHT-1700QWB-2-A7", "codename": "BHT-1700QWB-2-A7", "name": "BHT-1700QWB-2-A7", "source": "google-play"},
+    {"model": "BHT-1700QWBG-1-A7", "codename": "BHT-1700QWBG-1-A7", "name": "BHT-1700QWBG-1-A7", "source": "google-play"},
+    {"model": "BHT-1700QWBG-2-A7", "codename": "BHT-1700QWBG-2-A7", "name": "BHT-1700QWBG-2-A7", "source": "google-play"},
+    {"model": "BHT-1800QWB-1-A7", "codename": "BHT-1800QWB-1-A7", "name": "BHT-1800QWB-1-A7", "source": "google-play"},
+    {"model": "BHT-1800QWB-2-A7", "codename": "BHT-1800QWB-2-A7", "name": "BHT-1800QWB-2-A7", "source": "google-play"},
+    {"model": "BHT-1800QWB-3-A7", "codename": "BHT-1800QWB-3-A7", "name": "BHT-1800QWB-3-A7", "source": "google-play"},
+    {"model": "BHT-1800QWBG-1-A7", "codename": "BHT-1800QWBG-1-A7", "name": "BHT-1800QWBG-1-A7", "source": "google-play"},
+    {"model": "BHT-1800QWBG-2-A7", "codename": "BHT-1800QWBG-2-A7", "name": "BHT-1800QWBG-2-A7", "source": "google-play"},
+    {"model": "BHT-1800QWBG-3-A7", "codename": "BHT-1800QWBG-3-A7", "name": "BHT-1800QWBG-3-A7", "source": "google-play"},
+    {"model": "BHT-M60-QW-A10", "codename": "BHT-M60-QW-A10", "name": "BHT-M60-QW-A10", "source": "google-play"},
+    {"model": "BHT-M60-QW-A10N", "codename": "BHT-M60-QW-A10N", "name": "BHT-M60-QW-A10N", "source": "google-play"},
+    {"model": "BHT-M60-QWG-A10", "codename": "BHT-M60-QWG-A10", "name": "BHT-M60-QWG-A10", "source": "google-play"},
+    {"model": "BHT-M60-QWG-A10N", "codename": "BHT-M60-QWG-A10N", "name": "BHT-M60-QWG-A10N", "source": "google-play"},
+    {"model": "BHT-M70-QW-A10", "codename": "BHT-M70-QW-A10", "name": "BHT-M70-QW-A10", "source": "google-play"},
+    {"model": "BHT-M70-QWG-A10", "codename": "BHT-M70-QWG-A10", "name": "BHT-M70-QWG-A10", "source": "google-play"},
+    {"model": "BHT-M80-QW-A10", "codename": "BHT-M80-QW-A10", "name": "BHT-M80-QW-A10", "source": "google-play"},
+    {"model": "BHT-M80-QWG-A10", "codename": "BHT-M80-QWG-A10", "name": "BHT-M80-QWG-A10", "source": "google-play"},
+    {"model": "X-N10", "codename": "X-N10", "name": "X-N10", "source": "google-play"},
+    {"model": "X-N15", "codename": "X-N15", "name": "X-N15", "source": "google-play"}
+  ]
+}

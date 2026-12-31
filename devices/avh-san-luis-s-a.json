@@ -1,0 +1,15 @@
+{
+  "brand": "AVH San Luis S.A.",
+  "devices": [
+    {"model": "ActionKids3.0", "codename": "ActionKids3_0", "name": "ActionKids3.0", "source": "google-play"},
+    {"model": "Action_Kids_3.0", "codename": "Action_Kids_3", "name": "Actionkids 3.0", "source": "google-play"},
+    {"model": "Excer_10_PRO", "codename": "Excer_10_PRO", "name": "Excer 10PRO", "source": "google-play"},
+    {"model": "Excer G5.6", "codename": "Excer_G5_6", "name": "Excer G5.6", "source": "google-play"},
+    {"model": "Excer_G10", "codename": "Excer_G10", "name": "Excer G10", "source": "google-play"},
+    {"model": "Excer_P1", "codename": "Excer_P1", "name": "Excer_P1", "source": "google-play"},
+    {"model": "Excer_T8", "codename": "Excer_T8", "name": "Excer_T8", "source": "google-play"},
+    {"model": "ExcerG5.6", "codename": "ExcerG5_6", "name": "ExcerG5.6", "source": "google-play"},
+    {"model": "Vortech3.0", "codename": "Vortech3_0", "name": "Vortech3.0", "source": "google-play"},
+    {"model": "Vortech 3.0", "codename": "Vortech_3_0", "name": "Vortech_3_0", "source": "google-play"}
+  ]
+}

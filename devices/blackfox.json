@@ -1,0 +1,28 @@
+{
+  "brand": "Blackfox",
+  "devices": [
+    {"model": "BMM431B", "codename": "BMM431B", "name": "BMM431B", "source": "google-play"},
+    {"model": "BMM431S", "codename": "BMM431S", "name": "BMM431S", "source": "google-play"},
+    {"model": "BMM441A", "codename": "BMM441A", "name": "BMM441A", "source": "google-play"},
+    {"model": "BMM441B", "codename": "BMM441B", "name": "BMM441B", "source": "google-play"},
+    {"model": "BMM441D", "codename": "BMM441D", "name": "BMM441D", "source": "google-play"},
+    {"model": "BMM441S", "codename": "BMM441S", "name": "BMM441S", "source": "google-play"},
+    {"model": "BMM441W", "codename": "BMM441W", "name": "BMM441W", "source": "google-play"},
+    {"model": "BMM442D", "codename": "BMM442D", "name": "BMM442D", "source": "google-play"},
+    {"model": "BMM442S", "codename": "BMM442S", "name": "BMM442S", "source": "google-play"},
+    {"model": "BMM443D", "codename": "BMM443D", "name": "BMM443D", "source": "google-play"},
+    {"model": "BMM531A", "codename": "BMM531A", "name": "BMM531A", "source": "google-play"},
+    {"model": "BMM531B", "codename": "BMM531B", "name": "BMM531B", "source": "google-play"},
+    {"model": "BMM531D", "codename": "BMM531D", "name": "BMM531D", "source": "google-play"},
+    {"model": "BMM531S", "codename": "BMM531S", "name": "BMM531S", "source": "google-play"},
+    {"model": "BMM532D", "codename": "BMM532D", "name": "BMM532D", "source": "google-play"},
+    {"model": "BMM541A", "codename": "BMM541A", "name": "BMM541A", "source": "google-play"},
+    {"model": "BMM541B", "codename": "BMM541B", "name": "BMM541B", "source": "google-play"},
+    {"model": "BMM541D", "codename": "BMM541D", "name": "BMM541D", "source": "google-play"},
+    {"model": "BMM541W", "codename": "BMM541W", "name": "BMM541W", "source": "google-play"},
+    {"model": "BMM542D", "codename": "BMM542D", "name": "BMM542D", "source": "google-play"},
+    {"model": "BMM543D", "codename": "BMM543D", "name": "BMM543D", "source": "google-play"},
+    {"model": "BMM543S", "codename": "BMM543S", "name": "BMM543S", "source": "google-play"},
+    {"model": "BMM_533D", "codename": "BMM_533D", "name": "BMM_533D", "source": "google-play"}
+  ]
+}

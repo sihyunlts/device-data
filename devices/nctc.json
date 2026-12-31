@@ -1,0 +1,9 @@
+{
+  "brand": "NCTC",
+  "devices": [
+    {"model": "KSTB2020", "codename": "KSTB2020", "name": "KSTB2020", "source": "google-play"},
+    {"model": "KSTB2100", "codename": "KSTB2100", "name": "KSTB2100", "source": "google-play"},
+    {"model": "KSTB6200", "codename": "KSTB6200", "name": "KSTB6200", "source": "google-play"},
+    {"model": "KSTB2500", "codename": "KSTB2500", "name": "ValleyFiber", "source": "google-play"}
+  ]
+}

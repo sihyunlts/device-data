@@ -1,0 +1,8 @@
+{
+  "brand": "Billion",
+  "devices": [
+    {"model": "A11FHDEBHHDB", "codename": "Billion_B11", "name": "A11FHDEBHHDB", "source": "google-play"},
+    {"model": "A11FHDEBHHDP", "codename": "Billion_B11P", "name": "A11FHDEBHHDP", "source": "google-play"},
+    {"model": "Capture+", "codename": "rimoB", "name": "Billion Capture+", "source": "google-play"}
+  ]
+}

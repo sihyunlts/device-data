@@ -1,0 +1,13 @@
+{
+  "brand": "MagentaTV",
+  "devices": [
+    {"model": "DV6067Y-T", "codename": "DV6067Y_TVStick", "name": "DV6067Y-T", "source": "google-play"},
+    {"model": "MagentaTV ONE", "codename": "HY44G", "name": "MagentaTV ONE", "source": "google-play"},
+    {"model": "MagentaTV Stick (2. Generation)", "codename": "IMTM840A", "name": "MagentaTV Stick (2. Gen.)", "source": "google-play"},
+    {"model": "MagentaTV One (2. Generation)", "codename": "SEI804DT", "name": "One (2. Generation)", "source": "google-play"},
+    {"model": "MagentaTV One (3. Generation)", "codename": "HP4AC-DT", "name": "One (3. Generation)", "source": "google-play"},
+    {"model": "OTT-G1", "codename": "DV6067Y", "name": "OTT-G1", "source": "google-play"},
+    {"model": "TV Box", "codename": "HY44G", "name": "TV Box", "source": "google-play"},
+    {"model": "TV Box (2.Gen)", "codename": "HP4AC-PL", "name": "TV Box (2.Gen)", "source": "google-play"}
+  ]
+}

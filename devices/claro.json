@@ -1,0 +1,20 @@
+{
+  "brand": "Claro",
+  "devices": [
+    {"model": "B866V2", "codename": "B866V2_V1_0_0", "name": "B866V2", "source": "google-play"},
+    {"model": "B866W12M", "codename": "CLARO_CO_B866W12M", "name": "B866W12M", "source": "google-play"},
+    {"model": "Claro 4k advanced", "codename": "claro_vsb3918", "name": "Claro 4k advanced", "source": "google-play"},
+    {"model": "Claro 4k advanced", "codename": "SEI820AMX", "name": "Claro 4k advanced", "source": "google-play"},
+    {"model": "Claro TV Box 4k", "codename": "SEI800AMX", "name": "CLARO  TV Box 4k", "source": "google-play"},
+    {"model": "CLARO BOX TV", "codename": "SEI810CCOA", "name": "CLARO BOX TV", "source": "google-play"},
+    {"model": "Claro Colombia STB", "codename": "SEI800CCOA", "name": "Claro Colombia STB", "source": "google-play"},
+    {"model": "Claro STB", "codename": "SEI810CPR", "name": "Claro STB", "source": "google-play"},
+    {"model": "Claro TV Box 4k", "codename": "B866VH", "name": "Claro TV Box 4k", "source": "google-play"},
+    {"model": "Claro TV Box 4k", "codename": "SEI800AMX", "name": "CLARO TV Box 4K", "source": "google-play"},
+    {"model": "Claro TV Stick 4k", "codename": "SEI900AMXS", "name": "Claro TV Stick 4k​", "source": "google-play"},
+    {"model": "Claro TV+ Mini", "codename": "SEI700CPR", "name": "ClaroTV+ Mini", "source": "google-play"},
+    {"model": "S4KW3", "codename": "m393_4l", "name": "S4KW3", "source": "google-play"},
+    {"model": "Claro STB", "codename": "SEI810CPR", "name": "SEI810CPR", "source": "google-play"},
+    {"model": "STICK 4K", "codename": "SEI900CCOAS", "name": "STICK 4K", "source": "google-play"}
+  ]
+}

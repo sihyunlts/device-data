@@ -1,0 +1,6 @@
+{
+  "brand": "ADVANTOUCH",
+  "devices": [
+    {"model": "EO1_RK3588_08128", "codename": "rk3588_t", "name": "Android_EDLA_OPS", "source": "google-play"}
+  ]
+}

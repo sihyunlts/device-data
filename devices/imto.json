@@ -1,0 +1,6 @@
+{
+  "brand": "IMTO",
+  "devices": [
+    {"model": "GKL089", "codename": "GKL089", "name": "GKL089", "source": "google-play"}
+  ]
+}

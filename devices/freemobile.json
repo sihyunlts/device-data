@@ -1,0 +1,6 @@
+{
+  "brand": "Freemobile",
+  "devices": [
+    {"model": "FS500", "codename": "FS500", "name": "FS500", "source": "google-play"}
+  ]
+}

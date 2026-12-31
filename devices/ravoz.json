@@ -1,0 +1,26 @@
+{
+  "brand": "RAVOZ",
+  "devices": [
+    {"model": "RAVOZ Z3", "codename": "RAVOZ_Z3", "name": "RAVOZ Z3", "source": "google-play"},
+    {"model": "RAVOZ Z3 Pro", "codename": "RAVOZ_Z3_Pro", "name": "RAVOZ Z3 Pro", "source": "google-play"},
+    {"model": "RAVOZ Z5 Pro", "codename": "RAVOZ_Z5_Pro", "name": "RAVOZ Z5 Pro", "source": "google-play"},
+    {"model": "RAVOZ Z6 Lite", "codename": "RAVOZ_Z6_Lite", "name": "RAVOZ Z6 Lite", "source": "google-play"},
+    {"model": "RAVOZ Z6 Pro", "codename": "RAVOZ_Z6_Pro", "name": "RAVOZ Z6 Pro", "source": "google-play"},
+    {"model": "RAVOZ Z7", "codename": "RAVOZ_Z7", "name": "RAVOZ Z7", "source": "google-play"},
+    {"model": "RAVOZ Z7 Pro", "codename": "RAVOZ_Z7_Pro", "name": "RAVOZ Z7 Pro", "source": "google-play"},
+    {"model": "RAVOZ_A7_PRO", "codename": "RAVOZ_A7_PRO", "name": "RAVOZ_A7_PRO", "source": "google-play"},
+    {"model": "C20", "codename": "C20", "name": "RAVOZ_C20", "source": "google-play"},
+    {"model": "RAVOZ V2", "codename": "RAVOZ_V2", "name": "RAVOZ_V2", "source": "google-play"},
+    {"model": "RAVOZ V3", "codename": "RAVOZ_V3", "name": "RAVOZ_V3", "source": "google-play"},
+    {"model": "RAVOZ V5", "codename": "RAVOZ_V5", "name": "RAVOZ_V5", "source": "google-play"},
+    {"model": "RAVOZ V6", "codename": "RAVOZ_V6", "name": "RAVOZ_V6", "source": "google-play"},
+    {"model": "RAVOZ V7", "codename": "RAVOZ_V7", "name": "RAVOZ_V7", "source": "google-play"},
+    {"model": "RAVOZ V8", "codename": "RAVOZ_V8", "name": "RAVOZ_V8", "source": "google-play"},
+    {"model": "RAVOZ V9", "codename": "RAVOZ_V9", "name": "RAVOZ_V9", "source": "google-play"},
+    {"model": "RAVOZ Z3 Lite", "codename": "RAVOZ_Z3_Lite", "name": "RAVOZ_Z3_Lite", "source": "google-play"},
+    {"model": "RAVOZ_Z4", "codename": "RAVOZ_Z4", "name": "RAVOZ_Z4", "source": "google-play"},
+    {"model": "RAVOZ_Z6", "codename": "RAVOZ_Z6", "name": "RAVOZ_Z6", "source": "google-play"},
+    {"model": "RAVOZ Z8", "codename": "RAVOZ_Z8", "name": "RAVOZ_Z8", "source": "google-play"},
+    {"model": "RAVOZ Z3 Lite", "codename": "RAVOZ_Z3_Lite", "name": "Z3_Lite", "source": "google-play"}
+  ]
+}

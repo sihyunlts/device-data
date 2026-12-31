@@ -1,0 +1,11 @@
+{
+  "brand": "Famous Fones",
+  "devices": [
+    {"model": "Famous Red 5+", "codename": "Famous_Red_5Plus", "name": "Famous Red 5+", "source": "google-play"},
+    {"model": "Famous 5", "codename": "Famous_5", "name": "Famous_5", "source": "google-play"},
+    {"model": "Famous 5Plus", "codename": "Famous_5Plus", "name": "Famous_5Plus", "source": "google-play"},
+    {"model": "Famous_TAB_10", "codename": "Famous_TAB_10", "name": "Famous_TAB_10", "source": "google-play"},
+    {"model": "Fonos-O1", "codename": "Fonos-O1", "name": "Fonos-O1", "source": "google-play"},
+    {"model": "Red Royal Edition", "codename": "Red_Royal_Edition", "name": "Red_Royal_Edition", "source": "google-play"}
+  ]
+}

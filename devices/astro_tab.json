@@ -1,0 +1,9 @@
+{
+  "brand": "Astro_Tab",
+  "devices": [
+    {"model": "A750", "codename": "A750", "name": "A750", "source": "google-play"},
+    {"model": "DCG-P10", "codename": "DCG-P10", "name": "DCG-P10", "source": "google-play"},
+    {"model": "G10", "codename": "G10", "name": "G10", "source": "google-play"},
+    {"model": "K10", "codename": "K10", "name": "K10", "source": "google-play"}
+  ]
+}

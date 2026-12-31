@@ -1,0 +1,29 @@
+{
+  "brand": "Qsmart",
+  "devices": [
+    {"model": "GLi", "codename": "GLi", "name": "GLi", "source": "google-play"},
+    {"model": "Hot 1", "codename": "Hot_1", "name": "Hot 1", "source": "google-play"},
+    {"model": "Hot 5", "codename": "Hot_5", "name": "Hot 5", "source": "google-play"},
+    {"model": "QSmart i5i 2019", "codename": "QSmart_i5i_2019", "name": "i5i 2019", "source": "google-play"},
+    {"model": "i6i 2020", "codename": "QSmart_i6i_2020", "name": "i6i_2020", "source": "google-play"},
+    {"model": "i10 2019", "codename": "i10_2019", "name": "i10 2019", "source": "google-play"},
+    {"model": "i10 2020", "codename": "i10_2020", "name": "i10_2020", "source": "google-play"},
+    {"model": "LT900", "codename": "QSmart_LT900", "name": "LT900", "source": "google-play"},
+    {"model": "LT950", "codename": "LT950", "name": "LT950", "source": "google-play"},
+    {"model": "Mark 2", "codename": "MARK_2", "name": "Mark 2", "source": "google-play"},
+    {"model": "Blaze", "codename": "Blaze", "name": "QSmart Blaze", "source": "google-play"},
+    {"model": "QSmart_Canopus", "codename": "Canopus", "name": "QSmart Canopus", "source": "google-play"},
+    {"model": "QSmart i4i", "codename": "i4i", "name": "QSmart i4i", "source": "google-play"},
+    {"model": "QSmart Rocket", "codename": "Rocket", "name": "QSmart Rocket", "source": "google-play"},
+    {"model": "Ultra", "codename": "Ultra", "name": "QSmart Ultra", "source": "google-play"},
+    {"model": "QSmart X10", "codename": "X10", "name": "QSmart X10", "source": "google-play"},
+    {"model": "QSmart X20", "codename": "X20", "name": "QSmart X20", "source": "google-play"},
+    {"model": "QSmart X40", "codename": "X40", "name": "QSmart X40", "source": "google-play"},
+    {"model": "Rocket Lite", "codename": "Rocket_Lite", "name": "Rocket_Lite", "source": "google-play"},
+    {"model": "Smart 8", "codename": "Smart_8", "name": "Smart 8", "source": "google-play"},
+    {"model": "Smart HD Pro", "codename": "Smart_HD_Pro", "name": "Smart HD Pro", "source": "google-play"},
+    {"model": "View", "codename": "View", "name": "View", "source": "google-play"},
+    {"model": "View Max", "codename": "View_Max", "name": "View Max", "source": "google-play"},
+    {"model": "View Max Pro", "codename": "View_Max_Pro", "name": "View Max Pro", "source": "google-play"}
+  ]
+}

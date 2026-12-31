@@ -1,0 +1,7 @@
+{
+  "brand": "Bravva",
+  "devices": [
+    {"model": "DM-901", "codename": "DM-901", "name": "DM-901", "source": "google-play"},
+    {"model": "Impress_Aero", "codename": "Impress_Aero", "name": "Impress_Aero", "source": "google-play"}
+  ]
+}

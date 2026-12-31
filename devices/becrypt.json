@@ -1,0 +1,7 @@
+{
+  "brand": "Becrypt",
+  "devices": [
+    {"model": "Becrypt Convex 430", "codename": "granite", "name": "Convex 430", "source": "google-play"},
+    {"model": "Becrypt Indigo 430", "codename": "granite", "name": "Convex 430", "source": "google-play"}
+  ]
+}

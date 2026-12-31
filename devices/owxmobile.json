@@ -1,0 +1,7 @@
+{
+  "brand": "OWXMobile",
+  "devices": [
+    {"model": "W50s", "codename": "W50s", "name": "W50s", "source": "google-play"},
+    {"model": "W77", "codename": "W77", "name": "W77", "source": "google-play"}
+  ]
+}

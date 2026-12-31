@@ -1,0 +1,10 @@
+{
+  "brand": "Inrico",
+  "devices": [
+    {"model": "Intelligent_Multi-mode_Radio", "codename": "IRC200", "name": "IRC200", "source": "google-play"},
+    {"model": "Intelligent_Multi-mode_Radio", "codename": "IRC200EU", "name": "IRC200EU", "source": "google-play"},
+    {"model": "S300Plus", "codename": "S300Plus", "name": "S300Plus", "source": "google-play"},
+    {"model": "S300Pro", "codename": "S300Pro", "name": "S300Pro", "source": "google-play"},
+    {"model": "S350", "codename": "S350", "name": "S350", "source": "google-play"}
+  ]
+}

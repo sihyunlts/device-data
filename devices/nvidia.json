@@ -1,0 +1,17 @@
+{
+  "brand": "NVIDIA",
+  "devices": [
+    {"model": "SHIELD", "codename": "roth", "name": "Shield", "source": "google-play"},
+    {"model": "", "codename": "", "name": "SHIELD Android TV", "source": "google-play"},
+    {"model": "SHIELD Android TV", "codename": "foster", "name": "SHIELD Android TV", "source": "google-play"},
+    {"model": "SHIELD Console", "codename": "foster", "name": "SHIELD Android TV", "source": "google-play"},
+    {"model": "SHIELD Tablet", "codename": "shieldtablet", "name": "SHIELD Tablet", "source": "google-play"},
+    {"model": "SHIELD Android TV", "codename": "darcy", "name": "SHIELD TV", "source": "google-play"},
+    {"model": "SHIELD Android TV", "codename": "sif", "name": "SHIELD TV", "source": "google-play"},
+    {"model": "SHIELD Android TV", "codename": "mdarcy", "name": "SHIELD TV Pro", "source": "google-play"},
+    {"model": "Tegra Note 7", "codename": "tegranote", "name": "TegraNote", "source": "google-play"},
+    {"model": "Tegra Note 7", "codename": "tegranote7c", "name": "TegraNote", "source": "google-play"},
+    {"model": "TegraNote-P1640", "codename": "tegranote", "name": "TegraNote", "source": "google-play"},
+    {"model": "TegraNote-Premium", "codename": "tegranote", "name": "TegraNote", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "IMPECCA",
+  "devices": [
+    {"model": "IMPECCA 4K Smart TV", "codename": "gangbyeon", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "IMPECCA 2K Smart TV", "codename": "kanda", "name": "Smart TV", "source": "google-play"}
+  ]
+}

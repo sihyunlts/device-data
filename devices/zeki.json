@@ -1,0 +1,20 @@
+{
+  "brand": "Zeki",
+  "devices": [
+    {"model": "TBDG734", "codename": "TBDG734", "name": "TBDG734", "source": "google-play"},
+    {"model": "TBDG874", "codename": "TBDG874B", "name": "TBDG874 Tablet", "source": "google-play"},
+    {"model": "TBDG1073", "codename": "TBDG1073", "name": "TBDG1073", "source": "google-play"},
+    {"model": "TBDV986", "codename": "TBDV986", "name": "TBDV986", "source": "google-play"},
+    {"model": "TBOG1034", "codename": "TBOG1034", "name": "TBOG1034", "source": "google-play"},
+    {"model": "TBOG1034", "codename": "TBOG1034", "name": "TBOG1034BLK", "source": "google-play"},
+    {"model": "TBQC1063", "codename": "TBQC1063B", "name": "TBQC1063B", "source": "google-play"},
+    {"model": "TBQG738", "codename": "TBQG738", "name": "TBQG738", "source": "google-play"},
+    {"model": "TBQG774", "codename": "TBQG774", "name": "TBQG774", "source": "google-play"},
+    {"model": "TBQG838", "codename": "TBQG838", "name": "TBQG838", "source": "google-play"},
+    {"model": "TBQG855", "codename": "TBQG855", "name": "TBQG855", "source": "google-play"},
+    {"model": "TBQG1031", "codename": "TBQG1031", "name": "TBQG1031", "source": "google-play"},
+    {"model": "TBQG1038", "codename": "TBQG1038", "name": "TBQG1038", "source": "google-play"},
+    {"model": "TBQG1084", "codename": "TBQG1084", "name": "TBQG1084", "source": "google-play"},
+    {"model": "TBQG884", "codename": "TBQG884", "name": "Zeki TBQG884", "source": "google-play"}
+  ]
+}

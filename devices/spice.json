@@ -1,0 +1,25 @@
+{
+  "brand": "Spice",
+  "devices": [
+    {"model": "Spice Mi-498", "codename": "Mi-498_sprout", "name": "Dream Uno", "source": "google-play"},
+    {"model": "Spice Mi-498H", "codename": "Mi-498_sprout", "name": "Dream Uno", "source": "google-play"},
+    {"model": "Spice F301", "codename": "Spice_F301", "name": "F301", "source": "google-play"},
+    {"model": "Spice F302", "codename": "Spice_F302", "name": "F302", "source": "google-play"},
+    {"model": "Spice F305", "codename": "Spice-F305", "name": "F305", "source": "google-play"},
+    {"model": "Spice K601", "codename": "Spice_K601", "name": "K601", "source": "google-play"},
+    {"model": "SpiceMi-449", "codename": "hongyu72_wet_jb3", "name": "Smart Flo Mi-449", "source": "google-play"},
+    {"model": "SpiceMi-449", "codename": "SpiceMi449", "name": "Smart Flo Mi-449", "source": "google-play"},
+    {"model": "Spice F302", "codename": "Spice_F302", "name": "Spice F302", "source": "google-play"},
+    {"model": "Spice V801", "codename": "Spice_V801", "name": "Spice V801", "source": "google-play"},
+    {"model": "MI-438", "codename": "Spice", "name": "Stellar Mi-438", "source": "google-play"},
+    {"model": "Spice Mi-506", "codename": "SpiceMi506", "name": "Stellar Mi-506", "source": "google-play"},
+    {"model": "Spice V801", "codename": "Spice_V801", "name": "V801", "source": "google-play"},
+    {"model": "Xlife-Victor5", "codename": "Spice", "name": "Victor5", "source": "google-play"},
+    {"model": "Xlife-415", "codename": "Spice", "name": "Xlife-441Q", "source": "google-play"},
+    {"model": "Xlife-441Q", "codename": "Spice", "name": "Xlife-441Q", "source": "google-play"},
+    {"model": "Xlife-450Q", "codename": "Spice", "name": "Xlife-450Q", "source": "google-play"},
+    {"model": "Xlife-514Q", "codename": "Spice", "name": "Xlife-514Q", "source": "google-play"},
+    {"model": "Xlife-M44Q", "codename": "Spice", "name": "Xlife-M44Q", "source": "google-play"},
+    {"model": "Xlife-Proton5 Pro", "codename": "Spice", "name": "Xlife-Proton 5 pro", "source": "google-play"}
+  ]
+}

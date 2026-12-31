@@ -1,0 +1,6 @@
+{
+  "brand": "YOUTAB",
+  "devices": [
+    {"model": "YOUTAB S7", "codename": "YOUTAB_S7", "name": "YOUTAB_S7", "source": "google-play"}
+  ]
+}

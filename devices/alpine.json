@@ -1,0 +1,7 @@
+{
+  "brand": "ALPINE",
+  "devices": [
+    {"model": "INE-AX809", "codename": "INE-AX809", "name": "INE-AX809", "source": "google-play"},
+    {"model": "INE-AW409S", "codename": "INE-AW409S", "name": "Intelligent vehicle network system", "source": "google-play"}
+  ]
+}

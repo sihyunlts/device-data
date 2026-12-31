@@ -1,0 +1,9 @@
+{
+  "brand": "Digicom",
+  "devices": [
+    {"model": "Digicom_A7_LTE", "codename": "Digicom_A7_LTE", "name": "Digicom_A7_LTE", "source": "google-play"},
+    {"model": "Digicom DTOK", "codename": "Digicom_DTOK", "name": "Digicom_DTOK", "source": "google-play"},
+    {"model": "Digicom Tribe", "codename": "Tribe", "name": "Tribe", "source": "google-play"},
+    {"model": "V7_LTE", "codename": "V7_LTE", "name": "V7_LTE", "source": "google-play"}
+  ]
+}

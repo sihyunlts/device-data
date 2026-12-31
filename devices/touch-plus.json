@@ -1,0 +1,9 @@
+{
+  "brand": "Touch plus",
+  "devices": [
+    {"model": "770G", "codename": "770G", "name": "770G", "source": "google-play"},
+    {"model": "770N", "codename": "770N", "name": "770N", "source": "google-play"},
+    {"model": "1100AS", "codename": "1100AS", "name": "1100AS", "source": "google-play"},
+    {"model": "AS1000", "codename": "AS1000", "name": "AS1000", "source": "google-play"}
+  ]
+}

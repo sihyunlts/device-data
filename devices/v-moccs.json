@@ -1,0 +1,6 @@
+{
+  "brand": "V-MOCCS",
+  "devices": [
+    {"model": "VT-A9", "codename": "VT-A9", "name": "VT-A9", "source": "google-play"}
+  ]
+}

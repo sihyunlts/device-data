@@ -1,0 +1,6 @@
+{
+  "brand": "vtech",
+  "devices": [
+    {"model": "E940-3080-00", "codename": "vtech_VKS_10", "name": "vtech VKS 10", "source": "google-play"}
+  ]
+}

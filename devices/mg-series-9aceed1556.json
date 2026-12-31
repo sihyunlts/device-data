@@ -1,0 +1,10 @@
+{
+  "brand": "MG series",
+  "devices": [
+    {"model": "TR10CS1", "codename": "TR10CS1_15", "name": "Any 302", "source": "google-play"},
+    {"model": "TR10CS2", "codename": "TR10CS2_2", "name": "Any 302", "source": "google-play"},
+    {"model": "TR10CS2", "codename": "TR10CS2_3", "name": "Any 302", "source": "google-play"},
+    {"model": "TR10CD2", "codename": "TR10CD2_2", "name": "Any 303", "source": "google-play"},
+    {"model": "TR10CD2", "codename": "TR10CD2_3", "name": "Any 303", "source": "google-play"}
+  ]
+}

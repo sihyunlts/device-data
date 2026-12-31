@@ -1,0 +1,7 @@
+{
+  "brand": "Zigo",
+  "devices": [
+    {"model": "EON 9", "codename": "EON_9", "name": "EON_9", "source": "google-play"},
+    {"model": "Zigo_Nebula_10_1", "codename": "Zigo_Nebula_10_1", "name": "Zigo_Nebula_10_1", "source": "google-play"}
+  ]
+}

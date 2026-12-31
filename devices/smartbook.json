@@ -1,0 +1,6 @@
+{
+  "brand": "Smartbook",
+  "devices": [
+    {"model": "S204G", "codename": "S204G", "name": "S204G", "source": "google-play"}
+  ]
+}

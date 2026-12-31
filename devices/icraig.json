@@ -1,0 +1,25 @@
+{
+  "brand": "iCraig",
+  "devices": [
+    {"model": "ICRAIG_CLP288", "codename": "ICRAIG_CLP288", "name": "CLP288", "source": "google-play"},
+    {"model": "CLP293", "codename": "CLP293", "name": "CLP293", "source": "google-play"},
+    {"model": "ICRAIG_CLP291", "codename": "ICRAIG_CLP_291", "name": "CLP_291", "source": "google-play"},
+    {"model": "ICRAIG_CMP770", "codename": "ICRAIG_CMP770", "name": "CMP770", "source": "google-play"},
+    {"model": "CMP791", "codename": "CMP791", "name": "CMP791", "source": "google-play"},
+    {"model": "CMP793", "codename": "CMP793", "name": "CMP793", "source": "google-play"},
+    {"model": "CMP797", "codename": "CMP797", "name": "CMP797", "source": "google-play"},
+    {"model": "CMP798", "codename": "CMP798", "name": "CMP798", "source": "google-play"},
+    {"model": "CMP821", "codename": "CMP821", "name": "CMP821", "source": "google-play"},
+    {"model": "CMP823", "codename": "CMP823", "name": "CMP823", "source": "google-play"},
+    {"model": "CMP826", "codename": "CMP826", "name": "CMP826", "source": "google-play"},
+    {"model": "CMP828", "codename": "CMP828", "name": "CMP828", "source": "google-play"},
+    {"model": "CMP834", "codename": "CMP834", "name": "CMP834", "source": "google-play"},
+    {"model": "CMP837", "codename": "CMP837", "name": "CMP837", "source": "google-play"},
+    {"model": "CMP838", "codename": "CMP838", "name": "CMP838", "source": "google-play"},
+    {"model": "CMP840", "codename": "CMP840", "name": "CMP840", "source": "google-play"},
+    {"model": "CMP 756", "codename": "Omega9", "name": "CMP 756", "source": "google-play"},
+    {"model": "CMP 759", "codename": "Omega7", "name": "CMP 759", "source": "google-play"},
+    {"model": "ICRAIG_CMP771", "codename": "ICRAIG_CMP_771", "name": "CMP_771", "source": "google-play"},
+    {"model": "ICRAIG_CMP773", "codename": "ICRAIG_CMP_773", "name": "CMP_773", "source": "google-play"}
+  ]
+}

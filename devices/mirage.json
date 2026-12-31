@@ -1,0 +1,11 @@
+{
+  "brand": "Mirage",
+  "devices": [
+    {"model": "MI-JI-43T", "codename": "MI-JI-43T", "name": "43T", "source": "google-play"},
+    {"model": "MI-JI-44T", "codename": "MI-JI-44T", "name": "44T", "source": "google-play"},
+    {"model": "62S", "codename": "62S", "name": "62S", "source": "google-play"},
+    {"model": "MI-JI-64T", "codename": "MI-JI-64T", "name": "64T", "source": "google-play"},
+    {"model": "MI-CH-82S", "codename": "MI-CH-82S", "name": "82S", "source": "google-play"},
+    {"model": "MI-SO-81T", "codename": "MI-SO-81T", "name": "MI-SO-81T", "source": "google-play"}
+  ]
+}

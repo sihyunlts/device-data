@@ -1,0 +1,8 @@
+{
+  "brand": "START",
+  "devices": [
+    {"model": "SH4651", "codename": "SH4651", "name": "SH4651", "source": "google-play"},
+    {"model": "SH6670", "codename": "SH6670", "name": "SH6670", "source": "google-play"},
+    {"model": "Start S", "codename": "Start_S", "name": "Start S", "source": "google-play"}
+  ]
+}

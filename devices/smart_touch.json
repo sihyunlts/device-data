@@ -1,0 +1,7 @@
+{
+  "brand": "Smart_Touch",
+  "devices": [
+    {"model": "QERA_Series", "codename": "QERA", "name": "Smart Touch QERA", "source": "google-play"},
+    {"model": "STG_Series", "codename": "STG_IR13", "name": "ST IR13", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Fonos",
+  "devices": [
+    {"model": "O2", "codename": "O2", "name": "FONOS O2", "source": "google-play"},
+    {"model": "M1", "codename": "M1", "name": "M1", "source": "google-play"},
+    {"model": "O3", "codename": "O3", "name": "O3_EEA", "source": "google-play"}
+  ]
+}

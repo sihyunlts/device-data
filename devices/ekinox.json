@@ -1,0 +1,11 @@
+{
+  "brand": "EKINOX",
+  "devices": [
+    {"model": "E6", "codename": "E6", "name": "E6", "source": "google-play"},
+    {"model": "E8_Ultra", "codename": "E8_Ultra", "name": "E8_Ultra", "source": "google-play"},
+    {"model": "G1", "codename": "G1", "name": "G1", "source": "google-play"},
+    {"model": "G1 Pro", "codename": "G1_Pro", "name": "G1 Pro", "source": "google-play"},
+    {"model": "G2", "codename": "G2", "name": "G2", "source": "google-play"},
+    {"model": "K5", "codename": "K5", "name": "K5", "source": "google-play"}
+  ]
+}

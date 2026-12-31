@@ -1,0 +1,6 @@
+{
+  "brand": "Alphascan",
+  "devices": [
+    {"model": "G2SMNT", "codename": "ADP_WW", "name": "SAT2242 WorkTab", "source": "google-play"}
+  ]
+}

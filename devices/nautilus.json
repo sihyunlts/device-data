@@ -1,0 +1,9 @@
+{
+  "brand": "Nautilus",
+  "devices": [
+    {"model": "NFTM-LAR", "codename": "nftm_lar", "name": "NFTM-LAR", "source": "google-play"},
+    {"model": "NFTM-MED", "codename": "nftm_med", "name": "NFTM-MED", "source": "google-play"},
+    {"model": "NFTM-SMA", "codename": "nftm_sma", "name": "NFTM-SMA", "source": "google-play"},
+    {"model": "NFTM-XSMA", "codename": "nftm_xsma", "name": "NFTM-XSMA", "source": "google-play"}
+  ]
+}

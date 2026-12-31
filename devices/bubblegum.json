@@ -1,0 +1,10 @@
+{
+  "brand": "Bubblegum",
+  "devices": [
+    {"model": "B1Teen", "codename": "B1Teen", "name": "B1Teen", "source": "google-play"},
+    {"model": "BUB6R-3T", "codename": "BUB6R-3T", "name": "BUB6R-3T", "source": "google-play"},
+    {"model": "Bubblegum", "codename": "Bubblegum", "name": "Bubblegum", "source": "google-play"},
+    {"model": "Junior_7", "codename": "Junior_7", "name": "Junior_7", "source": "google-play"},
+    {"model": "Junior_7_LTE", "codename": "Junior_7_LTE", "name": "Junior_7_LTE", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Olive Oil",
+  "devices": [
+    {"model": "Octopus A83 CT4", "codename": "octopus-ct4", "name": "CT4", "source": "google-play"},
+    {"model": "Olive 4K UHDTV", "codename": "maniatika", "name": "Olive", "source": "google-play"},
+    {"model": "CT3", "codename": "wecct3", "name": "OliveOil Model 3", "source": "google-play"}
+  ]
+}

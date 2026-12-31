@@ -1,0 +1,30 @@
+{
+  "brand": "GSmart",
+  "devices": [
+    {"model": "Akta_A4", "codename": "Akta_A4", "name": "Akta A4", "source": "google-play"},
+    {"model": "GSmart Aku A1", "codename": "Aku_A1", "name": "Aku A1", "source": "google-play"},
+    {"model": "GSmart Alto A2", "codename": "Alto_A2", "name": "Alto A2", "source": "google-play"},
+    {"model": "GSmart Arty A3", "codename": "Arty_A3", "name": "Arty A3", "source": "google-play"},
+    {"model": "Classic", "codename": "Classic", "name": "Classic", "source": "google-play"},
+    {"model": "Classic_Pro", "codename": "Classic_Pro", "name": "Classic_Pro", "source": "google-play"},
+    {"model": "Elite", "codename": "Elite", "name": "Elite", "source": "google-play"},
+    {"model": "GSmart GS202+", "codename": "GSmart_GS202", "name": "GS202+", "source": "google-play"},
+    {"model": "GSmart SX1", "codename": "GBC_bravo", "name": "GSmart SX1", "source": "google-play"},
+    {"model": "GSmart Guru G1", "codename": "Guru_G1", "name": "Guru G1", "source": "google-play"},
+    {"model": "GX2", "codename": "GBC_ares", "name": "GX2", "source": "google-play"},
+    {"model": "GSmart Maya M1", "codename": "MayaM1", "name": "Maya M1", "source": "google-play"},
+    {"model": "GSmart Maya M1 v2", "codename": "Maya_M1_v2", "name": "Maya M1 v2", "source": "google-play"},
+    {"model": "GSmart Mika M2", "codename": "Mika_M2", "name": "Mika M2", "source": "google-play"},
+    {"model": "GSmart Mika M3", "codename": "Mika_M3", "name": "Mika M3", "source": "google-play"},
+    {"model": "GSmart Rey R3", "codename": "Rey_R3", "name": "Rey R3", "source": "google-play"},
+    {"model": "GSmart Rio R1", "codename": "Rio_R1", "name": "Rio R1", "source": "google-play"},
+    {"model": "GSmart Roma R2", "codename": "Roma_R2", "name": "Roma R2", "source": "google-play"},
+    {"model": "GSmart Saga S3", "codename": "Saga_S3", "name": "Saga_S3", "source": "google-play"},
+    {"model": "GSmart Sierra S1", "codename": "GSmart_Sierra_S1", "name": "Sierra S1", "source": "google-play"},
+    {"model": "Simba SX1", "codename": "bravo", "name": "Simba SX1", "source": "google-play"},
+    {"model": "Simba SX1", "codename": "GBC_bravo", "name": "Simba SX1", "source": "google-play"},
+    {"model": "GSmart SX1", "codename": "bravo", "name": "SX1", "source": "google-play"},
+    {"model": "GSmart T4", "codename": "GSmart_T4", "name": "T4", "source": "google-play"},
+    {"model": "GSmart Tuku T2", "codename": "Tuku_T2", "name": "Tuku T2", "source": "google-play"}
+  ]
+}

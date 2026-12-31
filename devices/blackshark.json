@@ -1,0 +1,30 @@
+{
+  "brand": "Blackshark",
+  "devices": [
+    {"model": "SKW-A0", "codename": "skywalker", "name": "Black Shark 2", "source": "google-play"},
+    {"model": "SKW-H0", "codename": "skywalker", "name": "Black Shark 2", "source": "google-play"},
+    {"model": "DLT-H0", "codename": "darklighter", "name": "Black Shark 2 Pro", "source": "google-play"},
+    {"model": "SHARK KSR-H0", "codename": "kaiser-os", "name": "Black shark 4 pro", "source": "google-play"},
+    {"model": "BSG1", "codename": "Black_Shark_Gaming_Tablet", "name": "Black_Shark_Gaming_Tablet", "source": "google-play"},
+    {"model": "BSM2", "codename": "PadSE", "name": "BSM2", "source": "google-play"},
+    {"model": "SHARK KLE-A0", "codename": "klein", "name": "KLE-A0", "source": "google-play"},
+    {"model": "SHARK KLE-H0", "codename": "klein", "name": "KLE-H0", "source": "google-play"},
+    {"model": "SHARK MBU-A0", "codename": "mobius", "name": "MBU-A0", "source": "google-play"},
+    {"model": "SHARK MBU-H0", "codename": "mobius", "name": "MBU-H0", "source": "google-play"},
+    {"model": "ML1107H", "codename": "Pad6", "name": "Pad6", "source": "google-play"},
+    {"model": "Pad6", "codename": "Pad6", "name": "Pad6", "source": "google-play"},
+    {"model": "BSM1", "codename": "Pad7", "name": "Pad7", "source": "google-play"},
+    {"model": "BSM3", "codename": "Pad7_Pro", "name": "Pad7_Pro", "source": "google-play"},
+    {"model": "BSM4", "codename": "Pad7_WiFi", "name": "Pad7_WiFi", "source": "google-play"},
+    {"model": "Pad_7_Pro_UE", "codename": "Pad_7_Pro_UE", "name": "Pad_7_Pro_UE", "source": "google-play"},
+    {"model": "BSM4", "codename": "Pad_Air7", "name": "Pad_Air7", "source": "google-play"},
+    {"model": "BSA3", "codename": "Pad_Lite", "name": "Pad_Lite", "source": "google-play"},
+    {"model": "SKR-H0", "codename": "shark", "name": "Shark", "source": "google-play"},
+    {"model": "AWM-A0", "codename": "bullhead", "name": "Shark 1S", "source": "google-play"},
+    {"model": "SHARK KSR-A0", "codename": "kaiser", "name": "SHARK KSR-A0", "source": "google-play"},
+    {"model": "SHARK PRS-A0", "codename": "penrose", "name": "SHARK PRS-A0", "source": "google-play"},
+    {"model": "SHARK PRS-H0", "codename": "penrose", "name": "SHARK PRS-H0", "source": "google-play"},
+    {"model": "SKR-A0", "codename": "shark", "name": "黑鲨游戏手机", "source": "google-play"},
+    {"model": "DLT-A0", "codename": "darklighter", "name": "黑鲨游戏手机 2 Pro", "source": "google-play"}
+  ]
+}

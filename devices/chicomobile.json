@@ -1,0 +1,6 @@
+{
+  "brand": "ChicoMobile",
+  "devices": [
+    {"model": "LGU-PQv1", "codename": "LGU-PQv1", "name": "LGU-PQv1", "source": "google-play"}
+  ]
+}

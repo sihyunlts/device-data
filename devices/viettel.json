@@ -1,0 +1,9 @@
+{
+  "brand": "Viettel",
+  "devices": [
+    {"model": "B866V2", "codename": "MediaBox_B866V2", "name": "B866V2", "source": "google-play"},
+    {"model": "V8802", "codename": "V8802", "name": "V8802", "source": "google-play"},
+    {"model": "ViettelTV 4K Box", "codename": "HP40A", "name": "ViettelTV 4K Box", "source": "google-play"},
+    {"model": "ViettelTV 4K BOX", "codename": "VTTV-SD4K-20", "name": "ViettelTV 4K BOX", "source": "google-play"}
+  ]
+}

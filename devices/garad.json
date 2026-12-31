@@ -1,0 +1,6 @@
+{
+  "brand": "Garad",
+  "devices": [
+    {"model": "GARAD_fire", "codename": "GARAD_fire", "name": "GARAD_fire", "source": "google-play"}
+  ]
+}

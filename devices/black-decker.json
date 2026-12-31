@@ -1,0 +1,6 @@
+{
+  "brand": "BLACK+DECKER",
+  "devices": [
+    {"model": "R10G", "codename": "R10G", "name": "R10G", "source": "google-play"}
+  ]
+}

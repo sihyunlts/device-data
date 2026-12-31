@@ -1,0 +1,6 @@
+{
+  "brand": "Artizlee",
+  "devices": [
+    {"model": "Artizlee_S9", "codename": "Artizlee_S9", "name": "Artizlee S9", "source": "google-play"}
+  ]
+}

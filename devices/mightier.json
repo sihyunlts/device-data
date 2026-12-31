@@ -1,0 +1,10 @@
+{
+  "brand": "Mightier",
+  "devices": [
+    {"model": "MT003-19", "codename": "MT003-19", "name": "MT003-19", "source": "google-play"},
+    {"model": "MT003-20", "codename": "MT003-20", "name": "MT003-20", "source": "google-play"},
+    {"model": "MT003-21", "codename": "MT003-21", "name": "MT003-21", "source": "google-play"},
+    {"model": "MT003-22", "codename": "MT003_22", "name": "MT003_22", "source": "google-play"},
+    {"model": "MT004_20", "codename": "MT004_20", "name": "MT004_20", "source": "google-play"}
+  ]
+}

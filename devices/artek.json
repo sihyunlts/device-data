@@ -1,0 +1,6 @@
+{
+  "brand": "Artek",
+  "devices": [
+    {"model": "Beat", "codename": "Beat", "name": "Beat", "source": "google-play"}
+  ]
+}

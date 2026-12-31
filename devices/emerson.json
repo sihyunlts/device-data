@@ -1,0 +1,15 @@
+{
+  "brand": "Emerson",
+  "devices": [
+    {"model": "EID-1400", "codename": "EID-1400", "name": "EID-1400", "source": "google-play"},
+    {"model": "EID-1001", "codename": "EID_1001", "name": "EID_1001", "source": "google-play"},
+    {"model": "EID-1001A", "codename": "EID_1001A", "name": "EID_1001A", "source": "google-play"},
+    {"model": "EID-1050", "codename": "EID_1050", "name": "EID_1050", "source": "google-play"},
+    {"model": "EID-1061", "codename": "EID_1061", "name": "EID_1061", "source": "google-play"},
+    {"model": "EID-1062", "codename": "EID_1062", "name": "EID_1062", "source": "google-play"},
+    {"model": "EID-1062A", "codename": "EID_1062A", "name": "EID_1062A", "source": "google-play"},
+    {"model": "EID-9000", "codename": "EID_9000", "name": "EID_9000", "source": "google-play"},
+    {"model": "EM9", "codename": "EM9", "name": "EM9", "source": "google-play"},
+    {"model": "EM749_748", "codename": "EM749_748", "name": "EM749/748", "source": "google-play"}
+  ]
+}

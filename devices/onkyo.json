@@ -1,0 +1,9 @@
+{
+  "brand": "Onkyo",
+  "devices": [
+    {"model": "DP-CMX1", "codename": "Gravity_128", "name": "DP-CMX1", "source": "google-play"},
+    {"model": "DP-CTX1", "codename": "DP-CTX1", "name": "DP-CTX1", "source": "google-play"},
+    {"model": "DP-X1", "codename": "Rai_Zin_32", "name": "DP-X1", "source": "google-play"},
+    {"model": "DP-X1A", "codename": "Rai_Zin2R_64", "name": "DP-X1A", "source": "google-play"}
+  ]
+}

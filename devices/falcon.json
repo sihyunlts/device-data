@@ -1,0 +1,6 @@
+{
+  "brand": "FALCON",
+  "devices": [
+    {"model": "AT16RT4F", "codename": "AT16RT4F_FALCON", "name": "AT16RT4F_FALCON", "source": "google-play"}
+  ]
+}

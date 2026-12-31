@@ -1,0 +1,6 @@
+{
+  "brand": "STIP",
+  "devices": [
+    {"model": "MS9", "codename": "MS9", "name": "MS9", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Ayonz EKO",
+  "devices": [
+    {"model": "KATV10", "codename": "ICN", "name": "SV11", "source": "google-play"}
+  ]
+}

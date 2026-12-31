@@ -1,0 +1,24 @@
+{
+  "brand": "JUEDUR",
+  "devices": [
+    {"model": "R500_EEA", "codename": "R500_EEA", "name": "R500 EEA", "source": "google-play"},
+    {"model": "R500_US", "codename": "R500_US", "name": "R500 US", "source": "google-play"},
+    {"model": "R500_E", "codename": "R500_E", "name": "R500_E", "source": "google-play"},
+    {"model": "R500_U", "codename": "R500_U", "name": "R500_U", "source": "google-play"},
+    {"model": "R500_V_EEA", "codename": "R500_V_EEA", "name": "R500_V_EEA", "source": "google-play"},
+    {"model": "R500_V_US", "codename": "R500_V_US", "name": "R500_V_US", "source": "google-play"},
+    {"model": "R600_C", "codename": "R600_C", "name": "R600_C", "source": "google-play"},
+    {"model": "R600_U", "codename": "R600_U", "name": "R600_U", "source": "google-play"},
+    {"model": "R700_EEA", "codename": "R700_EEA", "name": "R700_EEA", "source": "google-play"},
+    {"model": "R700_US", "codename": "R700_US", "name": "R700_US", "source": "google-play"},
+    {"model": "R800-EEA", "codename": "R800-EU", "name": "R800-EU", "source": "google-play"},
+    {"model": "R800_EEA", "codename": "R800_EEA", "name": "R800_EEA", "source": "google-play"},
+    {"model": "R800_EEA", "codename": "R800_U_EEA", "name": "R800_U_EEA", "source": "google-play"},
+    {"model": "R800_U_EEA", "codename": "R800_U_EEA", "name": "R800_U_EEA", "source": "google-play"},
+    {"model": "R800_U_US", "codename": "R800_U_US", "name": "R800_U_US", "source": "google-play"},
+    {"model": "R800_US", "codename": "R800_U_US", "name": "R800_U_US", "source": "google-play"},
+    {"model": "R800_US", "codename": "R800_US", "name": "R800_US", "source": "google-play"},
+    {"model": "R900_EEA", "codename": "R900_EEA", "name": "R900_EEA", "source": "google-play"},
+    {"model": "R900_US", "codename": "R900_US", "name": "R900_US", "source": "google-play"}
+  ]
+}

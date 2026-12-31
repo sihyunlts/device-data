@@ -1,0 +1,12 @@
+{
+  "brand": "Movfast",
+  "devices": [
+    {"model": "Ranger2", "codename": "MFT1522", "name": "Ranger2", "source": "google-play"},
+    {"model": "Ranger2K", "codename": "MFT1621", "name": "Ranger2 Lite", "source": "google-play"},
+    {"model": "Ranger2_N", "codename": "MFT2351", "name": "Ranger2_N", "source": "google-play"},
+    {"model": "Ranger2K", "codename": "MFT1621", "name": "Ranger2K", "source": "google-play"},
+    {"model": "Ranger2K_N", "codename": "MFT2221", "name": "Ranger2K_N", "source": "google-play"},
+    {"model": "Ranger2KN", "codename": "MFT2251", "name": "Ranger2KN", "source": "google-play"},
+    {"model": "Ranger3", "codename": "MFT2561", "name": "Ranger3", "source": "google-play"}
+  ]
+}

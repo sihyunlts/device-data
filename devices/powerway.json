@@ -1,0 +1,7 @@
+{
+  "brand": "Powerway",
+  "devices": [
+    {"model": "DRN", "codename": "DRN", "name": "DRN", "source": "google-play"},
+    {"model": "DRN_EEA", "codename": "DRN_EEA", "name": "DRN_EEA", "source": "google-play"}
+  ]
+}

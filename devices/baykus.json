@@ -1,0 +1,6 @@
+{
+  "brand": "BAYKUS",
+  "devices": [
+    {"model": "BKM10", "codename": "BKM10", "name": "BKM10", "source": "google-play"}
+  ]
+}

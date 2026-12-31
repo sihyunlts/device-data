@@ -1,0 +1,28 @@
+{
+  "brand": "Cidea",
+  "devices": [
+    {"model": "CM76", "codename": "CM76_EEA", "name": "CM76", "source": "google-play"},
+    {"model": "CM77", "codename": "CM77", "name": "CM77", "source": "google-play"},
+    {"model": "CM81", "codename": "CM81_EEA", "name": "CM81", "source": "google-play"},
+    {"model": "CM82", "codename": "CM82", "name": "CM82", "source": "google-play"},
+    {"model": "CM90", "codename": "CM90", "name": "CM90", "source": "google-play"},
+    {"model": "CM91_EEA", "codename": "CM91_EEA", "name": "CM91_EEA", "source": "google-play"},
+    {"model": "CM92", "codename": "CM92_EEA", "name": "CM92_EEA", "source": "google-play"},
+    {"model": "CM93", "codename": "CM93", "name": "CM93", "source": "google-play"},
+    {"model": "CM826", "codename": "CM826", "name": "CM826", "source": "google-play"},
+    {"model": "CM831_NEXA_PRO", "codename": "CM831_NEXA_PRO", "name": "CM831_NEXA_PRO", "source": "google-play"},
+    {"model": "CM1010_NEXA_PROMAX", "codename": "CM1010_NEXA_PROMAX", "name": "CM1010_NEXA_PROMAX", "source": "google-play"},
+    {"model": "CM11026_NEXA_ULTRA", "codename": "CM11026_NEXA_ULTRA", "name": "CM11026_NEXA_ULTRA", "source": "google-play"},
+    {"model": "CM14000Plus", "codename": "CM14000Plus", "name": "CM14000Plus", "source": "google-play"},
+    {"model": "P100", "codename": "P100", "name": "P100", "source": "google-play"},
+    {"model": "P150", "codename": "P150", "name": "P150", "source": "google-play"},
+    {"model": "P200", "codename": "P200", "name": "P200", "source": "google-play"},
+    {"model": "P1100", "codename": "P1100", "name": "P1100", "source": "google-play"},
+    {"model": "P1150", "codename": "P1150", "name": "P1150", "source": "google-play"},
+    {"model": "P1200", "codename": "P1200", "name": "P1200", "source": "google-play"},
+    {"model": "P1250", "codename": "P1250", "name": "P1250", "source": "google-play"},
+    {"model": "P1300", "codename": "P1300", "name": "P1300", "source": "google-play"},
+    {"model": "P1350", "codename": "P1350", "name": "P1350", "source": "google-play"},
+    {"model": "R1036", "codename": "R1036", "name": "R1036", "source": "google-play"}
+  ]
+}

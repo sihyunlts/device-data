@@ -1,0 +1,6 @@
+{
+  "brand": "miracle_tap",
+  "devices": [
+    {"model": "miracle_tap_10", "codename": "miracle_tap_10", "name": "miracle_tap_10", "source": "google-play"}
+  ]
+}

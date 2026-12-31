@@ -1,0 +1,11 @@
+{
+  "brand": "SEMP TCL",
+  "devices": [
+    {"model": "GO3C", "codename": "GO3C", "name": "GO3C", "source": "google-play"},
+    {"model": "GO3C Plus", "codename": "GO3C_Plus", "name": "GO3C_Plus", "source": "google-play"},
+    {"model": "GO3C Plus", "codename": "GO3C_Plus", "name": "GO3C_Plus_VIVO", "source": "google-play"},
+    {"model": "GO3C", "codename": "GO3C", "name": "GO3C_VIVO", "source": "google-play"},
+    {"model": "GO3E", "codename": "GO3E", "name": "GO3E", "source": "google-play"},
+    {"model": "GO5E", "codename": "GO5E", "name": "GO5E", "source": "google-play"}
+  ]
+}

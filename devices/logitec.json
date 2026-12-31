@@ -1,0 +1,7 @@
+{
+  "brand": "Logitec",
+  "devices": [
+    {"model": "LZ-AA10", "codename": "LZ-AA10", "name": "LZ-AA10", "source": "google-play"},
+    {"model": "LZ-AA10MC", "codename": "LZ-AA10MC", "name": "LZ-AA10MC", "source": "google-play"}
+  ]
+}

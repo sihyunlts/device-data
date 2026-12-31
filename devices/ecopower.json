@@ -1,0 +1,6 @@
+{
+  "brand": "Ecopower",
+  "devices": [
+    {"model": "EP-A100", "codename": "EP-A100", "name": "EP-A100", "source": "google-play"}
+  ]
+}

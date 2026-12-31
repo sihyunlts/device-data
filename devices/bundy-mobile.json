@@ -1,0 +1,8 @@
+{
+  "brand": "Bundy Mobile",
+  "devices": [
+    {"model": "A66", "codename": "A66", "name": "A66", "source": "google-play"},
+    {"model": "BT7 Pro", "codename": "BT7_Pro", "name": "BT7_Pro", "source": "google-play"},
+    {"model": "BTOUCH7_PLUS", "codename": "BTOUCH7_PLUS", "name": "BTOUCH7_PLUS", "source": "google-play"}
+  ]
+}

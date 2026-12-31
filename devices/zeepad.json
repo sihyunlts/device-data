@@ -1,0 +1,6 @@
+{
+  "brand": "ZEEPAD",
+  "devices": [
+    {"model": "2QRK", "codename": "2QRK", "name": "2QRK", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "TwinMOS",
+  "devices": [
+    {"model": "MQ703G", "codename": "MQ703G", "name": "MQ703G", "source": "google-play"}
+  ]
+}

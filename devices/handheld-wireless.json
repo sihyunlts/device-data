@@ -1,0 +1,11 @@
+{
+  "brand": "Handheld-Wireless",
+  "devices": [
+    {"model": "C6", "codename": "C6", "name": "C6", "source": "google-play"},
+    {"model": "C6", "codename": "C6", "name": "C6_EEA", "source": "google-play"},
+    {"model": "C6", "codename": "C6", "name": "C6_TU", "source": "google-play"},
+    {"model": "F1", "codename": "F1", "name": "F1", "source": "google-play"},
+    {"model": "F2", "codename": "F2", "name": "F2", "source": "google-play"},
+    {"model": "X6", "codename": "X6", "name": "X6", "source": "google-play"}
+  ]
+}

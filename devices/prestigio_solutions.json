@@ -1,0 +1,13 @@
+{
+  "brand": "Prestigio_Solutions",
+  "devices": [
+    {"model": "Prism", "codename": "Multiboard_Prism", "name": "Multiboard Prism", "source": "google-play"},
+    {"model": "PSMB011Pxx1", "codename": "PSMB011Pxx1", "name": "PSMB011Pxx1", "source": "google-play"},
+    {"model": "PSTA103", "codename": "HP10A32L", "name": "PSTA103", "source": "google-play"},
+    {"model": "PSTA104", "codename": "VS12A1L", "name": "PSTA104", "source": "google-play"},
+    {"model": "PSTA111", "codename": "HP80A33L", "name": "PSTA111", "source": "google-play"},
+    {"model": "PSTA112", "codename": "HP10A34L", "name": "PSTA112", "source": "google-play"},
+    {"model": "PSTA101", "codename": "HE10A3L", "name": "Virtuoso PSTA101", "source": "google-play"},
+    {"model": "PSTA107", "codename": "BO11A1W", "name": "Vitruoso", "source": "google-play"}
+  ]
+}

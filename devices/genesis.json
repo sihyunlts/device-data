@@ -1,0 +1,6 @@
+{
+  "brand": "GENESIS",
+  "devices": [
+    {"model": "GT-7550", "codename": "GT-7550", "name": "GT-7550", "source": "google-play"}
+  ]
+}

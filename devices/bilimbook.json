@@ -1,0 +1,6 @@
+{
+  "brand": "BilimBook",
+  "devices": [
+    {"model": "BilimBook mini", "codename": "BilimBook_mini", "name": "BilimBook_mini", "source": "google-play"}
+  ]
+}

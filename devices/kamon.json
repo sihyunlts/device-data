@@ -1,0 +1,6 @@
+{
+  "brand": "KAMON",
+  "devices": [
+    {"model": "K101_Plus", "codename": "K101_Plus", "name": "K101_Plus", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Kaliho",
+  "devices": [
+    {"model": "H3", "codename": "H3", "name": "H3", "source": "google-play"}
+  ]
+}

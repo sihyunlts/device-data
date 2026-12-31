@@ -1,0 +1,6 @@
+{
+  "brand": "Rokid",
+  "devices": [
+    {"model": "RG-station2", "codename": "station2", "name": "station2", "source": "google-play"}
+  ]
+}

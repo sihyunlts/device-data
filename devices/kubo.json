@@ -1,0 +1,8 @@
+{
+  "brand": "Kubo",
+  "devices": [
+    {"model": "F99", "codename": "F99", "name": "F99", "source": "google-play"},
+    {"model": "K5", "codename": "K5", "name": "K5", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "Smart TV", "source": "google-play"}
+  ]
+}

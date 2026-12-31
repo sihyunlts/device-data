@@ -1,0 +1,7 @@
+{
+  "brand": "CloudMinds",
+  "devices": [
+    {"model": "A1-901", "codename": "A1-901", "name": "A1-901", "source": "google-play"},
+    {"model": "OTTTAB2", "codename": "OTTTAB2", "name": "OTTTAB2", "source": "google-play"}
+  ]
+}

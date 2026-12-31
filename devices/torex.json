@@ -1,0 +1,6 @@
+{
+  "brand": "Torex",
+  "devices": [
+    {"model": "Torex8plus", "codename": "Torex8plus", "name": "Rugged_tablets", "source": "google-play"}
+  ]
+}

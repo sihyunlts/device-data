@@ -1,0 +1,7 @@
+{
+  "brand": "Safex_Instruments",
+  "devices": [
+    {"model": "Ex_Mobile_20_Series", "codename": "Ex_Mobile_20", "name": "Ex Mobile 20", "source": "google-play"},
+    {"model": "Ex_Mobile_20_Series", "codename": "Ex_Mobile_20_NC", "name": "Ex_Mobile_20_NC", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "prowise",
+  "devices": [
+    {"model": "prowise", "codename": "ifpd", "name": "Prowise Touchscreen Ten", "source": "google-play"},
+    {"model": "prowise", "codename": "ifpd", "name": "Prowise Touchscreen Ultra", "source": "google-play"},
+    {"model": "LGA311D2", "codename": "Mercury", "name": "Prowise_TSxG4", "source": "google-play"},
+    {"model": "TSxG4", "codename": "Mercury", "name": "Prowise_TSxG4", "source": "google-play"},
+    {"model": "Prowise", "codename": "Prowise", "name": "ProwiseTouchscreenTen", "source": "google-play"},
+    {"model": "Prowise", "codename": "Prowise", "name": "ProwiseUltra", "source": "google-play"}
+  ]
+}

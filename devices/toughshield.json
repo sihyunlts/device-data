@@ -1,0 +1,7 @@
+{
+  "brand": "Toughshield",
+  "devices": [
+    {"model": "R200", "codename": "R200", "name": "R200", "source": "google-play"},
+    {"model": "T700", "codename": "T700_TABLET", "name": "T700_TABLET", "source": "google-play"}
+  ]
+}

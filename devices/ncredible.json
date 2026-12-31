@@ -1,0 +1,7 @@
+{
+  "brand": "Ncredible",
+  "devices": [
+    {"model": "NV8", "codename": "NV8", "name": "NV8", "source": "google-play"},
+    {"model": "NV8", "codename": "NV8-HD", "name": "NV8-HD", "source": "google-play"}
+  ]
+}

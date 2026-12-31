@@ -1,0 +1,7 @@
+{
+  "brand": "UBCtv",
+  "devices": [
+    {"model": "UBC Android TV", "codename": "tamachi", "name": "Vietnam", "source": "google-play"},
+    {"model": "UBC Android TV", "codename": "yeongdeungpo", "name": "Vietnam", "source": "google-play"}
+  ]
+}

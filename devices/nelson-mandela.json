@@ -1,0 +1,8 @@
+{
+  "brand": "Nelson Mandela",
+  "devices": [
+    {"model": "Freedom 5.0", "codename": "Freedom_5_0", "name": "Freedom 5.0", "source": "google-play"},
+    {"model": "Freedom 5.2", "codename": "Freedom_5_2", "name": "Freedom 5.2", "source": "google-play"},
+    {"model": "Freedom 5.5", "codename": "Freedom_55", "name": "Freedom 5.5", "source": "google-play"}
+  ]
+}

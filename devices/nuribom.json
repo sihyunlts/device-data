@@ -1,0 +1,6 @@
+{
+  "brand": "NURIBOM",
+  "devices": [
+    {"model": "MP_Series", "codename": "rk3588_t", "name": "NRB-IFPD", "source": "google-play"}
+  ]
+}

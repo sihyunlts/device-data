@@ -1,0 +1,6 @@
+{
+  "brand": "TWL",
+  "devices": [
+    {"model": "S24", "codename": "S24", "name": "S24", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "Inhon",
+  "devices": [
+    {"model": "E30", "codename": "E30", "name": "E30", "source": "google-play"},
+    {"model": "L35", "codename": "L35", "name": "L35", "source": "google-play"},
+    {"model": "L36", "codename": "L36", "name": "L36", "source": "google-play"},
+    {"model": "L50", "codename": "INHON_L50", "name": "L50", "source": "google-play"},
+    {"model": "L55", "codename": "L55", "name": "L55", "source": "google-play"},
+    {"model": "Inhon_V6", "codename": "V6", "name": "V6", "source": "google-play"}
+  ]
+}

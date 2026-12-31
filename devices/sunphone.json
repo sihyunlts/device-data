@@ -1,0 +1,7 @@
+{
+  "brand": "SUNPHONE",
+  "devices": [
+    {"model": "L4", "codename": "L4", "name": "L3", "source": "google-play"},
+    {"model": "L3", "codename": "L4", "name": "L4", "source": "google-play"}
+  ]
+}

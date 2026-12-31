@@ -1,0 +1,6 @@
+{
+  "brand": "9mobile",
+  "devices": [
+    {"model": "DM_T901", "codename": "DM_T901", "name": "DM_T901", "source": "google-play"}
+  ]
+}

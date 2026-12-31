@@ -1,0 +1,9 @@
+{
+  "brand": "HQ_bel",
+  "devices": [
+    {"model": "l11", "codename": "Tablet_HQ_T616", "name": "Tablet_HQ_T616", "source": "google-play"},
+    {"model": "redbeat A2", "codename": "Tablet_HQ_T616", "name": "Tablet_HQ_T616", "source": "google-play"},
+    {"model": "T700", "codename": "Tablet_HQ_T616", "name": "Tablet_HQ_T616", "source": "google-play"},
+    {"model": "Tablet_HQ_T616", "codename": "Tablet_HQ_T616", "name": "Tablet_HQ_T616", "source": "google-play"}
+  ]
+}

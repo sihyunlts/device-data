@@ -1,0 +1,22 @@
+{
+  "brand": "HAOVM",
+  "devices": [
+    {"model": "P10", "codename": "HP10", "name": "HP10", "source": "google-play"},
+    {"model": "P10_EEA", "codename": "HP10_EEA", "name": "HP10_EEA", "source": "google-play"},
+    {"model": "P20", "codename": "HP20", "name": "HP20", "source": "google-play"},
+    {"model": "C8", "codename": "HC8", "name": "MediaPad C8", "source": "google-play"},
+    {"model": "P8", "codename": "P8", "name": "MediaPadP8", "source": "google-play"},
+    {"model": "P8", "codename": "HP8", "name": "P8", "source": "google-play"},
+    {"model": "P9", "codename": "P9", "name": "P9", "source": "google-play"},
+    {"model": "P9_EEA", "codename": "P9_EEA", "name": "P9_EEA", "source": "google-play"},
+    {"model": "P10", "codename": "P10_2024", "name": "P10_2024", "source": "google-play"},
+    {"model": "P10_Pro", "codename": "P10_Pro", "name": "P10_Pro", "source": "google-play"},
+    {"model": "P20", "codename": "P20", "name": "P20", "source": "google-play"},
+    {"model": "S30", "codename": "PS30", "name": "PS30", "source": "google-play"},
+    {"model": "Q16W", "codename": "Q16W", "name": "Q16W", "source": "google-play"},
+    {"model": "T30W", "codename": "T30W", "name": "T30W", "source": "google-play"},
+    {"model": "T2000", "codename": "T2000", "name": "T2000", "source": "google-play"},
+    {"model": "V5", "codename": "V5", "name": "V5", "source": "google-play"},
+    {"model": "W10", "codename": "W10", "name": "W10", "source": "google-play"}
+  ]
+}

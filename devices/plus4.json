@@ -1,0 +1,6 @@
+{
+  "brand": "Plus4",
+  "devices": [
+    {"model": "Q-Touch", "codename": "Q-Touch", "name": "Q-Touch", "source": "google-play"}
+  ]
+}

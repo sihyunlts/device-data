@@ -1,0 +1,10 @@
+{
+  "brand": "Handetec",
+  "devices": [
+    {"model": "C6", "codename": "C6", "name": "C6", "source": "google-play"},
+    {"model": "C6", "codename": "C6_EEA", "name": "C6_EEA", "source": "google-play"},
+    {"model": "C6_US", "codename": "C6_US", "name": "C6_US", "source": "google-play"},
+    {"model": "F3", "codename": "F3_US", "name": "F3_US", "source": "google-play"},
+    {"model": "Handetec_Tablet", "codename": "Handetec_Tablet", "name": "Handetec_Tablet", "source": "google-play"}
+  ]
+}

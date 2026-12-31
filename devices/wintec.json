@@ -1,0 +1,8 @@
+{
+  "brand": "Wintec",
+  "devices": [
+    {"model": "Clear", "codename": "T730", "name": "T730", "source": "google-play"},
+    {"model": "T730", "codename": "T730", "name": "T730", "source": "google-play"},
+    {"model": "Clear", "codename": "T750", "name": "T750", "source": "google-play"}
+  ]
+}

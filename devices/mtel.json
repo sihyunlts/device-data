@@ -1,0 +1,6 @@
+{
+  "brand": "Mtel",
+  "devices": [
+    {"model": "HP44H-mtel", "codename": "HP44H-mtel", "name": "HP44H", "source": "google-play"}
+  ]
+}

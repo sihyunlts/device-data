@@ -1,0 +1,6 @@
+{
+  "brand": "NAV Global",
+  "devices": [
+    {"model": "NAV X1", "codename": "NAV_X1", "name": "NAV X1", "source": "google-play"}
+  ]
+}

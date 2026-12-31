@@ -1,0 +1,9 @@
+{
+  "brand": "ONVO",
+  "devices": [
+    {"model": "ONVO TV", "codename": "sepolia", "name": "EMEA", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "ONVO", "source": "google-play"},
+    {"model": "Onvo Smart TV", "codename": "elliniko", "name": "ONVO", "source": "google-play"},
+    {"model": "ONVO TV", "codename": "dongnae", "name": "ONVO TV", "source": "google-play"}
+  ]
+}

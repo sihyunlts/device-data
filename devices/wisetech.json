@@ -1,0 +1,6 @@
+{
+  "brand": "WiseTech",
+  "devices": [
+    {"model": "WiseTech Note 10", "codename": "WiseTech_Note_10", "name": "WiseTech_Note_10", "source": "google-play"}
+  ]
+}

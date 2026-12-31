@@ -1,0 +1,8 @@
+{
+  "brand": "dazen",
+  "devices": [
+    {"model": "dazen 6A", "codename": "dazen_6A", "name": "dazen 6A", "source": "google-play"},
+    {"model": "dazen 6E", "codename": "dazen_6E", "name": "dazen 6E", "source": "google-play"},
+    {"model": "DAZN", "codename": "m393gena_dazn", "name": "DAZN", "source": "google-play"}
+  ]
+}

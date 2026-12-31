@@ -1,0 +1,7 @@
+{
+  "brand": "heinekingmedia",
+  "devices": [
+    {"model": "DTA13C10HM", "codename": "rk3588_t", "name": "Digitale_Tafel", "source": "google-play"},
+    {"model": "HKM_Android_Box", "codename": "rk3588_t", "name": "HKM_Android_Box", "source": "google-play"}
+  ]
+}

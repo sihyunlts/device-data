@@ -1,0 +1,6 @@
+{
+  "brand": "Engage",
+  "devices": [
+    {"model": "Digital Signage", "codename": "EN_1DS", "name": "EN_1DS", "source": "google-play"}
+  ]
+}

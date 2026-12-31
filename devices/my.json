@@ -1,0 +1,11 @@
+{
+  "brand": "My",
+  "devices": [
+    {"model": "Android TV", "codename": "finch", "name": "Android TV", "source": "google-play"},
+    {"model": "Android TV", "codename": "shandao", "name": "Android TV", "source": "google-play"},
+    {"model": "Android TV", "codename": "tokyo", "name": "Android TV", "source": "google-play"},
+    {"model": "Android TV", "codename": "yeoksam", "name": "Android TV", "source": "google-play"},
+    {"model": "AndroidTV", "codename": "yeoksam", "name": "Android TV", "source": "google-play"},
+    {"model": "Cosmos", "codename": "yeoksam", "name": "Android TV", "source": "google-play"}
+  ]
+}

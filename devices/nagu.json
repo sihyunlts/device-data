@@ -1,0 +1,6 @@
+{
+  "brand": "NAGU",
+  "devices": [
+    {"model": "R1", "codename": "NAGU_R1", "name": "R1", "source": "google-play"}
+  ]
+}

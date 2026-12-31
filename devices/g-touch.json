@@ -1,0 +1,11 @@
+{
+  "brand": "G-TOUCH",
+  "devices": [
+    {"model": "SPEED_2021", "codename": "SPEED_2021", "name": "SPEED_2021", "source": "google-play"},
+    {"model": "Stella Omega Plus", "codename": "Stella_Omega_Plus", "name": "Stella Omega Plus", "source": "google-play"},
+    {"model": "Stella X", "codename": "Stella_X", "name": "Stella X", "source": "google-play"},
+    {"model": "Stella X Plus", "codename": "Stella_X_Plus", "name": "Stella X Plus", "source": "google-play"},
+    {"model": "Stella XS", "codename": "Stella_XS", "name": "Stella XS", "source": "google-play"},
+    {"model": "Stella Omega", "codename": "Stella_Omega", "name": "Stella_Omega", "source": "google-play"}
+  ]
+}

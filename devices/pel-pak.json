@@ -1,0 +1,8 @@
+{
+  "brand": "PEL (PAK)",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "PEL", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "PEL", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "lavender", "name": "PEL", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "CongoTelecom",
+  "devices": [
+    {"model": "Speed", "codename": "Speed", "name": "Speed", "source": "google-play"}
+  ]
+}

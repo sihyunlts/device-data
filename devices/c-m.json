@@ -1,0 +1,7 @@
+{
+  "brand": "C&M",
+  "devices": [
+    {"model": "SH950C-CM", "codename": "stb_catv_cnmuhd", "name": "SH950C-CM", "source": "google-play"},
+    {"model": "SX930C-CC", "codename": "stb_catv_cnm", "name": "Smart TV II", "source": "google-play"}
+  ]
+}

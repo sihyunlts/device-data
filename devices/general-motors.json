@@ -1,0 +1,13 @@
+{
+  "brand": "General Motors",
+  "devices": [
+    {"model": "gminfo37", "codename": "gminfo37", "name": "Infotainment 3.7", "source": "google-play"},
+    {"model": "gminfo38", "codename": "gminfo37", "name": "Infotainment 3.8", "source": "google-play"},
+    {"model": "aegean", "codename": "aegean", "name": "VCU", "source": "google-play"},
+    {"model": "burmese", "codename": "burmese", "name": "VCU", "source": "google-play"},
+    {"model": "GM Infotainment System", "codename": "aegean", "name": "VCU", "source": "google-play"},
+    {"model": "GM Infotainment System", "codename": "burmese", "name": "VCU", "source": "google-play"},
+    {"model": "Infotainment System", "codename": "aegean", "name": "VCU", "source": "google-play"},
+    {"model": "Premium Infotainment System", "codename": "burmese", "name": "VCU", "source": "google-play"}
+  ]
+}

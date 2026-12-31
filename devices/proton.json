@@ -1,0 +1,27 @@
+{
+  "brand": "PROTON",
+  "devices": [
+    {"model": "Dynamo", "codename": "Dynamo", "name": "Dynamo", "source": "google-play"},
+    {"model": "Eagle X", "codename": "Proton_Eagle_X", "name": "Eagle X", "source": "google-play"},
+    {"model": "Glory_i20", "codename": "Glory_i20", "name": "Glory_i20", "source": "google-play"},
+    {"model": "Glory_i30", "codename": "Glory_i30", "name": "Glory_i30", "source": "google-play"},
+    {"model": "HyperX", "codename": "HyperX", "name": "HyperX", "source": "google-play"},
+    {"model": "Infinity 8", "codename": "Infinity_8", "name": "Infinity 8", "source": "google-play"},
+    {"model": "Maxtab_Plus", "codename": "Maxtab-PLUS", "name": "Maxtab-PLUS", "source": "google-play"},
+    {"model": "NitroX", "codename": "Proton_NitroX", "name": "NitroX", "source": "google-play"},
+    {"model": "P25 Ultra", "codename": "P25_Ultra", "name": "P25 Ultra", "source": "google-play"},
+    {"model": "Power 50", "codename": "Proton_Power_50", "name": "Power 50", "source": "google-play"},
+    {"model": "Power 60", "codename": "Power_60", "name": "Power_60", "source": "google-play"},
+    {"model": "PROTON 2K Android", "codename": "lasalle", "name": "PROTON 2K Android", "source": "google-play"},
+    {"model": "PROTON 2K Google TV", "codename": "capitolhill", "name": "PROTON 2K Google TV", "source": "google-play"},
+    {"model": "PROTON 4K Android", "codename": "kenton", "name": "PROTON 4K Android", "source": "google-play"},
+    {"model": "PROTON 4K Google TV", "codename": "keoneae", "name": "PROTON 4K Google TV", "source": "google-play"},
+    {"model": "PROTON Google TV", "codename": "bandra", "name": "PROTON Google TV", "source": "google-play"},
+    {"model": "X10 Pro", "codename": "Proton_X10_Pro", "name": "Proton_X10_Pro", "source": "google-play"},
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "X20 Pro", "codename": "Proton_X20_Pro", "name": "X20 Pro", "source": "google-play"},
+    {"model": "Zen 6T", "codename": "Proton_Zen_6T", "name": "Zen 6T", "source": "google-play"},
+    {"model": "Zen 6T+", "codename": "Proton_Zen_6T_Plus", "name": "Zen 6T+", "source": "google-play"}
+  ]
+}

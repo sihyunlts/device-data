@@ -1,0 +1,9 @@
+{
+  "brand": "Jam",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "jagalchi", "name": "JAM", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "JAM", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "JAM", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "JAM", "source": "google-play"}
+  ]
+}

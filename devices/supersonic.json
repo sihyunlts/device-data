@@ -1,0 +1,32 @@
+{
+  "brand": "SUPERSONIC",
+  "devices": [
+    {"model": "SC-4009DL", "codename": "SC4009DL", "name": "SC4009DL", "source": "google-play"},
+    {"model": "SC-774KT", "codename": "SC-774KT", "name": "SC-774KT", "source": "google-play"},
+    {"model": "SC-813", "codename": "SC-813", "name": "SC-813", "source": "google-play"},
+    {"model": "SC-2109", "codename": "SC-2109", "name": "SC-2109", "source": "google-play"},
+    {"model": "SC-2110", "codename": "SC-2110", "name": "SC-2110", "source": "google-play"},
+    {"model": "SC-2110A", "codename": "SC_2110A", "name": "SC-2110A", "source": "google-play"},
+    {"model": "SC-4317BT", "codename": "SC-4317BT", "name": "SC-4317BT", "source": "google-play"},
+    {"model": "SC-5310BDL", "codename": "SC_5310BDL", "name": "SC-5310BDL", "source": "google-play"},
+    {"model": "Hatch_102S", "codename": "Hatch_102S", "name": "SC-9810", "source": "google-play"},
+    {"model": "SC-9810", "codename": "SC-9810", "name": "SC-9810", "source": "google-play"},
+    {"model": "SC_774KT", "codename": "SC_774KT", "name": "SC_774KT", "source": "google-play"},
+    {"model": "SC-779KT", "codename": "SC_779KT", "name": "SC_779KT", "source": "google-play"},
+    {"model": "SC-780KT", "codename": "SC_780KT", "name": "SC_780KT", "source": "google-play"},
+    {"model": "SC-790KT", "codename": "SC_790KT", "name": "SC_790KT", "source": "google-play"},
+    {"model": "SC_1010JBBT", "codename": "SC_1010JBBT", "name": "SC_1010JBBT", "source": "google-play"},
+    {"model": "SC-3107", "codename": "SC_3107", "name": "SC_3107", "source": "google-play"},
+    {"model": "SC-3110", "codename": "SC_3110", "name": "SC_3110", "source": "google-play"},
+    {"model": "SC-4107", "codename": "SC_4107", "name": "SC_4107", "source": "google-play"},
+    {"model": "SC-4110", "codename": "SC_4110", "name": "SC_4110", "source": "google-play"},
+    {"model": "SC_4317", "codename": "SC_4317", "name": "SC_4317", "source": "google-play"},
+    {"model": "SC_4317BT", "codename": "SC_4317BT", "name": "SC_4317BT", "source": "google-play"},
+    {"model": "SC-5107", "codename": "SC_5107", "name": "SC_5107", "source": "google-play"},
+    {"model": "SC-5110", "codename": "SC_5110", "name": "SC_5110", "source": "google-play"},
+    {"model": "2K US Smart TV", "codename": "mateo", "name": "Smart TV", "source": "google-play"},
+    {"model": "SUPERSONIC 2K Smart TV", "codename": "kanda", "name": "Smart TV", "source": "google-play"},
+    {"model": "TAB7091", "codename": "TAB7091", "name": "TAB7091", "source": "google-play"},
+    {"model": "SUPERSONIC UHD Android TV", "codename": "yeongdeungpo", "name": "USA", "source": "google-play"}
+  ]
+}

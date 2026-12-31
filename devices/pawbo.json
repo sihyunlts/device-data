@@ -1,0 +1,10 @@
+{
+  "brand": "PAWBO",
+  "devices": [
+    {"model": "Max12", "codename": "Max12", "name": "Max12", "source": "google-play"},
+    {"model": "T13", "codename": "T13", "name": "T13", "source": "google-play"},
+    {"model": "Tab-T8", "codename": "Tab-T8", "name": "Tab-T8", "source": "google-play"},
+    {"model": "Tab-T13", "codename": "Tab-T13", "name": "Tab-T13", "source": "google-play"},
+    {"model": "Tab M12", "codename": "Tab_M12", "name": "Tab_M12", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Orange TV",
+  "devices": [
+    {"model": "KSTB6130", "codename": "KSTB6130", "name": "Descodificador Orange TV", "source": "google-play"},
+    {"model": "KSTB7259", "codename": "KSTB7259", "name": "Descodificador Orange TV", "source": "google-play"}
+  ]
+}

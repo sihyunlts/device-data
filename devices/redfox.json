@@ -1,0 +1,9 @@
+{
+  "brand": "redfox",
+  "devices": [
+    {"model": "P11-6128H", "codename": "P11", "name": "P11", "source": "google-play"},
+    {"model": "Valuer_V8", "codename": "Valuer_V8", "name": "Valuer_V8", "source": "google-play"},
+    {"model": "R10X", "codename": "Wizpad_Valuer_R10X", "name": "Wizpad_Valuer_R10X", "source": "google-play"},
+    {"model": "Wizpad_Valuer_V8", "codename": "wvv832", "name": "Wizpad_Valuer_V8", "source": "google-play"}
+  ]
+}

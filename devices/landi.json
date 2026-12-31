@@ -1,0 +1,18 @@
+{
+  "brand": "LANDI",
+  "devices": [
+    {"model": "C20 Plus", "codename": "C20Plus-G-00", "name": "C20PlusN00", "source": "google-play"},
+    {"model": "C20Pro", "codename": "AN-LFC", "name": "C20Pro", "source": "google-play"},
+    {"model": "C20Pro", "codename": "C20Pro-G-00", "name": "C20ProN00", "source": "google-play"},
+    {"model": "C20ProSE", "codename": "AN-LFC", "name": "C20ProSE", "source": "google-play"},
+    {"model": "K20 Pro", "codename": "K20Pro-G-00", "name": "K20ProN00", "source": "google-play"},
+    {"model": "M10SE", "codename": "M10SE", "name": "M10SE", "source": "google-play"},
+    {"model": "M20", "codename": "M20", "name": "M20", "source": "google-play"},
+    {"model": "M20 Plus", "codename": "M20Plus-G-00", "name": "M20PlusN00", "source": "google-play"},
+    {"model": "M20SE", "codename": "M20SE", "name": "M20SE", "source": "google-play"},
+    {"model": "M50SE", "codename": "M50SE-G-00", "name": "M50SEN00", "source": "google-play"},
+    {"model": "P9", "codename": "P9", "name": "P9", "source": "google-play"},
+    {"model": "P30 Tablet", "codename": "P30T-G-00", "name": "P30TN00", "source": "google-play"},
+    {"model": "Pad6plus", "codename": "Pad6plus", "name": "Pad6plus", "source": "google-play"}
+  ]
+}

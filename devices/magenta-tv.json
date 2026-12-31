@@ -1,0 +1,8 @@
+{
+  "brand": "Magenta TV",
+  "devices": [
+    {"model": "MagentaTV ONE", "codename": "HY44G", "name": "MagentaTV ONE", "source": "google-play"},
+    {"model": "TV Box", "codename": "HY44G", "name": "TV Box", "source": "google-play"},
+    {"model": "TV Box", "codename": "HY44G", "name": "TV box", "source": "google-play"}
+  ]
+}

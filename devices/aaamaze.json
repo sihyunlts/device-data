@@ -1,0 +1,7 @@
+{
+  "brand": "AAAmaze",
+  "devices": [
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"}
+  ]
+}

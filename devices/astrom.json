@@ -1,0 +1,6 @@
+{
+  "brand": "Astrom",
+  "devices": [
+    {"model": "AST707G", "codename": "AST707G", "name": "AST707G", "source": "google-play"}
+  ]
+}

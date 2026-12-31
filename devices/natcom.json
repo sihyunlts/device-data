@@ -1,0 +1,6 @@
+{
+  "brand": "Natcom",
+  "devices": [
+    {"model": "X1LTE", "codename": "X1LTE", "name": "X1LTE", "source": "google-play"}
+  ]
+}

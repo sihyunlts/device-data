@@ -1,0 +1,10 @@
+{
+  "brand": "Vizmo",
+  "devices": [
+    {"model": "VIZ070TAB711", "codename": "VIZ070TAB711", "name": "VIZ070TAB711", "source": "google-play"},
+    {"model": "VIZ070TAB811BLU", "codename": "VIZ070TAB811BLU", "name": "VIZ070TAB811BLU", "source": "google-play"},
+    {"model": "VIZ070TAB811PNK", "codename": "VIZ070TAB811PNK", "name": "VIZ070TAB811PNK", "source": "google-play"},
+    {"model": "VIZ101TAB711", "codename": "VIZ101TAB711", "name": "VIZ101TAB711", "source": "google-play"},
+    {"model": "VIZ101TAB811BLK", "codename": "VIZ101TAB811BLK", "name": "VIZ101TAB811BLK", "source": "google-play"}
+  ]
+}

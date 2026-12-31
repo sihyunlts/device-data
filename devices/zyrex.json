@@ -1,0 +1,20 @@
+{
+  "brand": "zyrex",
+  "devices": [
+    {"model": "ZPad", "codename": "ZPad_10", "name": "ZPad_10", "source": "google-play"},
+    {"model": "ZT216_1", "codename": "ZT216_1", "name": "ZT216_1", "source": "google-play"},
+    {"model": "ZT216_2", "codename": "ZT216_2", "name": "ZT216_2", "source": "google-play"},
+    {"model": "ZT216_3", "codename": "ZT216_3", "name": "ZT216_3", "source": "google-play"},
+    {"model": "ZT216_4", "codename": "ZT216_4", "name": "ZT216_4", "source": "google-play"},
+    {"model": "ZT216_5", "codename": "ZT216_5", "name": "ZT216_5", "source": "google-play"},
+    {"model": "ZT216_17", "codename": "ZT216_17", "name": "ZT216_17", "source": "google-play"},
+    {"model": "ZT216_19", "codename": "ZT216_19", "name": "ZT216_19", "source": "google-play"},
+    {"model": "ZT216_23", "codename": "ZT216_23", "name": "ZT216_23", "source": "google-play"},
+    {"model": "ZT8332_1", "codename": "ZT8332_1", "name": "ZT8332_1", "source": "google-play"},
+    {"model": "ZT8332_2", "codename": "ZT8332_2", "name": "ZT8332_2", "source": "google-play"},
+    {"model": "ZT 216", "codename": "ZT_216", "name": "ZT 216", "source": "google-play"},
+    {"model": "ZT_216", "codename": "ZT_216", "name": "ZT_216", "source": "google-play"},
+    {"model": "ZT216_7", "codename": "ZT216_7", "name": "zyrex", "source": "google-play"},
+    {"model": "ZA833", "codename": "ZA833", "name": "Zyrex  ZA833", "source": "google-play"}
+  ]
+}

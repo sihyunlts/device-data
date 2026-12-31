@@ -1,0 +1,15 @@
+{
+  "brand": "Gear Mobile",
+  "devices": [
+    {"model": "1008S", "codename": "Feel_1008S", "name": "Feel_1008S", "source": "google-play"},
+    {"model": "Feel_7013N", "codename": "Feel_7013N", "name": "Feel_7013N", "source": "google-play"},
+    {"model": "8002N", "codename": "Feel_8002N", "name": "Feel_8002N", "source": "google-play"},
+    {"model": "Gear_PRO", "codename": "Gear_PRO", "name": "Gear_PRO", "source": "google-play"},
+    {"model": "Gear_PRO2", "codename": "Gear_PRO2", "name": "Gear_PRO2", "source": "google-play"},
+    {"model": "GM7", "codename": "GM7", "name": "GM7", "source": "google-play"},
+    {"model": "GM10", "codename": "GM10", "name": "GM10", "source": "google-play"},
+    {"model": "GM30", "codename": "GM30", "name": "GM30", "source": "google-play"},
+    {"model": "Space", "codename": "Space", "name": "Space", "source": "google-play"},
+    {"model": "Space_Pro", "codename": "Space_Pro", "name": "Space_Pro", "source": "google-play"}
+  ]
+}

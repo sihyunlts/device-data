@@ -1,0 +1,6 @@
+{
+  "brand": "Uphone",
+  "devices": [
+    {"model": "SPURT R3", "codename": "SPURT_R3", "name": "SPURT R3", "source": "google-play"}
+  ]
+}

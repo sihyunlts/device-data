@@ -1,0 +1,14 @@
+{
+  "brand": "Logic Instrument",
+  "devices": [
+    {"model": "FieldBook_E1", "codename": "FieldBook_E1", "name": "FieldBook E1", "source": "google-play"},
+    {"model": "Logic Instrument Fieldbook F1", "codename": "lifbf1", "name": "Fieldbook F1", "source": "google-play"},
+    {"model": "Logic Instrument Fieldbook F53", "codename": "lifbf53", "name": "Fieldbook F53", "source": "google-play"},
+    {"model": "Logic Instrument Fieldbook K80", "codename": "lifbk80", "name": "Fieldbook K80", "source": "google-play"},
+    {"model": "Logic Instrument Fieldbook F57", "codename": "lifb57", "name": "Logic Instrument Fieldbook 57", "source": "google-play"},
+    {"model": "Logic Instrument Fieldbook KS80", "codename": "lifbks80", "name": "Logic Instrument Fieldbook KS80", "source": "google-play"},
+    {"model": "Logic Instrument Fieldbook N80", "codename": "lifbn80", "name": "Logic Instrument Fieldbook N80", "source": "google-play"},
+    {"model": "Logic Instrument Fieldbook N101", "codename": "lifbn101", "name": "Logic Instrument Fieldbook N101", "source": "google-play"},
+    {"model": "Logic Instrument Fieldbook N101G2", "codename": "lifbn101g2", "name": "Logic Instrument Fieldbook N101G2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "EPIC",
+  "devices": [
+    {"model": "EPIC 2K Android TV", "codename": "martin", "name": "EPIC 2K Android TV", "source": "google-play"},
+    {"model": "EPIC Android TV", "codename": "patrick", "name": "Guatemala/Honduras", "source": "google-play"},
+    {"model": "EPIC Android TV", "codename": "martin", "name": "martin", "source": "google-play"}
+  ]
+}

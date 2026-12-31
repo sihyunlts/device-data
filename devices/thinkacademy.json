@@ -1,0 +1,6 @@
+{
+  "brand": "ThinkAcademy",
+  "devices": [
+    {"model": "T100", "codename": "T100", "name": "T100", "source": "google-play"}
+  ]
+}

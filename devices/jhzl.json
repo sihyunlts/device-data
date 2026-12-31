@@ -1,0 +1,7 @@
+{
+  "brand": "JHZL",
+  "devices": [
+    {"model": "J101", "codename": "J101", "name": "J101", "source": "google-play"},
+    {"model": "J101-EEA", "codename": "J101-EEA", "name": "J101-EEA", "source": "google-play"}
+  ]
+}

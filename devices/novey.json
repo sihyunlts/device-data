@@ -1,0 +1,7 @@
+{
+  "brand": "Novey",
+  "devices": [
+    {"model": "Alpha A16", "codename": "Alpha_A16", "name": "Alpha A16", "source": "google-play"},
+    {"model": "Pro K10", "codename": "Pro_K10", "name": "Pro_K10", "source": "google-play"}
+  ]
+}

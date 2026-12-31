@@ -1,0 +1,8 @@
+{
+  "brand": "Conti",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "stanford", "name": "CONTI", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "CONTI", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "CONTI", "source": "google-play"}
+  ]
+}

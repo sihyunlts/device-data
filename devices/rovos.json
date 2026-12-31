@@ -1,0 +1,8 @@
+{
+  "brand": "Rovos",
+  "devices": [
+    {"model": "R-TP10", "codename": "R-TP10", "name": "R-TP10", "source": "google-play"},
+    {"model": "R-TP10", "codename": "R-TP10", "name": "R-TP10_EEA", "source": "google-play"},
+    {"model": "R-TP10", "codename": "R-TP10", "name": "R-TP10_US", "source": "google-play"}
+  ]
+}

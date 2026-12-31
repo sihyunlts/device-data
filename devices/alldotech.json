@@ -1,0 +1,7 @@
+{
+  "brand": "ALLDOTECH",
+  "devices": [
+    {"model": "ATR08AT", "codename": "ATR08AT", "name": "ATR08AT", "source": "google-play"},
+    {"model": "ATR10AT", "codename": "ATR10AT", "name": "ATR10AT", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "brand": "Vertu",
+  "devices": [
+    {"model": "Aster", "codename": "alexa", "name": "Aster", "source": "google-play"},
+    {"model": "ASTER P", "codename": "ASTER_P", "name": "ASTER  P", "source": "google-play"},
+    {"model": "Aster T", "codename": "alexa", "name": "Aster T", "source": "google-play"},
+    {"model": "Constellation V", "codename": "gambit", "name": "Constellation V", "source": "google-play"},
+    {"model": "CONSTELLATION X", "codename": "tron", "name": "Constellation X", "source": "google-play"},
+    {"model": "VTL-202302", "codename": "VTL-202302", "name": "METAFLIP", "source": "google-play"},
+    {"model": "VTL-202301", "codename": "VTL-202301", "name": "METAVERTU 2", "source": "google-play"},
+    {"model": "Signature Touch", "codename": "odin", "name": "Signature Touch", "source": "google-play"},
+    {"model": "Signature Touch", "codename": "titan", "name": "Signature Touch", "source": "google-play"},
+    {"model": "Signature Touch L", "codename": "titan", "name": "Signature Touch", "source": "google-play"},
+    {"model": "VERTU Ti", "codename": "hermione", "name": "Ti", "source": "google-play"},
+    {"model": "VTL-202403", "codename": "VTL-202403", "name": "VERTU AGENT Q", "source": "google-play"},
+    {"model": "VTL-202101", "codename": "VTL-202101", "name": "VTL-202101", "source": "google-play"},
+    {"model": "VTL-202201", "codename": "VTL-202201", "name": "VTL-202201", "source": "google-play"}
+  ]
+}

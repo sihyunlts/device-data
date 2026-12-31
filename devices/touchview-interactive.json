@@ -1,0 +1,9 @@
+{
+  "brand": "Touchview Interactive",
+  "devices": [
+    {"model": "TouchView Companion", "codename": "TouchView_Companion", "name": "SD_ODMGM02", "source": "google-play"},
+    {"model": "TouchView_Gen6", "codename": "TouchView_Gen6", "name": "TouchView_Gen6", "source": "google-play"},
+    {"model": "TV_G5UPGRADE", "codename": "TV_G5UPGRADE", "name": "Touchview_Interactive", "source": "google-play"},
+    {"model": "TVULTRA98_G5", "codename": "TVULTRA98_G5", "name": "TVULTRA98_G5", "source": "google-play"}
+  ]
+}

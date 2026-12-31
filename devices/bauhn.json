@@ -1,0 +1,16 @@
+{
+  "brand": "Bauhn",
+  "devices": [
+    {"model": "4K AI Smart TV", "codename": "gangbyeon", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "AIBTAB7-1125", "codename": "ATAB7-0125", "name": "ATAB7-0125", "source": "google-play"},
+    {"model": "ATAB7-0125", "codename": "ATAB7-0125", "name": "ATAB7-0125", "source": "google-play"},
+    {"model": "ATAB10-1224", "codename": "ATAB10-1224", "name": "ATAB10-1224", "source": "google-play"},
+    {"model": "Bauhn Android TV 2K", "codename": "nippori", "name": "Australia", "source": "google-play"},
+    {"model": "BAUHN4KAndroidTV", "codename": "shilin", "name": "BAUHN", "source": "google-play"},
+    {"model": "BAUHN 2K Android TV", "codename": "komagome", "name": "Bauhn", "source": "google-play"},
+    {"model": "BAUHN 4K Android TV", "codename": "bangbae", "name": "BAUHN", "source": "google-play"},
+    {"model": "Tempo Android TV", "codename": "hanyang", "name": "Bauhn android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"}
+  ]
+}

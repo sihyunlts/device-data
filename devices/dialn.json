@@ -1,0 +1,33 @@
+{
+  "brand": "DIALN",
+  "devices": [
+    {"model": "G10", "codename": "G10", "name": "G10", "source": "google-play"},
+    {"model": "G65", "codename": "G65", "name": "G65", "source": "google-play"},
+    {"model": "G68", "codename": "G68", "name": "G68", "source": "google-play"},
+    {"model": "Neo", "codename": "Neo", "name": "Neo", "source": "google-play"},
+    {"model": "Neo", "codename": "NeoA", "name": "Neo", "source": "google-play"},
+    {"model": "NEO2024", "codename": "NEO2024", "name": "NEO2024", "source": "google-play"},
+    {"model": "Nova", "codename": "Nova", "name": "Nova", "source": "google-play"},
+    {"model": "Nova", "codename": "NovaA", "name": "Nova", "source": "google-play"},
+    {"model": "NOVA2024", "codename": "NOVA2024", "name": "NOVA2024", "source": "google-play"},
+    {"model": "S8", "codename": "S8", "name": "S8", "source": "google-play"},
+    {"model": "S10", "codename": "S10", "name": "S10", "source": "google-play"},
+    {"model": "X8G", "codename": "X8G", "name": "X8G", "source": "google-play"},
+    {"model": "X8 PRO", "codename": "X8PRO", "name": "X8PRO", "source": "google-play"},
+    {"model": "X8ULTRA", "codename": "X8ULTRA", "name": "X8ULTRA", "source": "google-play"},
+    {"model": "X10 Pulse", "codename": "X10_Pulse", "name": "X10 Pulse", "source": "google-play"},
+    {"model": "X10G", "codename": "X10G", "name": "X10G", "source": "google-play"},
+    {"model": "X10ULTRA", "codename": "X10ULTRA", "name": "X10ULTRA", "source": "google-play"},
+    {"model": "X62", "codename": "X62", "name": "X62", "source": "google-play"},
+    {"model": "X62", "codename": "X62A", "name": "X62", "source": "google-play"},
+    {"model": "X62", "codename": "X62B", "name": "X62", "source": "google-play"},
+    {"model": "X62", "codename": "X62C", "name": "X62", "source": "google-play"},
+    {"model": "X62S", "codename": "X62S", "name": "X62S", "source": "google-play"},
+    {"model": "X65", "codename": "X65", "name": "X65", "source": "google-play"},
+    {"model": "X65", "codename": "X65A", "name": "X65", "source": "google-play"},
+    {"model": "X65", "codename": "X65B", "name": "X65", "source": "google-play"},
+    {"model": "X65", "codename": "X65C", "name": "X65", "source": "google-play"},
+    {"model": "X68", "codename": "X68", "name": "X68", "source": "google-play"},
+    {"model": "X68", "codename": "X68B", "name": "X68", "source": "google-play"}
+  ]
+}

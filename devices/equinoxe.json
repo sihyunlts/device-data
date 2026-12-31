@@ -1,0 +1,7 @@
+{
+  "brand": "EQUINOXE",
+  "devices": [
+    {"model": "SE 2K Android Monitor", "codename": "martin", "name": "Europe", "source": "google-play"},
+    {"model": "SE 2K Google TV", "codename": "dongnae", "name": "SE 2K Google TV", "source": "google-play"}
+  ]
+}

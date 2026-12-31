@@ -1,0 +1,6 @@
+{
+  "brand": "T-Mobile-CZ-Telekom-SK",
+  "devices": [
+    {"model": "TV Box", "codename": "HY44G", "name": "TV Box HY4403", "source": "google-play"}
+  ]
+}

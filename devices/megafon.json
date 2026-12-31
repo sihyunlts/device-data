@@ -1,0 +1,13 @@
+{
+  "brand": "MegaFon",
+  "devices": [
+    {"model": "KM8-ATV-MF", "codename": "MF8_ATV", "name": "KM8-ATV-MF", "source": "google-play"},
+    {"model": "MegaFon Login 3", "codename": "MFLogin3", "name": "Login 3", "source": "google-play"},
+    {"model": "MFLogin3T", "codename": "MFLogin3T", "name": "MFLogin3T", "source": "google-play"},
+    {"model": "MFLoginPh", "codename": "MFLoginPh", "name": "MFLoginPh", "source": "google-play"},
+    {"model": "ALCATEL ONE TOUCH 7030R", "codename": "Viper_LTE", "name": "MS4B", "source": "google-play"},
+    {"model": "ALCATEL ONE TOUCH 7030Y", "codename": "Viper_LTE", "name": "MS4B", "source": "google-play"},
+    {"model": "MS4B", "codename": "Viper_LTE", "name": "MS4B", "source": "google-play"},
+    {"model": "MT3A", "codename": "MT3A", "name": "MT3A", "source": "google-play"}
+  ]
+}

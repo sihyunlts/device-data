@@ -1,0 +1,15 @@
+{
+  "brand": "Inco",
+  "devices": [
+    {"model": "Bloom4", "codename": "Bloom4", "name": "Bloom4", "source": "google-play"},
+    {"model": "Colossus_4", "codename": "Colossus_4", "name": "Colossus_4", "source": "google-play"},
+    {"model": "eco_s", "codename": "eco_s", "name": "eco_s", "source": "google-play"},
+    {"model": "Flex-3", "codename": "Flex-3", "name": "Flex-3", "source": "google-play"},
+    {"model": "HORIZON", "codename": "HORIZON", "name": "Horizon", "source": "google-play"},
+    {"model": "Horizon +", "codename": "Horizon", "name": "Horizon +", "source": "google-play"},
+    {"model": "Horizon_S", "codename": "Horizon_S", "name": "Horizon_S", "source": "google-play"},
+    {"model": "MATTER", "codename": "MATTER", "name": "MATTER", "source": "google-play"},
+    {"model": "MINI", "codename": "MINI", "name": "MINI", "source": "google-play"},
+    {"model": "Rouge1", "codename": "Rouge1", "name": "Rouge1", "source": "google-play"}
+  ]
+}

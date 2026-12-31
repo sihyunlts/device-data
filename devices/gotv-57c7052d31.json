@@ -1,0 +1,9 @@
+{
+  "brand": "GOtv",
+  "devices": [
+    {"model": "GO700FR", "codename": "GoFreeTV", "name": "GO700FR", "source": "google-play"},
+    {"model": "GO700FR", "codename": "GoFreeTV", "name": "GOtv S", "source": "google-play"},
+    {"model": "GO710FR", "codename": "HP4BA-GOTV", "name": "GOtv Y", "source": "google-play"},
+    {"model": "SEI600GO", "codename": "HND", "name": "SEI600GO", "source": "google-play"}
+  ]
+}

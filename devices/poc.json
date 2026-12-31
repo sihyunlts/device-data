@@ -1,0 +1,6 @@
+{
+  "brand": "POC",
+  "devices": [
+    {"model": "POC2", "codename": "CBL7509MM", "name": "POC2", "source": "google-play"}
+  ]
+}

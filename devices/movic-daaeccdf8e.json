@@ -1,0 +1,6 @@
+{
+  "brand": "Movic",
+  "devices": [
+    {"model": "MOVIC-W5", "codename": "MOVIC_W5", "name": "MOVIC_W5", "source": "google-play"}
+  ]
+}

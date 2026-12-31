@@ -1,0 +1,27 @@
+{
+  "brand": "STF Mobile",
+  "devices": [
+    {"model": "AERIAL", "codename": "STFAERIAL", "name": "AERIAL", "source": "google-play"},
+    {"model": "AERIAL PLUS", "codename": "AERIAL", "name": "AERIAL PLUS", "source": "google-play"},
+    {"model": "AURA", "codename": "AURA", "name": "AURA", "source": "google-play"},
+    {"model": "AURA PLUS", "codename": "AURA_PLUS", "name": "AURA PLUS", "source": "google-play"},
+    {"model": "aura ULTRA", "codename": "aura_ULTRA", "name": "aura ULTRA", "source": "google-play"},
+    {"model": "BLOCK_MINI", "codename": "BLOCK_MINI", "name": "BLOCK MINI", "source": "google-play"},
+    {"model": "BLOCK 3", "codename": "BLOCK_3", "name": "BLOCK_3", "source": "google-play"},
+    {"model": "BLOCK 3 mini", "codename": "BLOCK_3_mini", "name": "BLOCK_3_mini", "source": "google-play"},
+    {"model": "BLOCK GO", "codename": "BLOCK_GO", "name": "BLOCK_GO", "source": "google-play"},
+    {"model": "DUO", "codename": "DUO", "name": "DUO", "source": "google-play"},
+    {"model": "Fractal", "codename": "Fractal", "name": "Fractal", "source": "google-play"},
+    {"model": "HIT", "codename": "HIT", "name": "HIT", "source": "google-play"},
+    {"model": "HK-914581", "codename": "HK-914581", "name": "HK-914581", "source": "google-play"},
+    {"model": "ICON", "codename": "ICON", "name": "ICON", "source": "google-play"},
+    {"model": "IO", "codename": "IO", "name": "IO", "source": "google-play"},
+    {"model": "Joy Pro", "codename": "Joy_Pro", "name": "Joy Pro", "source": "google-play"},
+    {"model": "NATIVO", "codename": "NATIVO", "name": "NATIVO", "source": "google-play"},
+    {"model": "Origins Pro", "codename": "Origins_Pro", "name": "Origins Pro", "source": "google-play"},
+    {"model": "ST-919975", "codename": "ST-919975", "name": "ST-919975", "source": "google-play"},
+    {"model": "ST-922081", "codename": "ST-922081", "name": "ST-922081", "source": "google-play"},
+    {"model": "ST-922098", "codename": "ST-922098", "name": "ST-922098", "source": "google-play"},
+    {"model": "Block", "codename": "Block", "name": "STF-BLOCK", "source": "google-play"}
+  ]
+}

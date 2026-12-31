@@ -1,0 +1,6 @@
+{
+  "brand": "TVS-E",
+  "devices": [
+    {"model": "TVSE-HS65-5G", "codename": "tvse_hs65_5g", "name": "HS65-5G", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "VIVIMAGE",
+  "devices": [
+    {"model": "E8", "codename": "E8", "name": "E8", "source": "google-play"},
+    {"model": "VIVIMAGE_A10", "codename": "VIVIMAGE_A10", "name": "VIVIMAGE_A10", "source": "google-play"},
+    {"model": "VIVIMAGE_A10_EEA", "codename": "VIVIMAGE_A10_EEA", "name": "VIVIMAGE_A10_EEA", "source": "google-play"},
+    {"model": "E10", "codename": "E10", "name": "VIVIMAGE_E10", "source": "google-play"},
+    {"model": "E10_EEA", "codename": "E10", "name": "VIVIMAGE_E10_EEA", "source": "google-play"},
+    {"model": "VIVIMAGE_E11", "codename": "E11", "name": "VIVIMAGE_E11", "source": "google-play"}
+  ]
+}

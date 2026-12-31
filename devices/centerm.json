@@ -1,0 +1,8 @@
+{
+  "brand": "Centerm",
+  "devices": [
+    {"model": "CTA Q7", "codename": "SmartPOS", "name": "CTA Q7", "source": "google-play"},
+    {"model": "K6", "codename": "K6", "name": "K6", "source": "google-play"},
+    {"model": "Q7", "codename": "Q7", "name": "Q7", "source": "google-play"}
+  ]
+}

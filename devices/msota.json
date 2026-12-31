@@ -1,0 +1,9 @@
+{
+  "brand": "MSota",
+  "devices": [
+    {"model": "Nobby S400", "codename": "Nobby_S400", "name": "Nobby S400", "source": "google-play"},
+    {"model": "Nobby S500", "codename": "Nobby_S500", "name": "Nobby S500", "source": "google-play"},
+    {"model": "Nobby X800", "codename": "Nobby_X800", "name": "Nobby X800", "source": "google-play"},
+    {"model": "Nobby X800 Pro", "codename": "Nobby_X800_Pro", "name": "Nobby X800 Pro", "source": "google-play"}
+  ]
+}

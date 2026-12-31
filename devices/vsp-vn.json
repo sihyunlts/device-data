@@ -1,0 +1,11 @@
+{
+  "brand": "VSP(VN)",
+  "devices": [
+    {"model": "VSP AndroidTV", "codename": "barking", "name": "VSP AndroidTV", "source": "google-play"},
+    {"model": "VSP AndroidTV", "codename": "beaudry", "name": "VSP AndroidTV", "source": "google-play"},
+    {"model": "VSP Google TV", "codename": "alken", "name": "VSP Google TV", "source": "google-play"},
+    {"model": "VSP Google TV", "codename": "surface", "name": "VSP Google TV", "source": "google-play"},
+    {"model": "VSP Google TV 4K M5", "codename": "dounam", "name": "VSP Google TV 4K M5", "source": "google-play"},
+    {"model": "VSP Google TV P", "codename": "surface", "name": "VSP Google TV P", "source": "google-play"}
+  ]
+}

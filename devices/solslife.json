@@ -1,0 +1,6 @@
+{
+  "brand": "SOLSLife",
+  "devices": [
+    {"model": "RRS12", "codename": "RRS12", "name": "RRS12", "source": "google-play"}
+  ]
+}

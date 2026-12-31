@@ -1,0 +1,23 @@
+{
+  "brand": "ENV(EC)",
+  "devices": [
+    {"model": "17 PRO MAX", "codename": "17_PRO_MAX", "name": "17 PRO MAX", "source": "google-play"},
+    {"model": "A18", "codename": "A18", "name": "A18", "source": "google-play"},
+    {"model": "A20", "codename": "A20", "name": "A20", "source": "google-play"},
+    {"model": "ENV 18 Ultra", "codename": "ENV_18_Ultra", "name": "ENV 18 Ultra", "source": "google-play"},
+    {"model": "ENV 17 PRO", "codename": "ENV_17_PRO", "name": "ENV_17_PRO", "source": "google-play"},
+    {"model": "ENV_Kidz_8", "codename": "ENV_Kidz_8", "name": "ENV_Kidz_8", "source": "google-play"},
+    {"model": "ENV Kidz 10", "codename": "ENV_Kidz_10", "name": "ENV_Kidz_10", "source": "google-play"},
+    {"model": "ENV_note_20", "codename": "ENV_note_20", "name": "ENV_note_20", "source": "google-play"},
+    {"model": "ENV NOTE X", "codename": "ENV_NOTE_X", "name": "ENV_NOTE_X", "source": "google-play"},
+    {"model": "ENV PAD 17 PRO", "codename": "ENV_PAD_17_PRO", "name": "ENV_PAD_17_PRO", "source": "google-play"},
+    {"model": "ENV PAD PRO", "codename": "ENV_PAD_PRO", "name": "ENV_PAD_PRO", "source": "google-play"},
+    {"model": "ENV_PAD_PRO_XS", "codename": "ENV_PAD_PRO_XS", "name": "ENV_PAD_PRO_XS", "source": "google-play"},
+    {"model": "ENV Spartan GT99", "codename": "ENV_Spartan_GT99", "name": "ENV_Spartan_GT99", "source": "google-play"},
+    {"model": "ENV_TAB_Go", "codename": "ENV_TAB_Go", "name": "ENV_TAB_Go", "source": "google-play"},
+    {"model": "ENV_TAB_Go_Pro", "codename": "ENV_TAB_Go_Pro", "name": "ENV_TAB_Go_Pro", "source": "google-play"},
+    {"model": "ENV TAB Pro Max", "codename": "ENV_TAB_Pro_Max", "name": "ENV_TAB_Pro_Max", "source": "google-play"},
+    {"model": "NEO PRO MAX", "codename": "NEO_PRO_MAX", "name": "NEO PRO MAX", "source": "google-play"},
+    {"model": "note 16", "codename": "note_16", "name": "note 16", "source": "google-play"}
+  ]
+}

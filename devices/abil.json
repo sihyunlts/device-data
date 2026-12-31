@@ -1,0 +1,6 @@
+{
+  "brand": "ABIL",
+  "devices": [
+    {"model": "A8", "codename": "A8", "name": "A8", "source": "google-play"}
+  ]
+}

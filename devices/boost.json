@@ -1,0 +1,18 @@
+{
+  "brand": "Boost",
+  "devices": [
+    {"model": "Cabana", "codename": "Cabana", "name": "Cabana", "source": "google-play"},
+    {"model": "Cabana", "codename": "Cabana_D001", "name": "Cabana", "source": "google-play"},
+    {"model": "MoovaShuffle", "codename": "MoovaShuffle", "name": "Moova Shuffle", "source": "google-play"},
+    {"model": "Moova-Soul", "codename": "Moova-Soul", "name": "Moova Soul", "source": "google-play"},
+    {"model": "Pulse Glide", "codename": "PulseGlide", "name": "Pulse Glide", "source": "google-play"},
+    {"model": "Jive", "codename": "Jive", "name": "Pulse Jive", "source": "google-play"},
+    {"model": "Power", "codename": "Power", "name": "Pulse Power", "source": "google-play"},
+    {"model": "Pulse Retro", "codename": "M450B", "name": "Pulse Retro", "source": "google-play"},
+    {"model": "Pulse Sky", "codename": "Y551B", "name": "Pulse Sky", "source": "google-play"},
+    {"model": "Shaker-Slim", "codename": "Shaker-Slim", "name": "Shaker-Slim", "source": "google-play"},
+    {"model": "ShakerBeat", "codename": "ShakerBeat", "name": "ShakerBeat", "source": "google-play"},
+    {"model": "StrikaPlay", "codename": "StrikaPlay", "name": "StrikaPlay", "source": "google-play"},
+    {"model": "X4503", "codename": "X4503", "name": "X4503", "source": "google-play"}
+  ]
+}

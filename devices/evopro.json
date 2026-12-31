@@ -1,0 +1,8 @@
+{
+  "brand": "EVOPRO",
+  "devices": [
+    {"model": "EVO Force Pro", "codename": "SEID00BEV", "name": "EVO Force Pro", "source": "google-play"},
+    {"model": "EVO Fuse Pro", "codename": "SEID00DEV", "name": "EVO Fuse Pro", "source": "google-play"},
+    {"model": "EVOPRO", "codename": "SEI500EV", "name": "EVOPRO", "source": "google-play"}
+  ]
+}

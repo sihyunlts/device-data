@@ -1,0 +1,7 @@
+{
+  "brand": "Telego",
+  "devices": [
+    {"model": "F8", "codename": "F8", "name": "F8", "source": "google-play"},
+    {"model": "F10", "codename": "F10", "name": "F10", "source": "google-play"}
+  ]
+}

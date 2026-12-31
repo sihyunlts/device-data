@@ -1,0 +1,7 @@
+{
+  "brand": "Lenco",
+  "devices": [
+    {"model": "LENCO 4K smart TV", "codename": "sepolia", "name": "Israel", "source": "google-play"},
+    {"model": "Lenovo TB-8506N", "codename": "TB-8506N", "name": "Lenovo Tab K8", "source": "google-play"}
+  ]
+}

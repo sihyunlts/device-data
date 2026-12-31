@@ -1,0 +1,14 @@
+{
+  "brand": "Yasin",
+  "devices": [
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "YASIN", "source": "google-play"},
+    {"model": "YASIN 2K Android TV", "codename": "komagome", "name": "YASIN", "source": "google-play"},
+    {"model": "YASIN 4K Android TV", "codename": "bangbae", "name": "Yasin", "source": "google-play"},
+    {"model": "YASIN 2K G Smart TV", "codename": "umeda", "name": "YASIN 2K G Smart TV", "source": "google-play"},
+    {"model": "YASIN 2K TV", "codename": "shinagawa", "name": "YASIN 2K TV", "source": "google-play"},
+    {"model": "YASIN 4K G Smart TV", "codename": "SW6H", "name": "YASIN 4K G Smart TV", "source": "google-play"},
+    {"model": "YASIN 4K G Smart TV FF", "codename": "SW6H", "name": "YASIN 4K G Smart TV FF", "source": "google-play"},
+    {"model": "Yasin Android TV", "codename": "SW4H", "name": "Yasin Android TV", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Nordalp",
+  "devices": [
+    {"model": "NX21EE", "codename": "Condor-Pro", "name": "Nordalp-X21-Pro", "source": "google-play"},
+    {"model": "X6 Pro", "codename": "raptor", "name": "X6 Pro", "source": "google-play"}
+  ]
+}

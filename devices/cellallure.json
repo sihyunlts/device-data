@@ -1,0 +1,13 @@
+{
+  "brand": "CellAllure",
+  "devices": [
+    {"model": "BIENESTAR_SMART", "codename": "BIENESTAR_SMART", "name": "BIENESTAR_SMART", "source": "google-play"},
+    {"model": "Cool Duo", "codename": "Cool_Duo", "name": "Cool Duo", "source": "google-play"},
+    {"model": "Cool_Extreme_2", "codename": "Cool_Extreme_2", "name": "Cool_Extreme_2", "source": "google-play"},
+    {"model": "Earn", "codename": "Earn", "name": "Earn", "source": "google-play"},
+    {"model": "Earn2 CL", "codename": "Earn2_CL", "name": "Earn2_CL", "source": "google-play"},
+    {"model": "Fashion2Plus", "codename": "Fashion2Plus", "name": "Fashion2Plus", "source": "google-play"},
+    {"model": "Fashion C", "codename": "Fashion_C", "name": "Fashion_C", "source": "google-play"},
+    {"model": "Miracle_Y", "codename": "Miracle_Y", "name": "Miracle_Y", "source": "google-play"}
+  ]
+}

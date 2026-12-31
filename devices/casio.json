@@ -1,0 +1,18 @@
+{
+  "brand": "Casio",
+  "devices": [
+    {"model": "DT-X400", "codename": "dtx400", "name": "DT-X400", "source": "google-play"},
+    {"model": "DT-X400R", "codename": "dtx400r", "name": "DT-X400R", "source": "google-play"},
+    {"model": "DT-X400/X450", "codename": "dtx450", "name": "dtx450", "source": "google-play"},
+    {"model": "ET-L10", "codename": "ET-L10", "name": "ET-L10", "source": "google-play"},
+    {"model": "GSW-H1000", "codename": "tai", "name": "GSW-H1000", "source": "google-play"},
+    {"model": "IT-G400", "codename": "itg400", "name": "IT-G400", "source": "google-play"},
+    {"model": "IT-G650", "codename": "itg650", "name": "IT-G650", "source": "google-play"},
+    {"model": "IT-G600", "codename": "itg600", "name": "itg600", "source": "google-play"},
+    {"model": "CASIO WSD-F10", "codename": "koi", "name": "Smart Outdoor Watch WSD-F10", "source": "google-play"},
+    {"model": "CASIO WSD-F20", "codename": "ayu", "name": "WSD-F20", "source": "google-play"},
+    {"model": "CASIO WSD-F20S", "codename": "ayu", "name": "WSD-F20", "source": "google-play"},
+    {"model": "WSD-F21HR", "codename": "medaka", "name": "WSD-F21HR", "source": "google-play"},
+    {"model": "WSD-F30", "codename": "kingyo", "name": "WSD-F30", "source": "google-play"}
+  ]
+}

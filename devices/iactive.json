@@ -1,0 +1,8 @@
+{
+  "brand": "IACTIVE",
+  "devices": [
+    {"model": "W Series", "codename": "IFPD", "name": "Iactive_IFPD", "source": "google-play"},
+    {"model": "IACTIVE", "codename": "lactive_IA75", "name": "lactive_IA75", "source": "google-play"},
+    {"model": "lactive_IA75", "codename": "lactive_IA75", "name": "lactive_IA75", "source": "google-play"}
+  ]
+}

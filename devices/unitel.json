@@ -1,0 +1,17 @@
+{
+  "brand": "unitel",
+  "devices": [
+    {"model": "BOX TV 4K UNITEL NET CASA", "codename": "Unitel_B866V6-H", "name": "BOX TV 4K UNITEL NET CASA", "source": "google-play"},
+    {"model": "P45", "codename": "P45", "name": "P45", "source": "google-play"},
+    {"model": "Unitel SMART 4G II SP136", "codename": "SMART_4G_II", "name": "SMART_4G_II", "source": "google-play"},
+    {"model": "Unitel Smart III 4G SP160A", "codename": "SMART_4G_III", "name": "SMART_4G_III", "source": "google-play"},
+    {"model": "U901", "codename": "U901", "name": "U901", "source": "google-play"},
+    {"model": "U902", "codename": "U902", "name": "U902", "source": "google-play"},
+    {"model": "U903", "codename": "U903", "name": "U903", "source": "google-play"},
+    {"model": "Unitel Smart 1", "codename": "Unitel_Smart_1", "name": "Unitel_Smart_1", "source": "google-play"},
+    {"model": "UNITEL SMART 5G S25", "codename": "UNITEL_SMART_5G_S25", "name": "UNITEL_SMART_5G_S25", "source": "google-play"},
+    {"model": "UNITEL_TAB_4G_H101", "codename": "UNITEL_TAB_4G_H101", "name": "UNITEL_TAB_4G_H101", "source": "google-play"},
+    {"model": "Usmart5", "codename": "Usmart5", "name": "Usmart5", "source": "google-play"},
+    {"model": "USMART6", "codename": "USMART6", "name": "USMART6", "source": "google-play"}
+  ]
+}

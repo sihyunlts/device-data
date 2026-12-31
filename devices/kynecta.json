@@ -1,0 +1,6 @@
+{
+  "brand": "kynecta",
+  "devices": [
+    {"model": "kynecta_A10", "codename": "kynecta_A10", "name": "kynecta_A10", "source": "google-play"}
+  ]
+}

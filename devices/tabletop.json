@@ -1,0 +1,7 @@
+{
+  "brand": "Tabletop",
+  "devices": [
+    {"model": "Tabletop_T2", "codename": "Tabletop_T2", "name": "Tabletop_T2", "source": "google-play"},
+    {"model": "Tabletop_T2_2", "codename": "Tabletop_T2_2", "name": "Tabletop_T2_2", "source": "google-play"}
+  ]
+}

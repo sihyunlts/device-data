@@ -1,0 +1,6 @@
+{
+  "brand": "YSFEN",
+  "devices": [
+    {"model": "B9000", "codename": "B9000", "name": "B9000", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "ZCS(SZ)",
+  "devices": [
+    {"model": "Z91", "codename": "Z91", "name": "Z91", "source": "google-play"},
+    {"model": "Z92", "codename": "Z92", "name": "Z92", "source": "google-play"},
+    {"model": "Z92S", "codename": "Z92-S", "name": "Z92-S", "source": "google-play"},
+    {"model": "Z108", "codename": "Z108", "name": "Z108", "source": "google-play"}
+  ]
+}

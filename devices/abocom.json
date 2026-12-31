@@ -1,0 +1,6 @@
+{
+  "brand": "Abocom",
+  "devices": [
+    {"model": "A08S", "codename": "A08", "name": "A08SM", "source": "google-play"}
+  ]
+}

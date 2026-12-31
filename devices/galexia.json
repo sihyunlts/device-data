@@ -1,0 +1,6 @@
+{
+  "brand": "Galexia",
+  "devices": [
+    {"model": "GL9002", "codename": "GL9002", "name": "GL9002", "source": "google-play"}
+  ]
+}

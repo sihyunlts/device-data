@@ -1,0 +1,6 @@
+{
+  "brand": "FREESTREAM",
+  "devices": [
+    {"model": "3500", "codename": "3500", "name": "3500", "source": "google-play"}
+  ]
+}

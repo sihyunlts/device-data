@@ -1,0 +1,7 @@
+{
+  "brand": "THOMSON_KODAK",
+  "devices": [
+    {"model": "PATH_7XPRO", "codename": "LEDTV32HD", "name": "PATH_7XPRO", "source": "google-play"},
+    {"model": "PATH_UHDXANDROID", "codename": "LEDTVUHD", "name": "PATH_UHDXANDROID", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "brand": "ITOS",
+  "devices": [
+    {"model": "IC-10XT", "codename": "IC-10XT", "name": "IC-10XT", "source": "google-play"},
+    {"model": "IC_51", "codename": "IC_51", "name": "IC-51", "source": "google-play"},
+    {"model": "IC_58", "codename": "IC_58", "name": "IC-58", "source": "google-play"},
+    {"model": "IC_59", "codename": "IC_59", "name": "IC-59", "source": "google-play"},
+    {"model": "IC-62S", "codename": "IC-62S", "name": "IC-62S", "source": "google-play"},
+    {"model": "IC_51", "codename": "IC_51R", "name": "IC_51R", "source": "google-play"},
+    {"model": "IC_55", "codename": "IC_55", "name": "IC_55", "source": "google-play"},
+    {"model": "IC_56", "codename": "IC_56", "name": "IC_56_EEA", "source": "google-play"},
+    {"model": "IC_59", "codename": "IC_59", "name": "IC_59", "source": "google-play"},
+    {"model": "IC_61", "codename": "IC_61", "name": "IC_61", "source": "google-play"},
+    {"model": "IT_51", "codename": "IT_51", "name": "IT_51", "source": "google-play"}
+  ]
+}

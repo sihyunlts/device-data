@@ -1,0 +1,8 @@
+{
+  "brand": "Nobby",
+  "devices": [
+    {"model": "A200", "codename": "A200", "name": "A200", "source": "google-play"},
+    {"model": "Nobby S300", "codename": "Nobby_S300", "name": "S300", "source": "google-play"},
+    {"model": "Nobby S300 Pro", "codename": "Nobby_S300_Pro", "name": "S300 pro", "source": "google-play"}
+  ]
+}

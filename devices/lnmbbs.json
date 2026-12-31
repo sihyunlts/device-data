@@ -1,0 +1,24 @@
+{
+  "brand": "LNMBBS",
+  "devices": [
+    {"model": "H11-EEA", "codename": "H11-EEA", "name": "H11-EEA", "source": "google-play"},
+    {"model": "L18", "codename": "L18", "name": "L18", "source": "google-play"},
+    {"model": "L18-EEA", "codename": "L18-EEA", "name": "L18-EEA", "source": "google-play"},
+    {"model": "L20", "codename": "L20", "name": "L20", "source": "google-play"},
+    {"model": "L20-EEA", "codename": "L20-EEA", "name": "L20-EEA", "source": "google-play"},
+    {"model": "L21-EEA", "codename": "L21-EEA", "name": "L21-EEA", "source": "google-play"},
+    {"model": "L23", "codename": "L23", "name": "L23", "source": "google-play"},
+    {"model": "L23-EEA", "codename": "L23-EEA", "name": "L23-EEA", "source": "google-play"},
+    {"model": "L28-EEA", "codename": "L28-EEA", "name": "L28-EEA", "source": "google-play"},
+    {"model": "L60", "codename": "L60", "name": "L60", "source": "google-play"},
+    {"model": "L80", "codename": "L80", "name": "L80", "source": "google-play"},
+    {"model": "L80-EEA", "codename": "L80-EEA", "name": "L80-EEA", "source": "google-play"},
+    {"model": "L80_EEA", "codename": "L80_EEA", "name": "L80_EEA", "source": "google-play"},
+    {"model": "L80_US", "codename": "L80_US", "name": "L80_US", "source": "google-play"},
+    {"model": "L201-EEA", "codename": "L201-EEA", "name": "L201-EEA", "source": "google-play"},
+    {"model": "L211", "codename": "L211", "name": "L211", "source": "google-play"},
+    {"model": "L301", "codename": "L301", "name": "L301", "source": "google-play"},
+    {"model": "P40-EEA", "codename": "P40-EEA", "name": "P40-EEA", "source": "google-play"},
+    {"model": "P401", "codename": "P401", "name": "P401", "source": "google-play"}
+  ]
+}

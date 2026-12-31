@@ -1,0 +1,6 @@
+{
+  "brand": "eTera",
+  "devices": [
+    {"model": "E980U", "codename": "E980U", "name": "E980", "source": "google-play"}
+  ]
+}

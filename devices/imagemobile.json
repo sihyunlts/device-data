@@ -1,0 +1,7 @@
+{
+  "brand": "ImageMobile",
+  "devices": [
+    {"model": "C001", "codename": "C001", "name": "Ipanema", "source": "google-play"},
+    {"model": "B001", "codename": "Rio", "name": "Rio", "source": "google-play"}
+  ]
+}

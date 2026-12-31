@@ -1,0 +1,7 @@
+{
+  "brand": "Sweam",
+  "devices": [
+    {"model": "S55E", "codename": "Senwa_S55E", "name": "S55E", "source": "google-play"},
+    {"model": "sweam", "codename": "sweam", "name": "Sweam", "source": "google-play"}
+  ]
+}

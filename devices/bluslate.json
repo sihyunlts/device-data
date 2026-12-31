@@ -1,0 +1,7 @@
+{
+  "brand": "Bluslate",
+  "devices": [
+    {"model": "Bluslate8", "codename": "Bluslate8", "name": "Bluslate8", "source": "google-play"},
+    {"model": "Bluslate9", "codename": "Bluslate9", "name": "Bluslate9", "source": "google-play"}
+  ]
+}

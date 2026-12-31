@@ -1,0 +1,7 @@
+{
+  "brand": "Winovo",
+  "devices": [
+    {"model": "Winovo_M50B", "codename": "Winovo_M50B", "name": "Winovo_M50B", "source": "google-play"},
+    {"model": "Winovo_M50B", "codename": "Winovo_M50B", "name": "Winovo_M50B_EEA", "source": "google-play"}
+  ]
+}

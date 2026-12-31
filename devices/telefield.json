@@ -1,0 +1,6 @@
+{
+  "brand": "Telefield",
+  "devices": [
+    {"model": "TF-GZ6100", "codename": "TF-GZ6100", "name": "TF-GZ6100", "source": "google-play"}
+  ]
+}

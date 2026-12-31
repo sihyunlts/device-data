@@ -1,0 +1,7 @@
+{
+  "brand": "SICON",
+  "devices": [
+    {"model": "SICON 2K Google TV", "codename": "capitolhill", "name": "SICON 2K Google TV", "source": "google-play"},
+    {"model": "SICON 4K Google TV", "codename": "keoneae", "name": "SICON 4K Google TV", "source": "google-play"}
+  ]
+}

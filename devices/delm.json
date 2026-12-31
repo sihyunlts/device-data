@@ -1,0 +1,7 @@
+{
+  "brand": "Delm",
+  "devices": [
+    {"model": "D718", "codename": "D718", "name": "D718", "source": "google-play"},
+    {"model": "D1018", "codename": "D1018", "name": "D1018", "source": "google-play"}
+  ]
+}

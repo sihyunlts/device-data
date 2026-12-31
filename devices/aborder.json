@@ -1,0 +1,7 @@
+{
+  "brand": "Aborder",
+  "devices": [
+    {"model": "Aborder 2K Android TV", "codename": "martin", "name": "Tanzania", "source": "google-play"},
+    {"model": "Aborder 4K Android TV", "codename": "guandu", "name": "Tanzania", "source": "google-play"}
+  ]
+}

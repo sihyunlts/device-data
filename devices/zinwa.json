@@ -1,0 +1,6 @@
+{
+  "brand": "Zinwa",
+  "devices": [
+    {"model": "Q28", "codename": "Q28", "name": "Q28_EEA", "source": "google-play"}
+  ]
+}

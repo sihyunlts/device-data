@@ -1,0 +1,25 @@
+{
+  "brand": "Unonu",
+  "devices": [
+    {"model": "UNONU N63", "codename": "N63A", "name": "N63A", "source": "google-play"},
+    {"model": "UL65", "codename": "UL65", "name": "UL65", "source": "google-play"},
+    {"model": "UN55L", "codename": "UN55L", "name": "UN55L", "source": "google-play"},
+    {"model": "UNONU N65 LITE", "codename": "UNONU_N65_LITE", "name": "UNONU N65 LITE", "source": "google-play"},
+    {"model": "U4001", "codename": "UNONU_U4001", "name": "UNONU U4001", "source": "google-play"},
+    {"model": "UNONU W61", "codename": "UNONU_W61", "name": "UNONU W61", "source": "google-play"},
+    {"model": "X5C", "codename": "X5C", "name": "UNONU X5C", "source": "google-play"},
+    {"model": "UNONU_L55D", "codename": "UNONU_L55D", "name": "UNONU_L55D", "source": "google-play"},
+    {"model": "UNONU N55S", "codename": "UNONU_N55S", "name": "UNONU_N55S", "source": "google-play"},
+    {"model": "UNONU_W609", "codename": "UNONU_W609", "name": "UNONU_W609", "source": "google-play"},
+    {"model": "UT3G", "codename": "UT3G", "name": "UT3G", "source": "google-play"},
+    {"model": "UT3G", "codename": "UT3GPlus", "name": "UT3GPlus", "source": "google-play"},
+    {"model": "W40L", "codename": "W40L", "name": "W40L", "source": "google-play"},
+    {"model": "W50A", "codename": "W50A", "name": "W50A", "source": "google-play"},
+    {"model": "W55_PLUS", "codename": "W55_PLUS", "name": "W55_PLUS_B18", "source": "google-play"},
+    {"model": "W55_PLUS", "codename": "W55_PLUS", "name": "W55_PLUS_B125", "source": "google-play"},
+    {"model": "W55G", "codename": "W55G", "name": "W55G", "source": "google-play"},
+    {"model": "UNONU W57A", "codename": "UNONU_W57A", "name": "W57A", "source": "google-play"},
+    {"model": "UNONU X4G", "codename": "X4G", "name": "X4G", "source": "google-play"},
+    {"model": "X4G", "codename": "X4G", "name": "X4G", "source": "google-play"}
+  ]
+}

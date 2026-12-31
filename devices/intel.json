@@ -1,0 +1,20 @@
+{
+  "brand": "Intel",
+  "devices": [
+    {"model": "AZ210A", "codename": "noonhill", "name": "", "source": "google-play"},
+    {"model": "AZ210B", "codename": "noonhill", "name": "", "source": "google-play"},
+    {"model": "SP-A20i", "codename": "noonhill", "name": "", "source": "google-play"},
+    {"model": "SP-A20i", "codename": "SP-A20i", "name": "", "source": "google-play"},
+    {"model": "Xolo_X900", "codename": "blackbay", "name": "", "source": "google-play"},
+    {"model": "AQ710A", "codename": "Salitpa", "name": "AQ710A", "source": "google-play"},
+    {"model": "BT230", "codename": "zeeyabeach", "name": "Etisalat E-20", "source": "google-play"},
+    {"model": "INTEX AQUA LIONS N1", "codename": "INTEX_AQUA_LIONS_N1", "name": "INTEX AQUA LIONS N1", "source": "google-play"},
+    {"model": "AZ210B", "codename": "AZ210B", "name": "Orange avec Intel Inside", "source": "google-play"},
+    {"model": "AZ210A", "codename": "AZ210A", "name": "Orange San Diego", "source": "google-play"},
+    {"model": "TR10CD1", "codename": "TR10CD1_4", "name": "TR10CD1(PVT2)", "source": "google-play"},
+    {"model": "TR10CD1", "codename": "TR10CD1_6", "name": "TR10CD1(PVT2)", "source": "google-play"},
+    {"model": "TR10CS1", "codename": "TR10CS1_4", "name": "TR10CS1 (PVT2)", "source": "google-play"},
+    {"model": "Xolo_X500", "codename": "zeeyabeach", "name": "Xolo X500", "source": "google-play"},
+    {"model": "BT210", "codename": "zeeyabeach", "name": "Yolo", "source": "google-play"}
+  ]
+}

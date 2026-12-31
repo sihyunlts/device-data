@@ -1,0 +1,9 @@
+{
+  "brand": "EL(elongmobile)",
+  "devices": [
+    {"model": "Pad-S11", "codename": "Pad-S11", "name": "Pad-S11", "source": "google-play"},
+    {"model": "Pad_S7", "codename": "Pad_S7", "name": "Pad_S7", "source": "google-play"},
+    {"model": "CF-TBC103S", "codename": "Pad_S8", "name": "Pad_S8", "source": "google-play"},
+    {"model": "Pad_S8", "codename": "Pad_S8", "name": "Pad_S8", "source": "google-play"}
+  ]
+}

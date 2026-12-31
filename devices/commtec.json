@@ -1,0 +1,9 @@
+{
+  "brand": "COMMTEC",
+  "devices": [
+    {"model": "C1", "codename": "C1", "name": "C1", "source": "google-play"},
+    {"model": "C1B", "codename": "C1B", "name": "C1B", "source": "google-play"},
+    {"model": "C80", "codename": "C80", "name": "C80", "source": "google-play"},
+    {"model": "D1", "codename": "D1", "name": "D1", "source": "google-play"}
+  ]
+}

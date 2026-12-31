@@ -1,0 +1,6 @@
+{
+  "brand": "GLOBAL3",
+  "devices": [
+    {"model": "B02", "codename": "B02", "name": "B02", "source": "google-play"}
+  ]
+}

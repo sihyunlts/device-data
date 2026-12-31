@@ -1,0 +1,12 @@
+{
+  "brand": "leaderhub",
+  "devices": [
+    {"model": "Leaderhub", "codename": "HPro", "name": "HPro", "source": "google-play"},
+    {"model": "HM", "codename": "HM", "name": "Leaderhub", "source": "google-play"},
+    {"model": "Mini_Tab8", "codename": "Mini_Tab8", "name": "Mini_Tab8", "source": "google-play"},
+    {"model": "S18PRO-H", "codename": "S18PRO-H_EEA", "name": "S18PRO-H_EEA", "source": "google-play"},
+    {"model": "S19", "codename": "S19_EEA", "name": "S19_EEA", "source": "google-play"},
+    {"model": "S20C", "codename": "S20", "name": "S20", "source": "google-play"},
+    {"model": "S21", "codename": "S21", "name": "S21", "source": "google-play"}
+  ]
+}

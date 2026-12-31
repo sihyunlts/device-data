@@ -1,0 +1,6 @@
+{
+  "brand": "Listo",
+  "devices": [
+    {"model": "WEBPAD1002", "codename": "Listo", "name": "WEBPAD1002", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "TOUCH_DYNAMIC",
+  "devices": [
+    {"model": "Nexus", "codename": "Nexus", "name": "Nexus", "source": "google-play"},
+    {"model": "Quest-Handheld", "codename": "Quest-Handheld", "name": "Quest-Handheld", "source": "google-play"},
+    {"model": "QuestGamingTablet", "codename": "QuestGamingTablet", "name": "QuestGamingTablet", "source": "google-play"},
+    {"model": "Vector", "codename": "Vector", "name": "Vector", "source": "google-play"}
+  ]
+}

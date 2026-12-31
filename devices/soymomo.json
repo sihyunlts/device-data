@@ -1,0 +1,17 @@
+{
+  "brand": "SoyMomo",
+  "devices": [
+    {"model": "SoyMomo_Lite_V2", "codename": "SoyMomo_Lite_V2", "name": "LATAM and America", "source": "google-play"},
+    {"model": "S8-RK3368", "codename": "S8-RK3368", "name": "S8-RK3368", "source": "google-play"},
+    {"model": "SoyMomo_Lite_V1", "codename": "SoyMomo_Lite_V1", "name": "SoyMomo_Lite_V1", "source": "google-play"},
+    {"model": "SoyMomo_Lite_V1", "codename": "SoyMomo_Lite_V1", "name": "SoyMomo_Lite_V1_EEA", "source": "google-play"},
+    {"model": "SoyMomo_Lite_V3", "codename": "SoyMomo_Lite_V3", "name": "SoyMomo_Lite_V3", "source": "google-play"},
+    {"model": "SoyMomo_Lite_V3_EEA", "codename": "SoyMomo_Lite_V3_EEA", "name": "SoyMomo_Lite_V3_EEA", "source": "google-play"},
+    {"model": "SoyMomo_Pro_EU_V1", "codename": "SoyMomo_Pro_EU_V1", "name": "SoyMomo_Pro_EU_V1", "source": "google-play"},
+    {"model": "SoyMomo_Pro_EU_V2", "codename": "SoyMomo_Pro_EU_V2", "name": "SoyMomo_Pro_EU_V2", "source": "google-play"},
+    {"model": "SoyMomo_Pro_V1", "codename": "Pro_V1", "name": "SoyMomo_Pro_V1", "source": "google-play"},
+    {"model": "SoyMomo_Pro_V2", "codename": "SoyMomo_Pro_V2", "name": "SoyMomo_Pro_V2", "source": "google-play"},
+    {"model": "SoyMomo_Pro_V2_24", "codename": "SoyMomo_Pro_V2_24", "name": "SoyMomo_Pro_V2_24", "source": "google-play"},
+    {"model": "SoyMomoLite_V2C", "codename": "SoyMomoLite_V2C", "name": "SoyMomoLite_V2C", "source": "google-play"}
+  ]
+}

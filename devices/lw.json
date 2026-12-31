@@ -1,0 +1,7 @@
+{
+  "brand": "LW",
+  "devices": [
+    {"model": "LW688", "codename": "LW688", "name": "LW688", "source": "google-play"},
+    {"model": "LW788", "codename": "LW788", "name": "LW788", "source": "google-play"}
+  ]
+}

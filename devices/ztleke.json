@@ -1,0 +1,13 @@
+{
+  "brand": "ZTLEKE",
+  "devices": [
+    {"model": "P10", "codename": "P10", "name": "P10", "source": "google-play"},
+    {"model": "P10MAX", "codename": "P10MAX", "name": "P10MAX", "source": "google-play"},
+    {"model": "P10MAX2", "codename": "P10MAX2", "name": "P10MAX2", "source": "google-play"},
+    {"model": "P10PRO", "codename": "P10PRO", "name": "P10PRO", "source": "google-play"},
+    {"model": "P10Pro3", "codename": "P10Pro3", "name": "P10Pro3", "source": "google-play"},
+    {"model": "S8Plus", "codename": "S8Plus", "name": "S8Plus", "source": "google-play"},
+    {"model": "S8Plus2", "codename": "S8Plus2", "name": "S8Plus2", "source": "google-play"},
+    {"model": "S8Plus3", "codename": "S8Plus3", "name": "S8Plus3", "source": "google-play"}
+  ]
+}

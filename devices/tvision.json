@@ -1,0 +1,7 @@
+{
+  "brand": "TVision",
+  "devices": [
+    {"model": "TVision", "codename": "SEI400TM", "name": "SEI400TM", "source": "google-play"},
+    {"model": "TVision HUB v2", "codename": "SEI700TM", "name": "TVision HUB v2", "source": "google-play"}
+  ]
+}

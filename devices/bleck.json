@@ -1,0 +1,11 @@
+{
+  "brand": "BLECK",
+  "devices": [
+    {"model": "BE_dg", "codename": "BE_dg", "name": "BE dg", "source": "google-play"},
+    {"model": "BE_fr", "codename": "BE_fr", "name": "BE fr", "source": "google-play"},
+    {"model": "BE_et", "codename": "BE_et", "name": "BE_et", "source": "google-play"},
+    {"model": "BE_se", "codename": "BE_se", "name": "BE_se", "source": "google-play"},
+    {"model": "ELEMENT", "codename": "ELEMENT", "name": "ELEMENT", "source": "google-play"},
+    {"model": "BE_o2", "codename": "BE_o2", "name": "O2", "source": "google-play"}
+  ]
+}

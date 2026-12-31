@@ -1,0 +1,8 @@
+{
+  "brand": "JAY-TECH",
+  "devices": [
+    {"model": "TPC-G109", "codename": "TPC-G109", "name": "TPC-G109_EEA", "source": "google-play"},
+    {"model": "TPC-G1010", "codename": "TPC-G1010_EEA", "name": "TPC-G1010", "source": "google-play"},
+    {"model": "TPC-G1011LTE", "codename": "TPC-G1011LTE", "name": "TPC-G1011LTE", "source": "google-play"}
+  ]
+}

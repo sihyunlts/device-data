@@ -1,0 +1,15 @@
+{
+  "brand": "Quanta",
+  "devices": [
+    {"model": "IGS-1000", "codename": "nk1", "name": "", "source": "google-play"},
+    {"model": "INFINITY G NK2", "codename": "infinity_g", "name": "", "source": "google-play"},
+    {"model": "Nirvana_Tablet", "codename": "Nirvana_Tablet", "name": "", "source": "google-play"},
+    {"model": "NK1_111018_002_HC", "codename": "ventana", "name": "", "source": "google-play"},
+    {"model": "Q10", "codename": "ventana", "name": "", "source": "google-play"},
+    {"model": "TA1013", "codename": "nk1", "name": "", "source": "google-play"},
+    {"model": "CT2200", "codename": "CT2200", "name": "CT2200", "source": "google-play"},
+    {"model": "FT103", "codename": "FT103", "name": "FT103", "source": "google-play"},
+    {"model": "TRUE BEYOND 4G", "codename": "al7", "name": "True Beyond 4G", "source": "google-play"},
+    {"model": "VSD220", "codename": "VSD220", "name": "VSD220", "source": "google-play"}
+  ]
+}

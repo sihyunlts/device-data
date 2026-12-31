@@ -1,0 +1,7 @@
+{
+  "brand": "Okin",
+  "devices": [
+    {"model": "FP2901", "codename": "FP2901", "name": "FP2901", "source": "google-play"},
+    {"model": "FP290101", "codename": "FP290101", "name": "Tablet_FP", "source": "google-play"}
+  ]
+}

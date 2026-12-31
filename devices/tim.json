@@ -1,0 +1,12 @@
+{
+  "brand": "TIM",
+  "devices": [
+    {"model": "TIM_BOX", "codename": "uzw4010tim", "name": "TIM BOX", "source": "google-play"},
+    {"model": "skipper", "codename": "dwt765ti", "name": "TIMvision", "source": "google-play"},
+    {"model": "TIMVISION Box", "codename": "uzw4054tim", "name": "TIMVISION Box", "source": "google-play"},
+    {"model": "TIMVISION Crystal", "codename": "uzy4087tim", "name": "TIMVISION Box", "source": "google-play"},
+    {"model": "TIMVISION VSB", "codename": "m393vsb_tim", "name": "TIMVISION VSB", "source": "google-play"},
+    {"model": "TIMVISION ZENIT", "codename": "B836CT_tim", "name": "TIMVISION ZENIT", "source": "google-play"},
+    {"model": "TIMVISIONBOX", "codename": "m393gena_tim", "name": "TIMVISIONBOX", "source": "google-play"}
+  ]
+}

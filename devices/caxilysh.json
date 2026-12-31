@@ -1,0 +1,7 @@
+{
+  "brand": "Caxilysh",
+  "devices": [
+    {"model": "A10", "codename": "A10", "name": "A10", "source": "google-play"},
+    {"model": "A10", "codename": "A10", "name": "A10_EEA", "source": "google-play"}
+  ]
+}

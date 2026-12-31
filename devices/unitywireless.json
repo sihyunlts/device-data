@@ -1,0 +1,6 @@
+{
+  "brand": "UnityWireless",
+  "devices": [
+    {"model": "EPIC-E55", "codename": "EPIC-E55", "name": "EPIC E55", "source": "google-play"}
+  ]
+}

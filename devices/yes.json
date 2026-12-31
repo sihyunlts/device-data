@@ -1,0 +1,15 @@
+{
+  "brand": "Yes",
+  "devices": [
+    {"model": "M651G_MY", "codename": "M651G_MY", "name": "Altitude 2", "source": "google-play"},
+    {"model": "M685Y4", "codename": "M685Y4", "name": "Altitude 3", "source": "google-play"},
+    {"model": "YES Altitude 4", "codename": "Altitude_4", "name": "Altitude 4", "source": "google-play"},
+    {"model": "M631Y", "codename": "M631Y", "name": "M631Y", "source": "google-play"},
+    {"model": "STING", "codename": "dwi765yes", "name": "STING", "source": "google-play"},
+    {"model": "yes", "codename": "SEI500Y", "name": "yes", "source": "google-play"},
+    {"model": "yes", "codename": "SEI800Y", "name": "Yes", "source": "google-play"},
+    {"model": "yes", "codename": "SEI800Y", "name": "yes", "source": "google-play"},
+    {"model": "Yes", "codename": "SEID00Y", "name": "Yes", "source": "google-play"},
+    {"model": "yes", "codename": "SEID00Y", "name": "Yes", "source": "google-play"}
+  ]
+}

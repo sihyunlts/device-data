@@ -1,0 +1,7 @@
+{
+  "brand": "VAIO",
+  "devices": [
+    {"model": "JCI VA-10J", "codename": "VA-10J", "name": "VA-10J", "source": "google-play"},
+    {"model": "VPA051", "codename": "VPA051", "name": "VPA051", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Bell Canada",
+  "devices": [
+    {"model": "Bell Streamer", "codename": "sti6130d324", "name": "Bell Streamer", "source": "google-play"},
+    {"model": "FibeTV", "codename": "vip7802_bell", "name": "FibeTV", "source": "google-play"}
+  ]
+}

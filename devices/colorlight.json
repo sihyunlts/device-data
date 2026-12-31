@@ -1,0 +1,6 @@
+{
+  "brand": "Colorlight",
+  "devices": [
+    {"model": "conference_aio", "codename": "conference_aio", "name": "conference_aio", "source": "google-play"}
+  ]
+}

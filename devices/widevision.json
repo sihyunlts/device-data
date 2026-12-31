@@ -1,0 +1,6 @@
+{
+  "brand": "WIDEVISION",
+  "devices": [
+    {"model": "WIDEVISION_IFPD", "codename": "WIDEVISION_IFPD", "name": "WIDEVISION", "source": "google-play"}
+  ]
+}

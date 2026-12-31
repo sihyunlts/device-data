@@ -1,0 +1,22 @@
+{
+  "brand": "Handheld Group",
+  "devices": [
+    {"model": "Algiz RT7", "codename": "algizRT7", "name": "Algiz RT7", "source": "google-play"},
+    {"model": "ALGIZ_RT8", "codename": "ALGIZ_RT8", "name": "ALGIZ RT8", "source": "google-play"},
+    {"model": "ALGIZ_RT10", "codename": "ALGIZ_RT10", "name": "ALGIZ RT10", "source": "google-play"},
+    {"model": "NAUTIZ_X2", "codename": "NAUTIZ_X2", "name": "HandHeld NAUTIZ X2", "source": "google-play"},
+    {"model": "Nautiz X2", "codename": "alta_GL", "name": "Nautiz X2", "source": "google-play"},
+    {"model": "Nautiz X2", "codename": "alta_EEA", "name": "Nautiz X2 EEA", "source": "google-play"},
+    {"model": "NAUTIZ_X6", "codename": "NAUTIZ_X6", "name": "NAUTIZ X6", "source": "google-play"},
+    {"model": "NAUTIZ_X6P", "codename": "NAUTIZ_X6P", "name": "NAUTIZ X6", "source": "google-play"},
+    {"model": "Nautiz X6 Pro", "codename": "eagle-pro", "name": "Nautiz X6 Pro", "source": "google-play"},
+    {"model": "Nautiz X9P", "codename": "Nautiz_X9P", "name": "Nautiz X9", "source": "google-play"},
+    {"model": "Nautiz X21", "codename": "condor", "name": "NAUTIZ X21", "source": "google-play"},
+    {"model": "Nautiz X41", "codename": "albatross_GL", "name": "Nautiz X41", "source": "google-play"},
+    {"model": "Nautiz X41", "codename": "albatross_EEA", "name": "Nautiz X41 EEA", "source": "google-play"},
+    {"model": "Nautiz X81", "codename": "Nautiz_X81", "name": "Nautiz X81", "source": "google-play"},
+    {"model": "NAUTIZ_X2", "codename": "NAUTIZ_X2", "name": "Nautiz_X2", "source": "google-play"},
+    {"model": "NAUTIZ_X6", "codename": "NAUTIZ_X6", "name": "NAUTIZ_X6", "source": "google-play"},
+    {"model": "Nautiz_X9", "codename": "Nautiz_X9", "name": "Nautiz_X9", "source": "google-play"}
+  ]
+}

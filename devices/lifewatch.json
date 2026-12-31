@@ -1,0 +1,6 @@
+{
+  "brand": "LifeWatch",
+  "devices": [
+    {"model": "LifeWatch V", "codename": "hp6577_cts", "name": "V , FGL-00004", "source": "google-play"}
+  ]
+}

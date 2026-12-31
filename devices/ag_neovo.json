@@ -1,0 +1,6 @@
+{
+  "brand": "AG_Neovo",
+  "devices": [
+    {"model": "MeetBoard_4", "codename": "MeetBoard_4", "name": "MeetBoard_4", "source": "google-play"}
+  ]
+}

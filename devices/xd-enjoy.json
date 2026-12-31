@@ -1,0 +1,9 @@
+{
+  "brand": "XD-Enjoy",
+  "devices": [
+    {"model": "XDDGM10", "codename": "XDDGM10", "name": "XDDGM10", "source": "google-play"},
+    {"model": "XDDGM10-1", "codename": "XDDGM10-1", "name": "XDDGM10-1", "source": "google-play"},
+    {"model": "XDDGM11BS", "codename": "XDDGM11BS", "name": "XDDGM11BS", "source": "google-play"},
+    {"model": "XDDGM99PM", "codename": "XDDGM99PM", "name": "XDDGM99PM", "source": "google-play"}
+  ]
+}

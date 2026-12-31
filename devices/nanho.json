@@ -1,0 +1,6 @@
+{
+  "brand": "Nanho",
+  "devices": [
+    {"model": "F101", "codename": "F101", "name": "F101", "source": "google-play"}
+  ]
+}

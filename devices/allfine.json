@@ -1,0 +1,7 @@
+{
+  "brand": "Allfine",
+  "devices": [
+    {"model": "M721", "codename": "86S", "name": "M721", "source": "google-play"},
+    {"model": "PC1038Q", "codename": "fine10_Joy", "name": "PC1038Q", "source": "google-play"}
+  ]
+}

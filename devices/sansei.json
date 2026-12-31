@@ -1,0 +1,8 @@
+{
+  "brand": "Sansei",
+  "devices": [
+    {"model": "TS7A1", "codename": "TS7A1", "name": "TS7A1", "source": "google-play"},
+    {"model": "TS7K", "codename": "TS7K", "name": "TS7K", "source": "google-play"},
+    {"model": "TS10A1", "codename": "TS10A1", "name": "TS10A1", "source": "google-play"}
+  ]
+}

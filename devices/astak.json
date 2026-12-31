@@ -1,0 +1,6 @@
+{
+  "brand": "Astak",
+  "devices": [
+    {"model": "NEOS", "codename": "Wenu", "name": "NEOS", "source": "google-play"}
+  ]
+}

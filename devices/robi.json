@@ -1,0 +1,6 @@
+{
+  "brand": "robi",
+  "devices": [
+    {"model": "B1", "codename": "BingeStick", "name": "B1", "source": "google-play"}
+  ]
+}

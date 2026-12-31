@@ -1,0 +1,10 @@
+{
+  "brand": "ANS",
+  "devices": [
+    {"model": "L50", "codename": "L50", "name": "L50", "source": "google-play"},
+    {"model": "L51", "codename": "L51", "name": "L51", "source": "google-play"},
+    {"model": "SP5670", "codename": "SP5670", "name": "SP5670", "source": "google-play"},
+    {"model": "H450R", "codename": "rugged-smartphone", "name": "Trailblazer", "source": "google-play"},
+    {"model": "UL40", "codename": "UL40", "name": "UL40", "source": "google-play"}
+  ]
+}

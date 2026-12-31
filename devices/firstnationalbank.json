@@ -1,0 +1,6 @@
+{
+  "brand": "FirstNationalBank",
+  "devices": [
+    {"model": "SP5045V", "codename": "SP5045V", "name": "FNB", "source": "google-play"}
+  ]
+}

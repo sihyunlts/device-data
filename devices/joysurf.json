@@ -1,0 +1,7 @@
+{
+  "brand": "JOYSURF",
+  "devices": [
+    {"model": "TB-JS100A", "codename": "TB-JS100A", "name": "TB-JS100A", "source": "google-play"},
+    {"model": "TB-JS101A", "codename": "TB-JS101A", "name": "TB-JS101A", "source": "google-play"}
+  ]
+}

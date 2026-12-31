@@ -1,0 +1,8 @@
+{
+  "brand": "Binatone",
+  "devices": [
+    {"model": "SMART64", "codename": "SMART64", "name": "SMART64", "source": "google-play"},
+    {"model": "SMART63", "codename": "SMART63", "name": "Smart 63", "source": "google-play"},
+    {"model": "SMART66", "codename": "SMART66", "name": "Smart 66", "source": "google-play"}
+  ]
+}

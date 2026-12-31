@@ -1,0 +1,10 @@
+{
+  "brand": "Kobo",
+  "devices": [
+    {"model": "Arc", "codename": "zeus", "name": "Arc", "source": "google-play"},
+    {"model": "arc 7", "codename": "lbp8", "name": "Arc 7", "source": "google-play"},
+    {"model": "arc 7HD", "codename": "cardhu", "name": "Arc 7HD", "source": "google-play"},
+    {"model": "arc 10HD", "codename": "macallan", "name": "Arc 10HD", "source": "google-play"},
+    {"model": "Vox", "codename": "pegasus", "name": "Vox", "source": "google-play"}
+  ]
+}

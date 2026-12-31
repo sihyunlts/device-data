@@ -1,0 +1,8 @@
+{
+  "brand": "UTIME",
+  "devices": [
+    {"model": "H5013", "codename": "H5013", "name": "H5013", "source": "google-play"},
+    {"model": "TH602", "codename": "TH602", "name": "TH602", "source": "google-play"},
+    {"model": "TH651", "codename": "TH651", "name": "TH651", "source": "google-play"}
+  ]
+}

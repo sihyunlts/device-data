@@ -1,0 +1,14 @@
+{
+  "brand": "Technopc",
+  "devices": [
+    {"model": "Elite 130E", "codename": "Elite_130E", "name": "Elite_130E", "source": "google-play"},
+    {"model": "QUANTUM ZIRCON 11Q801", "codename": "QUANTUM_ZIRCON_11Q801", "name": "QUANTUM_ZIRCON_11Q801_TR", "source": "google-play"},
+    {"model": "TM-T10SA", "codename": "TM-T10SA", "name": "TM-T10SA", "source": "google-play"},
+    {"model": "TM-T10SA-V2", "codename": "TM-T10SA-V2", "name": "TM-T10SA-V2", "source": "google-play"},
+    {"model": "UP10_SH36LAG", "codename": "UP10_SH36LAG", "name": "UP10_SH36LAG", "source": "google-play"},
+    {"model": "UP10S43LA", "codename": "Technopc_UP10S43LA", "name": "UP10S43LA", "source": "google-play"},
+    {"model": "UP10SI36LA", "codename": "Technopc_UP10SI36LA", "name": "UP10SI36LA", "source": "google-play"},
+    {"model": "Signtech 12NS", "codename": "Zircon_12NS", "name": "Zircon_12NS", "source": "google-play"},
+    {"model": "Zircon 12NS", "codename": "Zircon_12NS", "name": "Zircon_12NS", "source": "google-play"}
+  ]
+}

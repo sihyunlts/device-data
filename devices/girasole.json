@@ -1,0 +1,7 @@
+{
+  "brand": "GIRASOLE",
+  "devices": [
+    {"model": "TAB5", "codename": "TAB5", "name": "TAB5", "source": "google-play"},
+    {"model": "X9", "codename": "X9", "name": "X9", "source": "google-play"}
+  ]
+}

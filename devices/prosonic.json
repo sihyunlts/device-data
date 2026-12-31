@@ -1,0 +1,6 @@
+{
+  "brand": "Prosonic",
+  "devices": [
+    {"model": "SGC4K", "codename": "BDO", "name": "SGC4K", "source": "google-play"}
+  ]
+}

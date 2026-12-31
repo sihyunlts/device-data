@@ -1,0 +1,6 @@
+{
+  "brand": "WELLS_BOARD",
+  "devices": [
+    {"model": "WM_YL_Series", "codename": "WELLS_BOARD", "name": "WELLS AI BOARD", "source": "google-play"}
+  ]
+}

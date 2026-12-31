@@ -1,0 +1,6 @@
+{
+  "brand": "QLA",
+  "devices": [
+    {"model": "C600", "codename": "GBC_bravo", "name": "C600", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "zcobro",
+  "devices": [
+    {"model": "KIDS710", "codename": "KIDS710", "name": "KIDS710", "source": "google-play"},
+    {"model": "KIDS710", "codename": "KIDS710_EEA", "name": "KIDS710_EEA", "source": "google-play"}
+  ]
+}

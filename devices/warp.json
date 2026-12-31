@@ -1,0 +1,6 @@
+{
+  "brand": "WARP",
+  "devices": [
+    {"model": "TAB-WP11", "codename": "TAB-WP11", "name": "TAB-WP11", "source": "google-play"}
+  ]
+}

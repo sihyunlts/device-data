@@ -1,0 +1,6 @@
+{
+  "brand": "ChaCh",
+  "devices": [
+    {"model": "CH-101", "codename": "CH-101", "name": "CH_101", "source": "google-play"}
+  ]
+}

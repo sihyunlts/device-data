@@ -1,0 +1,29 @@
+{
+  "brand": "Accent",
+  "devices": [
+    {"model": "CAMELEON_C5", "codename": "CAMELEON_C5", "name": "Accent Camelon C5", "source": "google-play"},
+    {"model": "CAMELEON_C6", "codename": "CAMELEON_C6", "name": "Accent Camelon C6", "source": "google-play"},
+    {"model": "CAMELEON_C6_PLUS", "codename": "CAMELEON_C6_PLUS", "name": "Accent Camelon C6 Plus", "source": "google-play"},
+    {"model": "C5", "codename": "C5", "name": "C5", "source": "google-play"},
+    {"model": "C5 PLUS", "codename": "C5_PLUS", "name": "C5L PLUS", "source": "google-play"},
+    {"model": "CAMELEON C5", "codename": "CAMELEON_C5", "name": "CAMELEON C5", "source": "google-play"},
+    {"model": "FAST7", "codename": "FAST7", "name": "FAST7", "source": "google-play"},
+    {"model": "FAST7 3G", "codename": "FAST7_3G", "name": "FAST7 3G", "source": "google-play"},
+    {"model": "FAST10", "codename": "FAST10", "name": "FAST10", "source": "google-play"},
+    {"model": "Fast10", "codename": "Fast10", "name": "Fast10", "source": "google-play"},
+    {"model": "Fast17", "codename": "Fast17", "name": "Fast17", "source": "google-play"},
+    {"model": "FAST73G", "codename": "FAST73G", "name": "FAST73G", "source": "google-play"},
+    {"model": "Fast10", "codename": "fast-10", "name": "fast-10", "source": "google-play"},
+    {"model": "fast-10", "codename": "fast-10", "name": "fast-10", "source": "google-play"},
+    {"model": "FAST_10", "codename": "FAST_10", "name": "FAST_10", "source": "google-play"},
+    {"model": "Fasts7", "codename": "Fasts7", "name": "Fasts7", "source": "google-play"},
+    {"model": "KIDZY70", "codename": "KIDZY70", "name": "KIDZY70", "source": "google-play"},
+    {"model": "PEARL A4 Lite", "codename": "PEARL_A4_Lite", "name": "PEARL A4 Lite", "source": "google-play"},
+    {"model": "PEARL A4 PLUS", "codename": "PEARL_A4_PLUS", "name": "Pearl A4 PLUS", "source": "google-play"},
+    {"model": "PEARL A6", "codename": "PEARL_A6", "name": "PEARL A6", "source": "google-play"},
+    {"model": "Pearl A6", "codename": "Pearl_A6", "name": "Pearl A6", "source": "google-play"},
+    {"model": "Pearl A4", "codename": "Pearl_A4", "name": "Pearl_A4", "source": "google-play"},
+    {"model": "SPEED_S8", "codename": "SPEED_S8", "name": "SPEED S8", "source": "google-play"},
+    {"model": "TANK_P55", "codename": "TANK_P55", "name": "TANK_P55", "source": "google-play"}
+  ]
+}

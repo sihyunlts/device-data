@@ -1,0 +1,6 @@
+{
+  "brand": "SINAT",
+  "devices": [
+    {"model": "SINAT_TOUCH_ST", "codename": "SINAT_TOUCH_ST", "name": "SINAT TOUCH ST", "source": "google-play"}
+  ]
+}

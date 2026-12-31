@@ -1,0 +1,8 @@
+{
+  "brand": "Mosambee",
+  "devices": [
+    {"model": "Qphone2_4110", "codename": "Qphone2_4110", "name": "Qphone2 4110", "source": "google-play"},
+    {"model": "SPPF_4110", "codename": "SPPF_4110", "name": "SPPF 4110", "source": "google-play"},
+    {"model": "Z100", "codename": "Z100", "name": "Z100", "source": "google-play"}
+  ]
+}

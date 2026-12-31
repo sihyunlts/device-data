@@ -1,0 +1,6 @@
+{
+  "brand": "Turk Telekom",
+  "devices": [
+    {"model": "E4", "codename": "722T", "name": "E4", "source": "google-play"}
+  ]
+}

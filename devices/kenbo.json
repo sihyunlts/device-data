@@ -1,0 +1,16 @@
+{
+  "brand": "Kenbo",
+  "devices": [
+    {"model": "B19", "codename": "B19", "name": "B19", "source": "google-play"},
+    {"model": "E61Pro", "codename": "E61Pro", "name": "E61Pro", "source": "google-play"},
+    {"model": "E111", "codename": "E111", "name": "E111", "source": "google-play"},
+    {"model": "E121", "codename": "E121", "name": "E121", "source": "google-play"},
+    {"model": "K6", "codename": "K6", "name": "K6", "source": "google-play"},
+    {"model": "K7", "codename": "K7", "name": "K7", "source": "google-play"},
+    {"model": "K9", "codename": "K9", "name": "K9", "source": "google-play"},
+    {"model": "K9Pro", "codename": "K9Pro", "name": "K9Pro", "source": "google-play"},
+    {"model": "O51", "codename": "O51", "name": "O51", "source": "google-play"},
+    {"model": "O61", "codename": "O61", "name": "O61", "source": "google-play"},
+    {"model": "O71", "codename": "O71", "name": "O71", "source": "google-play"}
+  ]
+}

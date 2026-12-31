@@ -1,0 +1,6 @@
+{
+  "brand": "Migu",
+  "devices": [
+    {"model": "MGV2002", "codename": "MGV2002", "name": "MGV2002", "source": "google-play"}
+  ]
+}

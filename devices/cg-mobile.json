@@ -1,0 +1,11 @@
+{
+  "brand": "CG Mobile",
+  "devices": [
+    {"model": "Blaze G", "codename": "Blaze_G", "name": "Blaze  G", "source": "google-play"},
+    {"model": "Blaze N", "codename": "Blaze_N", "name": "Blaze N", "source": "google-play"},
+    {"model": "CG_EON_Blaze_Pro", "codename": "CG_EON_Blaze_Pro", "name": "EON Blaze Pro", "source": "google-play"},
+    {"model": "CG_OMEGA6", "codename": "OMEGA6", "name": "Omega6", "source": "google-play"},
+    {"model": "OMEGA 3", "codename": "OMEGA_3", "name": "OMEGA 3", "source": "google-play"},
+    {"model": "Omega 8", "codename": "CG_Omega_8", "name": "OMEGA 8", "source": "google-play"}
+  ]
+}

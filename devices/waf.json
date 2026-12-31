@@ -1,0 +1,8 @@
+{
+  "brand": "Waf",
+  "devices": [
+    {"model": "F803YM", "codename": "F803YM", "name": "F803YM", "source": "google-play"},
+    {"model": "F808NM", "codename": "F808NM", "name": "F808NM", "source": "google-play"},
+    {"model": "Surftab WAF", "codename": "THMTKAW01216", "name": "THMTKAW01216_eea", "source": "google-play"}
+  ]
+}

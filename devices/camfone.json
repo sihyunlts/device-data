@@ -1,0 +1,22 @@
+{
+  "brand": "Camfone",
+  "devices": [
+    {"model": "ACTION", "codename": "ACTION", "name": "ACTION", "source": "google-play"},
+    {"model": "CamPad_P7", "codename": "CamPad_P7", "name": "CamPad P7", "source": "google-play"},
+    {"model": "Hero 11", "codename": "Hero_11", "name": "Hero 11", "source": "google-play"},
+    {"model": "Hero 12", "codename": "Hero_12", "name": "Hero 12", "source": "google-play"},
+    {"model": "Hero_H7_Plus", "codename": "Hero_H7_Plus", "name": "Hero H7 Plus", "source": "google-play"},
+    {"model": "Hero_H9", "codename": "Hero_H9", "name": "Hero H9", "source": "google-play"},
+    {"model": "Hero_SE2", "codename": "Hero_SE2", "name": "Hero SE2", "source": "google-play"},
+    {"model": "Hero SE3 Max", "codename": "Hero_SE3_Max", "name": "Hero SE3 Max", "source": "google-play"},
+    {"model": "Hero X", "codename": "Hero_X", "name": "Hero X", "source": "google-play"},
+    {"model": "Hero_13", "codename": "Hero_13", "name": "Hero_13", "source": "google-play"},
+    {"model": "Hero_H5+", "codename": "Hero_H5_Plus", "name": "Hero_H5+", "source": "google-play"},
+    {"model": "Hero_SE3", "codename": "Hero_SE3", "name": "Hero_SE3", "source": "google-play"},
+    {"model": "Hero SX", "codename": "Hero_SX", "name": "Hero_SX", "source": "google-play"},
+    {"model": "Hero_XR_Plus", "codename": "Hero_XR_Plus", "name": "Hero_XR_Plus", "source": "google-play"},
+    {"model": "Honey Y1", "codename": "Honey_Y1", "name": "Honey Y1", "source": "google-play"},
+    {"model": "Honey Y2s", "codename": "Honey_Y2s", "name": "Honey_Y2s", "source": "google-play"},
+    {"model": "Mega 10", "codename": "Mega_10", "name": "Mega 10", "source": "google-play"}
+  ]
+}

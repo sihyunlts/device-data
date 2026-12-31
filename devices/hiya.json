@@ -1,0 +1,10 @@
+{
+  "brand": "Hiya",
+  "devices": [
+    {"model": "5-0", "codename": "5-0", "name": "5-0", "source": "google-play"},
+    {"model": "5-0", "codename": "5_0", "name": "5-0", "source": "google-play"},
+    {"model": "5-0", "codename": "HIYA_5_0", "name": "5-0", "source": "google-play"},
+    {"model": "5.5", "codename": "5_5", "name": "5.5", "source": "google-play"},
+    {"model": "5.5", "codename": "HIYA5_5", "name": "5.5", "source": "google-play"}
+  ]
+}

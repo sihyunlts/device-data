@@ -1,0 +1,10 @@
+{
+  "brand": "Daria",
+  "devices": [
+    {"model": "DM-B70104", "codename": "hormoz", "name": "hormoz", "source": "google-play"},
+    {"model": "DM-B70104", "codename": "huma", "name": "huma", "source": "google-play"},
+    {"model": "DM-B70204", "codename": "lavan", "name": "lavan", "source": "google-play"},
+    {"model": "DM-B51104", "codename": "qoqnoos", "name": "qoqnoos", "source": "google-play"},
+    {"model": "DM-B50104", "codename": "zahedan", "name": "zahedan", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Orange Polska",
+  "devices": [
+    {"model": "Orange PL DIW377", "codename": "m377_opl", "name": "opl_cherryV2", "source": "google-play"}
+  ]
+}

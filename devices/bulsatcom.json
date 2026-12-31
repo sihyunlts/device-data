@@ -1,0 +1,7 @@
+{
+  "brand": "BULSATCOM",
+  "devices": [
+    {"model": "b-box", "codename": "HP44H", "name": "b-box", "source": "google-play"},
+    {"model": "UPD-BJ00R", "codename": "UPD-BJ00R", "name": "UPD-BJ00R", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "5STAR",
+  "devices": [
+    {"model": "5Star_Note_5", "codename": "5Star_Note_5", "name": "5Star_Note_5", "source": "google-play"},
+    {"model": "Note_1_Pro", "codename": "Note_1_Pro", "name": "Note_1_Pro", "source": "google-play"},
+    {"model": "BD17 PRO MAX", "codename": "XPERIO_BD17_PRO_MAX", "name": "XPERIO_BD17_PRO_MAX", "source": "google-play"}
+  ]
+}

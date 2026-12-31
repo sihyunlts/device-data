@@ -1,0 +1,9 @@
+{
+  "brand": "Inventus",
+  "devices": [
+    {"model": "CT1", "codename": "Beige", "name": "CT1", "source": "google-play"},
+    {"model": "CT5", "codename": "Coral", "name": "CT5", "source": "google-play"},
+    {"model": "CT7", "codename": "Aqua", "name": "CT7", "source": "google-play"},
+    {"model": "SD1", "codename": "Ebony", "name": "SD1", "source": "google-play"}
+  ]
+}

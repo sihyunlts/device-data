@@ -1,0 +1,7 @@
+{
+  "brand": "CORNEA",
+  "devices": [
+    {"model": "CORTB_04", "codename": "CORTB_04", "name": "CORTB_04", "source": "google-play"},
+    {"model": "IS_IFPSeries", "codename": "IS_Panel", "name": "IS_IFPSeries_65", "source": "google-play"}
+  ]
+}

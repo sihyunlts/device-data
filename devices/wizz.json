@@ -1,0 +1,6 @@
+{
+  "brand": "Wizz",
+  "devices": [
+    {"model": "DV-PTB1080", "codename": "DV-PTB1080", "name": "DV-PTB1080", "source": "google-play"}
+  ]
+}

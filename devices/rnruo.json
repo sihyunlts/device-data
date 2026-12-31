@@ -1,0 +1,7 @@
+{
+  "brand": "RNRUO",
+  "devices": [
+    {"model": "T10A863-21", "codename": "T10A863-21", "name": "T10A863-21", "source": "google-play"},
+    {"model": "T10A863-51", "codename": "T10A863-51", "name": "T10A863-51", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "QUEST",
+  "devices": [
+    {"model": "Amber", "codename": "Amber", "name": "Amber", "source": "google-play"},
+    {"model": "Q8_Tablet", "codename": "Q8_Tablet", "name": "Q8_Tablet", "source": "google-play"},
+    {"model": "RAPTOR", "codename": "RAPTOR", "name": "RAPTOR", "source": "google-play"},
+    {"model": "Vibe", "codename": "Vibe", "name": "Vibe", "source": "google-play"},
+    {"model": "VISION", "codename": "VISION", "name": "VISION", "source": "google-play"}
+  ]
+}

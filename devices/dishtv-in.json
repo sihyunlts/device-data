@@ -1,0 +1,10 @@
+{
+  "brand": "DishTV (IN)",
+  "devices": [
+    {"model": "D-805XATV HD", "codename": "SEI110", "name": "D-805XATV HD", "source": "google-play"},
+    {"model": "VZY65P", "codename": "jialu", "name": "DISHTV INDIA LTD.", "source": "google-play"},
+    {"model": "VZY SMART TV", "codename": "chester", "name": "DISHTV INDIA LTD.", "source": "google-play"},
+    {"model": "DV-905XSTV", "codename": "smart4K", "name": "DV-905XSTV", "source": "google-play"},
+    {"model": "DV-905XSTV HTL", "codename": "smart4K", "name": "DV-905XSTV HTL", "source": "google-play"}
+  ]
+}

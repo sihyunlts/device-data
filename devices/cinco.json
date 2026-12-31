@@ -1,0 +1,6 @@
+{
+  "brand": "CINCO",
+  "devices": [
+    {"model": "CMS-55", "codename": "CMS-55", "name": "CMS-55", "source": "google-play"}
+  ]
+}

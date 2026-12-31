@@ -1,0 +1,6 @@
+{
+  "brand": "TeachmintX",
+  "devices": [
+    {"model": "TeachmintX_75_Pro", "codename": "75W82B", "name": "Teachmint_X_PRO", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "ONPAD",
+  "devices": [
+    {"model": "Luxon", "codename": "Luxon", "name": "Luxon", "source": "google-play"},
+    {"model": "Vexon", "codename": "Vexon", "name": "Vexon", "source": "google-play"}
+  ]
+}

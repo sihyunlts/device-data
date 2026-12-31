@@ -1,0 +1,6 @@
+{
+  "brand": "Itworks",
+  "devices": [
+    {"model": "NID_7010", "codename": "TM705", "name": "TM705", "source": "google-play"}
+  ]
+}

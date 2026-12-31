@@ -1,0 +1,6 @@
+{
+  "brand": "Decenta",
+  "devices": [
+    {"model": "OPS_A012_D", "codename": "OPS_A012_D", "name": "OPS_A012_D", "source": "google-play"}
+  ]
+}

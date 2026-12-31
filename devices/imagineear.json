@@ -1,0 +1,7 @@
+{
+  "brand": "Imagineear",
+  "devices": [
+    {"model": "Sonato by imagineear", "codename": "Sonato", "name": "Sonato", "source": "google-play"},
+    {"model": "Sonato by imagineear", "codename": "Sonato_EEA", "name": "Sonato_EEA", "source": "google-play"}
+  ]
+}

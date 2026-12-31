@@ -1,0 +1,10 @@
+{
+  "brand": "Avtek",
+  "devices": [
+    {"model": "TS_8_Lite_G", "codename": "rk3576_u", "name": "TS 8 Lite G", "source": "google-play"},
+    {"model": "TS_8_1_Mate_G", "codename": "MTK9679", "name": "TS_8_1_Mate_G", "source": "google-play"},
+    {"model": "TS_9_Connect", "codename": "TS_9_Connect", "name": "TS_9_Connect", "source": "google-play"},
+    {"model": "TS_9_Lite_G", "codename": "TS_9_Lite_G", "name": "TS_9_Lite_G", "source": "google-play"},
+    {"model": "TS_9_Mate_G", "codename": "TS_9_Mate_G", "name": "TS_9_Mate_G", "source": "google-play"}
+  ]
+}

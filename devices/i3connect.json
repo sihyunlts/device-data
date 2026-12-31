@@ -1,0 +1,7 @@
+{
+  "brand": "i3CONNECT",
+  "devices": [
+    {"model": "Aspen_4", "codename": "oversea_v", "name": "Aspen 4", "source": "google-play"},
+    {"model": "VPL-75", "codename": "VENEER_PL", "name": "VENEER_PL", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "brand": "Ingenico",
+  "devices": [
+    {"model": "IngenicoAxium", "codename": "axium", "name": "AXIUM D7", "source": "google-play"},
+    {"model": "NX8", "codename": "ing_17", "name": "AXIUM NX8", "source": "google-play"},
+    {"model": "IMS-M70-V02", "codename": "Moby-M70", "name": "Moby-M70", "source": "google-play"},
+    {"model": "Moby-M70", "codename": "Moby-M70", "name": "Moby-M70", "source": "google-play"},
+    {"model": "IMS-M70-V03", "codename": "Moby-M70g", "name": "Moby-M70g", "source": "google-play"},
+    {"model": "Moby-M100", "codename": "Moby-M100", "name": "Moby-M100", "source": "google-play"},
+    {"model": "Moby-M120", "codename": "Moby-M120", "name": "Moby-M120", "source": "google-play"}
+  ]
+}

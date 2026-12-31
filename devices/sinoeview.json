@@ -1,0 +1,7 @@
+{
+  "brand": "Sinoeview",
+  "devices": [
+    {"model": "TA-L", "codename": "TA-L", "name": "TA_IFPD", "source": "google-play"},
+    {"model": "TA-L", "codename": "TA_IFPD", "name": "TA_IFPD", "source": "google-play"}
+  ]
+}

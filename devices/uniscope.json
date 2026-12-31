@@ -1,0 +1,7 @@
+{
+  "brand": "Uniscope",
+  "devices": [
+    {"model": "S6s", "codename": "S6s", "name": "S6s", "source": "google-play"},
+    {"model": "s6w", "codename": "s6w", "name": "s6w", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "LUSH_MINT",
+  "devices": [
+    {"model": "L1582C", "codename": "L1582C", "name": "L1582C", "source": "google-play"},
+    {"model": "L1589K", "codename": "L1589K", "name": "L1589K", "source": "google-play"},
+    {"model": "LM5314G", "codename": "LM5314G", "name": "LM5314G", "source": "google-play"},
+    {"model": "LM5414G", "codename": "LM5414G", "name": "LM5414G", "source": "google-play"},
+    {"model": "LM5424G", "codename": "LM5424G", "name": "LM5424G", "source": "google-play"},
+    {"model": "LM5514G", "codename": "LM5514G", "name": "LM5514G", "source": "google-play"}
+  ]
+}

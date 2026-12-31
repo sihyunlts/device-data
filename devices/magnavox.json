@@ -1,0 +1,10 @@
+{
+  "brand": "Magnavox",
+  "devices": [
+    {"model": "Magnavox Google TV", "codename": "dongnae", "name": "Magnavox Google TV", "source": "google-play"},
+    {"model": "Magnavox Smart TV", "codename": "dongnae", "name": "Magnavox Smart TV", "source": "google-play"},
+    {"model": "Magnavox TV", "codename": "dongnae", "name": "Magnavox TV", "source": "google-play"},
+    {"model": "MMP848", "codename": "MMP848", "name": "MMP848", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"}
+  ]
+}

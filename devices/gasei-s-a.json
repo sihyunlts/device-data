@@ -1,0 +1,10 @@
+{
+  "brand": "Gasei S.A.",
+  "devices": [
+    {"model": "MGTABX", "codename": "MGTABX", "name": "MGTABX", "source": "google-play"},
+    {"model": "SENSE901", "codename": "SENSE901", "name": "Retailer Stores", "source": "google-play"},
+    {"model": "SENSE701", "codename": "SENSE701", "name": "SENSE701", "source": "google-play"},
+    {"model": "SENSE704G", "codename": "SENSE704G", "name": "SENSE704G", "source": "google-play"},
+    {"model": "SENSE1003G", "codename": "SENSE1003G", "name": "SENSE1003G", "source": "google-play"}
+  ]
+}

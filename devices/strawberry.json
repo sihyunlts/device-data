@@ -1,0 +1,8 @@
+{
+  "brand": "Strawberry",
+  "devices": [
+    {"model": "ST9009", "codename": "ST9009", "name": "ST9009", "source": "google-play"},
+    {"model": "Strawberry SX", "codename": "SX", "name": "SX", "source": "google-play"},
+    {"model": "SX", "codename": "SX", "name": "SX", "source": "google-play"}
+  ]
+}

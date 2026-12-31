@@ -1,0 +1,6 @@
+{
+  "brand": "VT",
+  "devices": [
+    {"model": "SmartTV", "codename": "MB300", "name": "MB300", "source": "google-play"}
+  ]
+}

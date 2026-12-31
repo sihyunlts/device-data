@@ -1,0 +1,15 @@
+{
+  "brand": "POCKAM",
+  "devices": [
+    {"model": "P12 Plus", "codename": "P9T-P", "name": "P9T-P", "source": "google-play"},
+    {"model": "P10", "codename": "RK5S-P", "name": "P10", "source": "google-play"},
+    {"model": "P10 Kid", "codename": "RK5KID-P", "name": "P10 Kid", "source": "google-play"},
+    {"model": "P10 Pro", "codename": "T5-P", "name": "P10 Pro", "source": "google-play"},
+    {"model": "P11", "codename": "T2-P", "name": "P11", "source": "google-play"},
+    {"model": "P11 Pro", "codename": "T4-P", "name": "P11 Pro", "source": "google-play"},
+    {"model": "P12", "codename": "P7C-P", "name": "P12", "source": "google-play"},
+    {"model": "P12 Pro", "codename": "P7S-P", "name": "P12 Pro", "source": "google-play"},
+    {"model": "P13", "codename": "P8C-P", "name": "P13", "source": "google-play"},
+    {"model": "P13 Pro", "codename": "P8-P", "name": "P13 Pro", "source": "google-play"}
+  ]
+}

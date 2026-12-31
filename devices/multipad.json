@@ -1,0 +1,6 @@
+{
+  "brand": "MultiPad",
+  "devices": [
+    {"model": "MP_8660QC", "codename": "MP_8660QC", "name": "MP_8660QC", "source": "google-play"}
+  ]
+}

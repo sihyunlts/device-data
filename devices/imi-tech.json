@@ -1,0 +1,7 @@
+{
+  "brand": "Imi Tech",
+  "devices": [
+    {"model": "M88", "codename": "M88", "name": "M88", "source": "google-play"},
+    {"model": "Vin6", "codename": "Vin6", "name": "Vin6", "source": "google-play"}
+  ]
+}

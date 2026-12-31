@@ -1,0 +1,7 @@
+{
+  "brand": "ISCS",
+  "devices": [
+    {"model": "QA3O-M110", "codename": "QA3O_M110", "name": "QA3O_M110", "source": "google-play"},
+    {"model": "QA3O_M110", "codename": "QA3O_M110", "name": "QA3O_M110", "source": "google-play"}
+  ]
+}

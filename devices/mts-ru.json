@@ -1,0 +1,11 @@
+{
+  "brand": "MTS (RU)",
+  "devices": [
+    {"model": "B866", "codename": "B866_MTS_IPTV", "name": "B866", "source": "google-play"},
+    {"model": "B866", "codename": "B866_MTS_OTT", "name": "B866", "source": "google-play"},
+    {"model": "DV8304-C", "codename": "DV8304C", "name": "DV8304-C", "source": "google-play"},
+    {"model": "DV9157-C", "codename": "DV9157-C-KRM", "name": "DV9157-C", "source": "google-play"},
+    {"model": "DV9135", "codename": "DV9135-KRM", "name": "IPTVSTB", "source": "google-play"},
+    {"model": "Smart Bit", "codename": "Smart_Bit", "name": "Smart_Bit", "source": "google-play"}
+  ]
+}

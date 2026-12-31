@@ -1,0 +1,8 @@
+{
+  "brand": "Zpad",
+  "devices": [
+    {"model": "ZKIDS", "codename": "ZKIDS", "name": "ZKIDS", "source": "google-play"},
+    {"model": "Zpad X7", "codename": "Zpad_X7", "name": "Zpad_X7", "source": "google-play"},
+    {"model": "ZpadX7", "codename": "ZpadX7", "name": "ZpadX7", "source": "google-play"}
+  ]
+}

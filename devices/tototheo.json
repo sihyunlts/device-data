@@ -1,0 +1,6 @@
+{
+  "brand": "Tototheo",
+  "devices": [
+    {"model": "ArmorX", "codename": "ArmorX", "name": "Armor X", "source": "google-play"}
+  ]
+}

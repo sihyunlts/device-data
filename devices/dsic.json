@@ -1,0 +1,11 @@
+{
+  "brand": "DSIC",
+  "devices": [
+    {"model": "DS6", "codename": "ds6", "name": "Mobilebase DS6", "source": "google-play"},
+    {"model": "DS50", "codename": "DS50", "name": "Mobilebase DS50", "source": "google-play"},
+    {"model": "DS60S", "codename": "DS60S", "name": "Mobilebase DS60S", "source": "google-play"},
+    {"model": "DS65", "codename": "DS65", "name": "Mobilebase DS65", "source": "google-play"},
+    {"model": "DS95", "codename": "DS95", "name": "Mobilebase DS95", "source": "google-play"},
+    {"model": "RD86QE", "codename": "RD86QE", "name": "RD86QE", "source": "google-play"}
+  ]
+}

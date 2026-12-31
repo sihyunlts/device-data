@@ -1,0 +1,17 @@
+{
+  "brand": "Wishtel",
+  "devices": [
+    {"model": "102017", "codename": "102017", "name": "102017", "source": "google-play"},
+    {"model": "IRAI1705", "codename": "IRA", "name": "IRA", "source": "google-play"},
+    {"model": "IRA07", "codename": "IRA07", "name": "IRA07", "source": "google-play"},
+    {"model": "IRA102017I", "codename": "IRA102017I", "name": "IRA102017I", "source": "google-play"},
+    {"model": "IRA_DUO", "codename": "IRA_DUO", "name": "IRA_DUO", "source": "google-play"},
+    {"model": "IRA_S1", "codename": "IRA_S1", "name": "IRA_S1", "source": "google-play"},
+    {"model": "IRA_S2", "codename": "IRA_S2", "name": "IRA_S2", "source": "google-play"},
+    {"model": "IRAJ2", "codename": "IRAJ2", "name": "IRAJ2", "source": "google-play"},
+    {"model": "IRAW801", "codename": "IRAW801", "name": "IRAW801", "source": "google-play"},
+    {"model": "IRAW801I", "codename": "IRAW801I", "name": "IRAW801I", "source": "google-play"},
+    {"model": "IRAW7258", "codename": "IRAW7258", "name": "IRAW7258", "source": "google-play"},
+    {"model": "T811", "codename": "T811", "name": "T811", "source": "google-play"}
+  ]
+}

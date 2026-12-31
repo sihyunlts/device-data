@@ -1,0 +1,18 @@
+{
+  "brand": "BMXC",
+  "devices": [
+    {"model": "BM108", "codename": "BM108", "name": "BM108", "source": "google-play"},
+    {"model": "JR-M802", "codename": "JR-M802", "name": "JR-M802", "source": "google-play"},
+    {"model": "K107", "codename": "K107", "name": "K107", "source": "google-play"},
+    {"model": "K107-EEA", "codename": "K107-EEA", "name": "K107_EEA", "source": "google-play"},
+    {"model": "M107", "codename": "M107", "name": "M107", "source": "google-play"},
+    {"model": "M107-EEA", "codename": "M107-EEA", "name": "M107", "source": "google-play"},
+    {"model": "M863", "codename": "M863", "name": "M863", "source": "google-play"},
+    {"model": "M863-EEA", "codename": "M863-EEA", "name": "M863-EEA", "source": "google-play"},
+    {"model": "N107", "codename": "N107", "name": "N107", "source": "google-play"},
+    {"model": "N107-EEA", "codename": "N107-EEA", "name": "N107_EEA", "source": "google-play"},
+    {"model": "ST-920", "codename": "ST-920", "name": "ST-920", "source": "google-play"},
+    {"model": "XQ107", "codename": "XQ107", "name": "XQ107", "source": "google-play"},
+    {"model": "XQ107-EEA", "codename": "XQ107-EEA", "name": "XQ107-EEA", "source": "google-play"}
+  ]
+}

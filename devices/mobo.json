@@ -1,0 +1,6 @@
+{
+  "brand": "MOBO",
+  "devices": [
+    {"model": "MB_530", "codename": "MB_530", "name": "MB_530", "source": "google-play"}
+  ]
+}

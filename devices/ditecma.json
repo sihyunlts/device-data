@@ -1,0 +1,11 @@
+{
+  "brand": "Ditecma",
+  "devices": [
+    {"model": "Blade", "codename": "Blade", "name": "Blade", "source": "google-play"},
+    {"model": "M1092R", "codename": "M1092R", "name": "M1092R", "source": "google-play"},
+    {"model": "M1092Rv4", "codename": "M1092Rv4", "name": "M1092Rv4", "source": "google-play"},
+    {"model": "M1092RV5", "codename": "M1092RV5", "name": "M1092RV5", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "XP", "codename": "XP", "name": "XP", "source": "google-play"}
+  ]
+}

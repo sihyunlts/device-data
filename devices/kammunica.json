@@ -1,0 +1,8 @@
+{
+  "brand": "Kammunica",
+  "devices": [
+    {"model": "Kammunica_500V", "codename": "Kammunica_500V", "name": "Kammunica_500V", "source": "google-play"},
+    {"model": "Kammunica_800", "codename": "Kammunica_800", "name": "Kammunica_800", "source": "google-play"},
+    {"model": "Kammunica_XD", "codename": "Kammunica_XD", "name": "Kammunica_XD", "source": "google-play"}
+  ]
+}

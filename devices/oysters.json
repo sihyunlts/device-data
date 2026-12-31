@@ -1,0 +1,8 @@
+{
+  "brand": "Oysters",
+  "devices": [
+    {"model": "T72HM3G", "codename": "T72HM3G", "name": "T72HM3G", "source": "google-play"},
+    {"model": "T72HMs_3G", "codename": "T72HM3G", "name": "T72HMs 3G", "source": "google-play"},
+    {"model": "UBS1", "codename": "Universal_Phone_1", "name": "Universal Phone 1", "source": "google-play"}
+  ]
+}

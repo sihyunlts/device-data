@@ -1,0 +1,10 @@
+{
+  "brand": "Frunsi",
+  "devices": [
+    {"model": "T8", "codename": "RubensTab_T8", "name": "RubensTab_T8", "source": "google-play"},
+    {"model": "RubensTab_T11", "codename": "RubensTab_T11", "name": "RubensTab_T11", "source": "google-play"},
+    {"model": "RubensTab T12", "codename": "RubensTab_T12", "name": "RubensTab_T12", "source": "google-play"},
+    {"model": "RubensTab T14", "codename": "RubensTab_T14", "name": "RubensTab_T14", "source": "google-play"},
+    {"model": "T11Pro", "codename": "T11Pro", "name": "T11Pro", "source": "google-play"}
+  ]
+}

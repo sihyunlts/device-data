@@ -1,0 +1,8 @@
+{
+  "brand": "Hi TFG",
+  "devices": [
+    {"model": "Boost_Max", "codename": "Boost_Max", "name": "Boost Max", "source": "google-play"},
+    {"model": "Crusader", "codename": "Crusader", "name": "Crusader", "source": "google-play"},
+    {"model": "Spitfire", "codename": "Spitfire", "name": "Spitfire", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Envizen",
+  "devices": [
+    {"model": "ClickTabDSh18", "codename": "ClickTabDSh18", "name": "ClickTabDSh18", "source": "google-play"},
+    {"model": "V1018A", "codename": "V1018A", "name": "V1018A", "source": "google-play"},
+    {"model": "VMD9002", "codename": "VMD9002", "name": "VMD9002", "source": "google-play"}
+  ]
+}

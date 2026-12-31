@@ -1,0 +1,7 @@
+{
+  "brand": "uLesson",
+  "devices": [
+    {"model": "uLesson_Education_Tab", "codename": "uLesson_Education_Tab", "name": "uLesson_Education_Tab", "source": "google-play"},
+    {"model": "uLesson_Education_Tab_V2", "codename": "uLesson_Tab_V2", "name": "uLesson_Education_Tab_V2", "source": "google-play"}
+  ]
+}

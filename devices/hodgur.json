@@ -1,0 +1,6 @@
+{
+  "brand": "Hodgur",
+  "devices": [
+    {"model": "HJTD", "codename": "rk3576_u", "name": "HJTD", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "i_smart",
+  "devices": [
+    {"model": "ISA_AN15", "codename": "oversea_v", "name": "i_smart_Interactive_Whiteboard", "source": "google-play"}
+  ]
+}

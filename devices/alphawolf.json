@@ -1,0 +1,13 @@
+{
+  "brand": "ALPHAWOLF",
+  "devices": [
+    {"model": "A1", "codename": "A1", "name": "A1", "source": "google-play"},
+    {"model": "A2", "codename": "A2", "name": "A2", "source": "google-play"},
+    {"model": "L2", "codename": "L2", "name": "L2", "source": "google-play"},
+    {"model": "L2S", "codename": "L2S", "name": "L2S", "source": "google-play"},
+    {"model": "AR1", "codename": "L3", "name": "L3", "source": "google-play"},
+    {"model": "L3", "codename": "L3", "name": "L3", "source": "google-play"},
+    {"model": "L3A", "codename": "L3A", "name": "L3A", "source": "google-play"},
+    {"model": "P2", "codename": "P2", "name": "P2", "source": "google-play"}
+  ]
+}

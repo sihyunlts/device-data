@@ -1,0 +1,6 @@
+{
+  "brand": "Ice Phone",
+  "devices": [
+    {"model": "Ice-Phone Mini", "codename": "ice_phone_mini", "name": "Mini", "source": "google-play"}
+  ]
+}

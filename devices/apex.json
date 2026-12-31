@@ -1,0 +1,18 @@
+{
+  "brand": "Apex",
+  "devices": [
+    {"model": "A11D", "codename": "A11D", "name": "A11D", "source": "google-play"},
+    {"model": "NEOTab_A10", "codename": "NEOTab_A10", "name": "APEX_A10", "source": "google-play"},
+    {"model": "M10D", "codename": "M10D", "name": "M10D", "source": "google-play"},
+    {"model": "MT-734G", "codename": "MT-734G", "name": "MT-734G", "source": "google-play"},
+    {"model": "P10HD_Lite", "codename": "P10HD_Lite", "name": "P10HD_Lite", "source": "google-play"},
+    {"model": "R10D", "codename": "R10D", "name": "R10D", "source": "google-play"},
+    {"model": "T40PRO_L1", "codename": "T40PRO_L1", "name": "T40PRO_L1", "source": "google-play"},
+    {"model": "TM772", "codename": "TM772", "name": "TM772", "source": "google-play"},
+    {"model": "TM785CH", "codename": "tm785ch", "name": "TM785CH", "source": "google-play"},
+    {"model": "U10", "codename": "U10", "name": "U10", "source": "google-play"},
+    {"model": "U10PRO", "codename": "U10PRO", "name": "U10PRO", "source": "google-play"},
+    {"model": "Z4PRO", "codename": "Z4PRO", "name": "Z4PRO", "source": "google-play"},
+    {"model": "Z12_PRO", "codename": "Z12_PRO", "name": "Z12_PRO", "source": "google-play"}
+  ]
+}

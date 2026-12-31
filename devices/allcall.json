@@ -1,0 +1,16 @@
+{
+  "brand": "AllCall",
+  "devices": [
+    {"model": "AllCall_Madrid", "codename": "AllCall_Madrid", "name": "AllCall_Madrid", "source": "google-play"},
+    {"model": "AllCall_S1", "codename": "AllCall_S1", "name": "AllCall_S1", "source": "google-play"},
+    {"model": "AllCall_S1_X", "codename": "AllCall_S1_X", "name": "AllCall_S1_X", "source": "google-play"},
+    {"model": "HERO 20", "codename": "HERO_20", "name": "HERO_20", "source": "google-play"},
+    {"model": "HERO_20_PRO", "codename": "HERO_20_PRO", "name": "HERO_20_PRO", "source": "google-play"},
+    {"model": "MIX2", "codename": "MIX2", "name": "MIX2", "source": "google-play"},
+    {"model": "Rio_X", "codename": "Rio_X", "name": "Rio_X", "source": "google-play"},
+    {"model": "S10", "codename": "S10", "name": "S10", "source": "google-play"},
+    {"model": "S5500", "codename": "S5500", "name": "S5500", "source": "google-play"},
+    {"model": "Tab_1_3G", "codename": "Tab_1_3G", "name": "Tab_1_3G", "source": "google-play"},
+    {"model": "Tab_2_3G", "codename": "Tab_2_3G", "name": "Tab_2_3G", "source": "google-play"}
+  ]
+}

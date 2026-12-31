@@ -1,0 +1,7 @@
+{
+  "brand": "Inovacel",
+  "devices": [
+    {"model": "DX778Pro", "codename": "DX778Pro", "name": "DX778Pro", "source": "google-play"},
+    {"model": "S24", "codename": "S24", "name": "INOVACEL S24", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "brand": "M4tel",
+  "devices": [
+    {"model": "M4_B1", "codename": "M4_B1", "name": "M4 B1", "source": "google-play"},
+    {"model": "M4_B2", "codename": "M4_B2", "name": "M4 B2", "source": "google-play"},
+    {"model": "M4_B3", "codename": "M4_B3", "name": "M4 B3", "source": "google-play"},
+    {"model": "M4_R2", "codename": "M4_R2", "name": "M4 R2", "source": "google-play"},
+    {"model": "M4_R2", "codename": "R2", "name": "M4 R2", "source": "google-play"},
+    {"model": "M4 R3 LIGHT", "codename": "R3LIGHT", "name": "M4 R3LIGHT", "source": "google-play"},
+    {"model": "M4 SS4450", "codename": "DREAMPLUS02A-S10A", "name": "M4 SS4450", "source": "google-play"},
+    {"model": "M4 SS4450B", "codename": "DREAMPLUS02C-S10A", "name": "M4 SS4450B", "source": "google-play"},
+    {"model": "M4 SS4451", "codename": "NOVA02A_S11A", "name": "M4 SS4451", "source": "google-play"},
+    {"model": "M4 SS4452", "codename": "UDON02A_S10A", "name": "M4 SS4452", "source": "google-play"},
+    {"model": "M4 SS4453", "codename": "TOUCHPLUS01A-S10A", "name": "M4 SS4453", "source": "google-play"},
+    {"model": "M4-SS4453-R", "codename": "M4-SS4453-R", "name": "M4 SS4453-R", "source": "google-play"},
+    {"model": "M4 SS4455", "codename": "NOVA03A_S22A", "name": "M4 SS4455", "source": "google-play"},
+    {"model": "M4 SS4456", "codename": "UDON04A_S19A", "name": "M4 SS4456", "source": "google-play"},
+    {"model": "M4 SS4457", "codename": "DREAMPLUS03A-S14A", "name": "M4 SS4457", "source": "google-play"},
+    {"model": "M4 SS4457-R", "codename": "M4-SS4457-R", "name": "M4 SS4457-R", "source": "google-play"},
+    {"model": "M4-SS4457-R", "codename": "M4-SS4457-R", "name": "M4 SS4457-R", "source": "google-play"},
+    {"model": "M4 SS4458", "codename": "TOUCHPLUS02A-S17A", "name": "M4 SS4458", "source": "google-play"},
+    {"model": "M4-SS4458-R", "codename": "M4-SS4458-R", "name": "M4 SS4458-R", "source": "google-play"},
+    {"model": "R2_Plus", "codename": "R2_Plus", "name": "R2 Plus", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Swissvoice",
+  "devices": [
+    {"model": "G50", "codename": "G50", "name": "G50", "source": "google-play"},
+    {"model": "S515", "codename": "S515", "name": "S515", "source": "google-play"}
+  ]
+}

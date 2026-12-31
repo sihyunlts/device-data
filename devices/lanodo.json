@@ -1,0 +1,6 @@
+{
+  "brand": "Lanodo",
+  "devices": [
+    {"model": "PT10", "codename": "PT10", "name": "PT10", "source": "google-play"}
+  ]
+}

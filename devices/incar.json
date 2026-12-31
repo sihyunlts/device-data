@@ -1,0 +1,8 @@
+{
+  "brand": "incar",
+  "devices": [
+    {"model": "E38", "codename": "E38", "name": "E38_RU", "source": "google-play"},
+    {"model": "R10_4G", "codename": "R10_4G", "name": "OMR104GT25-L", "source": "google-play"},
+    {"model": "TL65611S01", "codename": "TL65611S01", "name": "TL65611S01", "source": "google-play"}
+  ]
+}

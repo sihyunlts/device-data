@@ -1,0 +1,6 @@
+{
+  "brand": "StarTV",
+  "devices": [
+    {"model": "StarTV por fibra", "codename": "SEI700STAR", "name": "StarTV por fibra", "source": "google-play"}
+  ]
+}

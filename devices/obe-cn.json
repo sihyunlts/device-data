@@ -1,0 +1,7 @@
+{
+  "brand": "OBE(CN)",
+  "devices": [
+    {"model": "Minions3", "codename": "himalaya", "name": "Minisons3", "source": "google-play"},
+    {"model": "X7D Ultra", "codename": "himalaya", "name": "X7D Ultra", "source": "google-play"}
+  ]
+}

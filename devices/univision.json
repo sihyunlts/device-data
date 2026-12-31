@@ -1,0 +1,6 @@
+{
+  "brand": "Univision",
+  "devices": [
+    {"model": "Univision S800", "codename": "SEI800UV", "name": "Univision S800", "source": "google-play"}
+  ]
+}

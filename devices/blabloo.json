@@ -1,0 +1,6 @@
+{
+  "brand": "Blabloo",
+  "devices": [
+    {"model": "Space1Blue", "codename": "Space1Blue", "name": "Space1Blue", "source": "google-play"}
+  ]
+}

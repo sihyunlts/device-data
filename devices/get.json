@@ -1,0 +1,9 @@
+{
+  "brand": "Get",
+  "devices": [
+    {"model": "66896", "codename": "72839", "name": "72839", "source": "google-play"},
+    {"model": "Get boX", "codename": "dciw387get", "name": "Get Box", "source": "google-play"},
+    {"model": "Get box", "codename": "dciw387get", "name": "Get Box", "source": "google-play"},
+    {"model": "Telia box", "codename": "dciw387get", "name": "Get Box", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "du (UAE)",
+  "devices": [
+    {"model": "VIP7802", "codename": "f515", "name": "du TV", "source": "google-play"},
+    {"model": "IPBS9520", "codename": "IPBS9520", "name": "IPBS9520", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "brand": "MDC Store",
+  "devices": [
+    {"model": "Grand", "codename": "Grand", "name": "Grand", "source": "google-play"},
+    {"model": "M100", "codename": "M100", "name": "M100", "source": "google-play"},
+    {"model": "M200", "codename": "M200", "name": "M200", "source": "google-play"},
+    {"model": "M300 4G", "codename": "M300", "name": "M300 4G", "source": "google-play"},
+    {"model": "Grand Pro", "codename": "MDC_Grand_Pro", "name": "MDC GrandPro", "source": "google-play"},
+    {"model": "MDC M5", "codename": "M5", "name": "MDC M5", "source": "google-play"},
+    {"model": "Nova", "codename": "Nova", "name": "Nova", "source": "google-play"},
+    {"model": "Nova Pro", "codename": "Nova_Pro", "name": "Nova Pro", "source": "google-play"},
+    {"model": "Optima", "codename": "Optima", "name": "Optima", "source": "google-play"},
+    {"model": "Prime_S", "codename": "Prime_S", "name": "Prime_S", "source": "google-play"}
+  ]
+}

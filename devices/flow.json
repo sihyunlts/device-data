@@ -1,0 +1,13 @@
+{
+  "brand": "Flow",
+  "devices": [
+    {"model": "FlowBox-F1", "codename": "HP40A2", "name": "FlowBox-F1", "source": "google-play"},
+    {"model": "FlowBox-F1", "codename": "HP40A2", "name": "Flowbox-F1", "source": "google-play"},
+    {"model": "FlowBox-F2", "codename": "HP44H", "name": "FlowBox-F2", "source": "google-play"},
+    {"model": "FlowBox-F4", "codename": "HP4CH-Telecom", "name": "FlowBox-F4", "source": "google-play"},
+    {"model": "FlowBox-S2", "codename": "m250_t", "name": "FlowBox-S2", "source": "google-play"},
+    {"model": "FlowBox-Z3", "codename": "B866V2F_FLOW", "name": "FlowBox-Z3", "source": "google-play"},
+    {"model": "FlowBox-Z4", "codename": "B866V6N_FLOW", "name": "FlowBox-Z4", "source": "google-play"},
+    {"model": "FlowSoundBox", "codename": "m393gena_teco", "name": "FlowSoundBox", "source": "google-play"}
+  ]
+}

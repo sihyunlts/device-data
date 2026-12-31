@@ -1,0 +1,6 @@
+{
+  "brand": "Rivian",
+  "devices": [
+    {"model": "Rivian", "codename": "xmm_revc_r1", "name": "Rivian R1", "source": "google-play"}
+  ]
+}

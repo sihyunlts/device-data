@@ -1,0 +1,18 @@
+{
+  "brand": "VUCATIMES",
+  "devices": [
+    {"model": "E10", "codename": "E10", "name": "HAOQIN", "source": "google-play"},
+    {"model": "N7", "codename": "N7", "name": "N7", "source": "google-play"},
+    {"model": "N8", "codename": "N8", "name": "N8", "source": "google-play"},
+    {"model": "N8_EEA", "codename": "N8_EEA", "name": "N8_EEA", "source": "google-play"},
+    {"model": "N10", "codename": "N10", "name": "N10", "source": "google-play"},
+    {"model": "N10", "codename": "N10", "name": "N10_EEA", "source": "google-play"},
+    {"model": "VucaPad_N20", "codename": "VucaPad_N20", "name": "VucaPad_N20", "source": "google-play"},
+    {"model": "VucaPad_N20_LTE", "codename": "VucaPad_N20_LTE", "name": "VucaPad_N20_LTE", "source": "google-play"},
+    {"model": "VucaPad_N20PRO", "codename": "VucaPad_N20PRO", "name": "VucaPad_N20PRO", "source": "google-play"},
+    {"model": "VucaPad_NS20", "codename": "VucaPad_NS20", "name": "VucaPad_NS20", "source": "google-play"},
+    {"model": "VucaPad_NS20_EEA", "codename": "VucaPad_NS20_EEA", "name": "VucaPad_NS20_EEA", "source": "google-play"},
+    {"model": "N7", "codename": "N7", "name": "VUCATIMES", "source": "google-play"},
+    {"model": "VucaPad_N20_LTE_JP", "codename": "VucaPad_N20_LTE_JP", "name": "Vucatimes", "source": "google-play"}
+  ]
+}

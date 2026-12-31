@@ -1,0 +1,13 @@
+{
+  "brand": "Horion",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "jagalchi", "name": "HORION", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "HORION", "source": "google-play"},
+    {"model": "K8M8A", "codename": "K8M8A", "name": "Horion_K8M8A", "source": "google-play"},
+    {"model": "M8AUltra", "codename": "M8AUltra", "name": "Horion_M8AUltra", "source": "google-play"},
+    {"model": "W72B", "codename": "65W72B", "name": "IFPD", "source": "google-play"},
+    {"model": "K7A", "codename": "K7A", "name": "K7A", "source": "google-play"},
+    {"model": "M6APro", "codename": "M6APro", "name": "M6APro", "source": "google-play"},
+    {"model": "M6AProV2", "codename": "M6AProV2", "name": "M6AProV2", "source": "google-play"}
+  ]
+}

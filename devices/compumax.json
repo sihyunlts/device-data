@@ -1,0 +1,7 @@
+{
+  "brand": "COMPUMAX",
+  "devices": [
+    {"model": "BLUEPAD10", "codename": "BLUEPAD10", "name": "BLUEPAD10", "source": "google-play"},
+    {"model": "BlueS10", "codename": "COMPUMAX", "name": "BlueS10", "source": "google-play"}
+  ]
+}

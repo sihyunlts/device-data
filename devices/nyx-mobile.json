@@ -1,0 +1,30 @@
+{
+  "brand": "NYX Mobile",
+  "devices": [
+    {"model": "NYX_A1", "codename": "NYX_A1", "name": "A1", "source": "google-play"},
+    {"model": "ARGON", "codename": "ARGON", "name": "ARGON", "source": "google-play"},
+    {"model": "B1", "codename": "B1", "name": "B1", "source": "google-play"},
+    {"model": "BLiNK", "codename": "BLiNK", "name": "BLINK", "source": "google-play"},
+    {"model": "Click", "codename": "Click", "name": "Click", "source": "google-play"},
+    {"model": "Cobalt", "codename": "Cobalt", "name": "Cobalt", "source": "google-play"},
+    {"model": "FIT", "codename": "FIT", "name": "FIT", "source": "google-play"},
+    {"model": "GLAM", "codename": "GLAM", "name": "GLAM", "source": "google-play"},
+    {"model": "GO-X", "codename": "GO-X", "name": "GO-X", "source": "google-play"},
+    {"model": "NYX_HIT", "codename": "NYX_HIT", "name": "HIT", "source": "google-play"},
+    {"model": "ICE", "codename": "ICE", "name": "ICE", "source": "google-play"},
+    {"model": "KiN", "codename": "KiN", "name": "KiN", "source": "google-play"},
+    {"model": "L604", "codename": "L604", "name": "L604", "source": "google-play"},
+    {"model": "NICKEL", "codename": "NICKEL", "name": "NICKEL", "source": "google-play"},
+    {"model": "NOBA", "codename": "NOBA", "name": "NOBA", "source": "google-play"},
+    {"model": "Rex", "codename": "Rex", "name": "REX", "source": "google-play"},
+    {"model": "Scorpio", "codename": "Scorpio", "name": "Scorpio", "source": "google-play"},
+    {"model": "SENSE", "codename": "SENSE", "name": "SENSE", "source": "google-play"},
+    {"model": "SEVEN", "codename": "SEVEN", "name": "SEVEN", "source": "google-play"},
+    {"model": "NYX_SHADE", "codename": "NYX_SHADE", "name": "SHADE", "source": "google-play"},
+    {"model": "SILVER", "codename": "SILVERGT", "name": "SILVERGT", "source": "google-play"},
+    {"model": "SILVER", "codename": "SILVERMX", "name": "SILVERMX", "source": "google-play"},
+    {"model": "TQ14", "codename": "TQ14", "name": "TQ14", "source": "google-play"},
+    {"model": "UMBRA", "codename": "UMBRA", "name": "UMBRA", "source": "google-play"},
+    {"model": "WIDE", "codename": "WIDE", "name": "WIDE", "source": "google-play"}
+  ]
+}

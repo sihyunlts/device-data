@@ -1,0 +1,23 @@
+{
+  "brand": "LT Electronics",
+  "devices": [
+    {"model": "K100", "codename": "K100", "name": "K100", "source": "google-play"},
+    {"model": "K200", "codename": "K200", "name": "K200", "source": "google-play"},
+    {"model": "K700", "codename": "SPURT_K700", "name": "K700", "source": "google-play"},
+    {"model": "LT C4300", "codename": "LT_C4300", "name": "LT C4300", "source": "google-play"},
+    {"model": "LT-NOTE 10S", "codename": "LT-NOTE-10S", "name": "LT-NOTE-10S", "source": "google-play"},
+    {"model": "LT_C1500", "codename": "LT_C1500", "name": "LT_C1500", "source": "google-play"},
+    {"model": "LT_C2100", "codename": "LT_C2100", "name": "LT_C2100", "source": "google-play"},
+    {"model": "LT C2200", "codename": "LT_C2200", "name": "LT_C2200", "source": "google-play"},
+    {"model": "LT_C3300", "codename": "LT_C3300", "name": "LT_C3300", "source": "google-play"},
+    {"model": "LT_C3500", "codename": "LT_C3500", "name": "LT_C3500", "source": "google-play"},
+    {"model": "LT M7", "codename": "LT_M7", "name": "LT_M7", "source": "google-play"},
+    {"model": "LT_S9_NOTE", "codename": "LT_S9_NOTE", "name": "LT_S9_NOTE", "source": "google-play"},
+    {"model": "LT_S10_Lite", "codename": "LT_S10_Lite", "name": "LT_S10_Lite", "source": "google-play"},
+    {"model": "LT_X5", "codename": "LT_X5", "name": "LT_X5", "source": "google-play"},
+    {"model": "K300", "codename": "SPURT_K300", "name": "SPURT_K300", "source": "google-play"},
+    {"model": "K400", "codename": "SPURT_K400", "name": "SPURT_K400", "source": "google-play"},
+    {"model": "K500", "codename": "SPURT_K500", "name": "SPURT_K500", "source": "google-play"},
+    {"model": "K600", "codename": "SPURT_K600", "name": "SPURT_K600", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Crafty",
+  "devices": [
+    {"model": "ELP-4391K", "codename": "rk3588_t", "name": "Crafty-IFPD", "source": "google-play"},
+    {"model": "ELT-6502K", "codename": "rk3588_t", "name": "Crafty-IFPD", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "brand": "eNOVA",
+  "devices": [
+    {"model": "E10 View Max", "codename": "E10_View_Max", "name": "E10_View_Max", "source": "google-play"},
+    {"model": "E10_View_Max", "codename": "E10_View_Max", "name": "E10_View_Max", "source": "google-play"},
+    {"model": "T3", "codename": "E10_View_Max", "name": "E10_View_Max", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "jagalchi", "name": "ENOVA", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "Enova", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "Enova", "source": "google-play"},
+    {"model": "SA 2K SMART TV", "codename": "stanford", "name": "ENOVA", "source": "google-play"},
+    {"model": "N10", "codename": "N10", "name": "N10", "source": "google-play"},
+    {"model": "N50", "codename": "N50", "name": "N50E", "source": "google-play"},
+    {"model": "N51", "codename": "N51", "name": "N51", "source": "google-play"},
+    {"model": "T1081", "codename": "T1081", "name": "T1081", "source": "google-play"},
+    {"model": "T1081NE", "codename": "T1081NE", "name": "T1081NE", "source": "google-play"},
+    {"model": "TAE08N10", "codename": "TAE08N10", "name": "TAE08N10", "source": "google-play"},
+    {"model": "TAE10C13", "codename": "TAE10C13", "name": "TAE10C13", "source": "google-play"},
+    {"model": "T1081", "codename": "TAE10N12", "name": "TAE10N12", "source": "google-play"},
+    {"model": "TAE10N12", "codename": "TAE10N12", "name": "TAE10N12", "source": "google-play"},
+    {"model": "TAE10N13", "codename": "TAE10N13", "name": "TAE10N13", "source": "google-play"},
+    {"model": "TAE10N14", "codename": "TAE10N14", "name": "TAE10N14", "source": "google-play"},
+    {"model": "TAE10C13", "codename": "TAE10C13", "name": "TAEI0C13", "source": "google-play"}
+  ]
+}

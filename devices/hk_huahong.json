@@ -1,0 +1,6 @@
+{
+  "brand": "HK_HUAHONG",
+  "devices": [
+    {"model": "HK-M01", "codename": "HK-M01", "name": "HK-M01", "source": "google-play"}
+  ]
+}

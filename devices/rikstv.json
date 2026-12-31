@@ -1,0 +1,6 @@
+{
+  "brand": "RiksTV",
+  "devices": [
+    {"model": "SRT412", "codename": "HP40A3", "name": "SRT412", "source": "google-play"}
+  ]
+}

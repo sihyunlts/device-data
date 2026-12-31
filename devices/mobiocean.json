@@ -1,0 +1,8 @@
+{
+  "brand": "MobiOcean",
+  "devices": [
+    {"model": "MO-T3", "codename": "MO-T3", "name": "MO-T3", "source": "google-play"},
+    {"model": "MOT102", "codename": "MOT102", "name": "MOT102", "source": "google-play"},
+    {"model": "TPS900", "codename": "TPS900", "name": "TPS900Q", "source": "google-play"}
+  ]
+}

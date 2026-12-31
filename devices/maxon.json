@@ -1,0 +1,13 @@
+{
+  "brand": "Maxon",
+  "devices": [
+    {"model": "MX4", "codename": "Senwa_S40", "name": "MAXON_MX4", "source": "google-play"},
+    {"model": "MX40 PRO", "codename": "MAXON_MX40_PRO", "name": "MAXON_MX40_PRO", "source": "google-play"},
+    {"model": "MX50 PRO", "codename": "MAXON_MX50_PRO", "name": "MAXON_MX50_PRO", "source": "google-play"},
+    {"model": "MX60 PRO", "codename": "MAXON_MX60_PRO", "name": "MAXON_MX60_PRO", "source": "google-play"},
+    {"model": "MX60PLUS", "codename": "MAXON_MX60PLUS", "name": "MAXON_MX60PLUS", "source": "google-play"},
+    {"model": "MX70 PRO", "codename": "MAXON_MX70_PRO", "name": "MAXON_MX70_PRO", "source": "google-play"},
+    {"model": "MX70 PRO", "codename": "Acer_AC50", "name": "MAXON_MX70PRO", "source": "google-play"},
+    {"model": "MX50", "codename": "Maxon_MX50", "name": "MX50", "source": "google-play"}
+  ]
+}

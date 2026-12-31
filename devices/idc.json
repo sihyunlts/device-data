@@ -1,0 +1,6 @@
+{
+  "brand": "IDC",
+  "devices": [
+    {"model": "EVO G4", "codename": "EVO_G4", "name": "EVO_G4", "source": "google-play"}
+  ]
+}

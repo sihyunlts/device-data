@@ -1,0 +1,9 @@
+{
+  "brand": "X-mobile",
+  "devices": [
+    {"model": "X4", "codename": "X4", "name": "X4", "source": "google-play"},
+    {"model": "X63Pro", "codename": "X_63_B_ProB", "name": "X63Pro", "source": "google-play"},
+    {"model": "XM-SW1", "codename": "XM-SW1", "name": "X-mobile SmartWiFi", "source": "google-play"},
+    {"model": "XW", "codename": "XW", "name": "XW", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "brand": "OMIX",
+  "devices": [
+    {"model": "MixTab Pro", "codename": "MixTab_Pro", "name": "MixTab Pro", "source": "google-play"},
+    {"model": "MixTab Pro 2", "codename": "MixTab_Pro_2", "name": "MixTab Pro 2", "source": "google-play"},
+    {"model": "X3", "codename": "X3", "name": "X3", "source": "google-play"},
+    {"model": "X3_1", "codename": "X3", "name": "X3_1", "source": "google-play"},
+    {"model": "X4", "codename": "OMIX_X4", "name": "X4", "source": "google-play"},
+    {"model": "X5", "codename": "X5", "name": "X5", "source": "google-play"},
+    {"model": "X6", "codename": "X6", "name": "X6", "source": "google-play"},
+    {"model": "X7", "codename": "X7", "name": "X7", "source": "google-play"},
+    {"model": "OMIX X300", "codename": "X300", "name": "X300", "source": "google-play"},
+    {"model": "X400", "codename": "X400", "name": "X400", "source": "google-play"},
+    {"model": "OMIX X500", "codename": "X500", "name": "X500", "source": "google-play"},
+    {"model": "X600", "codename": "X600", "name": "X600", "source": "google-play"},
+    {"model": "X600 NFC", "codename": "X600_NFC", "name": "X600 NFC", "source": "google-play"},
+    {"model": "OMIX X700", "codename": "X700", "name": "X700", "source": "google-play"},
+    {"model": "X700", "codename": "X700", "name": "X700", "source": "google-play"},
+    {"model": "O1 Neo", "codename": "X2032", "name": "X2032", "source": "google-play"},
+    {"model": "O1 Icon", "codename": "X2033", "name": "X2033", "source": "google-play"},
+    {"model": "X2034", "codename": "X2034", "name": "X2034", "source": "google-play"}
+  ]
+}

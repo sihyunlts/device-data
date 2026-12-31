@@ -1,0 +1,24 @@
+{
+  "brand": "OK (Mediamark)",
+  "devices": [
+    {"model": "4K PA Smart TV", "codename": "pioneer", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "32770H-TAB", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Android TV", "source": "google-play"},
+    {"model": "OK 2K Android TV", "codename": "tamachi", "name": "EU", "source": "google-play"},
+    {"model": "OK 4K Android TV", "codename": "yeongdeungpo", "name": "eu", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "ODL50672U-TAB", "source": "google-play"},
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "ODL 32770H-TAB", "source": "google-play"},
+    {"model": "OK 4K Android TV", "codename": "bangbae", "name": "OK", "source": "google-play"},
+    {"model": "OK Google TV", "codename": "kaitak", "name": "OK", "source": "google-play"},
+    {"model": "OK 2K TV", "codename": "shinagawa", "name": "OK 2K TV", "source": "google-play"},
+    {"model": "ok 2K TV", "codename": "umeda", "name": "ok 2K TV", "source": "google-play"},
+    {"model": "2K AI Smart TV", "codename": "osaki", "name": "Smart TV", "source": "google-play"},
+    {"model": "2K PA Smart TV", "codename": "mateo", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT DE", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT DE", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT DE", "codename": "redwood", "name": "Smart TV", "source": "google-play"}
+  ]
+}

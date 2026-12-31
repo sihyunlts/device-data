@@ -1,0 +1,15 @@
+{
+  "brand": "HOMII",
+  "devices": [
+    {"model": "M6", "codename": "M6", "name": "HOMII M6", "source": "google-play"},
+    {"model": "XBOOK", "codename": "XBOOK", "name": "XBOOK", "source": "google-play"},
+    {"model": "XBOOK 8M", "codename": "XBOOK_8M", "name": "XBOOK_8M", "source": "google-play"},
+    {"model": "P33 Pro Max", "codename": "XBOOK_12", "name": "XBOOK_12", "source": "google-play"},
+    {"model": "T11", "codename": "XBOOK_12", "name": "XBOOK_12", "source": "google-play"},
+    {"model": "XBOOK 12", "codename": "XBOOK_12", "name": "XBOOK_12", "source": "google-play"},
+    {"model": "XBOOK_12", "codename": "XBOOK_12", "name": "XBOOK_12", "source": "google-play"},
+    {"model": "Xbook_Plus", "codename": "Xbook_Plus", "name": "Xbook_Plus", "source": "google-play"},
+    {"model": "XBOOK_PRO", "codename": "XBOOK_PRO", "name": "XBOOK_PRO", "source": "google-play"},
+    {"model": "Xbookkids", "codename": "Xbookkids", "name": "Xbookkids", "source": "google-play"}
+  ]
+}

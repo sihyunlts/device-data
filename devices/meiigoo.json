@@ -1,0 +1,7 @@
+{
+  "brand": "Meiigoo",
+  "devices": [
+    {"model": "S8", "codename": "MEIIGOO_S8", "name": "S8", "source": "google-play"},
+    {"model": "S9", "codename": "S9", "name": "S9", "source": "google-play"}
+  ]
+}

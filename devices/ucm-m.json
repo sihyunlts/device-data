@@ -1,0 +1,6 @@
+{
+  "brand": "UCM(M)",
+  "devices": [
+    {"model": "T12", "codename": "T12", "name": "T12", "source": "google-play"}
+  ]
+}

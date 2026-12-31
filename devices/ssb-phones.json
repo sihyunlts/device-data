@@ -1,0 +1,24 @@
+{
+  "brand": "SSB PHONES",
+  "devices": [
+    {"model": "AMS5118R_GO", "codename": "AMS5118R_GO", "name": "AMS5118R_GO", "source": "google-play"},
+    {"model": "AMS5518R", "codename": "AMS5518R", "name": "AMS5518R", "source": "google-play"},
+    {"model": "BS5214G", "codename": "BS5214G", "name": "BS5214G", "source": "google-play"},
+    {"model": "LM5118R", "codename": "LM5118R", "name": "LM5118R", "source": "google-play"},
+    {"model": "LM5118R_GO", "codename": "LM5118R_GO", "name": "LM5118R_GO", "source": "google-play"},
+    {"model": "LM5184G", "codename": "LM5184G", "name": "LM5184G", "source": "google-play"},
+    {"model": "LM5518R", "codename": "LM5518R", "name": "LM5518R", "source": "google-play"},
+    {"model": "MM5014G", "codename": "MM5014G", "name": "MM5014G", "source": "google-play"},
+    {"model": "MP5184G", "codename": "MP5184G", "name": "MP5184G", "source": "google-play"},
+    {"model": "SS5114G", "codename": "SS5114G", "name": "SS5114G", "source": "google-play"},
+    {"model": "SSB504", "codename": "SSB504", "name": "SSB504", "source": "google-play"},
+    {"model": "SSB504A", "codename": "SSB504A", "name": "SSB504A", "source": "google-play"},
+    {"model": "SSB504R", "codename": "SSB504R", "name": "SSB504R", "source": "google-play"},
+    {"model": "SSB554R", "codename": "SSB554R", "name": "SSB554R", "source": "google-play"},
+    {"model": "SSB5118R", "codename": "SSB5118R", "name": "SSB5118R", "source": "google-play"},
+    {"model": "SSB5118R_GO", "codename": "SSB5118R_GO", "name": "SSB5118R_GO", "source": "google-play"},
+    {"model": "SSB5518", "codename": "SSB5518", "name": "SSB5518", "source": "google-play"},
+    {"model": "SSB-508D", "codename": "SSB-508D", "name": "SSB-508D", "source": "google-play"},
+    {"model": "SSB-508LTE", "codename": "SSB-508LTE", "name": "SSB-508LTE", "source": "google-play"}
+  ]
+}

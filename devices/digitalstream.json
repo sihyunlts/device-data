@@ -1,0 +1,6 @@
+{
+  "brand": "DigitalStream",
+  "devices": [
+    {"model": "DWA1015D", "codename": "DWA1015D", "name": "DWA1015D Tablet", "source": "google-play"}
+  ]
+}

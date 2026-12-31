@@ -1,0 +1,6 @@
+{
+  "brand": "HALA",
+  "devices": [
+    {"model": "B1_PDA", "codename": "B1_PDA", "name": "B1 PDA", "source": "google-play"}
+  ]
+}

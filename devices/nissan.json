@@ -1,0 +1,8 @@
+{
+  "brand": "Nissan",
+  "devices": [
+    {"model": "AIVI2 B", "codename": "aivi2_b", "name": "NissanConnect", "source": "google-play"},
+    {"model": "AIVI2_N_FULL", "codename": "aivi2_n_full", "name": "NissanConnect", "source": "google-play"},
+    {"model": "nissan aivi2e high", "codename": "aivi2e_high", "name": "NissanConnect", "source": "google-play"}
+  ]
+}

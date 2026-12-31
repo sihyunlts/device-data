@@ -1,0 +1,6 @@
+{
+  "brand": "NCE TV",
+  "devices": [
+    {"model": "NCE Google Smart TV", "codename": "dongnae", "name": "NCE Google Smart TV", "source": "google-play"}
+  ]
+}

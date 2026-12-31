@@ -1,0 +1,6 @@
+{
+  "brand": "PEEPandLEARN",
+  "devices": [
+    {"model": "PLPro", "codename": "PLPro", "name": "PLPro", "source": "google-play"}
+  ]
+}

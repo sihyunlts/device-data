@@ -1,0 +1,16 @@
+{
+  "brand": "Ark",
+  "devices": [
+    {"model": "Benefit_M551", "codename": "Benefit_M551", "name": "Bebefit M551", "source": "google-play"},
+    {"model": "Benefit_M8", "codename": "Benefit_M8", "name": "Benefit M8", "source": "google-play"},
+    {"model": "Benefit_M503", "codename": "Benefit_M503", "name": "Benefit M503", "source": "google-play"},
+    {"model": "Benefit_M505", "codename": "Benefit_M505", "name": "Benefit M505", "source": "google-play"},
+    {"model": "Benefit_S505", "codename": "Benefit_S505", "name": "Benefit S505", "source": "google-play"},
+    {"model": "Benefit_M9", "codename": "Benefit_M9", "name": "Benefit_M9", "source": "google-play"},
+    {"model": "Benefit_Note_1", "codename": "Benefit_Note_1", "name": "Benefit_Note 1", "source": "google-play"},
+    {"model": "Impulse_P2", "codename": "Impulse_P2", "name": "Impulse P2", "source": "google-play"},
+    {"model": "MemoPad_T1", "codename": "MemoPad_T1", "name": "MemoPad_T1", "source": "google-play"},
+    {"model": "S504", "codename": "S504", "name": "S504", "source": "google-play"},
+    {"model": "Wizard_1", "codename": "Wizard_1", "name": "Wizard 1", "source": "google-play"}
+  ]
+}

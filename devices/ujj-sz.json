@@ -1,0 +1,25 @@
+{
+  "brand": "UJJ(SZ)",
+  "devices": [
+    {"model": "U3_C", "codename": "U3_C", "name": "U3_C", "source": "google-play"},
+    {"model": "U3_EEA", "codename": "U3_EEA", "name": "U3_EEA", "source": "google-play"},
+    {"model": "U3_US", "codename": "U3_US", "name": "U3_US", "source": "google-play"},
+    {"model": "U3_V_EEA", "codename": "U3_V_EEA", "name": "U3_V_EEA", "source": "google-play"},
+    {"model": "U3_V_US", "codename": "U3_V_US", "name": "U3_V_US", "source": "google-play"},
+    {"model": "U6_C", "codename": "U6_C", "name": "U6_C", "source": "google-play"},
+    {"model": "U6_E", "codename": "U6_E", "name": "U6_E", "source": "google-play"},
+    {"model": "U6_EEA", "codename": "U6_EEA", "name": "U6_EEA", "source": "google-play"},
+    {"model": "U6_U", "codename": "U6_U", "name": "U6_U", "source": "google-play"},
+    {"model": "U6_US", "codename": "U6_US", "name": "U6_US", "source": "google-play"},
+    {"model": "U6_V_EEA", "codename": "U6_V_EEA", "name": "U6_V_EEA", "source": "google-play"},
+    {"model": "U6_V_US", "codename": "U6_V_US", "name": "U6_V_US", "source": "google-play"},
+    {"model": "U7_EEA", "codename": "U7_EEA", "name": "U7_EEA", "source": "google-play"},
+    {"model": "U7_US", "codename": "U7_US", "name": "U7_US", "source": "google-play"},
+    {"model": "U8_C", "codename": "U8_C", "name": "U8_C", "source": "google-play"},
+    {"model": "U8_E", "codename": "U8_E", "name": "U8_E", "source": "google-play"},
+    {"model": "U8_EEA", "codename": "U8_EEA", "name": "U8_EEA", "source": "google-play"},
+    {"model": "U8_US", "codename": "U8_US", "name": "U8_US", "source": "google-play"},
+    {"model": "U8_V_EEA", "codename": "U8_V_EEA", "name": "U8_V_EEA", "source": "google-play"},
+    {"model": "U8_V_US", "codename": "U8_V_US", "name": "U8_V_US", "source": "google-play"}
+  ]
+}

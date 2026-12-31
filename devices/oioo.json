@@ -1,0 +1,7 @@
+{
+  "brand": "Oioo",
+  "devices": [
+    {"model": "Model 2", "codename": "wecct", "name": "Model 2", "source": "google-play"},
+    {"model": "Model 3", "codename": "wecct3", "name": "Model 3", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Bridgestone_Mobility_Solutions",
+  "devices": [
+    {"model": "PRO X", "codename": "poseidon", "name": "PRO X", "source": "google-play"}
+  ]
+}

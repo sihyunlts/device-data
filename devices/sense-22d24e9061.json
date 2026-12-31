@@ -1,0 +1,7 @@
+{
+  "brand": "SENSE",
+  "devices": [
+    {"model": "S-T6128HD", "codename": "T6128HD", "name": "T6128HD_EEA", "source": "google-play"},
+    {"model": "TW102", "codename": "TW102", "name": "TW102", "source": "google-play"}
+  ]
+}

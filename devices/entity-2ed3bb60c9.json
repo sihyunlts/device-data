@@ -1,0 +1,19 @@
+{
+  "brand": "Entity",
+  "devices": [
+    {"model": "ENT11QF12", "codename": "ENT11QF12", "name": "ENT11QF12", "source": "google-play"},
+    {"model": "ENT15QF220", "codename": "ENT15QF220", "name": "ENT15QF220", "source": "google-play"},
+    {"model": "ENT71QF12", "codename": "ENT71QF12", "name": "ENT71QF12", "source": "google-play"},
+    {"model": "ENT75QF620", "codename": "ENT75QF620", "name": "ENT75QF620_EEA", "source": "google-play"},
+    {"model": "ENT1529I20", "codename": "ENT1529I20", "name": "ENT1529I20", "source": "google-play"},
+    {"model": "ENTG1011", "codename": "ENTG1011", "name": "ENTG1011", "source": "google-play"},
+    {"model": "ENTITY_ERA_TAB_8", "codename": "ENTITY_ERA_TAB_8", "name": "ENTITY_ERA_TAB_8", "source": "google-play"},
+    {"model": "ENTITY_ERA_TAB_10", "codename": "ENTITY_ERA_TAB_10", "name": "ENTITY_ERA_TAB_10", "source": "google-play"},
+    {"model": "ENTITY_ERA_TAB_12", "codename": "ENTITY_ERA_TAB_12", "name": "ENTITY_ERA_TAB_12", "source": "google-play"},
+    {"model": "ENTITY_G102IN1HARDKB", "codename": "ENTITY_G102IN1HARDKB", "name": "ENTITY_G10", "source": "google-play"},
+    {"model": "EntityG12Pro", "codename": "EntityG12Pro", "name": "EntityG12Pro", "source": "google-play"},
+    {"model": "G10_2IN1_GEN2", "codename": "G10_2IN1_GEN2", "name": "G10_2IN1_GEN2", "source": "google-play"},
+    {"model": "G10XM", "codename": "G10XM", "name": "G10XM", "source": "google-play"},
+    {"model": "HW304_HW291", "codename": "HW304_HW291", "name": "HW304_HW291", "source": "google-play"}
+  ]
+}

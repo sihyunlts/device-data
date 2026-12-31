@@ -1,0 +1,17 @@
+{
+  "brand": "Mara Phones",
+  "devices": [
+    {"model": "Mara Phones Z1", "codename": "Mara_Z1", "name": "Mara  Z1", "source": "google-play"},
+    {"model": "Mara Phones R", "codename": "MaraPhones_R", "name": "Mara Phones R", "source": "google-play"},
+    {"model": "Mara S", "codename": "Mara_S", "name": "Mara S", "source": "google-play"},
+    {"model": "Mara X", "codename": "Mara_X_sc", "name": "Mara X", "source": "google-play"},
+    {"model": "Mara Phones X1", "codename": "Mara_X1", "name": "Mara X1", "source": "google-play"},
+    {"model": "Mara Phones X1", "codename": "Mara_X1_d", "name": "Mara X1 d", "source": "google-play"},
+    {"model": "Mara Phones X1", "codename": "Mara_X1_MT", "name": "Mara X1 MT", "source": "google-play"},
+    {"model": "Mara X dual", "codename": "Mara_X", "name": "Mara X dual", "source": "google-play"},
+    {"model": "Mara Z", "codename": "Mara_Z_sprout", "name": "MARA Z", "source": "google-play"},
+    {"model": "Mara Phones Z1", "codename": "Mara_Z1_d", "name": "Mara Z1 d", "source": "google-play"},
+    {"model": "Mara Phones Z1", "codename": "Mara_Z1_MT", "name": "Mara Z1 MT", "source": "google-play"},
+    {"model": "Mara Z d", "codename": "Mara_Z_d_sprout", "name": "Mara Z d", "source": "google-play"}
+  ]
+}

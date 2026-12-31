@@ -1,0 +1,6 @@
+{
+  "brand": "Hami TV",
+  "devices": [
+    {"model": "HamiVideo", "codename": "HamiVideo", "name": "HamiVideo", "source": "google-play"}
+  ]
+}

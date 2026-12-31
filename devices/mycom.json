@@ -1,0 +1,22 @@
+{
+  "brand": "MYCOM",
+  "devices": [
+    {"model": "COMEK C10", "codename": "COMEK_C10", "name": "COMEK C10", "source": "google-play"},
+    {"model": "MYCOM COMEK C20", "codename": "COMEK_C20", "name": "COMEK C20", "source": "google-play"},
+    {"model": "COMEK smart 10", "codename": "COMEK_smart_10", "name": "COMEK smart 10", "source": "google-play"},
+    {"model": "COMEK SMART 20Pro", "codename": "COMEK_SMART_20", "name": "COMEK SMART 20", "source": "google-play"},
+    {"model": "COMEK Pad 10", "codename": "COMEK_Pad10", "name": "COMEK_Pad10", "source": "google-play"},
+    {"model": "COMEK Pad 10", "codename": "COMEK_Pad_10", "name": "COMEK_Pad_10", "source": "google-play"},
+    {"model": "COMEK_Smart20", "codename": "COMEK_Smart20", "name": "COMEK_Smart20", "source": "google-play"},
+    {"model": "COMEK Tab 10", "codename": "COMEK_Tab_10", "name": "COMEK_Tab_10", "source": "google-play"},
+    {"model": "COMEK Tab 20", "codename": "COMEK_Tab_20", "name": "COMEK_Tab_20", "source": "google-play"},
+    {"model": "COMEK Tab Joy 10", "codename": "COMEK_Tab_Joy_10", "name": "COMEK_Tab_Joy_10", "source": "google-play"},
+    {"model": "COMEK Tab Joy 20", "codename": "COMEK_Tab_Joy_20", "name": "COMEK_Tab_Joy_20", "source": "google-play"},
+    {"model": "COMEK Tab K", "codename": "COMEK_Tab_K", "name": "COMEK_Tab_K", "source": "google-play"},
+    {"model": "COMEK Tab K10", "codename": "COMEK_Tab_K", "name": "COMEK_Tab_K", "source": "google-play"},
+    {"model": "COMEK Tab K2", "codename": "COMEK_Tab_K2", "name": "COMEK_Tab_K2", "source": "google-play"},
+    {"model": "COMEK Tab K20", "codename": "COMEK_Tab_K2", "name": "COMEK_Tab_K2", "source": "google-play"},
+    {"model": "COMEK Pad", "codename": "COMEKPad", "name": "COMEKPad", "source": "google-play"},
+    {"model": "COMEK Tab", "codename": "COMEKPad", "name": "COMEKPad", "source": "google-play"}
+  ]
+}

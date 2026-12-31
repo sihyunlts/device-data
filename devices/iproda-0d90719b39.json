@@ -1,0 +1,6 @@
+{
+  "brand": "IPRODA",
+  "devices": [
+    {"model": "T1144", "codename": "T1144", "name": "T1144", "source": "google-play"}
+  ]
+}

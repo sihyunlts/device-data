@@ -1,0 +1,6 @@
+{
+  "brand": "SURWISE",
+  "devices": [
+    {"model": "HS_IFPD08", "codename": "rk3588_h", "name": "HUAKETEK", "source": "google-play"}
+  ]
+}

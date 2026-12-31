@@ -1,0 +1,12 @@
+{
+  "brand": "Tabi_by_T_GO",
+  "devices": [
+    {"model": "EUTB-758 TABI Argos", "codename": "EUTB_758_Argos", "name": "EUTB_758_Argos", "source": "google-play"},
+    {"model": "EUTB_758G_TABI_Argos_KIDS", "codename": "EUTB_758G", "name": "EUTB_758G", "source": "google-play"},
+    {"model": "TGO_TB780i", "codename": "TGO_TB780i", "name": "TGO_TB780i", "source": "google-play"},
+    {"model": "TGO_TB780ik", "codename": "TGO_TB780ik", "name": "TGO_TB780ik", "source": "google-play"},
+    {"model": "TGO_TB1001_2R", "codename": "TGO_TB1001_2R", "name": "TGO_TB1001_2R", "source": "google-play"},
+    {"model": "TGO_TB1001_4R", "codename": "TGO_TB1001_4R", "name": "TGO_TB1001_4R", "source": "google-play"},
+    {"model": "TGO_TB1001_4RO", "codename": "TGO_TB1001_4RO", "name": "TGO_TB1001_4RO", "source": "google-play"}
+  ]
+}

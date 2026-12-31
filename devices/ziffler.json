@@ -1,0 +1,6 @@
+{
+  "brand": "ZIFFLER",
+  "devices": [
+    {"model": "ABMS Android TV", "codename": "shinagawa", "name": "ABMS Android TV", "source": "google-play"}
+  ]
+}

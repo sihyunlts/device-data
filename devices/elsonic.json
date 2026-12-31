@@ -1,0 +1,7 @@
+{
+  "brand": "ELSONIC",
+  "devices": [
+    {"model": "ECQ-DAT01", "codename": "ECQ-DAT01", "name": "ECQ-DAT01", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "ESD", "source": "google-play"}
+  ]
+}

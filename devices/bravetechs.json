@@ -1,0 +1,11 @@
+{
+  "brand": "BraveTechs",
+  "devices": [
+    {"model": "T3 Pro", "codename": "T3_Pro", "name": "Brave_T3Pro", "source": "google-play"},
+    {"model": "T3 Max", "codename": "T3Max", "name": "BraveT3Max", "source": "google-play"},
+    {"model": "T3 Ultra", "codename": "T3Ultra", "name": "BraveT3Ultra", "source": "google-play"},
+    {"model": "T4 Lite", "codename": "BraveT4Lite", "name": "BraveT4Lite", "source": "google-play"},
+    {"model": "T4 Pro", "codename": "T4_Pro", "name": "BraveT4Pro", "source": "google-play"},
+    {"model": "BraveT50Pro", "codename": "T50Pro", "name": "BraveT50Pro", "source": "google-play"}
+  ]
+}

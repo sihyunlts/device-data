@@ -1,0 +1,6 @@
+{
+  "brand": "Mach Speed",
+  "devices": [
+    {"model": "X-treme Play Tab", "codename": "X_treme_Play_Tab", "name": "xtreme", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "brand": "OwnMobile",
+  "devices": [
+    {"model": "OWN FUN 6", "codename": "OWN_FUN_6", "name": "FUN 6", "source": "google-play"},
+    {"model": "OWN FUN 7", "codename": "OWN_FUN_7", "name": "FUN 7", "source": "google-play"},
+    {"model": "FUN VALUE 4G", "codename": "FUNVALUE4G", "name": "FUN VALUE 4G", "source": "google-play"},
+    {"model": "SMART_O2", "codename": "SMART_O2", "name": "OWN Smart Ö2", "source": "google-play"},
+    {"model": "Smart8", "codename": "Smart8", "name": "SMART 8", "source": "google-play"},
+    {"model": "OWN SMART 9", "codename": "OWN_SMART_9", "name": "SMART 9", "source": "google-play"},
+    {"model": "Smart 9 Pro", "codename": "Smart_9_Pro", "name": "Smart 9 Pro", "source": "google-play"},
+    {"model": "SMART PLUS LTE", "codename": "SMART_PLUS_LTE", "name": "Smart Plus Lte", "source": "google-play"}
+  ]
+}

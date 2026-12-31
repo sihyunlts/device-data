@@ -1,0 +1,6 @@
+{
+  "brand": "eSSL",
+  "devices": [
+    {"model": "Emerald", "codename": "Emerald", "name": "Emerald", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "Disney Frozen",
+  "devices": [
+    {"model": "Frozen", "codename": "BMF00001", "name": "BMF00001", "source": "google-play"},
+    {"model": "DC_COMICS", "codename": "DC_COMICS", "name": "DC_COMICS", "source": "google-play"},
+    {"model": "DYF00001", "codename": "DYF00001", "name": "DYF00001", "source": "google-play"},
+    {"model": "FROZEN", "codename": "FROZEN", "name": "FROZEN", "source": "google-play"},
+    {"model": "MARVEL", "codename": "MARVEL", "name": "MARVEL", "source": "google-play"},
+    {"model": "PRINCESS", "codename": "PRINCESS", "name": "PRINCESS", "source": "google-play"}
+  ]
+}

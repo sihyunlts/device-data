@@ -1,0 +1,9 @@
+{
+  "brand": "Englaon",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "ENGLAON", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "ENGLAON", "source": "google-play"},
+    {"model": "ENGLAON 2K Google TV", "codename": "mountbaker", "name": "ENGLAON", "source": "google-play"},
+    {"model": "ENGLAON 4K GOOGLE TV", "codename": "elliniko", "name": "ENGLAON", "source": "google-play"}
+  ]
+}

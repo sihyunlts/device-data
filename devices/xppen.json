@@ -1,0 +1,16 @@
+{
+  "brand": "XPPen",
+  "devices": [
+    {"model": "MDP1311", "codename": "MDP1311", "name": "Magic Pro 13", "source": "google-play"},
+    {"model": "MDP1236", "codename": "MDP1236", "name": "Magic_12", "source": "google-play"},
+    {"model": "MDP1236", "codename": "MDP1236", "name": "Magic_12_EEA", "source": "google-play"},
+    {"model": "MDP1236", "codename": "MDP1236", "name": "Magic_12_RU", "source": "google-play"},
+    {"model": "MDP1236", "codename": "MDP1236", "name": "Magic_12_US", "source": "google-play"},
+    {"model": "MDP1231", "codename": "MDP1231", "name": "MDP1231_ROW", "source": "google-play"},
+    {"model": "MDP1231", "codename": "MDP1231", "name": "MDP1232_EEA", "source": "google-play"},
+    {"model": "MDP1231", "codename": "MDP1231", "name": "MDP1233_RU", "source": "google-play"},
+    {"model": "MDP1231", "codename": "MDP1231", "name": "MDP1234_US", "source": "google-play"},
+    {"model": "MagicDrawingPad", "codename": "Titan_XPPen", "name": "XPPen_Magic_Drawing_Pad", "source": "google-play"},
+    {"model": "MagicDrawingPad", "codename": "Titan_XPPen", "name": "XPPen_Magic_Drawing_Pad_RU", "source": "google-play"}
+  ]
+}

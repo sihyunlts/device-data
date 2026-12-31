@@ -1,0 +1,8 @@
+{
+  "brand": "ORBYS",
+  "devices": [
+    {"model": "F20", "codename": "F20", "name": "F20", "source": "google-play"},
+    {"model": "F21", "codename": "F21", "name": "F21", "source": "google-play"},
+    {"model": "TS16", "codename": "touch_serie_16", "name": "TS16", "source": "google-play"}
+  ]
+}

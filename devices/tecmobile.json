@@ -1,0 +1,6 @@
+{
+  "brand": "tecmobile",
+  "devices": [
+    {"model": "Omnis One", "codename": "OmnisOne", "name": "OmnisOne", "source": "google-play"}
+  ]
+}

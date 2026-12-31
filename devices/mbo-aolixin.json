@@ -1,0 +1,7 @@
+{
+  "brand": "MBO(Aolixin)",
+  "devices": [
+    {"model": "16A_Pro", "codename": "16A_Pro", "name": "16A Pro", "source": "google-play"},
+    {"model": "24S_Ultra", "codename": "24S_Ultra", "name": "24S_Ultra", "source": "google-play"}
+  ]
+}

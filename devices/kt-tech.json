@@ -1,0 +1,13 @@
+{
+  "brand": "KT Tech",
+  "devices": [
+    {"model": "KM-S120", "codename": "s120", "name": "", "source": "google-play"},
+    {"model": "KM-S200", "codename": "s200", "name": "", "source": "google-play"},
+    {"model": "KM-S220", "codename": "s220", "name": "", "source": "google-play"},
+    {"model": "KM-S220H", "codename": "s220H", "name": "", "source": "google-play"},
+    {"model": "KM-S300", "codename": "s300", "name": "", "source": "google-play"},
+    {"model": "KM-S330", "codename": "s330", "name": "", "source": "google-play"},
+    {"model": "EV-S100", "codename": "s100", "name": "EV-S100", "source": "google-play"},
+    {"model": "KM-E100", "codename": "e100", "name": "TAKE SUIT", "source": "google-play"}
+  ]
+}

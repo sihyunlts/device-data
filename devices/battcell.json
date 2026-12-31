@@ -1,0 +1,6 @@
+{
+  "brand": "Battcell",
+  "devices": [
+    {"model": "M7042F", "codename": "M7042F", "name": "M7042F", "source": "google-play"}
+  ]
+}

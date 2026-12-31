@@ -1,0 +1,7 @@
+{
+  "brand": "PATTERS",
+  "devices": [
+    {"model": "P7", "codename": "P7", "name": "P7", "source": "google-play"},
+    {"model": "P9", "codename": "P9", "name": "P9", "source": "google-play"}
+  ]
+}

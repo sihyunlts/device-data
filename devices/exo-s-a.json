@@ -1,0 +1,18 @@
+{
+  "brand": "EXO S.A.",
+  "devices": [
+    {"model": "EXO_Wave_i716", "codename": "EXO_Wave_i716", "name": "EXO_Wave_i716", "source": "google-play"},
+    {"model": "EXO_Wave_i726", "codename": "EXO_Wave_i726", "name": "EXO_Wave_i726", "source": "google-play"},
+    {"model": "i101AC", "codename": "i101AC", "name": "i101AC", "source": "google-play"},
+    {"model": "i101GMC", "codename": "i101GMC", "name": "i101GMC", "source": "google-play"},
+    {"model": "TabletEXO_Wave_i101T2", "codename": "i101T2", "name": "i101T2", "source": "google-play"},
+    {"model": "Wave i007Kids", "codename": "Wave_i007Kids", "name": "Wave i007Kids", "source": "google-play"},
+    {"model": "Wave i007T", "codename": "Wave_i007T", "name": "Wave i007T", "source": "google-play"},
+    {"model": "wave-i007w", "codename": "wave-i007w", "name": "wave-i007w", "source": "google-play"},
+    {"model": "Wave i007Kids", "codename": "Wave_i007Kids", "name": "Wave_i007Kids", "source": "google-play"},
+    {"model": "Wave_i101G", "codename": "Wave_i101G", "name": "Wave_i101G", "source": "google-play"},
+    {"model": "Wave_i101MC", "codename": "Wave_i101MC", "name": "Wave_i101MC", "source": "google-play"},
+    {"model": "Wave_i101T4", "codename": "Wave_i101T4", "name": "Wave_i101T4", "source": "google-play"},
+    {"model": "Wave_i101u", "codename": "Wave_i101u", "name": "Wave_i101u", "source": "google-play"}
+  ]
+}

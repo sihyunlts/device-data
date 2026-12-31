@@ -1,0 +1,7 @@
+{
+  "brand": "pendo",
+  "devices": [
+    {"model": "PNDPP44QC7", "codename": "PNDPP44QC7", "name": "PNDPP44QC7", "source": "google-play"},
+    {"model": "PNDPP44QC10", "codename": "PNDPP44QC10", "name": "PNDPP44QC10", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Visiontouch",
+  "devices": [
+    {"model": "Vision Touch Inspire", "codename": "VisionTouchInspire", "name": "Inspire", "source": "google-play"},
+    {"model": "VisionTouchLife", "codename": "VisionTouchLife", "name": "Life", "source": "google-play"}
+  ]
+}

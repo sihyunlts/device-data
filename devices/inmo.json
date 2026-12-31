@@ -1,0 +1,6 @@
+{
+  "brand": "INMO",
+  "devices": [
+    {"model": "IMA301", "codename": "IMA301", "name": "IMA301", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Anya",
+  "devices": [
+    {"model": "S558", "codename": "S558", "name": "Anya_S558", "source": "google-play"}
+  ]
+}

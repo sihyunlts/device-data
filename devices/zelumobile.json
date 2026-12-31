@@ -1,0 +1,9 @@
+{
+  "brand": "Zelumobile",
+  "devices": [
+    {"model": "C400", "codename": "C400", "name": "C400", "source": "google-play"},
+    {"model": "C450", "codename": "C450", "name": "C450", "source": "google-play"},
+    {"model": "C450_B", "codename": "C450_B", "name": "C450_B", "source": "google-play"},
+    {"model": "C500", "codename": "C500", "name": "C500", "source": "google-play"}
+  ]
+}

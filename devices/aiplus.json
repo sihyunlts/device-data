@@ -1,0 +1,18 @@
+{
+  "brand": "AIPLUS",
+  "devices": [
+    {"model": "AI+ Nova 1 5G", "codename": "Nova_1_5G", "name": "AI+ Nova 1 5G", "source": "google-play"},
+    {"model": "AI+ Nova 2 5G", "codename": "Nova_2_5G", "name": "AI+ Nova 2 5G", "source": "google-play"},
+    {"model": "AI+ Nova 2 Neo", "codename": "Nova_2_Neo", "name": "AI+ Nova 2 Neo", "source": "google-play"},
+    {"model": "AI+ Nova 2 Pro", "codename": "Nova_2_Pro", "name": "AI+ Nova 2 Pro", "source": "google-play"},
+    {"model": "AI+ Nova 2 Ultra", "codename": "Nova_2_Ultra", "name": "AI+ Nova 2 Ultra", "source": "google-play"},
+    {"model": "AI+ NxtFlip 5G", "codename": "NxtFlip_5G", "name": "AI+ NxtFlip 5G", "source": "google-play"},
+    {"model": "AI+ Pulse 1", "codename": "Pulse_1", "name": "AI+ Pulse 1", "source": "google-play"},
+    {"model": "AI+ Pulse 2 4G", "codename": "Pulse_2_4G", "name": "AI+ Pulse 2 4G", "source": "google-play"},
+    {"model": "APE401", "codename": "APE401", "name": "Ai+ Pulse 2 FE", "source": "google-play"},
+    {"model": "AIXT2602", "codename": "AIPLUS_NovaTab_5G", "name": "Ai+NovaTab", "source": "google-play"},
+    {"model": "AIXT2601", "codename": "AIPLUS_PulseTab", "name": "Ai+PulseTab", "source": "google-play"},
+    {"model": "AIXT2604", "codename": "AIPLUS_PulseTabLite", "name": "AIPLUS_PulseTabLite", "source": "google-play"},
+    {"model": "APM501", "codename": "APM501", "name": "Nova 2 Power", "source": "google-play"}
+  ]
+}

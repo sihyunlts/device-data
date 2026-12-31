@@ -1,0 +1,8 @@
+{
+  "brand": "Firehawk",
+  "devices": [
+    {"model": "FT-810", "codename": "ToughDroid_Pro", "name": "Firehawk", "source": "google-play"},
+    {"model": "FP-600", "codename": "FP-600", "name": "FP-600", "source": "google-play"},
+    {"model": "ToughDroid", "codename": "ToughDroid", "name": "ToughDroid", "source": "google-play"}
+  ]
+}

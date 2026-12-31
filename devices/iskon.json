@@ -1,0 +1,8 @@
+{
+  "brand": "Iskon",
+  "devices": [
+    {"model": "Iskon.Play TV", "codename": "HY44G", "name": "Iskon.Play TV", "source": "google-play"},
+    {"model": "Iskon.TV", "codename": "wh220_iskon", "name": "Iskon.TV", "source": "google-play"},
+    {"model": "Iskon.TV", "codename": "wh220_iskon", "name": "wh220_iskon", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "brand": "Odea",
+  "devices": [
+    {"model": "A10", "codename": "A10_EEA", "name": "A10_EEA", "source": "google-play"},
+    {"model": "A10_EEA", "codename": "A10_EEA", "name": "A10_EEA", "source": "google-play"},
+    {"model": "A10", "codename": "A10_ROW", "name": "A10_ROW", "source": "google-play"},
+    {"model": "A10_ROW", "codename": "A10_ROW", "name": "A10_ROW", "source": "google-play"},
+    {"model": "A11", "codename": "A11_EEA", "name": "A11_EEA", "source": "google-play"},
+    {"model": "A11", "codename": "A11_ROW", "name": "A11_ROW", "source": "google-play"},
+    {"model": "A12", "codename": "A12_B_EEA", "name": "A12_B_EEA", "source": "google-play"},
+    {"model": "A12", "codename": "A12_B_ROW", "name": "A12_B_ROW", "source": "google-play"},
+    {"model": "A12", "codename": "A12_EEA", "name": "A12_EEA", "source": "google-play"},
+    {"model": "A12", "codename": "A12_ROW", "name": "A12_ROW", "source": "google-play"},
+    {"model": "A12", "codename": "A12_RUS", "name": "A12_RUS", "source": "google-play"},
+    {"model": "A13_EEA", "codename": "A13", "name": "A13_EEA", "source": "google-play"},
+    {"model": "S11", "codename": "S11_EEA", "name": "S11_EEA", "source": "google-play"},
+    {"model": "S11_EEA", "codename": "S11_EEA", "name": "S11_EEA", "source": "google-play"},
+    {"model": "S11", "codename": "S11_ROW", "name": "S11_ROW", "source": "google-play"},
+    {"model": "S11_ROW", "codename": "S11_ROW", "name": "S11_ROW", "source": "google-play"}
+  ]
+}

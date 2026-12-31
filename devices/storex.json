@@ -1,0 +1,13 @@
+{
+  "brand": "Storex",
+  "devices": [
+    {"model": "Tab7Q11", "codename": "Tab7Q11", "name": "eZee\\'Tab7Q11-M", "source": "google-play"},
+    {"model": "eZeeTab7D15-M", "codename": "eZeeTab7D15-M", "name": "eZeeTab7D15-M", "source": "google-play"},
+    {"model": "eZeeTab10D12-S", "codename": "eZeeTab10D12-S", "name": "eZeeTab10D12-S", "source": "google-play"},
+    {"model": "NID_7010", "codename": "STOREX7526", "name": "eZee’Tab7D14-S", "source": "google-play"},
+    {"model": "FONDATION_ORANGE_2021", "codename": "MDDDI13310", "name": "MDDDI13310", "source": "google-play"},
+    {"model": "FONDATION_ORANGE_2023", "codename": "MDDDI13310", "name": "MDDDI13310", "source": "google-play"},
+    {"model": "FONDATION_ORANGEH_2021", "codename": "MDDDI13311", "name": "MDDDI13311", "source": "google-play"},
+    {"model": "FONDATION_ORANGEH_2023", "codename": "MDDDI13311", "name": "MDDDI13311", "source": "google-play"}
+  ]
+}

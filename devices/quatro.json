@@ -1,0 +1,7 @@
+{
+  "brand": "Quatro",
+  "devices": [
+    {"model": "Quatro 10", "codename": "Quatro_10", "name": "Quatro 10", "source": "google-play"},
+    {"model": "Quatro 8", "codename": "Quatro_8", "name": "Quatro_8", "source": "google-play"}
+  ]
+}

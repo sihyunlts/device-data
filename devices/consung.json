@@ -1,0 +1,8 @@
+{
+  "brand": "CONSUNG",
+  "devices": [
+    {"model": "C80", "codename": "C80", "name": "C80", "source": "google-play"},
+    {"model": "CS10L_PRO", "codename": "CS10L_PRO", "name": "CS10L_PRO", "source": "google-play"},
+    {"model": "N101B", "codename": "N101B", "name": "N101B", "source": "google-play"}
+  ]
+}

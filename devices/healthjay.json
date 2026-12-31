@@ -1,0 +1,6 @@
+{
+  "brand": "HEALTHJAY",
+  "devices": [
+    {"model": "JayPad_2_0", "codename": "JayPad_2_0", "name": "JayPad_2_0", "source": "google-play"}
+  ]
+}

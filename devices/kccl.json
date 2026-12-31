@@ -1,0 +1,6 @@
+{
+  "brand": "KCCL",
+  "devices": [
+    {"model": "N9109M", "codename": "N9109M", "name": "N9109M", "source": "google-play"}
+  ]
+}

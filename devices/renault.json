@@ -1,0 +1,8 @@
+{
+  "brand": "Renault",
+  "devices": [
+    {"model": "AIVI2 FULL", "codename": "aivi2_full", "name": "OpenR Link", "source": "google-play"},
+    {"model": "AIVI2 R FULL DOM", "codename": "aivi2_r_full_dom", "name": "OpenR Link", "source": "google-play"},
+    {"model": "AIVI2 R FULL EGG", "codename": "aivi2_r_full_egg", "name": "OpenR Link", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Dolamee",
+  "devices": [
+    {"model": "D8", "codename": "DV8235", "name": "D8", "source": "google-play"}
+  ]
+}

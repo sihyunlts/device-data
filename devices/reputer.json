@@ -1,0 +1,6 @@
+{
+  "brand": "Reputer",
+  "devices": [
+    {"model": "idea_Board", "codename": "idea_Board", "name": "ideaBoard", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Surgephone",
+  "devices": [
+    {"model": "VOLT_5XL", "codename": "VOLT_5XL", "name": "SURGE", "source": "google-play"}
+  ]
+}

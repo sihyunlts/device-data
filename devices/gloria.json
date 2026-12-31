@@ -1,0 +1,8 @@
+{
+  "brand": "Gloria",
+  "devices": [
+    {"model": "A30", "codename": "A30", "name": "A30", "source": "google-play"},
+    {"model": "gloria A50", "codename": "A50", "name": "A50", "source": "google-play"},
+    {"model": "A60", "codename": "gloria_A60", "name": "A60", "source": "google-play"}
+  ]
+}

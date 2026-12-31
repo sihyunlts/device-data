@@ -1,0 +1,7 @@
+{
+  "brand": "Axen",
+  "devices": [
+    {"model": "AXEN 2K Google TV", "codename": "capitolhill", "name": "AXEN 2K Google TV", "source": "google-play"},
+    {"model": "AXEN 4K Google TV", "codename": "keoneae", "name": "AXEN 4K Google TV", "source": "google-play"}
+  ]
+}

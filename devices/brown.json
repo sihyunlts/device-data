@@ -1,0 +1,7 @@
+{
+  "brand": "Brown",
+  "devices": [
+    {"model": "brown 2", "codename": "I9080_PH1", "name": "Brown2", "source": "google-play"},
+    {"model": "brown tab1", "codename": "brown_tab1", "name": "brown tab1", "source": "google-play"}
+  ]
+}

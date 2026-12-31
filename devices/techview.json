@@ -1,0 +1,14 @@
+{
+  "brand": "Techview",
+  "devices": [
+    {"model": "S15Pro", "codename": "S15Pro", "name": "S15Pro", "source": "google-play"},
+    {"model": "S16PRO", "codename": "S16PRO", "name": "S16PRO", "source": "google-play"},
+    {"model": "S17Pro", "codename": "S17Pro", "name": "S17Pro", "source": "google-play"},
+    {"model": "S17Pro_Sub", "codename": "S17Pro_Sub", "name": "S17Pro_Sub", "source": "google-play"},
+    {"model": "S18Pro", "codename": "S18Pro", "name": "S18Pro", "source": "google-play"},
+    {"model": "S1000Pro", "codename": "S1000Pro", "name": "S1000Pro", "source": "google-play"},
+    {"model": "Tech_Pad_A13", "codename": "Tech_Pad_A13", "name": "Tech_Pad_A13", "source": "google-play"},
+    {"model": "S16PRO", "codename": "Techview_S16PRO", "name": "Techview_S16PRO", "source": "google-play"},
+    {"model": "Tab_80_LTE", "codename": "Tab_80_LTE", "name": "Techview_Tab_80_LTE", "source": "google-play"}
+  ]
+}

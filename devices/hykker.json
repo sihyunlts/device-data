@@ -1,0 +1,6 @@
+{
+  "brand": "Hykker",
+  "devices": [
+    {"model": "Smart Box Android TV", "codename": "DV8038", "name": "Smart Box Android TV", "source": "google-play"}
+  ]
+}

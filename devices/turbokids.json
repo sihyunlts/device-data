@@ -1,0 +1,14 @@
+{
+  "brand": "Turbokids",
+  "devices": [
+    {"model": "Monsterpad 3G", "codename": "Monsterpad_3G", "name": "Monsterpad_3G", "source": "google-play"},
+    {"model": "Princess", "codename": "Princess", "name": "Princess", "source": "google-play"},
+    {"model": "Princess 3G", "codename": "Princess_3G", "name": "Princess 3G", "source": "google-play"},
+    {"model": "Turbokids3GNEW", "codename": "Turbokids3GNEW", "name": "Turbokids3GNEW", "source": "google-play"},
+    {"model": "Turbokids-TMNT", "codename": "Turbokids_TMNT", "name": "Turbokids-TMNT", "source": "google-play"},
+    {"model": "Turbokids_Star", "codename": "Turbokids_Star", "name": "Turbokids_Star", "source": "google-play"},
+    {"model": "TurbokidsP", "codename": "TurbokidsP", "name": "TurbokidsP", "source": "google-play"},
+    {"model": "TurbokidsS5", "codename": "TurbokidsS5", "name": "TurbokidsS5", "source": "google-play"},
+    {"model": "Turbokids Star", "codename": "TurbokidsStarA100", "name": "TurbokidsStarA100", "source": "google-play"}
+  ]
+}

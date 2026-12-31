@@ -1,0 +1,7 @@
+{
+  "brand": "OyeFit",
+  "devices": [
+    {"model": "T10", "codename": "T10", "name": "T10_EEA", "source": "google-play"},
+    {"model": "T10", "codename": "T10", "name": "T10_ROW", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "JLab",
+  "devices": [
+    {"model": "JLab PRO-7", "codename": "polaris-p1gms", "name": "PRO-7", "source": "google-play"}
+  ]
+}

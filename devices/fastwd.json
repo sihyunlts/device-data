@@ -1,0 +1,14 @@
+{
+  "brand": "FASTWD",
+  "devices": [
+    {"model": "L231", "codename": "L231", "name": "L231", "source": "google-play"},
+    {"model": "L231-EEA", "codename": "L231-EEA", "name": "L231-EEA", "source": "google-play"},
+    {"model": "L251", "codename": "L251", "name": "L251", "source": "google-play"},
+    {"model": "L251-EEA", "codename": "L251-EEA", "name": "L251-EEA", "source": "google-play"},
+    {"model": "M20L", "codename": "M20L", "name": "M20L", "source": "google-play"},
+    {"model": "M193-EEA", "codename": "M193-EEA", "name": "M193-EEA", "source": "google-play"},
+    {"model": "M518-EEA", "codename": "M518-EEA", "name": "M518-EEA", "source": "google-play"},
+    {"model": "M986-EEA", "codename": "M986-EEA", "name": "M986-EEA", "source": "google-play"},
+    {"model": "M109-EEA", "codename": "M109-EEA", "name": "Tablet", "source": "google-play"}
+  ]
+}

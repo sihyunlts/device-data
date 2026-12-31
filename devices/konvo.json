@@ -1,0 +1,7 @@
+{
+  "brand": "KONVO",
+  "devices": [
+    {"model": "KONVO 2K SMART TV", "codename": "dongnae", "name": "KONVO 2K SMART TV", "source": "google-play"},
+    {"model": "KONVO 4K GOOGLE TV", "codename": "halandri", "name": "KONVO 4K GOOGLE TV", "source": "google-play"}
+  ]
+}

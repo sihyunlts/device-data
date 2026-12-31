@@ -1,0 +1,7 @@
+{
+  "brand": "Surface",
+  "devices": [
+    {"model": "Surface Duo", "codename": "duo", "name": "Surface Duo", "source": "google-play"},
+    {"model": "Surface Duo 2", "codename": "duo2", "name": "Surface Duo 2", "source": "google-play"}
+  ]
+}

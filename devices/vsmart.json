@@ -1,0 +1,33 @@
+{
+  "brand": "Vsmart",
+  "devices": [
+    {"model": "Active 1", "codename": "PQ6001", "name": "Active 1", "source": "google-play"},
+    {"model": "Active 1+", "codename": "PQ6002", "name": "Active 1 +", "source": "google-play"},
+    {"model": "Active 1+", "codename": "PQ6002", "name": "Active 1+", "source": "google-play"},
+    {"model": "Active 3", "codename": "coconut", "name": "Active 3", "source": "google-play"},
+    {"model": "Aris", "codename": "jacaranda", "name": "Aris", "source": "google-play"},
+    {"model": "Aris Pro", "codename": "jacarandapro", "name": "Aris Pro", "source": "google-play"},
+    {"model": "V340U", "codename": "v340u", "name": "AT&T Fusion Z", "source": "google-play"},
+    {"model": "Bee", "codename": "V220A", "name": "Bee", "source": "google-play"},
+    {"model": "Bee", "codename": "V220B", "name": "Bee", "source": "google-play"},
+    {"model": "Bee 3", "codename": "clover", "name": "Bee 3", "source": "google-play"},
+    {"model": "Bee Lite", "codename": "rice", "name": "Bee Lite", "source": "google-play"},
+    {"model": "V341U", "codename": "v341u", "name": "Hobson", "source": "google-play"},
+    {"model": "Joy 1", "codename": "PQ4001", "name": "Joy 1", "source": "google-play"},
+    {"model": "Joy 1+", "codename": "PQ4002", "name": "Joy 1 +", "source": "google-play"},
+    {"model": "Joy 1+", "codename": "PQ4002", "name": "Joy 1+", "source": "google-play"},
+    {"model": "Joy 2+", "codename": "V420A", "name": "Joy 2+", "source": "google-play"},
+    {"model": "Joy 3", "codename": "casuarina", "name": "Joy 3", "source": "google-play"},
+    {"model": "Joy 4", "codename": "juniper", "name": "Joy 4", "source": "google-play"},
+    {"model": "Live", "codename": "V620A", "name": "Live", "source": "google-play"},
+    {"model": "Live 4", "codename": "cassia", "name": "Live 4", "source": "google-play"},
+    {"model": "Star", "codename": "V320A", "name": "Star", "source": "google-play"},
+    {"model": "Star 3", "codename": "sugarcane", "name": "Star 3", "source": "google-play"},
+    {"model": "Star 4", "codename": "willowpro", "name": "Star 4", "source": "google-play"},
+    {"model": "Star 5", "codename": "fivestar", "name": "Star 5", "source": "google-play"},
+    {"model": "VINATV 4K", "codename": "samseong", "name": "VINATV 4K", "source": "google-play"},
+    {"model": "VINATV 4K", "codename": "TR2001", "name": "VINATV 4K", "source": "google-play"},
+    {"model": "VINTV 2K", "codename": "TR2002", "name": "VINTV 2K", "source": "google-play"},
+    {"model": "VINTV 4K", "codename": "TR2003", "name": "VINTV 4K", "source": "google-play"}
+  ]
+}

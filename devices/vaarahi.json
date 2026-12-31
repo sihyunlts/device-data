@@ -1,0 +1,6 @@
+{
+  "brand": "VAARAHI",
+  "devices": [
+    {"model": "TEO8LTE", "codename": "T8LTE32G", "name": "TEO 8", "source": "google-play"}
+  ]
+}

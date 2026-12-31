@@ -1,0 +1,8 @@
+{
+  "brand": "Hyjoy",
+  "devices": [
+    {"model": "KT1006", "codename": "KT1006", "name": "KT1006", "source": "google-play"},
+    {"model": "P11", "codename": "P11", "name": "P11", "source": "google-play"},
+    {"model": "P11_EEA", "codename": "P11_EEA", "name": "P11_EEA", "source": "google-play"}
+  ]
+}

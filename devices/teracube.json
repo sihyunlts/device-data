@@ -1,0 +1,8 @@
+{
+  "brand": "Teracube",
+  "devices": [
+    {"model": "Teracube 2e", "codename": "Teracube_2e", "name": "Teracube 2e", "source": "google-play"},
+    {"model": "Teracube 2s", "codename": "sapphire", "name": "Teracube 2s", "source": "google-play"},
+    {"model": "Teracube One", "codename": "Teracube_One", "name": "Teracube_One", "source": "google-play"}
+  ]
+}

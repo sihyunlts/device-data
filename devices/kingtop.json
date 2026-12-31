@@ -1,0 +1,6 @@
+{
+  "brand": "KINGTOP",
+  "devices": [
+    {"model": "KP26", "codename": "KP26", "name": "KP26_EEA", "source": "google-play"}
+  ]
+}

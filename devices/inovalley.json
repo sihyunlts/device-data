@@ -1,0 +1,7 @@
+{
+  "brand": "INOVALLEY",
+  "devices": [
+    {"model": "MID106-3G", "codename": "MID106-3G", "name": "MID_106_3G", "source": "google-play"},
+    {"model": "MID_109_Oreo_BTH", "codename": "MID_109_Oreo_BTH", "name": "MID_109_Oreo_BTH", "source": "google-play"}
+  ]
+}

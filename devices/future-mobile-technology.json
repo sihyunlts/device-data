@@ -1,0 +1,26 @@
+{
+  "brand": "Future Mobile Technology",
+  "devices": [
+    {"model": "176HS1050232", "codename": "176HS1050232", "name": "B-52", "source": "google-play"},
+    {"model": "CP80K", "codename": "CP80K", "name": "CP80K", "source": "google-play"},
+    {"model": "FunPad-8Max", "codename": "CP80K", "name": "CP80K", "source": "google-play"},
+    {"model": "FMT-NM7108-01", "codename": "FMT-NM7108-01", "name": "DRONE", "source": "google-play"},
+    {"model": "FMT-NT8A42-01", "codename": "FMT-NT8A42-01", "name": "Dual 8", "source": "google-play"},
+    {"model": "175WT1050231", "codename": "175WT1050231", "name": "Eagle", "source": "google-play"},
+    {"model": "176HS1050531", "codename": "176HS1050531", "name": "Falcon", "source": "google-play"},
+    {"model": "FMT-NM7058-02", "codename": "FMT-NM7058-02", "name": "Flash", "source": "google-play"},
+    {"model": "FMT-NM7054-01", "codename": "FMT-NM7054-01", "name": "FMT-NM7054-01", "source": "google-play"},
+    {"model": "FMT-NM7054-03", "codename": "FMT-NM7054-03", "name": "FMT-NM7054-03", "source": "google-play"},
+    {"model": "FMT-NM7058-03", "codename": "FMT-NM7058-03", "name": "FMT-NM7058-03", "source": "google-play"},
+    {"model": "FXT113R", "codename": "FXT113R", "name": "FXT113R", "source": "google-play"},
+    {"model": "FXT810R", "codename": "FXT810R", "name": "FXT810R", "source": "google-play"},
+    {"model": "FXTK13R", "codename": "FXTK13R", "name": "FXTK13R", "source": "google-play"},
+    {"model": "Global3 B01", "codename": "Global3_B01", "name": "Global3_B01", "source": "google-play"},
+    {"model": "16M4HI105024", "codename": "16M4HI105024", "name": "Netsurfer STORM", "source": "google-play"},
+    {"model": "16M5HI105023", "codename": "16M5HI105023", "name": "Netsurfer TYPHOON", "source": "google-play"},
+    {"model": "FMT-NM7116-01", "codename": "FMT-NM7116-01", "name": "netsurferDUAL 7", "source": "google-play"},
+    {"model": "ROBI", "codename": "ROBI", "name": "ROBI", "source": "google-play"},
+    {"model": "175HS1050231", "codename": "175HS1050231", "name": "Tomcat", "source": "google-play"},
+    {"model": "175FT1050241", "codename": "175FT1050241", "name": "Viper", "source": "google-play"}
+  ]
+}

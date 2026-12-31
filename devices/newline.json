@@ -1,0 +1,15 @@
+{
+  "brand": "Newline",
+  "devices": [
+    {"model": "23Q", "codename": "23Q", "name": "23Q", "source": "google-play"},
+    {"model": "LGA311D2", "codename": "velvet", "name": "23QA", "source": "google-play"},
+    {"model": "newline26S", "codename": "newline26S", "name": "26S", "source": "google-play"},
+    {"model": "newline26Q", "codename": "newline26Q", "name": "Newline 26Q", "source": "google-play"},
+    {"model": "Newline Q Pro Elite", "codename": "Q25ELT", "name": "Newline_Q_Pro_Elite", "source": "google-play"},
+    {"model": "Newline_Q_Pro_Elite", "codename": "Q25ELT", "name": "Newline_Q_Pro_Elite", "source": "google-play"},
+    {"model": "Q23", "codename": "rk3588_t", "name": "Q23", "source": "google-play"},
+    {"model": "WB55860W", "codename": "WB55860W", "name": "WB55860W", "source": "google-play"},
+    {"model": "WB76110A", "codename": "WB76110A", "name": "WB76110A", "source": "google-play"},
+    {"model": "24ZPro", "codename": "Z24", "name": "Z Pro Series", "source": "google-play"}
+  ]
+}

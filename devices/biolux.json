@@ -1,0 +1,8 @@
+{
+  "brand": "biolux",
+  "devices": [
+    {"model": "AI PONT", "codename": "redwood", "name": "Android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "Google TV", "codename": "osaka", "name": "Smart TV", "source": "google-play"}
+  ]
+}

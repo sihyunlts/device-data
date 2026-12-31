@@ -1,0 +1,9 @@
+{
+  "brand": "RockTek",
+  "devices": [
+    {"model": "UHD Streaming STB", "codename": "RMQ", "name": "GT1", "source": "google-play"},
+    {"model": "UHD Google TV STB", "codename": "RMQ", "name": "GX1", "source": "google-play"},
+    {"model": "RT-G1", "codename": "RTBox", "name": "RT-G1", "source": "google-play"},
+    {"model": "RT-G2", "codename": "YYJ", "name": "RT-G2", "source": "google-play"}
+  ]
+}

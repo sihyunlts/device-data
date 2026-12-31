@@ -1,0 +1,6 @@
+{
+  "brand": "TACTIVIS",
+  "devices": [
+    {"model": "GSIT8TAC", "codename": "GSIT8TAC", "name": "GSIT8TAC", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "AUZMAI",
+  "devices": [
+    {"model": "Mete8", "codename": "Mete8", "name": "Mete8", "source": "google-play"},
+    {"model": "Mete8_EEA", "codename": "Mete8_EEA", "name": "Mete8_EEA", "source": "google-play"},
+    {"model": "V60", "codename": "Azumi_V60F", "name": "V60", "source": "google-play"}
+  ]
+}

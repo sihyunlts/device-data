@@ -1,0 +1,7 @@
+{
+  "brand": "FAMIX",
+  "devices": [
+    {"model": "F10L", "codename": "F10L", "name": "F10L", "source": "google-play"},
+    {"model": "F11", "codename": "F11", "name": "F11", "source": "google-play"}
+  ]
+}

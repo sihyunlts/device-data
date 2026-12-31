@@ -1,0 +1,12 @@
+{
+  "brand": "iPlus",
+  "devices": [
+    {"model": "iPlus1", "codename": "iPlus1", "name": "iPlus1", "source": "google-play"},
+    {"model": "iPlus P1", "codename": "iPlus_P1", "name": "iPlus P1", "source": "google-play"},
+    {"model": "iPlus P3", "codename": "iPlus_P3", "name": "iPlus_P3", "source": "google-play"},
+    {"model": "Nu60", "codename": "Nu60", "name": "Nu60", "source": "google-play"},
+    {"model": "Nu70", "codename": "NU70", "name": "Nu70", "source": "google-play"},
+    {"model": "Omega7", "codename": "Omega7", "name": "Omega7", "source": "google-play"},
+    {"model": "Omega8", "codename": "Omega8", "name": "Omega8", "source": "google-play"}
+  ]
+}

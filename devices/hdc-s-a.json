@@ -1,0 +1,12 @@
+{
+  "brand": "HDC S.A.",
+  "devices": [
+    {"model": "H7_ONE", "codename": "H7_ONE", "name": "H7_ONE", "source": "google-play"},
+    {"model": "H10_ONE", "codename": "H10_ONE", "name": "H10_ONE", "source": "google-play"},
+    {"model": "TK718", "codename": "TK718", "name": "HDC", "source": "google-play"},
+    {"model": "T7I_232", "codename": "T7I_232", "name": "T7I_232", "source": "google-play"},
+    {"model": "T10_232", "codename": "T10_232", "name": "T10_232", "source": "google-play"},
+    {"model": "T10I-4128", "codename": "T10I-4128", "name": "T10I-4128", "source": "google-play"},
+    {"model": "T700B", "codename": "T700B", "name": "T700B", "source": "google-play"}
+  ]
+}

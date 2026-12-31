@@ -1,0 +1,17 @@
+{
+  "brand": "Marcel",
+  "devices": [
+    {"model": "4K PA Smart TV", "codename": "pioneer", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "MARCEL Android TV", "codename": "guandu", "name": "Asia, EU (Including UK), Australia, Africa", "source": "google-play"},
+    {"model": "MARCEL Android TV", "codename": "tamachi", "name": "EU", "source": "google-play"},
+    {"model": "MARCEL Android TV", "codename": "yeongdeungpo", "name": "EU", "source": "google-play"},
+    {"model": "MARCEL Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "MARCEL GSMART5.0 2KTV", "codename": "beomil", "name": "MARCEL GSMART5.0 2KTV", "source": "google-play"},
+    {"model": "MARCEL GSMART5.0 4KTV", "codename": "eleonas", "name": "MARCEL GSMART5.0 4KTV", "source": "google-play"},
+    {"model": "MARCEL GSMART5.0 4KTV FF", "codename": "eleonas", "name": "MARCEL GSMART5.0 4KTV FF", "source": "google-play"},
+    {"model": "MARCEL GSMART 2KTV", "codename": "umeda", "name": "MARCEL GSMART 2KTV", "source": "google-play"},
+    {"model": "2K US Smart TV", "codename": "mateo", "name": "Smart TV", "source": "google-play"},
+    {"model": "MARCEL GOOGLE TV5.0", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "MARCEL UHD GOOGLE TV 5.0", "codename": "alimos", "name": "Smart TV", "source": "google-play"}
+  ]
+}

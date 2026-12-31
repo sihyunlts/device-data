@@ -1,0 +1,6 @@
+{
+  "brand": "WANYOU",
+  "devices": [
+    {"model": "G999X", "codename": "G999X", "name": "G999X", "source": "google-play"}
+  ]
+}

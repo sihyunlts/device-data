@@ -1,0 +1,13 @@
+{
+  "brand": "SK broadband",
+  "devices": [
+    {"model": "BIP-AI100", "codename": "BIP-AI100", "name": "AI2", "source": "google-play"},
+    {"model": "BID-AI100", "codename": "INTEKS21SI", "name": "AI2 ATV", "source": "google-play"},
+    {"model": "BFX-AT100", "codename": "BFX-AT100", "name": "BFX-AT100", "source": "google-play"},
+    {"model": "BKO-UC500", "codename": "K1100UA", "name": "BKO-UC500", "source": "google-play"},
+    {"model": "BMA-AI100", "codename": "BMA-AI100", "name": "BMA-AI100", "source": "google-play"},
+    {"model": "BIP-EB100", "codename": "BIP-EB100", "name": "PlayZ", "source": "google-play"},
+    {"model": "BID-AT200", "codename": "INTEKS20SI", "name": "SMART3", "source": "google-play"},
+    {"model": "BIP-UW200", "codename": "BIP-UW200", "name": "Smart3 Mini", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "ORCATAB",
+  "devices": [
+    {"model": "WT1", "codename": "ORCATAB_WT1", "name": "ORCATAB_WT1", "source": "google-play"},
+    {"model": "ORCATAB WT1_WT1 Pro", "codename": "ORCATAB_WT1_WT1Pro", "name": "ORCATAB_WT1_WT1Pro", "source": "google-play"},
+    {"model": "ORCATAB_WT1_WT1Pro", "codename": "ORCATAB_WT1_WT1Pro", "name": "ORCATAB_WT1_WT1Pro", "source": "google-play"},
+    {"model": "WT3 Pro", "codename": "ORCATAB_WT3_Pro", "name": "ORCATAB_WT3_Pro", "source": "google-play"}
+  ]
+}

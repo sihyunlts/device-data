@@ -1,0 +1,11 @@
+{
+  "brand": "ORION",
+  "devices": [
+    {"model": "Doshisha 2K Smart TV", "codename": "umeda", "name": "Doshisha 2K Smart TV", "source": "google-play"},
+    {"model": "ORION 2KTV", "codename": "dongmae", "name": "ORION", "source": "google-play"},
+    {"model": "ORION SMART TV", "codename": "elliniko", "name": "ORION", "source": "google-play"},
+    {"model": "ORION SMART TV", "codename": "templeton", "name": "ORION", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"}
+  ]
+}

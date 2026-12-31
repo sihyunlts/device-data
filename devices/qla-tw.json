@@ -1,0 +1,6 @@
+{
+  "brand": "QLA (tw)",
+  "devices": [
+    {"model": "T1", "codename": "QLA", "name": "T1", "source": "google-play"}
+  ]
+}

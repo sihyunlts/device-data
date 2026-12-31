@@ -1,0 +1,6 @@
+{
+  "brand": "Seemahale Telecoms",
+  "devices": [
+    {"model": "ST5000", "codename": "ST5000", "name": "ST5000", "source": "google-play"}
+  ]
+}

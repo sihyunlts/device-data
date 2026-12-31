@@ -1,0 +1,18 @@
+{
+  "brand": "Smartab",
+  "devices": [
+    {"model": "SRF79", "codename": "SRF79", "name": "SRF79", "source": "google-play"},
+    {"model": "ST700", "codename": "ST700", "name": "ST700", "source": "google-play"},
+    {"model": "ST1009X", "codename": "ST1009X", "name": "ST1009X", "source": "google-play"},
+    {"model": "ST1020", "codename": "ST1020", "name": "ST1020", "source": "google-play"},
+    {"model": "ST7150", "codename": "ST7150", "name": "ST7150", "source": "google-play"},
+    {"model": "ST7150-19", "codename": "ST7150-19", "name": "ST7150-19", "source": "google-play"},
+    {"model": "ST7160", "codename": "ST7160", "name": "ST7160", "source": "google-play"},
+    {"model": "ST7650", "codename": "ST7650", "name": "ST7650", "source": "google-play"},
+    {"model": "ST7680", "codename": "ST7680", "name": "ST7680", "source": "google-play"},
+    {"model": "ST8200", "codename": "ST8200", "name": "ST8200", "source": "google-play"},
+    {"model": "ST8888", "codename": "ST8888", "name": "ST8888", "source": "google-play"},
+    {"model": "STJR76", "codename": "STJR76", "name": "STJR76", "source": "google-play"},
+    {"model": "STJR700", "codename": "STJR700", "name": "STJR700", "source": "google-play"}
+  ]
+}

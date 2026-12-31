@@ -1,0 +1,7 @@
+{
+  "brand": "Fitbit",
+  "devices": [
+    {"model": "Fitbit Ace LTE", "codename": "p11", "name": "Fitbit Ace LTE", "source": "google-play"},
+    {"model": "P11", "codename": "p11", "name": "Fitbit Ace LTE", "source": "google-play"}
+  ]
+}

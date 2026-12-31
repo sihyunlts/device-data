@@ -1,0 +1,7 @@
+{
+  "brand": "Talius",
+  "devices": [
+    {"model": "Zircon_1015", "codename": "Zircon_1015", "name": "Zircon_1015", "source": "google-play"},
+    {"model": "Zircon_1016_4G", "codename": "Zircon_1016_4G", "name": "Zircon_1016_4G", "source": "google-play"}
+  ]
+}

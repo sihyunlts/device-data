@@ -1,0 +1,6 @@
+{
+  "brand": "Evolute",
+  "devices": [
+    {"model": "eM61", "codename": "eM61", "name": "eM61", "source": "google-play"}
+  ]
+}

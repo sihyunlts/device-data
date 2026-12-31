@@ -1,0 +1,6 @@
+{
+  "brand": "Advent",
+  "devices": [
+    {"model": "SB11MD1", "codename": "SB11MD1", "name": "SB11MD1", "source": "google-play"}
+  ]
+}

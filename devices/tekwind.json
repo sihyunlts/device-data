@@ -1,0 +1,8 @@
+{
+  "brand": "Tekwind",
+  "devices": [
+    {"model": "A10A", "codename": "A10A", "name": "A10A", "source": "google-play"},
+    {"model": "A10B", "codename": "A10B", "name": "Clide A10B", "source": "google-play"},
+    {"model": "TC97RA1", "codename": "TC97RA1_1", "name": "TC97RA1", "source": "google-play"}
+  ]
+}

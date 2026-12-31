@@ -1,0 +1,6 @@
+{
+  "brand": "Guess",
+  "devices": [
+    {"model": "GUESS Connect", "codename": "glowlight", "name": "Wear", "source": "google-play"}
+  ]
+}

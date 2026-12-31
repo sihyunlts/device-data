@@ -1,0 +1,7 @@
+{
+  "brand": "Vue Micro",
+  "devices": [
+    {"model": "7LV", "codename": "Vue7LV", "name": "Vue7LV", "source": "google-play"},
+    {"model": "81V", "codename": "Vue81V", "name": "Vue81V", "source": "google-play"}
+  ]
+}

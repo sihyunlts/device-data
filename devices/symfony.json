@@ -1,0 +1,6 @@
+{
+  "brand": "SYMFONY",
+  "devices": [
+    {"model": "SYMFONY TAB 105", "codename": "TAB_105", "name": "TAB_105", "source": "google-play"}
+  ]
+}

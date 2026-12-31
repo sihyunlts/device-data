@@ -1,0 +1,6 @@
+{
+  "brand": "joyar",
+  "devices": [
+    {"model": "joyar_mid", "codename": "joyar_mid", "name": "joyar_mid", "source": "google-play"}
+  ]
+}

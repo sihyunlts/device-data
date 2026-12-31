@@ -1,0 +1,8 @@
+{
+  "brand": "Solone",
+  "devices": [
+    {"model": "E1457", "codename": "E1457", "name": "E1457", "source": "google-play"},
+    {"model": "W1450", "codename": "W1450", "name": "W1450", "source": "google-play"},
+    {"model": "W1452", "codename": "W1452", "name": "W1452", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "brand": "Digit",
+  "devices": [
+    {"model": "D0068", "codename": "D0068", "name": "D0068", "source": "google-play"},
+    {"model": "Digit Chrome", "codename": "Digit_Chrome", "name": "Digit Chrome", "source": "google-play"},
+    {"model": "DIGIT INFINITY", "codename": "DIGIT_INFINITY", "name": "DIGIT INFINITY", "source": "google-play"},
+    {"model": "Digit Sahara60", "codename": "Digit_Sahara60", "name": "Digit Sahara60", "source": "google-play"},
+    {"model": "Digit TabOne", "codename": "Tablet", "name": "Digit TabOne", "source": "google-play"},
+    {"model": "Digit chrome", "codename": "Digit_Chrome", "name": "Digit_Chrome", "source": "google-play"},
+    {"model": "Digit Glory1", "codename": "Digit_Glory1", "name": "Digit_Glory", "source": "google-play"},
+    {"model": "S30", "codename": "S30", "name": "Digit_S30", "source": "google-play"},
+    {"model": "Digit_Tab2", "codename": "Digit_Tab2", "name": "Digit_Tab2", "source": "google-play"},
+    {"model": "DigitPad10", "codename": "DigitPad10", "name": "DigitPad10", "source": "google-play"},
+    {"model": "Digitplay1", "codename": "Digitplay1", "name": "Digitplay1", "source": "google-play"},
+    {"model": "NOTE 14", "codename": "NOTE_14", "name": "NOTE 14", "source": "google-play"},
+    {"model": "NOTE 16", "codename": "NOTE_16", "name": "NOTE 16", "source": "google-play"},
+    {"model": "NOTE 20", "codename": "NOTE_20", "name": "NOTE 20", "source": "google-play"},
+    {"model": "Sonic Lite", "codename": "Sonic_Lite", "name": "Sonic Lite", "source": "google-play"},
+    {"model": "Sonic Lite", "codename": "Sonic_Lite_S", "name": "Sonic_Lite_EG", "source": "google-play"},
+    {"model": "Sonic One", "codename": "Sonic_One", "name": "Sonic_One", "source": "google-play"},
+    {"model": "Digit Sonic Pro", "codename": "Sonic_pro", "name": "Sonic_Pro", "source": "google-play"},
+    {"model": "Digit Sonic Pro", "codename": "Sonic_pro", "name": "Sonic_Pro_PK", "source": "google-play"},
+    {"model": "Digit Sonic Pro", "codename": "Sonic_Lite_S", "name": "Sonic_Pro_TR", "source": "google-play"},
+    {"model": "Tab2", "codename": "Tab2", "name": "Tab2", "source": "google-play"},
+    {"model": "Titan 5G", "codename": "Titan_5G", "name": "Titan_5G", "source": "google-play"}
+  ]
+}

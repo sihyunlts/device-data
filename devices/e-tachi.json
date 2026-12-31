@@ -1,0 +1,8 @@
+{
+  "brand": "E-TACHI",
+  "devices": [
+    {"model": "A5SLIM", "codename": "A5SLIM", "name": "A5SLIM", "source": "google-play"},
+    {"model": "A8_SMART", "codename": "A8_SMART", "name": "A8_SMART", "source": "google-play"},
+    {"model": "A10_SMART", "codename": "A10_SMART", "name": "A10_SMART", "source": "google-play"}
+  ]
+}

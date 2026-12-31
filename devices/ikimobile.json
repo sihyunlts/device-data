@@ -1,0 +1,11 @@
+{
+  "brand": "Ikimobile",
+  "devices": [
+    {"model": "BLESS_GO55", "codename": "BLESS_GO55", "name": "BLESS_GO55", "source": "google-play"},
+    {"model": "BLESSPLUS", "codename": "BLESSPLUS", "name": "BLESSPLUS", "source": "google-play"},
+    {"model": "GO4.5S", "codename": "GO4_5S", "name": "GO4.5S", "source": "google-play"},
+    {"model": "GO5_55", "codename": "GO5_55", "name": "GO5_55", "source": "google-play"},
+    {"model": "KF45", "codename": "KF45", "name": "KF45", "source": "google-play"},
+    {"model": "Tab4you_6", "codename": "Tab4you_6", "name": "Tab4you_6", "source": "google-play"}
+  ]
+}

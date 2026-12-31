@@ -1,0 +1,10 @@
+{
+  "brand": "EONSmartBox",
+  "devices": [
+    {"model": "CHOTT0102", "codename": "CHOTT0102", "name": "CHOTT0102", "source": "google-play"},
+    {"model": "CHSTB02", "codename": "CHSTB02", "name": "CHSTB02", "source": "google-play"},
+    {"model": "KNSTB02", "codename": "KNSTB02", "name": "EONSmartBox", "source": "google-play"},
+    {"model": "SDOTT0202", "codename": "DV8519", "name": "SDOTT0202", "source": "google-play"},
+    {"model": "SDSTB01", "codename": "DV8945C-KSU", "name": "SDSTB01", "source": "google-play"}
+  ]
+}

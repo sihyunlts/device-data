@@ -1,0 +1,10 @@
+{
+  "brand": "Leotec",
+  "devices": [
+    {"model": "LETAB731", "codename": "LETAB731", "name": "LEOTEC", "source": "google-play"},
+    {"model": "SUPERNOVA Qi32", "codename": "Letab1020", "name": "Letab1020", "source": "google-play"},
+    {"model": "Supernova", "codename": "mid1016_mk_64", "name": "mid1016_mk_64", "source": "google-play"},
+    {"model": "Qi216", "codename": "Qi216", "name": "Qi216", "source": "google-play"},
+    {"model": "Supernova_i216", "codename": "Supernova_i216", "name": "Supernova_i216", "source": "google-play"}
+  ]
+}

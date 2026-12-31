@@ -1,0 +1,10 @@
+{
+  "brand": "TOXIIK",
+  "devices": [
+    {"model": "A7K", "codename": "A7K", "name": "A7K", "source": "google-play"},
+    {"model": "TOXIIK_A30", "codename": "A30", "name": "A30", "source": "google-play"},
+    {"model": "A40", "codename": "A40", "name": "A40", "source": "google-play"},
+    {"model": "M10_KID", "codename": "TOXIIK_M10_KID", "name": "M10_KID", "source": "google-play"},
+    {"model": "A8", "codename": "TOXIIK_A8", "name": "TOXIIK_A8", "source": "google-play"}
+  ]
+}

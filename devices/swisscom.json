@@ -1,0 +1,8 @@
+{
+  "brand": "Swisscom",
+  "devices": [
+    {"model": "IP1800", "codename": "IP1800", "name": "IP1800", "source": "google-play"},
+    {"model": "IP2000", "codename": "IP2000", "name": "IP2000", "source": "google-play"},
+    {"model": "IP2300", "codename": "IP2300", "name": "TV-Box5", "source": "google-play"}
+  ]
+}

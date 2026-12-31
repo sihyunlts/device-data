@@ -1,0 +1,7 @@
+{
+  "brand": "KPN",
+  "devices": [
+    {"model": "KPN DIW7022", "codename": "m250_k", "name": "KPN TV+ Box", "source": "google-play"},
+    {"model": "KPN VSB3918", "codename": "m393vsb_kpn", "name": "KPN TV+ Soundbox", "source": "google-play"}
+  ]
+}

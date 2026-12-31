@@ -1,0 +1,8 @@
+{
+  "brand": "JabrBox",
+  "devices": [
+    {"model": "H460", "codename": "H460", "name": "H460", "source": "google-play"},
+    {"model": "H460", "codename": "H460", "name": "H460B01", "source": "google-play"},
+    {"model": "S502", "codename": "S502", "name": "S502", "source": "google-play"}
+  ]
+}

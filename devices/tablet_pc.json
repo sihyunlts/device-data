@@ -1,0 +1,7 @@
+{
+  "brand": "Tablet_PC",
+  "devices": [
+    {"model": "T3G_07", "codename": "T3G_07", "name": "T3G_07", "source": "google-play"},
+    {"model": "T3G_10B", "codename": "T3G_10B", "name": "T3G_10B", "source": "google-play"}
+  ]
+}

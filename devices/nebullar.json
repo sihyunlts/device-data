@@ -1,0 +1,8 @@
+{
+  "brand": "Nebullar",
+  "devices": [
+    {"model": "Gemini1_SE", "codename": "Gemini1_SE", "name": "Gemini1_SE", "source": "google-play"},
+    {"model": "Pegasus1", "codename": "Pegasus1", "name": "Pegasus 1", "source": "google-play"},
+    {"model": "Pegasus1_Payment", "codename": "Pegasus1", "name": "Pegasus 1", "source": "google-play"}
+  ]
+}

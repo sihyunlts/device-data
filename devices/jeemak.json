@@ -1,0 +1,7 @@
+{
+  "brand": "JEEMAK",
+  "devices": [
+    {"model": "M70", "codename": "M70", "name": "M70", "source": "google-play"},
+    {"model": "M70E", "codename": "M70E", "name": "M70E", "source": "google-play"}
+  ]
+}

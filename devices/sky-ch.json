@@ -1,0 +1,18 @@
+{
+  "brand": "Sky (CH)",
+  "devices": [
+    {"model": "Elite A6", "codename": "Elite_A6", "name": "Elite A6", "source": "google-play"},
+    {"model": "Elite C55", "codename": "Elite_C55USA", "name": "Elite C55", "source": "google-play"},
+    {"model": "Elite N55Max", "codename": "Elite_N55Max", "name": "Elite N55Max", "source": "google-play"},
+    {"model": "Elite OctaPLus", "codename": "Elite_Octa_Plus", "name": "Elite OctaPLus", "source": "google-play"},
+    {"model": "Elite OctaPlus", "codename": "Elite_OctaPlus4us", "name": "Elite OctaPlus", "source": "google-play"},
+    {"model": "Elite OctaPlus", "codename": "Elite_OctaPlusKK1", "name": "Elite OctaPlus", "source": "google-play"},
+    {"model": "Elite OctaX", "codename": "Elite_OctaXkk3", "name": "Elite OctaX", "source": "google-play"},
+    {"model": "ELITE T8", "codename": "ELITE_US_T8", "name": "Elite T8", "source": "google-play"},
+    {"model": "Platinum B7", "codename": "Platinum_B7", "name": "Platinum_B7", "source": "google-play"},
+    {"model": "Sky TV Stick", "codename": "DV6067Y_SKY", "name": "Sky TV Stick", "source": "google-play"},
+    {"model": "SKY_KIDsPro", "codename": "SKY_KIDsPro", "name": "SKY_KIDsPro", "source": "google-play"},
+    {"model": "SKY PAD8PRO", "codename": "SKY_PAD8PROUS", "name": "SKY_PAD8PROUS", "source": "google-play"},
+    {"model": "SKY PAD10Max", "codename": "SKY_PAD10Maxk3", "name": "SKY_PAD10Max", "source": "google-play"}
+  ]
+}

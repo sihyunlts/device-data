@@ -1,0 +1,14 @@
+{
+  "brand": "NETGREEN",
+  "devices": [
+    {"model": "H10", "codename": "H10", "name": "H10", "source": "google-play"},
+    {"model": "M11QF8", "codename": "M11QF8", "name": "M11QF8", "source": "google-play"},
+    {"model": "M15QF6", "codename": "M15QF6", "name": "M15QF6", "source": "google-play"},
+    {"model": "M15QF6AR", "codename": "M15QF6AR", "name": "M15QF6AR", "source": "google-play"},
+    {"model": "M16QF9AR", "codename": "M16QF9AR", "name": "M16QF9AR", "source": "google-play"},
+    {"model": "M16QF9ES", "codename": "M16QF9ES", "name": "M16QF9ES", "source": "google-play"},
+    {"model": "M16QF11", "codename": "M16QF11", "name": "M16QF11", "source": "google-play"},
+    {"model": "M16QF11AR", "codename": "M16QF11AR", "name": "M16QF11AR", "source": "google-play"},
+    {"model": "MW75QF6", "codename": "MW75QF6", "name": "MW75QF6", "source": "google-play"}
+  ]
+}

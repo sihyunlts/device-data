@@ -1,0 +1,6 @@
+{
+  "brand": "EASTCOM",
+  "devices": [
+    {"model": "E8600", "codename": "E8600", "name": "E8600", "source": "google-play"}
+  ]
+}

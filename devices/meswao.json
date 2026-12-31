@@ -1,0 +1,11 @@
+{
+  "brand": "Meswao",
+  "devices": [
+    {"model": "B3", "codename": "B3", "name": "B3", "source": "google-play"},
+    {"model": "B3", "codename": "B3", "name": "B3-EEA", "source": "google-play"},
+    {"model": "MES-B", "codename": "MES-B", "name": "MES-B", "source": "google-play"},
+    {"model": "MES-B3", "codename": "MES-B3", "name": "MES-B3", "source": "google-play"},
+    {"model": "MES-B3Lite", "codename": "MES-B3Lite", "name": "MES-B3Lite", "source": "google-play"},
+    {"model": "MES-B4", "codename": "MES-B4", "name": "MES-B4", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "iReplace",
+  "devices": [
+    {"model": "FrogOne", "codename": "FrogOne", "name": "Frog One", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Mediabox",
+  "devices": [
+    {"model": "MBX4K Maverick", "codename": "JFK", "name": "MBX4K Maverick", "source": "google-play"},
+    {"model": "MBX4K Ranger", "codename": "DV8235", "name": "MBX4K Ranger", "source": "google-play"}
+  ]
+}

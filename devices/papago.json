@@ -1,0 +1,6 @@
+{
+  "brand": "PAPAGO",
+  "devices": [
+    {"model": "GoPad8", "codename": "GoPad8", "name": "GoPad8", "source": "google-play"}
+  ]
+}

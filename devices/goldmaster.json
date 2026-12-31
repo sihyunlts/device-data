@@ -1,0 +1,7 @@
+{
+  "brand": "Goldmaster",
+  "devices": [
+    {"model": "BENGAL_6", "codename": "BENGAL_6", "name": "BENGAL_6", "source": "google-play"},
+    {"model": "F_4", "codename": "F_4", "name": "F_4", "source": "google-play"}
+  ]
+}

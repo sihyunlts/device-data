@@ -1,0 +1,7 @@
+{
+  "brand": "Landbyte",
+  "devices": [
+    {"model": "LT5030", "codename": "LT5030", "name": "LT5030", "source": "google-play"},
+    {"model": "Lt6248", "codename": "Lt6248", "name": "Lt6248", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "brand": "Brondi",
+  "devices": [
+    {"model": "Brondi 620 SZ", "codename": "G223_JH", "name": "620SZ", "source": "google-play"},
+    {"model": "Brondi_730_4G_HD", "codename": "Brondi_730_4G_HD", "name": "730 4G HD", "source": "google-play"},
+    {"model": "850_4G", "codename": "850_4G", "name": "850_4G", "source": "google-play"},
+    {"model": "AMICO SMARTPHONE POCKET", "codename": "AMICO_SMARTPHONE_POCKET", "name": "AMICO SMARTPHONE POCKET", "source": "google-play"},
+    {"model": "AMICO SMARTPHONE XL", "codename": "AMICO_SMARTPHONE_XL", "name": "AMICO SMARTPHONE XL", "source": "google-play"},
+    {"model": "AMICO SMARTPHONE XS", "codename": "AMICO_SMARTPHONE_XS", "name": "AMICO_SMARTPHONE_XS_EEA", "source": "google-play"},
+    {"model": "AMICO_VERO_4G", "codename": "AMICO_VERO_4G", "name": "AMICO_VERO_4G_EEA", "source": "google-play"},
+    {"model": "MIDNIGHT_SKY", "codename": "MIDNIGHT_SKY_EEA", "name": "MIDNIGHT_SKY_EEA", "source": "google-play"}
+  ]
+}

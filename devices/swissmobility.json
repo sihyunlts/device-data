@@ -1,0 +1,10 @@
+{
+  "brand": "SwissMobility",
+  "devices": [
+    {"model": "B4", "codename": "B4SWM", "name": "B4", "source": "google-play"},
+    {"model": "M9", "codename": "M9", "name": "M9", "source": "google-play"},
+    {"model": "Z7", "codename": "Z7", "name": "Z7", "source": "google-play"},
+    {"model": "Z9", "codename": "Z9", "name": "Z9", "source": "google-play"},
+    {"model": "Z72", "codename": "Z72", "name": "Z72", "source": "google-play"}
+  ]
+}

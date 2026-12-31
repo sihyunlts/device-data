@@ -1,0 +1,8 @@
+{
+  "brand": "RUSHAR",
+  "devices": [
+    {"model": "M132-EEA", "codename": "M132-EEA", "name": "M132-EEA", "source": "google-play"},
+    {"model": "M159", "codename": "M159", "name": "M159", "source": "google-play"},
+    {"model": "M159-EEA", "codename": "M159-EEA", "name": "M159-EEA", "source": "google-play"}
+  ]
+}

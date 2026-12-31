@@ -1,0 +1,16 @@
+{
+  "brand": "Kinstone",
+  "devices": [
+    {"model": "CON_102", "codename": "CON_102", "name": "CON_102", "source": "google-play"},
+    {"model": "KST070CH_D", "codename": "KST070CH_D", "name": "KST070CH_D", "source": "google-play"},
+    {"model": "KST102SA-EEA", "codename": "KST102SA-EEA", "name": "KST102SA-EEA", "source": "google-play"},
+    {"model": "KST102SF", "codename": "KST102SF", "name": "KST102SF", "source": "google-play"},
+    {"model": "KST102SF_EA", "codename": "KST102SF_EA", "name": "KST102SF_EA", "source": "google-play"},
+    {"model": "KST103RC", "codename": "KST103RC", "name": "KST103RC", "source": "google-play"},
+    {"model": "KST103SD", "codename": "KST103SD", "name": "KST103SD", "source": "google-play"},
+    {"model": "KST103SD-L", "codename": "KST103SD-L", "name": "KST103SD-L", "source": "google-play"},
+    {"model": "KST103SD_J", "codename": "KST103SD_J", "name": "KST103SD_J", "source": "google-play"},
+    {"model": "KJ-YUBI", "codename": "Kinstone_SA070", "name": "SA070", "source": "google-play"},
+    {"model": "SA070", "codename": "Kinstone_SA070", "name": "SA070", "source": "google-play"}
+  ]
+}

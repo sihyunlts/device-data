@@ -1,0 +1,6 @@
+{
+  "brand": "SVD (Sun Vision Display)",
+  "devices": [
+    {"model": "SunBook", "codename": "SunBook", "name": "SunBook", "source": "google-play"}
+  ]
+}

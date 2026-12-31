@@ -1,0 +1,6 @@
+{
+  "brand": "PTEZ",
+  "devices": [
+    {"model": "EZ24", "codename": "EZ24", "name": "EZ24", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "Bluedigit",
+  "devices": [
+    {"model": "RAVOZ R4", "codename": "RAVOZ_R4", "name": "RAVOZ R4", "source": "google-play"},
+    {"model": "RAVOZ R7", "codename": "RAVOZ_R7", "name": "RAVOZ R7", "source": "google-play"},
+    {"model": "RAVOZ R8", "codename": "RAVOZ_R8", "name": "RAVOZ R8", "source": "google-play"},
+    {"model": "RAVOZ R4", "codename": "RAVOZ_R4", "name": "RAVOZ_R4", "source": "google-play"},
+    {"model": "RAVOZ R9", "codename": "RAVOZ_R9", "name": "RAVOZ_R9", "source": "google-play"}
+  ]
+}

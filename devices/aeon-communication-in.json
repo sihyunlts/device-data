@@ -1,0 +1,6 @@
+{
+  "brand": "Aeon Communication (IN)",
+  "devices": [
+    {"model": "AE1020", "codename": "AE1020", "name": "AE1020", "source": "google-play"}
+  ]
+}

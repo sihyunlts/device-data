@@ -1,0 +1,15 @@
+{
+  "brand": "DIGMA_PRO",
+  "devices": [
+    {"model": "Edge TA2D1M01", "codename": "TA2D1M01", "name": "Edge TA2D1M01", "source": "google-play"},
+    {"model": "Edge TA3D1M01", "codename": "TA3D1M01", "name": "Edge TA3D1M01", "source": "google-play"},
+    {"model": "Edge TA3E1M01", "codename": "TA3E1M01", "name": "Edge TA3E1M01", "source": "google-play"},
+    {"model": "K16_EEA", "codename": "K16_EEA", "name": "K16_EEA", "source": "google-play"},
+    {"model": "Pulse", "codename": "Pulse", "name": "Pulse", "source": "google-play"},
+    {"model": "Wave TA2D5P02", "codename": "Wave_TA2D5P02", "name": "TA2D5P02", "source": "google-play"},
+    {"model": "Wave TAXX5P0X", "codename": "Wave_TA2D5P02", "name": "TA2D5P02", "source": "google-play"},
+    {"model": "Evolution TA3E2M03", "codename": "TA3E2M03", "name": "TA3E2M03", "source": "google-play"},
+    {"model": "Zenith II TAXX1P0X", "codename": "TAXX1P0X", "name": "Zenith_II", "source": "google-play"},
+    {"model": "Zoom II TAXX0P0X", "codename": "TAXX0P0X", "name": "Zoom_II", "source": "google-play"}
+  ]
+}

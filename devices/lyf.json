@@ -1,0 +1,31 @@
+{
+  "brand": "Lyf",
+  "devices": [
+    {"model": "LS1602UW", "codename": "LYF", "name": "LS1602UW", "source": "google-play"},
+    {"model": "LS-4004", "codename": "LS-4004", "name": "LS-4004", "source": "google-play"},
+    {"model": "LYF_LS-4006", "codename": "LS-4006", "name": "LS-4006", "source": "google-play"},
+    {"model": "LS-4503", "codename": "LS-4503", "name": "LS-4503", "source": "google-play"},
+    {"model": "LS-4505", "codename": "LS-4505", "name": "LS-4505", "source": "google-play"},
+    {"model": "LS-4508", "codename": "C-451", "name": "LS-4508", "source": "google-play"},
+    {"model": "LS-4510", "codename": "LS-4510", "name": "LS-4510", "source": "google-play"},
+    {"model": "LS-4511", "codename": "LS-4511", "name": "LS-4511", "source": "google-play"},
+    {"model": "LS-4512", "codename": "LS-4512", "name": "LS-4512", "source": "google-play"},
+    {"model": "LS-5002", "codename": "LS-5002", "name": "LS-5002", "source": "google-play"},
+    {"model": "LS-5004", "codename": "LS-5004", "name": "LS-5004", "source": "google-play"},
+    {"model": "LS-5008", "codename": "P839F30", "name": "LS-5008", "source": "google-play"},
+    {"model": "LS-5009", "codename": "LS-5009", "name": "LS-5009", "source": "google-play"},
+    {"model": "LS-5013", "codename": "LS-5013", "name": "LS-5013", "source": "google-play"},
+    {"model": "LS-5016", "codename": "LS-5016", "name": "LS-5016", "source": "google-play"},
+    {"model": "LS-5018", "codename": "HL-L51P", "name": "LS-5018", "source": "google-play"},
+    {"model": "LS-5020", "codename": "LS-5020", "name": "LS-5020", "source": "google-play"},
+    {"model": "LS-5021", "codename": "ZTE_T920", "name": "LS-5021", "source": "google-play"},
+    {"model": "LS-5027", "codename": "LS-5027", "name": "LS-5027", "source": "google-play"},
+    {"model": "LS-5201", "codename": "panda01a_msm8952_64", "name": "LS-5201", "source": "google-play"},
+    {"model": "LS-5503", "codename": "P839F50", "name": "LS-5503", "source": "google-play"},
+    {"model": "LS-5504", "codename": "zx55q05_64", "name": "LS-5504", "source": "google-play"},
+    {"model": "LS-6001", "codename": "LS-6001", "name": "LS-6001", "source": "google-play"},
+    {"model": "LT-8001", "codename": "LT-8001", "name": "LT-8001", "source": "google-play"},
+    {"model": "LT-8001 IRIS", "codename": "LT-8001-IRIS", "name": "LT-8001 IRIS", "source": "google-play"},
+    {"model": "LS-5505", "codename": "LS-5505", "name": "WATER F1", "source": "google-play"}
+  ]
+}

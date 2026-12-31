@@ -1,0 +1,8 @@
+{
+  "brand": "Ilike",
+  "devices": [
+    {"model": "P3", "codename": "P3", "name": "P3", "source": "google-play"},
+    {"model": "X3 PRO SLIM", "codename": "X3_PRO_SLIM", "name": "X3_PRO_SLIM", "source": "google-play"},
+    {"model": "X5_PRO", "codename": "X5_PRO", "name": "X5_PRO", "source": "google-play"}
+  ]
+}

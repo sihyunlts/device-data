@@ -1,0 +1,24 @@
+{
+  "brand": "Biegedy",
+  "devices": [
+    {"model": "B21_EEA", "codename": "B21_EEA", "name": "B21_EEA", "source": "google-play"},
+    {"model": "B21_US", "codename": "B21_US", "name": "B21_US", "source": "google-play"},
+    {"model": "B22-EEA", "codename": "B22-U-EEA", "name": "B22-U-EEA", "source": "google-play"},
+    {"model": "B22-U-EEA", "codename": "B22-U-EEA", "name": "B22-U-EEA", "source": "google-play"},
+    {"model": "B22-US", "codename": "B22-U-US", "name": "B22-U-US", "source": "google-play"},
+    {"model": "B22_C", "codename": "B22_C", "name": "B22_C", "source": "google-play"},
+    {"model": "B22_EEA", "codename": "B22_EEA", "name": "B22_EEA", "source": "google-play"},
+    {"model": "B22_U", "codename": "B22_U", "name": "B22_U", "source": "google-play"},
+    {"model": "B22_US", "codename": "B22_US", "name": "B22_US", "source": "google-play"},
+    {"model": "B23_EEA", "codename": "B23_U_EEA", "name": "B23_U_EEA", "source": "google-play"},
+    {"model": "B23_U_EEA", "codename": "B23_U_EEA", "name": "B23_U_EEA", "source": "google-play"},
+    {"model": "B23_U_US", "codename": "B23_U_US", "name": "B23_U_US", "source": "google-play"},
+    {"model": "B23_US", "codename": "B23_U_US", "name": "B23_U_US", "source": "google-play"},
+    {"model": "B23_US", "codename": "B23_US", "name": "B23_US", "source": "google-play"},
+    {"model": "B25_E", "codename": "B25_E", "name": "B25_E", "source": "google-play"},
+    {"model": "B25_EEA", "codename": "B25_EEA", "name": "B25_EEA", "source": "google-play"},
+    {"model": "B25_US", "codename": "B25_US", "name": "B25_US", "source": "google-play"},
+    {"model": "B29_EEA", "codename": "B29_EEA", "name": "B29_EEA", "source": "google-play"},
+    {"model": "B29_US", "codename": "B29_US", "name": "B29_US", "source": "google-play"}
+  ]
+}

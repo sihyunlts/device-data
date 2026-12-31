@@ -1,0 +1,9 @@
+{
+  "brand": "LiGHTLIFE",
+  "devices": [
+    {"model": "T8", "codename": "T8", "name": "T8", "source": "google-play"},
+    {"model": "T10", "codename": "T10", "name": "T10", "source": "google-play"},
+    {"model": "LiGHTLIFE TL10P", "codename": "TL10P", "name": "TL10P", "source": "google-play"},
+    {"model": "LiGHTLIFE TL11", "codename": "TL11", "name": "TL11", "source": "google-play"}
+  ]
+}

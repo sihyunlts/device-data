@@ -1,0 +1,10 @@
+{
+  "brand": "ETOE",
+  "devices": [
+    {"model": "A1324", "codename": "himalaya", "name": "A1324", "source": "google-play"},
+    {"model": "A1363", "codename": "himalaya", "name": "A1363", "source": "google-play"},
+    {"model": "D2G", "codename": "himalaya", "name": "D2G", "source": "google-play"},
+    {"model": "D1221", "codename": "YUL", "name": "D1221", "source": "google-play"},
+    {"model": "D2861", "codename": "XNA", "name": "D2861", "source": "google-play"}
+  ]
+}

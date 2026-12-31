@@ -1,0 +1,6 @@
+{
+  "brand": "KISA phone",
+  "devices": [
+    {"model": "KPAU04", "codename": "KPAU04", "name": "KPAU04", "source": "google-play"}
+  ]
+}

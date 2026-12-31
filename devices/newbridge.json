@@ -1,0 +1,8 @@
+{
+  "brand": "NewBridge",
+  "devices": [
+    {"model": "NBTB101", "codename": "NBTB101", "name": "NBTB101", "source": "google-play"},
+    {"model": "NBTB101", "codename": "NBTB101b", "name": "NBTB101b", "source": "google-play"},
+    {"model": "NBTB102", "codename": "NBTB102", "name": "NBTB102", "source": "google-play"}
+  ]
+}

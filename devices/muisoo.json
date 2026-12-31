@@ -1,0 +1,9 @@
+{
+  "brand": "MUISOO",
+  "devices": [
+    {"model": "KB10", "codename": "KB10", "name": "KB10", "source": "google-play"},
+    {"model": "KB10", "codename": "KB10", "name": "KB10_EEA", "source": "google-play"},
+    {"model": "KB10T", "codename": "KB10T", "name": "KB10T_E", "source": "google-play"},
+    {"model": "KB10T", "codename": "KB10T", "name": "KB10T_US", "source": "google-play"}
+  ]
+}

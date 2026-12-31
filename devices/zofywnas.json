@@ -1,0 +1,7 @@
+{
+  "brand": "ZOFYWNAS",
+  "devices": [
+    {"model": "D10", "codename": "D10", "name": "D10", "source": "google-play"},
+    {"model": "D10", "codename": "D10", "name": "D10_EEA", "source": "google-play"}
+  ]
+}

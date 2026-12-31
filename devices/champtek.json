@@ -1,0 +1,6 @@
+{
+  "brand": "Champtek",
+  "devices": [
+    {"model": "X-120", "codename": "X-120", "name": "X-120", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Rixun",
+  "devices": [
+    {"model": "T107", "codename": "T107", "name": "T107", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Afrrikia",
+  "devices": [
+    {"model": "AFK-0001-1001", "codename": "AFK-0001-1001", "name": "AFK-0001-1001", "source": "google-play"},
+    {"model": "AFK-0001-1002", "codename": "AFK-0001-1002", "name": "AFK-0001-1002", "source": "google-play"}
+  ]
+}

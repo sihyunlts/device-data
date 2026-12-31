@@ -1,0 +1,9 @@
+{
+  "brand": "XL Axiata",
+  "devices": [
+    {"model": "AX512", "codename": "DV8252", "name": "AX512", "source": "google-play"},
+    {"model": "SDN200", "codename": "lte_siden", "name": "SDN200", "source": "google-play"},
+    {"model": "SDN200", "codename": "lte_siden", "name": "Siden - XL Axiata", "source": "google-play"},
+    {"model": "STI6030", "codename": "STI6xxx", "name": "XL Home Pow", "source": "google-play"}
+  ]
+}

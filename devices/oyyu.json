@@ -1,0 +1,7 @@
+{
+  "brand": "OYYU",
+  "devices": [
+    {"model": "T7Pro", "codename": "T7Pro", "name": "T7Pro", "source": "google-play"},
+    {"model": "OYYUT11", "codename": "OYYUT11", "name": "T11", "source": "google-play"}
+  ]
+}

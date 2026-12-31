@@ -1,0 +1,6 @@
+{
+  "brand": "KINHANK",
+  "devices": [
+    {"model": "G1", "codename": "YEG", "name": "G1", "source": "google-play"}
+  ]
+}

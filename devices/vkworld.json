@@ -1,0 +1,13 @@
+{
+  "brand": "Vkworld",
+  "devices": [
+    {"model": "K1", "codename": "K1", "name": "K1", "source": "google-play"},
+    {"model": "Mix3", "codename": "Mix3", "name": "Mix3", "source": "google-play"},
+    {"model": "Mix_Plus", "codename": "Mix_Plus", "name": "Mix_Plus", "source": "google-play"},
+    {"model": "S8", "codename": "vkworld_S8", "name": "S8", "source": "google-play"},
+    {"model": "S8Lite", "codename": "S8Lite", "name": "S8Lite", "source": "google-play"},
+    {"model": "S9", "codename": "S9", "name": "S9", "source": "google-play"},
+    {"model": "VK4000", "codename": "VK4000", "name": "VK400", "source": "google-play"},
+    {"model": "VK7000", "codename": "VK7000", "name": "VK7000", "source": "google-play"}
+  ]
+}

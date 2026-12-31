@@ -1,0 +1,13 @@
+{
+  "brand": "Intermec",
+  "devices": [
+    {"model": "CN51 NC0", "codename": "CN51_NC0", "name": "CN51", "source": "google-play"},
+    {"model": "CN51 NCF", "codename": "CN51_NCF", "name": "CN51", "source": "google-play"},
+    {"model": "CN51 NCU", "codename": "CN51_NCU", "name": "CN51", "source": "google-play"},
+    {"model": "CN51 NN0", "codename": "CN51_NN0", "name": "CN51", "source": "google-play"},
+    {"model": "CN51 QC0", "codename": "CN51_QC0", "name": "CN51", "source": "google-play"},
+    {"model": "CN51 QCF", "codename": "CN51_QCF", "name": "CN51", "source": "google-play"},
+    {"model": "CN51 QCU", "codename": "CN51_QCU", "name": "CN51", "source": "google-play"},
+    {"model": "CN51 QN0", "codename": "CN51_QN0", "name": "CN51", "source": "google-play"}
+  ]
+}

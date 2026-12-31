@@ -1,0 +1,9 @@
+{
+  "brand": "Trevi",
+  "devices": [
+    {"model": "KID-Tab-7-S03", "codename": "KID-Tab-7-S03_EEA", "name": "KID-Tab-7-S03_EEA", "source": "google-play"},
+    {"model": "KIDTAB_7_S04", "codename": "KIDTAB_7_S04", "name": "KIDTAB_7_S04", "source": "google-play"},
+    {"model": "KID_TAB_7_S02", "codename": "KID_TAB_7_S02", "name": "Retailer Stores", "source": "google-play"},
+    {"model": "Tab104GS2", "codename": "Tab104GS2", "name": "Tab104GS2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Primux",
+  "devices": [
+    {"model": "Primux_ioxphone", "codename": "Primux_ioxphone", "name": "Primux_ioxphone", "source": "google-play"}
+  ]
+}

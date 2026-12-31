@@ -1,0 +1,7 @@
+{
+  "brand": "GeneralLuxe",
+  "devices": [
+    {"model": "GLF27", "codename": "GLF27", "name": "GLF27", "source": "google-play"},
+    {"model": "GLF47", "codename": "GLF47", "name": "GLF47", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Mimo",
+  "devices": [
+    {"model": "MCT-101EDL", "codename": "MCT_101EDL", "name": "MCT_101EDL", "source": "google-play"}
+  ]
+}

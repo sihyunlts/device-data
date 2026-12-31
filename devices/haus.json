@@ -1,0 +1,11 @@
+{
+  "brand": "Haus",
+  "devices": [
+    {"model": "HAUS JS408", "codename": "HAUS_JS408", "name": "HAUS JS408", "source": "google-play"},
+    {"model": "JS410", "codename": "HAUS_JS410", "name": "HAUS_JS410", "source": "google-play"},
+    {"model": "JS409", "codename": "JS409", "name": "JS409", "source": "google-play"},
+    {"model": "JS420", "codename": "JS420", "name": "JS420", "source": "google-play"},
+    {"model": "JS430_Wave", "codename": "JS430_Wave", "name": "JS430 _Wave", "source": "google-play"},
+    {"model": "JS550", "codename": "JS550", "name": "JS550", "source": "google-play"}
+  ]
+}

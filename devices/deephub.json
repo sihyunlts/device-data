@@ -1,0 +1,11 @@
+{
+  "brand": "DeepHub",
+  "devices": [
+    {"model": "ST470", "codename": "mensa_an64", "name": "DeepHub Pro", "source": "google-play"},
+    {"model": "MC480-U", "codename": "rk3588_t", "name": "DeepHub Ultimate", "source": "google-play"},
+    {"model": "ultimate", "codename": "Smart-Interactive-Whiteboard", "name": "DeepHub Ultimate", "source": "google-play"},
+    {"model": "ST430", "codename": "mensa_an64", "name": "Interactive_display", "source": "google-play"},
+    {"model": "SA12", "codename": "OPS_PC_MODULE", "name": "OPS_PC_MODULE", "source": "google-play"},
+    {"model": "Classic", "codename": "Smart-Interactive-Whiteboard", "name": "S3_470", "source": "google-play"}
+  ]
+}

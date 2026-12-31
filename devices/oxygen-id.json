@@ -1,0 +1,7 @@
+{
+  "brand": "Oxygen.id",
+  "devices": [
+    {"model": "B866V2FA V3.4", "codename": "B866V2FA", "name": "B866V2FA V3.4", "source": "google-play"},
+    {"model": "SEI700MRT", "codename": "SEI700MRT", "name": "SEI700MRT", "source": "google-play"}
+  ]
+}

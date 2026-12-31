@@ -1,0 +1,7 @@
+{
+  "brand": "Brantel",
+  "devices": [
+    {"model": "E-tel i10", "codename": "E-tel_i10", "name": "E-tel_i10", "source": "google-play"},
+    {"model": "Q30", "codename": "Q30", "name": "Q30", "source": "google-play"}
+  ]
+}

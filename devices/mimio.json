@@ -1,0 +1,6 @@
+{
+  "brand": "Mimio",
+  "devices": [
+    {"model": "MimioProG5", "codename": "rk3588_t", "name": "MimioPro-G XX5", "source": "google-play"}
+  ]
+}

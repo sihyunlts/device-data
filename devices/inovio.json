@@ -1,0 +1,6 @@
+{
+  "brand": "INOVIO",
+  "devices": [
+    {"model": "EVO_TAB7", "codename": "EVO_TAB7", "name": "EVO_TAB7", "source": "google-play"}
+  ]
+}

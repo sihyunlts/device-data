@@ -1,0 +1,9 @@
+{
+  "brand": "Next-G",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "jagalchi", "name": "NEXT-G", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "NEXT-G", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "NEXT_G", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "NEXT_G", "source": "google-play"}
+  ]
+}

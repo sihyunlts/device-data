@@ -1,0 +1,6 @@
+{
+  "brand": "CommBox",
+  "devices": [
+    {"model": "CommBox_Classic_S5", "codename": "rk3576_u", "name": "CommBox Classic S5", "source": "google-play"}
+  ]
+}

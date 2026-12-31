@@ -1,0 +1,7 @@
+{
+  "brand": "QCELL",
+  "devices": [
+    {"model": "QSmart", "codename": "QSmart", "name": "Qsmart", "source": "google-play"},
+    {"model": "QSmart Plus", "codename": "QSmart_Plus", "name": "Qsmart", "source": "google-play"}
+  ]
+}

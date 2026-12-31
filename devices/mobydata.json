@@ -1,0 +1,9 @@
+{
+  "brand": "MobyData",
+  "devices": [
+    {"model": "m63", "codename": "m63s", "name": "m63", "source": "google-play"},
+    {"model": "M72", "codename": "M72", "name": "M72", "source": "google-play"},
+    {"model": "M93", "codename": "M93", "name": "M93", "source": "google-play"},
+    {"model": "M93 5G", "codename": "M93_5G", "name": "M93_5G", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "DigiKing",
+  "devices": [
+    {"model": "DigiKing 2K Android TV", "codename": "lasalle", "name": "DigiKing 2K Android", "source": "google-play"},
+    {"model": "Digiking 2K Google TV", "codename": "capitolhill", "name": "Digiking 2K Google TV", "source": "google-play"},
+    {"model": "DigiKing 4K Android TV", "codename": "kenton", "name": "DigiKing 4K Android", "source": "google-play"},
+    {"model": "Digiking 4K Google TV-A", "codename": "keoneae", "name": "Digiking 4K Google TV-A", "source": "google-play"},
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"}
+  ]
+}

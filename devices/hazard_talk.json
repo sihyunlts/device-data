@@ -1,0 +1,7 @@
+{
+  "brand": "HAZARD_TALK",
+  "devices": [
+    {"model": "M2", "codename": "M2", "name": "M2", "source": "google-play"},
+    {"model": "TUF-1", "codename": "TUF-1", "name": "TUF-1", "source": "google-play"}
+  ]
+}

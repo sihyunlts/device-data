@@ -1,0 +1,7 @@
+{
+  "brand": "AXION",
+  "devices": [
+    {"model": "Axion_6507M", "codename": "Axion_6507M", "name": "Axion_6507M", "source": "google-play"},
+    {"model": "SBAA1011", "codename": "SBAA1011", "name": "SBAA1011", "source": "google-play"}
+  ]
+}

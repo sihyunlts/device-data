@@ -1,0 +1,6 @@
+{
+  "brand": "Airtab",
+  "devices": [
+    {"model": "AT8-N", "codename": "AT8-N", "name": "AT8-N", "source": "google-play"}
+  ]
+}

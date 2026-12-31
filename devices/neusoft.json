@@ -1,0 +1,6 @@
+{
+  "brand": "Neusoft",
+  "devices": [
+    {"model": "S611", "codename": "S611", "name": "S611", "source": "google-play"}
+  ]
+}

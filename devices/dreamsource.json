@@ -1,0 +1,6 @@
+{
+  "brand": "DreamSource",
+  "devices": [
+    {"model": "IF5075W76C", "codename": "IF5075W76C", "name": "InteractiveFlatPanel", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Abans",
+  "devices": [
+    {"model": "65E-L3576C-E7", "codename": "65E-L3576C-E7", "name": "65E-L3576C-E7", "source": "google-play"},
+    {"model": "Abans", "codename": "65E-L3576C-E7", "name": "65E-L3576C-E7", "source": "google-play"}
+  ]
+}

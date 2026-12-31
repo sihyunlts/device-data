@@ -1,0 +1,23 @@
+{
+  "brand": "Mpgio",
+  "devices": [
+    {"model": "ATHENA_A10", "codename": "ATHENA_A10", "name": "ATHENA_A10", "source": "google-play"},
+    {"model": "MID", "codename": "MID", "name": "ATHENA_X", "source": "google-play"},
+    {"model": "IKP104", "codename": "IKP104", "name": "IKP104", "source": "google-play"},
+    {"model": "Legend_A", "codename": "Legend_A", "name": "Legend_A", "source": "google-play"},
+    {"model": "LEGEND_EZ", "codename": "LEGEND_EZ", "name": "LEGEND_EZ", "source": "google-play"},
+    {"model": "LEGEND_NEW7", "codename": "LEGEND_NEW7", "name": "LEGEND_NEW7", "source": "google-play"},
+    {"model": "LEGEND_R", "codename": "LEGEND_R", "name": "LEGEND_R", "source": "google-play"},
+    {"model": "LEGEND_R_PLUS", "codename": "LEGEND_R_PLUS", "name": "LEGEND_R_PLUS", "source": "google-play"},
+    {"model": "MAT10221", "codename": "MAT10221", "name": "MAT10221", "source": "google-play"},
+    {"model": "MAT10421", "codename": "MAT10421", "name": "MAT10421", "source": "google-play"},
+    {"model": "MAT80211B", "codename": "MAT80211B", "name": "MAT80211B", "source": "google-play"},
+    {"model": "MLT156001", "codename": "MLT156001", "name": "MLT156001", "source": "google-play"},
+    {"model": "MLT703824", "codename": "MLT703824", "name": "MLT703824", "source": "google-play"},
+    {"model": "MPGIO_8", "codename": "MPGIO_8", "name": "MPGIO_8", "source": "google-play"},
+    {"model": "MPGIO-10", "codename": "MPGIO_10", "name": "MPGIO_10", "source": "google-play"},
+    {"model": "MT-A10", "codename": "MT-A10", "name": "MT-A10", "source": "google-play"},
+    {"model": "MTabAir9", "codename": "MTabAir9", "name": "MTabAir9", "source": "google-play"},
+    {"model": "W100", "codename": "W100", "name": "W100", "source": "google-play"}
+  ]
+}

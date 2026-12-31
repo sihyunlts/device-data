@@ -1,0 +1,6 @@
+{
+  "brand": "Rumie",
+  "devices": [
+    {"model": "RT-1708", "codename": "RT-1708", "name": "RT-1708", "source": "google-play"}
+  ]
+}

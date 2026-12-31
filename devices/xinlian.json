@@ -1,0 +1,6 @@
+{
+  "brand": "Xinlian",
+  "devices": [
+    {"model": "HC750", "codename": "HC750", "name": "HC750", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "LZF(shenzhen)",
+  "devices": [
+    {"model": "Z1A", "codename": "Z1A", "name": "Z1A", "source": "google-play"},
+    {"model": "Z1A", "codename": "Z1A", "name": "Z1A_US", "source": "google-play"},
+    {"model": "Z2", "codename": "Z2", "name": "Z2", "source": "google-play"},
+    {"model": "Z3", "codename": "Z3", "name": "Z3", "source": "google-play"}
+  ]
+}

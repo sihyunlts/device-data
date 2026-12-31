@@ -1,0 +1,15 @@
+{
+  "brand": "Lunnen",
+  "devices": [
+    {"model": "TL828S01", "codename": "TL828S01", "name": "TL828S01", "source": "google-play"},
+    {"model": "TL4648S01", "codename": "TL4648S01", "name": "TL4648S01", "source": "google-play"},
+    {"model": "TL4648S02", "codename": "TL4648S02", "name": "TL4648S02", "source": "google-play"},
+    {"model": "Lunnen Ground 10.4", "codename": "TL42810L01", "name": "TL42810L01", "source": "google-play"},
+    {"model": "TL42810L01", "codename": "TL42810L01", "name": "TL42810L01", "source": "google-play"},
+    {"model": "Lunnen Ground 10.4", "codename": "TL62810G01", "name": "TL62810G01", "source": "google-play"},
+    {"model": "TL62810G01", "codename": "TL62810G01", "name": "TL62810G01", "source": "google-play"},
+    {"model": "Lunnen Ground 11", "codename": "TL85611B01", "name": "TL85611B01", "source": "google-play"},
+    {"model": "Lunnen Ground 12.2", "codename": "TL85612B01", "name": "TL85612B01", "source": "google-play"},
+    {"model": "Lunnen Ground 12.2", "codename": "TL85612L01", "name": "TL85612L01", "source": "google-play"}
+  ]
+}

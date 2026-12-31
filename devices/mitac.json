@@ -1,0 +1,15 @@
+{
+  "brand": "MiTAC",
+  "devices": [
+    {"model": "N672", "codename": "hera_pro", "name": "hera_pro", "source": "google-play"},
+    {"model": "N672", "codename": "hera_pro", "name": "hera_pro_eea", "source": "google-play"},
+    {"model": "N962", "codename": "hera_pro_se", "name": "hera_pro_se", "source": "google-play"},
+    {"model": "N630", "codename": "surfing_pro", "name": "N630", "source": "google-play"},
+    {"model": "N635", "codename": "chiron_pro", "name": "N635", "source": "google-play"},
+    {"model": "N635_8", "codename": "skating", "name": "N635_8", "source": "google-play"},
+    {"model": "N650", "codename": "prometheus", "name": "N650", "source": "google-play"},
+    {"model": "N651", "codename": "centaur", "name": "N651", "source": "google-play"},
+    {"model": "N672", "codename": "hera_pro", "name": "N672", "source": "google-play"},
+    {"model": "N722", "codename": "phaeton", "name": "phaeton", "source": "google-play"}
+  ]
+}

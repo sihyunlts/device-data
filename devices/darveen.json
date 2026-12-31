@@ -1,0 +1,10 @@
+{
+  "brand": "DARVEEN",
+  "devices": [
+    {"model": "RTC_M82", "codename": "RTC_M82", "name": "RTC_M82", "source": "google-play"},
+    {"model": "RTC_M82", "codename": "RTC_M82", "name": "RTC_M82_US", "source": "google-play"},
+    {"model": "RTC_M102", "codename": "RTC_M102", "name": "RTC_M102", "source": "google-play"},
+    {"model": "RTC_M102", "codename": "RTC_M102_HD", "name": "RTC_M102_ROW", "source": "google-play"},
+    {"model": "RTC_M102", "codename": "RTC_M102", "name": "RTC_M102_US", "source": "google-play"}
+  ]
+}

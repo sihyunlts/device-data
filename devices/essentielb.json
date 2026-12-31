@@ -1,0 +1,16 @@
+{
+  "brand": "EssentielB",
+  "devices": [
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "Essentielb-Black Diamond", "codename": "bird77_a_cu_ics2", "name": "Black Diamond", "source": "google-play"},
+    {"model": "Essentielb-Pixis", "codename": "pyxis_boulanger", "name": "Pyxis", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"},
+    {"model": "Smart\\'Tab_7800", "codename": "fiber-785q6", "name": "Smart\\'TAB 7800", "source": "google-play"},
+    {"model": "Smart\\'TAB 9001", "codename": "fiber-smart", "name": "Smart\\'TAB 9001", "source": "google-play"},
+    {"model": "SmartTAB1007", "codename": "SmartTAB1007", "name": "SmartTab1007", "source": "google-play"},
+    {"model": "SmartTAB1008", "codename": "SmartTAB1008", "name": "SmartTAB1008", "source": "google-play"},
+    {"model": "ST7001", "codename": "ST7001", "name": "ST7001 Tablet", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "brand": "Aermoo",
+  "devices": [
+    {"model": "CM08", "codename": "PT3_2", "name": "CM08", "source": "google-play"},
+    {"model": "CM10", "codename": "PT1E_2", "name": "CM10", "source": "google-play"},
+    {"model": "CM20", "codename": "PT2_1", "name": "CM20", "source": "google-play"},
+    {"model": "DF10", "codename": "M22PE", "name": "DF10", "source": "google-play"},
+    {"model": "DF10 Pro", "codename": "M22G_2", "name": "DF10 Pro", "source": "google-play"},
+    {"model": "PF10", "codename": "M23HE_2", "name": "PF10", "source": "google-play"},
+    {"model": "PF10 Pro", "codename": "M23HT_2", "name": "PF10 Pro", "source": "google-play"},
+    {"model": "PF 20", "codename": "ZN133SE", "name": "PF20", "source": "google-play"},
+    {"model": "PF20 Pro", "codename": "ZN133TE", "name": "PF20 Pro", "source": "google-play"},
+    {"model": "RG10", "codename": "F1_2", "name": "RG10", "source": "google-play"},
+    {"model": "RG10S", "codename": "F1C_2", "name": "RG10S", "source": "google-play"},
+    {"model": "RG Mini", "codename": "ZN137E", "name": "RG Mini", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "brand": "TERRA",
+  "devices": [
+    {"model": "GPAD702", "codename": "GPAD702", "name": "GPAD702", "source": "google-play"},
+    {"model": "TERRA_PAD_101", "codename": "TERRA_PAD_101", "name": "TERRA PAD 101", "source": "google-play"},
+    {"model": "TERRA_MOBILE_PAD_1200", "codename": "TERRA_MOBILE_PAD_1200", "name": "TERRA_MOBILE_PAD_1200", "source": "google-play"},
+    {"model": "TERRA_PAD_1005", "codename": "TERRA_PAD_1005", "name": "TERRA_PAD_1005", "source": "google-play"},
+    {"model": "TERRA_PAD_1005POKO", "codename": "TERRA_PAD_1005POKO", "name": "TERRA_PAD_1005POKO", "source": "google-play"},
+    {"model": "TERRA_PAD_1006", "codename": "TERRA_PAD_1006", "name": "TERRA_PAD_1006", "source": "google-play"},
+    {"model": "TERRA_PAD_1006_V2", "codename": "TERRA_PAD_1006_V2", "name": "TERRA_PAD_1006_V2", "source": "google-play"},
+    {"model": "TERRA_PAD_1007", "codename": "TERRA_PAD_1007", "name": "TERRA_PAD_1007", "source": "google-play"},
+    {"model": "TERRA_PAD_1200_V2", "codename": "TERRA_PAD_1200_V2", "name": "TERRA_PAD_1200_V2", "source": "google-play"},
+    {"model": "TERRA_PAD_1201", "codename": "TERRA_PAD_1201", "name": "TERRA_PAD_1201", "source": "google-play"}
+  ]
+}

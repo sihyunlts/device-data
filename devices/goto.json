@@ -1,0 +1,7 @@
+{
+  "brand": "GOTO",
+  "devices": [
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "GOTO", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "templeton", "name": "GOTO", "source": "google-play"}
+  ]
+}

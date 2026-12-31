@@ -1,0 +1,8 @@
+{
+  "brand": "iNew",
+  "devices": [
+    {"model": "K1", "codename": "K1", "name": "k1", "source": "google-play"},
+    {"model": "P20", "codename": "P20", "name": "P20", "source": "google-play"},
+    {"model": "P30", "codename": "P30", "name": "P30", "source": "google-play"}
+  ]
+}

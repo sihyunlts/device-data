@@ -1,0 +1,18 @@
+{
+  "brand": "IView",
+  "devices": [
+    {"model": "769TPC", "codename": "tulip-d86v", "name": "769TPC", "source": "google-play"},
+    {"model": "776TPCIII", "codename": "776TPCIII", "name": "776TPCIII", "source": "google-play"},
+    {"model": "778TPC", "codename": "778TPC", "name": "778TPC", "source": "google-play"},
+    {"model": "788TPCII", "codename": "iView_788TPCII", "name": "788TPCII", "source": "google-play"},
+    {"model": "816TPC", "codename": "816TPC", "name": "816TPC", "source": "google-play"},
+    {"model": "885TPC", "codename": "885TPC", "name": "885TPC", "source": "google-play"},
+    {"model": "920TPC", "codename": "920TPC", "name": "920TPC", "source": "google-play"},
+    {"model": "1016TPC", "codename": "1016TPC", "name": "1016TPC", "source": "google-play"},
+    {"model": "1070TPC", "codename": "tulip-d100", "name": "1070TPC", "source": "google-play"},
+    {"model": "1170TPC", "codename": "IVIEW_1170TPC", "name": "IVIEW", "source": "google-play"},
+    {"model": "730TPC", "codename": "730TPC", "name": "Retailer Stores", "source": "google-play"},
+    {"model": "i700", "codename": "g01i", "name": "SupraPad i700", "source": "google-play"},
+    {"model": "i785Q", "codename": "anchor", "name": "SupraPad i785Q", "source": "google-play"}
+  ]
+}

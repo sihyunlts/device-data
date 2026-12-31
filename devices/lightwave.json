@@ -1,0 +1,7 @@
+{
+  "brand": "Lightwave",
+  "devices": [
+    {"model": "LIGHTWAVE Google 4K TV", "codename": "sepolia", "name": "africa", "source": "google-play"},
+    {"model": "LIGHTWAVE Google 2K TV", "codename": "dongnae", "name": "LIGHTWAVE Google 2K TV", "source": "google-play"}
+  ]
+}

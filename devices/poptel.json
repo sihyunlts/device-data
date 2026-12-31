@@ -1,0 +1,13 @@
+{
+  "brand": "POPTEL",
+  "devices": [
+    {"model": "Kammunica_V10", "codename": "Kammunica_V10", "name": "Kammunica V10", "source": "google-play"},
+    {"model": "P8", "codename": "P8", "name": "P8", "source": "google-play"},
+    {"model": "P60", "codename": "P60", "name": "P60", "source": "google-play"},
+    {"model": "P9000_MAX", "codename": "P9000_MAX", "name": "P9000 MAX", "source": "google-play"},
+    {"model": "P9000 Plus", "codename": "P9000_Plus", "name": "P9000 Plus", "source": "google-play"},
+    {"model": "P10", "codename": "P10", "name": "POPTEL P10", "source": "google-play"},
+    {"model": "V9", "codename": "V9", "name": "V9", "source": "google-play"},
+    {"model": "V10", "codename": "V10", "name": "V10", "source": "google-play"}
+  ]
+}

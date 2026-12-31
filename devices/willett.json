@@ -1,0 +1,7 @@
+{
+  "brand": "WILLETT",
+  "devices": [
+    {"model": "WILLETT FHD Android TV", "codename": "tamachi", "name": "India", "source": "google-play"},
+    {"model": "WILLETT UHD Android TV", "codename": "yeongdeungpo", "name": "India", "source": "google-play"}
+  ]
+}

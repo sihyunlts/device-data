@@ -1,0 +1,11 @@
+{
+  "brand": "ZOOMSMART",
+  "devices": [
+    {"model": "LT600T", "codename": "LT600T", "name": "LT600T", "source": "google-play"},
+    {"model": "LT800", "codename": "LT800", "name": "LT800", "source": "google-play"},
+    {"model": "ZM10", "codename": "ZM10", "name": "ZM10_EEA", "source": "google-play"},
+    {"model": "ZM600", "codename": "ZM600", "name": "ZM600", "source": "google-play"},
+    {"model": "ZM800", "codename": "ZM800", "name": "ZM800", "source": "google-play"},
+    {"model": "ZM800", "codename": "ZM800", "name": "ZM800_EEA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "MILECTRIC",
+  "devices": [
+    {"model": "MILECTRIC Android TV", "codename": "tamachi", "name": "SPAIN, MOROCCO, PORTUGAL", "source": "google-play"},
+    {"model": "MILECTRIC Android TV", "codename": "yeongdeungpo", "name": "SPAIN, MOROCCO, PORTUGAL", "source": "google-play"}
+  ]
+}

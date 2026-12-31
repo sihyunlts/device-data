@@ -1,0 +1,7 @@
+{
+  "brand": "4good",
+  "devices": [
+    {"model": "Light B100", "codename": "4GOOD_Light_B100", "name": "4GOOD Light B100", "source": "google-play"},
+    {"model": "Light A103", "codename": "4GOOD_Light_A103", "name": "A103", "source": "google-play"}
+  ]
+}

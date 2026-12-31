@@ -1,0 +1,6 @@
+{
+  "brand": "Zucchetti",
+  "devices": [
+    {"model": "Zpad 608", "codename": "Zpad_608", "name": "Zpad 608", "source": "google-play"}
+  ]
+}

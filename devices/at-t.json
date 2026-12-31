@@ -1,0 +1,26 @@
+{
+  "brand": "AT&T",
+  "devices": [
+    {"model": "9020A", "codename": "tint8_att", "name": "9020A", "source": "google-play"},
+    {"model": "U380AA", "codename": "U380AA", "name": "AT&T Calypso® 4", "source": "google-play"},
+    {"model": "V350U", "codename": "v350u", "name": "AT&T Maestro™ Plus", "source": "google-play"},
+    {"model": "SN512A", "codename": "SN512A", "name": "AT&T Motivate® Pro 2 5G", "source": "google-play"},
+    {"model": "SN509A", "codename": "SN509A", "name": "AT&T Motivate® Pro 5G", "source": "google-play"},
+    {"model": "EA211002", "codename": "EA211002", "name": "AT&T Motivate™ 2", "source": "google-play"},
+    {"model": "U6080AA", "codename": "U6080AA", "name": "AT&T Propel™ 5G", "source": "google-play"},
+    {"model": "EA211001", "codename": "EA211001", "name": "AT&T RADIANT™ Max 5G", "source": "google-play"},
+    {"model": "SN515AR", "codename": "SN515AR", "name": "AT&T Trek™", "source": "google-play"},
+    {"model": "SL219A", "codename": "SL219A", "name": "AT&T Verge™", "source": "google-play"},
+    {"model": "WTATTRW2", "codename": "WTATTRW2", "name": "AT&T Vista™", "source": "google-play"},
+    {"model": "EA211005", "codename": "EA211005", "name": "Pelican", "source": "google-play"},
+    {"model": "QS5509A", "codename": "QS5509QL", "name": "QS5509A", "source": "google-play"},
+    {"model": "SN333A", "codename": "SN333A", "name": "SN333A", "source": "google-play"},
+    {"model": "SN515AR", "codename": "SN515AR", "name": "SN515AR_UM", "source": "google-play"},
+    {"model": "U202AA", "codename": "U202AA", "name": "U202AA", "source": "google-play"},
+    {"model": "U304AA", "codename": "U304AA", "name": "U304AA", "source": "google-play"},
+    {"model": "U318AA", "codename": "U318AA", "name": "U318AA", "source": "google-play"},
+    {"model": "U319AA", "codename": "U319AA", "name": "U319AA", "source": "google-play"},
+    {"model": "U626AA", "codename": "U626AA", "name": "U626AA", "source": "google-play"},
+    {"model": "U705AA", "codename": "U705AA", "name": "U705AA", "source": "google-play"}
+  ]
+}

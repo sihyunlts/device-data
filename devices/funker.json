@@ -1,0 +1,6 @@
+{
+  "brand": "FUNKER",
+  "devices": [
+    {"model": "E500i", "codename": "E500i", "name": "E500i", "source": "google-play"}
+  ]
+}

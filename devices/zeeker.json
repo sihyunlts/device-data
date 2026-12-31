@@ -1,0 +1,11 @@
+{
+  "brand": "ZEEKER",
+  "devices": [
+    {"model": "ZEEKER P10", "codename": "ZEEKER_P10", "name": "ZEEKER_P10", "source": "google-play"},
+    {"model": "ZEEKER P10", "codename": "ZEEKER_P10", "name": "ZEEKER_P10_EEA", "source": "google-play"},
+    {"model": "ZEEKER P10", "codename": "ZEEKER_P10", "name": "ZEEKER_P10_RU", "source": "google-play"},
+    {"model": "ZEEKER T100", "codename": "ZEEKER_T100", "name": "ZEEKER_T100", "source": "google-play"},
+    {"model": "ZEEKER T100", "codename": "ZEEKER_T100", "name": "ZEEKER_T100_EEA", "source": "google-play"},
+    {"model": "ZEEKER T100", "codename": "ZEEKER_T100", "name": "ZEEKER_T100_RU", "source": "google-play"}
+  ]
+}

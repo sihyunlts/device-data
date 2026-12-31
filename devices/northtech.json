@@ -1,0 +1,7 @@
+{
+  "brand": "NorthTech",
+  "devices": [
+    {"model": "NT-P70", "codename": "NT-P70", "name": "NT-P70", "source": "google-play"},
+    {"model": "NT-S10", "codename": "NT-S10", "name": "NT-S10", "source": "google-play"}
+  ]
+}

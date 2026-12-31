@@ -1,0 +1,8 @@
+{
+  "brand": "Micropos",
+  "devices": [
+    {"model": "D2", "codename": "D2", "name": "D2", "source": "google-play"},
+    {"model": "P12", "codename": "P12", "name": "P12", "source": "google-play"},
+    {"model": "P15S", "codename": "P15S", "name": "P15S", "source": "google-play"}
+  ]
+}

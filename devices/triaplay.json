@@ -1,0 +1,6 @@
+{
+  "brand": "TriaPlay",
+  "devices": [
+    {"model": "TriaPlayBox", "codename": "TriaPlayBox", "name": "TriaPlayBox", "source": "google-play"}
+  ]
+}

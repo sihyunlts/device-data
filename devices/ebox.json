@@ -1,0 +1,8 @@
+{
+  "brand": "eBox",
+  "devices": [
+    {"model": "EboxTV", "codename": "diw387eb", "name": "Ebox", "source": "google-play"},
+    {"model": "EBOXS905X5M", "codename": "sti6280d391", "name": "EBOXS905X5M", "source": "google-play"},
+    {"model": "EboxTV", "codename": "diw387eb", "name": "EBoxTv", "source": "google-play"}
+  ]
+}

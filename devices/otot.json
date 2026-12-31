@@ -1,0 +1,14 @@
+{
+  "brand": "OTOT",
+  "devices": [
+    {"model": "B10", "codename": "B10", "name": "B10", "source": "google-play"},
+    {"model": "B11", "codename": "B11", "name": "B11", "source": "google-play"},
+    {"model": "OTOT_E1", "codename": "EOS", "name": "E1", "source": "google-play"},
+    {"model": "H10", "codename": "H10", "name": "H10", "source": "google-play"},
+    {"model": "PS8", "codename": "PS8", "name": "PS8", "source": "google-play"},
+    {"model": "S7", "codename": "S7", "name": "S7", "source": "google-play"},
+    {"model": "S8", "codename": "S8", "name": "S8", "source": "google-play"},
+    {"model": "S11", "codename": "S11", "name": "S11", "source": "google-play"},
+    {"model": "V350", "codename": "V350", "name": "V350", "source": "google-play"}
+  ]
+}

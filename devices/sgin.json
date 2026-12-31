@@ -1,0 +1,22 @@
+{
+  "brand": "SGIN",
+  "devices": [
+    {"model": "A10", "codename": "A10", "name": "A10", "source": "google-play"},
+    {"model": "C8", "codename": "C8", "name": "C8", "source": "google-play"},
+    {"model": "C10", "codename": "C10", "name": "C10", "source": "google-play"},
+    {"model": "E10P", "codename": "E10P", "name": "E10P", "source": "google-play"},
+    {"model": "M806BW6", "codename": "M806BW6", "name": "M806BW6", "source": "google-play"},
+    {"model": "M1046W", "codename": "M1046W", "name": "M1046W", "source": "google-play"},
+    {"model": "SGIN_E10M", "codename": "SGIN_E10M", "name": "SGIN_E10M", "source": "google-play"},
+    {"model": "SGIN_X10", "codename": "SGIN_X10", "name": "SGIN_X10", "source": "google-play"},
+    {"model": "SGIN_X10_EEA", "codename": "SGIN_X10_EEA", "name": "SGIN_X10_EEA", "source": "google-play"},
+    {"model": "T10S", "codename": "T10S", "name": "T10S", "source": "google-play"},
+    {"model": "T10S", "codename": "T10S", "name": "T10S_EEA", "source": "google-play"},
+    {"model": "T12_EEA", "codename": "T12_EEA", "name": "T12_EEA", "source": "google-play"},
+    {"model": "T12_ROW", "codename": "T12_ROW", "name": "T12_ROW", "source": "google-play"},
+    {"model": "T12S", "codename": "T12S", "name": "T12S", "source": "google-play"},
+    {"model": "T120G", "codename": "T12S", "name": "T12S", "source": "google-play"},
+    {"model": "T12S_EEA", "codename": "T12S_EEA", "name": "T12S_EEA", "source": "google-play"},
+    {"model": "T12S_ROW", "codename": "T12S_ROW", "name": "T12S_ROW", "source": "google-play"}
+  ]
+}

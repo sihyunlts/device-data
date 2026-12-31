@@ -1,0 +1,6 @@
+{
+  "brand": "carrozzeria",
+  "devices": [
+    {"model": "SDA-700TAB", "codename": "SDA_700TAB", "name": "SDA-700TAB", "source": "google-play"}
+  ]
+}

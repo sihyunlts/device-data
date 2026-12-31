@@ -1,0 +1,14 @@
+{
+  "brand": "Silver line",
+  "devices": [
+    {"model": "Silver_S45", "codename": "Silver_S45", "name": "Silver S45", "source": "google-play"},
+    {"model": "SL721", "codename": "SL721", "name": "SL721", "source": "google-play"},
+    {"model": "SL729", "codename": "SL729", "name": "SL729", "source": "google-play"},
+    {"model": "SL868G", "codename": "SL868G", "name": "SL868G", "source": "google-play"},
+    {"model": "SL1021", "codename": "SL1021", "name": "SL1021", "source": "google-play"},
+    {"model": "SL1022", "codename": "SL1022", "name": "SL1022", "source": "google-play"},
+    {"model": "SL1046", "codename": "SL1046", "name": "SL1046", "source": "google-play"},
+    {"model": "SL1068", "codename": "SL1068", "name": "SL1068", "source": "google-play"},
+    {"model": "SL1069", "codename": "SL1069", "name": "SL1069", "source": "google-play"}
+  ]
+}

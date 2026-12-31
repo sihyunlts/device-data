@@ -1,0 +1,19 @@
+{
+  "brand": "Ikon",
+  "devices": [
+    {"model": "IK-787", "codename": "IK-787", "name": "IK-787", "source": "google-play"},
+    {"model": "IK-869", "codename": "IK-869", "name": "IK-869", "source": "google-play"},
+    {"model": "IK-1025", "codename": "IK-1025", "name": "IK-1025", "source": "google-play"},
+    {"model": "IK-1106", "codename": "IK-1106", "name": "IK-1106", "source": "google-play"},
+    {"model": "IK-7108", "codename": "IK-7108", "name": "IK-7108", "source": "google-play"},
+    {"model": "IK-SET028", "codename": "IK-SET028", "name": "IK-SET028", "source": "google-play"},
+    {"model": "IK-T808", "codename": "IK-T808", "name": "IK-T808", "source": "google-play"},
+    {"model": "IK-WT028i", "codename": "IK-WT028i", "name": "IK-WT028i", "source": "google-play"},
+    {"model": "IK-WT1080", "codename": "IK-WT1080", "name": "IK-WT1080", "source": "google-play"},
+    {"model": "IK-WT1088", "codename": "IK-WT1088", "name": "IK-WT1088", "source": "google-play"},
+    {"model": "IK_WA024", "codename": "IK_WA024", "name": "IK_WA024", "source": "google-play"},
+    {"model": "IK-1028", "codename": "IK-1028", "name": "IKON", "source": "google-play"},
+    {"model": "IKON 2K Google TV", "codename": "capitolhill", "name": "IKON 2K Google TV", "source": "google-play"},
+    {"model": "IKON 4K Google TV", "codename": "keoneae", "name": "IKON 4K Google TV", "source": "google-play"}
+  ]
+}

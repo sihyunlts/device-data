@@ -1,0 +1,9 @@
+{
+  "brand": "Redway",
+  "devices": [
+    {"model": "redway7_pro", "codename": "redway7_pro", "name": "redway7_pro", "source": "google-play"},
+    {"model": "redway10", "codename": "redway10", "name": "redway10", "source": "google-play"},
+    {"model": "redway10_lite", "codename": "redway10_lite", "name": "redway10_lite", "source": "google-play"},
+    {"model": "redway_7", "codename": "redway_7", "name": "redway_7", "source": "google-play"}
+  ]
+}

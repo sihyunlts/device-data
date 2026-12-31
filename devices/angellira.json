@@ -1,0 +1,6 @@
+{
+  "brand": "AngelLira",
+  "devices": [
+    {"model": "ALFP200", "codename": "ALFP200", "name": "ALFP200", "source": "google-play"}
+  ]
+}

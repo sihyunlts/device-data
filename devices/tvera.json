@@ -1,0 +1,6 @@
+{
+  "brand": "Tvera",
+  "devices": [
+    {"model": "Tvera 4K Android TV", "codename": "seocho", "name": "Tvera", "source": "google-play"}
+  ]
+}

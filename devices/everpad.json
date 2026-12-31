@@ -1,0 +1,12 @@
+{
+  "brand": "Everpad",
+  "devices": [
+    {"model": "EW2010", "codename": "EW2010", "name": "EW2010", "source": "google-play"},
+    {"model": "EW2020", "codename": "EW2020", "name": "EW2020", "source": "google-play"},
+    {"model": "EW2021", "codename": "EVERPAD-EW2021", "name": "EW2021", "source": "google-play"},
+    {"model": "EW2022", "codename": "EW2022", "name": "EW2022", "source": "google-play"},
+    {"model": "HappyKids", "codename": "HappyKids", "name": "HappyKids", "source": "google-play"},
+    {"model": "SC730", "codename": "EVERPAD-SC730", "name": "SC730", "source": "google-play"},
+    {"model": "VORTEX_V10", "codename": "VORTEX_V10", "name": "VORTEX_V10", "source": "google-play"}
+  ]
+}

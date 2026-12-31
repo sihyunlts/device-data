@@ -1,0 +1,11 @@
+{
+  "brand": "Homeplustv",
+  "devices": [
+    {"model": "HCA-6010", "codename": "generic", "name": "HCA6010", "source": "google-play"},
+    {"model": "HCA-6010", "codename": "HCA6010", "name": "HCA6010", "source": "google-play"},
+    {"model": "HCA-6010", "codename": "HCA6010", "name": "Homeplus_ATV HCA-6010", "source": "google-play"},
+    {"model": "HPA-1319", "codename": "HPA1319", "name": "HPA-1319", "source": "google-play"},
+    {"model": "STB-6252C", "codename": "STB6252C", "name": "STB-6252C", "source": "google-play"},
+    {"model": "VSB-3918", "codename": "vsb3918_apac", "name": "VSB-3918", "source": "google-play"}
+  ]
+}

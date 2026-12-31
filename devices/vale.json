@@ -1,0 +1,15 @@
+{
+  "brand": "VALE",
+  "devices": [
+    {"model": "V10A", "codename": "V10A", "name": "V10A", "source": "google-play"},
+    {"model": "V10A", "codename": "V10A-4128", "name": "V10A", "source": "google-play"},
+    {"model": "V10E-LTE-464", "codename": "V10E-LTE", "name": "V10E-LTE", "source": "google-play"},
+    {"model": "V10E LTE-464", "codename": "V10E_464_LTE", "name": "V10E_464_LTE", "source": "google-play"},
+    {"model": "V10E_LTE_464", "codename": "V10E_LTE_464", "name": "V10E_LTE_464", "source": "google-play"},
+    {"model": "V10E_W-4128", "codename": "V10E_W-4128", "name": "V10E_W-4128", "source": "google-play"},
+    {"model": "V11E LTE", "codename": "V11E_LTE_4128", "name": "V11E LTE_4128", "source": "google-play"},
+    {"model": "V12E LTE-8128", "codename": "V12E_LTE_8128", "name": "V12E LTE_14", "source": "google-play"},
+    {"model": "V12E-LTE-8128", "codename": "V12E-LTE", "name": "V12E-LTE", "source": "google-play"},
+    {"model": "V12E_LTE_8128", "codename": "V12E_8128_LTE", "name": "V12E_8128_LTE", "source": "google-play"}
+  ]
+}

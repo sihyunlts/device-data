@@ -1,0 +1,6 @@
+{
+  "brand": "PIPO",
+  "devices": [
+    {"model": "IconX_P109", "codename": "IconX_P109", "name": "IconX_P109", "source": "google-play"}
+  ]
+}

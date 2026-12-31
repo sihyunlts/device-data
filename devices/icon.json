@@ -1,0 +1,7 @@
+{
+  "brand": "Icon",
+  "devices": [
+    {"model": "i500", "codename": "i500", "name": "i500", "source": "google-play"},
+    {"model": "NTMC17", "codename": "Portal_10i", "name": "Portal_10i", "source": "google-play"}
+  ]
+}

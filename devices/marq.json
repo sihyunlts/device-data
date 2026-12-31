@@ -1,0 +1,11 @@
+{
+  "brand": "MarQ",
+  "devices": [
+    {"model": "DV6067H", "codename": "DV6067H", "name": "DV6067H", "source": "google-play"},
+    {"model": "MarQ 2K Android TV", "codename": "komagome", "name": "MarQ", "source": "google-play"},
+    {"model": "MarQ 4K Android TV", "codename": "bangbae", "name": "MarQ", "source": "google-play"},
+    {"model": "MarQ 4K SMART TV", "codename": "SW6H", "name": "MarQ 4K SMART TV", "source": "google-play"},
+    {"model": "MarQ SMART TV", "codename": "umeda", "name": "MarQ SMART TV", "source": "google-play"},
+    {"model": "MarQ_M3", "codename": "GIONEE_MAX", "name": "MarQ_M3", "source": "google-play"}
+  ]
+}

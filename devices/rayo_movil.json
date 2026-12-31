@@ -1,0 +1,9 @@
+{
+  "brand": "RAYO_MOVIl",
+  "devices": [
+    {"model": "Atlas", "codename": "Atlas", "name": "Atlas", "source": "google-play"},
+    {"model": "ATLAS 2", "codename": "ATLAS_2", "name": "ATLAS 2", "source": "google-play"},
+    {"model": "RAYO X1", "codename": "RAYO_X1", "name": "RAYO X1", "source": "google-play"},
+    {"model": "X1 Plus", "codename": "X1Plus", "name": "X1Plus", "source": "google-play"}
+  ]
+}

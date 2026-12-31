@@ -1,0 +1,6 @@
+{
+  "brand": "GOTV",
+  "devices": [
+    {"model": "GO TV Box", "codename": "SEID04GM", "name": "SEID04GM", "source": "google-play"}
+  ]
+}

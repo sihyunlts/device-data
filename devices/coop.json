@@ -1,0 +1,8 @@
+{
+  "brand": "COOP",
+  "devices": [
+    {"model": "MARTE", "codename": "MARTE", "name": "MARTE", "source": "google-play"},
+    {"model": "SATURNO2", "codename": "SATURNO2", "name": "SATURNO2", "source": "google-play"},
+    {"model": "URANO", "codename": "URANO", "name": "URANO", "source": "google-play"}
+  ]
+}

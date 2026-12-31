@@ -1,0 +1,11 @@
+{
+  "brand": "Smarti",
+  "devices": [
+    {"model": "Smarti T2 plus", "codename": "Smarti_T2_plus", "name": "Smarti T2 plus", "source": "google-play"},
+    {"model": "Smarti_A16", "codename": "Smarti_A16", "name": "Smarti_A16", "source": "google-play"},
+    {"model": "Smarti_Gen_1", "codename": "Smarti_Gen_1", "name": "Smarti_Gen_1", "source": "google-play"},
+    {"model": "Smarti_Gen_2", "codename": "Smarti_Gen_2", "name": "Smarti_Gen_2", "source": "google-play"},
+    {"model": "Smarti_Gen_2_Plus", "codename": "Smarti_Gen_2_Plus", "name": "Smarti_Gen_2_Plus", "source": "google-play"},
+    {"model": "Smarti S6705", "codename": "Smarti_S6705", "name": "Smarti_S6705", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "brand": "iLa Mobile",
+  "devices": [
+    {"model": "C3", "codename": "C3", "name": "C3", "source": "google-play"},
+    {"model": "D1", "codename": "D1", "name": "D1", "source": "google-play"},
+    {"model": "E1 Plus", "codename": "E1_Plus", "name": "E1 Plus", "source": "google-play"},
+    {"model": "E3", "codename": "E3", "name": "E3", "source": "google-play"},
+    {"model": "ILA C1", "codename": "ILA_C1", "name": "ILA C1", "source": "google-play"},
+    {"model": "ILA E1", "codename": "ILA_E1", "name": "ILA E1", "source": "google-play"},
+    {"model": "ILA R1", "codename": "ILA_R1", "name": "ILA R1", "source": "google-play"},
+    {"model": "iLA_Silk", "codename": "iLA_Silk", "name": "iLA Silk", "source": "google-play"},
+    {"model": "ILA X2", "codename": "ILA_X2", "name": "ILA X2", "source": "google-play"},
+    {"model": "iLA-X", "codename": "iLA-X", "name": "iLA-X", "source": "google-play"},
+    {"model": "ILA X1", "codename": "ILA_X1", "name": "ILA_X1", "source": "google-play"},
+    {"model": "ILA X3", "codename": "ILA_X3", "name": "ILA_X3", "source": "google-play"},
+    {"model": "R1 Lite", "codename": "R1_Lite", "name": "R1 Lite", "source": "google-play"},
+    {"model": "S1", "codename": "S1", "name": "S1", "source": "google-play"}
+  ]
+}

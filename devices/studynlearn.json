@@ -1,0 +1,8 @@
+{
+  "brand": "STUDYNLEARN",
+  "devices": [
+    {"model": "IS-IFP_Series_86", "codename": "mensa_an64", "name": "Education Market", "source": "google-play"},
+    {"model": "IS-IFSeries", "codename": "snl-ifp", "name": "Interactive_Flat_Panel_SNL", "source": "google-play"},
+    {"model": "IS-IFPSeries", "codename": "mensa_an64", "name": "IS-IFPSeries", "source": "google-play"}
+  ]
+}

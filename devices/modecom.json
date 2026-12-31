@@ -1,0 +1,10 @@
+{
+  "brand": "Modecom",
+  "devices": [
+    {"model": "ECHO LOLLY", "codename": "ECHO_LOLLY", "name": "ECHO LOLLY", "source": "google-play"},
+    {"model": "FreeTAB 10.1 Silver", "codename": "silver", "name": "FreeTAB 10.1 Silver", "source": "google-play"},
+    {"model": "FreeTAB 8015 IPS X4", "codename": "reverie", "name": "FreeTAB 8015 IPS X4 LTE", "source": "google-play"},
+    {"model": "HORIZON LITE PLUS", "codename": "HORIZON_LITE_PLUS", "name": "Horizon Lite Plus", "source": "google-play"},
+    {"model": "Xino Z46 X4+", "codename": "xino_z46", "name": "Xino Z46 X4+", "source": "google-play"}
+  ]
+}

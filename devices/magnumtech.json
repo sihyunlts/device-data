@@ -1,0 +1,6 @@
+{
+  "brand": "MAGNUMTECH",
+  "devices": [
+    {"model": "MG715", "codename": "MG715", "name": "MG715", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "CIRKUIT PLANET (ESPANA)",
+  "devices": [
+    {"model": "SL-TAB07116", "codename": "SL-TAB07116", "name": "SMARTLIFE", "source": "google-play"},
+    {"model": "SL-TAB10232", "codename": "SL-TAB10232", "name": "SMARTLIFE", "source": "google-play"}
+  ]
+}

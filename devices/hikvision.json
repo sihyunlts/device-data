@@ -1,0 +1,12 @@
+{
+  "brand": "HIKVISION",
+  "devices": [
+    {"model": "DS-MDT202", "codename": "DS-MDT202", "name": "DS-MDT202", "source": "google-play"},
+    {"model": "DS-MDT202PRO", "codename": "DS-MDT202PRO", "name": "DS-MDT202PRO", "source": "google-play"},
+    {"model": "DS-MDT301", "codename": "DS-MDT301", "name": "DS-MDT301", "source": "google-play"},
+    {"model": "DS_D5C65RB_A", "codename": "DS_D5C65RB_A", "name": "DS_D5C75RB_A", "source": "google-play"},
+    {"model": "HIK_3576", "codename": "HIK_3576", "name": "HIK_3576", "source": "google-play"},
+    {"model": "HIK_3588", "codename": "HIK_3588", "name": "HIK_3588", "source": "google-play"},
+    {"model": "HIK_9679", "codename": "HIK_9679", "name": "HIK_9679", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "brand": "Go Mobile",
+  "devices": [
+    {"model": "G860", "codename": "G860", "name": "G860", "source": "google-play"},
+    {"model": "GO404", "codename": "GO404", "name": "GO404", "source": "google-play"},
+    {"model": "GO1004", "codename": "GO1004", "name": "GO1004", "source": "google-play"},
+    {"model": "GO1006", "codename": "GO1006", "name": "GO1006", "source": "google-play"},
+    {"model": "GO1008", "codename": "GO1008", "name": "GO1008", "source": "google-play"},
+    {"model": "GO1402S", "codename": "GO1402S", "name": "GO1402S", "source": "google-play"},
+    {"model": "GO1452", "codename": "GO1452", "name": "GO1452", "source": "google-play"},
+    {"model": "GO Onyx LTE", "codename": "GO_Onyx_LTE", "name": "GO Onyx", "source": "google-play"},
+    {"model": "Go Onyx HD", "codename": "Go_Onyx_HD", "name": "GO Onyx HD", "source": "google-play"},
+    {"model": "GO Onyx mini", "codename": "GO_Onyx_mini", "name": "GO Onyx mini", "source": "google-play"},
+    {"model": "GO506", "codename": "GO_SMART", "name": "GO SMART", "source": "google-play"},
+    {"model": "X1", "codename": "X1", "name": "X1", "source": "google-play"},
+    {"model": "X2", "codename": "X2", "name": "X2", "source": "google-play"},
+    {"model": "X6", "codename": "GM", "name": "X6", "source": "google-play"}
+  ]
+}

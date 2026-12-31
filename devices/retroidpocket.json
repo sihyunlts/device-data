@@ -1,0 +1,6 @@
+{
+  "brand": "RetroidPocket",
+  "devices": [
+    {"model": "Retroid Pocket 4 Pro", "codename": "4Pro", "name": "4Pro", "source": "google-play"}
+  ]
+}

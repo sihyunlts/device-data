@@ -1,0 +1,10 @@
+{
+  "brand": "Polestar",
+  "devices": [
+    {"model": "Polestar", "codename": "ihu42", "name": "Polestar", "source": "google-play"},
+    {"model": "Polestar", "codename": "ihu_abl_car", "name": "Polestar", "source": "google-play"},
+    {"model": "Polestar", "codename": "moose", "name": "Polestar", "source": "google-play"},
+    {"model": "PS4", "codename": "jalapeno", "name": "Polestar", "source": "google-play"},
+    {"model": "Polestar 2", "codename": "ihu_emulator", "name": "Polestar Emu", "source": "google-play"}
+  ]
+}

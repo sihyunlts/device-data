@@ -1,0 +1,6 @@
+{
+  "brand": "Switel",
+  "devices": [
+    {"model": "VS700", "codename": "VS700", "name": "VS700", "source": "google-play"}
+  ]
+}

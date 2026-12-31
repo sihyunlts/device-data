@@ -1,0 +1,20 @@
+{
+  "brand": "How",
+  "devices": [
+    {"model": "705-G", "codename": "705-G", "name": "705-G", "source": "google-play"},
+    {"model": "705-G Go", "codename": "705-G_Go", "name": "705-G Go", "source": "google-play"},
+    {"model": "1001-G", "codename": "1001-G", "name": "1001-G", "source": "google-play"},
+    {"model": "1001-G Go", "codename": "1001-G_Go", "name": "1001_G", "source": "google-play"},
+    {"model": "704-G", "codename": "704-G", "name": "HT704-G", "source": "google-play"},
+    {"model": "HT-705", "codename": "HT705GO-01", "name": "HT705GO", "source": "google-play"},
+    {"model": "HT-704", "codename": "HT704", "name": "HT-704", "source": "google-play"},
+    {"model": "HT-704plus", "codename": "HT704plus", "name": "HT-704plus", "source": "google-play"},
+    {"model": "HT-705", "codename": "HT705", "name": "HT-705", "source": "google-play"},
+    {"model": "HT-705 Go", "codename": "HT-705_Go", "name": "HT-705_Go", "source": "google-play"},
+    {"model": "HT-705PRO", "codename": "HT-705PRO", "name": "HT-705PRO", "source": "google-play"},
+    {"model": "HT-705XS", "codename": "HT-705XS", "name": "HT-705XS", "source": "google-play"},
+    {"model": "HT-705-G PLUS", "codename": "HOW_HT_705_G_PLUS", "name": "HT_705_G_PLUS", "source": "google-play"},
+    {"model": "HT-705XS", "codename": "HT-705XS", "name": "HT_705XS", "source": "google-play"},
+    {"model": "kids 3g", "codename": "sp7731c_1h10", "name": "kids 3g", "source": "google-play"}
+  ]
+}

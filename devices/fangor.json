@@ -1,0 +1,9 @@
+{
+  "brand": "FANGOR",
+  "devices": [
+    {"model": "F-863", "codename": "F-863", "name": "F-863", "source": "google-play"},
+    {"model": "F-C10", "codename": "F-C10", "name": "F-C10", "source": "google-play"},
+    {"model": "F-X10", "codename": "F-X10", "name": "F-X10", "source": "google-play"},
+    {"model": "UJ_1098", "codename": "UJ_1098", "name": "UJ_1098", "source": "google-play"}
+  ]
+}

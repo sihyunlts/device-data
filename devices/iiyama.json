@@ -1,0 +1,10 @@
+{
+  "brand": "iiyama",
+  "devices": [
+    {"model": "TEXX12MIS", "codename": "RK3576", "name": "PLXX12U", "source": "google-play"},
+    {"model": "TEXX13A", "codename": "TEXX13A", "name": "TEXX13A", "source": "google-play"},
+    {"model": "TEXX13A-76", "codename": "TEXX13A-76", "name": "TEXX13A-76", "source": "google-play"},
+    {"model": "TEXX14MIS-B2AG", "codename": "rk3588_t", "name": "TEXX14MIS-B2AG", "source": "google-play"},
+    {"model": "TEXX15A", "codename": "TEXX15A", "name": "TEXX15A", "source": "google-play"}
+  ]
+}

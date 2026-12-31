@@ -1,0 +1,21 @@
+{
+  "brand": "Jivi",
+  "devices": [
+    {"model": "Energy E12", "codename": "Energy_E12", "name": "Energy E12", "source": "google-play"},
+    {"model": "JSPQ65", "codename": "JSPQ65", "name": "JSP Q65", "source": "google-play"},
+    {"model": "Opus S3", "codename": "Opus_S3", "name": "Opus S3", "source": "google-play"},
+    {"model": "Prime P30", "codename": "Prime_P30", "name": "Prime P30", "source": "google-play"},
+    {"model": "Prime P300", "codename": "Prime_P300", "name": "Prime P300", "source": "google-play"},
+    {"model": "Prime P444", "codename": "Prime_P444", "name": "Prime P444", "source": "google-play"},
+    {"model": "Prime P4442", "codename": "Prime_P4442", "name": "Prime P4442", "source": "google-play"},
+    {"model": "Revolution TnT3", "codename": "Revolution_TnT3", "name": "Revolution TnT3", "source": "google-play"},
+    {"model": "TnT5", "codename": "TnT5", "name": "TnT5", "source": "google-play"},
+    {"model": "Xtreme XT84", "codename": "Xtreme_XT84", "name": "Xtreme  XT84", "source": "google-play"},
+    {"model": "Xtreme XT309", "codename": "Xtreme_XT309", "name": "Xtreme XT309", "source": "google-play"},
+    {"model": "Xtreme XT309 Plus", "codename": "Xtreme_XT309_Plus", "name": "Xtreme XT309 Plus", "source": "google-play"},
+    {"model": "Xtreme 1", "codename": "Xtreme_1", "name": "Xtreme_1", "source": "google-play"},
+    {"model": "Xtreme_3", "codename": "Xtreme_3", "name": "Xtreme_3", "source": "google-play"},
+    {"model": "Xtreme_3x", "codename": "Xtreme_3x", "name": "Xtreme_3x", "source": "google-play"},
+    {"model": "Xtreme_7", "codename": "Xtreme_7", "name": "Xtreme_7", "source": "google-play"}
+  ]
+}

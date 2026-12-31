@@ -1,0 +1,31 @@
+{
+  "brand": "MEIZE",
+  "devices": [
+    {"model": "D105", "codename": "D105", "name": "D105", "source": "google-play"},
+    {"model": "D106", "codename": "D106", "name": "D106", "source": "google-play"},
+    {"model": "D108", "codename": "D108", "name": "D108", "source": "google-play"},
+    {"model": "D112", "codename": "D112", "name": "D112", "source": "google-play"},
+    {"model": "D115", "codename": "D115", "name": "D115", "source": "google-play"},
+    {"model": "D117", "codename": "D117", "name": "D117_US", "source": "google-play"},
+    {"model": "D121", "codename": "D121", "name": "D121", "source": "google-play"},
+    {"model": "D121_EEA", "codename": "D121_EEA", "name": "D121_EEA", "source": "google-play"},
+    {"model": "D122_US", "codename": "D122_US", "name": "D122_US", "source": "google-play"},
+    {"model": "D123", "codename": "D123", "name": "D123", "source": "google-play"},
+    {"model": "D125", "codename": "D125", "name": "D125", "source": "google-play"},
+    {"model": "D125_EEA", "codename": "D125_EEA", "name": "D125_EEA", "source": "google-play"},
+    {"model": "D126", "codename": "D126", "name": "D126", "source": "google-play"},
+    {"model": "D126_EEA", "codename": "D126_EEA", "name": "D126_EEA", "source": "google-play"},
+    {"model": "D126_PRO", "codename": "D126_PRO", "name": "D126_PRO", "source": "google-play"},
+    {"model": "D126_PRO_EEA", "codename": "D126_PRO_EEA", "name": "D126_PRO_EEA", "source": "google-play"},
+    {"model": "D126_PRO_US", "codename": "D126_PRO_US", "name": "D126_PRO_US", "source": "google-play"},
+    {"model": "D126_TAB", "codename": "D126_TAB", "name": "D126_TAB", "source": "google-play"},
+    {"model": "D126_TAB_EEA", "codename": "D126_TAB_EEA", "name": "D126_TAB_EEA", "source": "google-play"},
+    {"model": "D126_US", "codename": "D126_US", "name": "D126_US", "source": "google-play"},
+    {"model": "D131", "codename": "D131", "name": "D131", "source": "google-play"},
+    {"model": "D131_eea", "codename": "D131_eea", "name": "D131_eea", "source": "google-play"},
+    {"model": "D135", "codename": "D135", "name": "D135", "source": "google-play"},
+    {"model": "D138", "codename": "D138", "name": "D138", "source": "google-play"},
+    {"model": "F107", "codename": "F107", "name": "F107_ROW", "source": "google-play"},
+    {"model": "I9_Plus", "codename": "I9_Plus_WIFIOnly_EEA", "name": "I9_Plus_WIFIOnly_EEA", "source": "google-play"}
+  ]
+}

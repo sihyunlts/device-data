@@ -1,0 +1,7 @@
+{
+  "brand": "RCT",
+  "devices": [
+    {"model": "Pulse_8", "codename": "Pulse_8", "name": "Pulse_8", "source": "google-play"},
+    {"model": "Pulse_10", "codename": "Pulse_10", "name": "Pulse_10", "source": "google-play"}
+  ]
+}

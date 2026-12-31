@@ -1,0 +1,8 @@
+{
+  "brand": "FELUX",
+  "devices": [
+    {"model": "LUXE 3", "codename": "LUXE_3", "name": "LUXE 3", "source": "google-play"},
+    {"model": "X-ONE", "codename": "X-ONE", "name": "X-ONE", "source": "google-play"},
+    {"model": "X Pro", "codename": "X_Pro", "name": "X_Pro", "source": "google-play"}
+  ]
+}

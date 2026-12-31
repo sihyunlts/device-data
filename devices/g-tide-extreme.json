@@ -1,0 +1,7 @@
+{
+  "brand": "G-TiDE EXTREME",
+  "devices": [
+    {"model": "EX10", "codename": "EX10", "name": "EX10", "source": "google-play"},
+    {"model": "EX760", "codename": "EX760", "name": "EX760", "source": "google-play"}
+  ]
+}

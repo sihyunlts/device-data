@@ -1,0 +1,6 @@
+{
+  "brand": "DPIN",
+  "devices": [
+    {"model": "W051", "codename": "DPIN_ONE", "name": "DPIN ONE", "source": "google-play"}
+  ]
+}

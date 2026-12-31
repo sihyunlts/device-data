@@ -1,0 +1,13 @@
+{
+  "brand": "Pegatron",
+  "devices": [
+    {"model": "Android Tablet PC", "codename": "Duke3G", "name": "", "source": "google-play"},
+    {"model": "Android Tablet PC", "codename": "DukeWifi", "name": "", "source": "google-play"},
+    {"model": "Android Tablet PC", "codename": "TabletPC", "name": "", "source": "google-play"},
+    {"model": "chagall", "codename": "chagall", "name": "chagall", "source": "google-play"},
+    {"model": "Chagall 10.1 WiFi", "codename": "chagall", "name": "chagall", "source": "google-play"},
+    {"model": "E-Tab 4G", "codename": "chagall", "name": "chagall", "source": "google-play"},
+    {"model": "MaxiIQ", "codename": "MaxiIQ", "name": "MaxiIQ", "source": "google-play"},
+    {"model": "chagall", "codename": "OP111", "name": "Olipad", "source": "google-play"}
+  ]
+}

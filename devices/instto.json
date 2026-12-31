@@ -1,0 +1,6 @@
+{
+  "brand": "Instto",
+  "devices": [
+    {"model": "INTP01", "codename": "INTP01", "name": "INTP01", "source": "google-play"}
+  ]
+}

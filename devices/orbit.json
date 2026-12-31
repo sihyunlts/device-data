@@ -1,0 +1,6 @@
+{
+  "brand": "Orbit",
+  "devices": [
+    {"model": "Orbit GOOGLE TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"}
+  ]
+}

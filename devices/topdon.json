@@ -1,0 +1,8 @@
+{
+  "brand": "TOPDON",
+  "devices": [
+    {"model": "ONEMax", "codename": "ONEMax", "name": "ONEMax", "source": "google-play"},
+    {"model": "ONEMax", "codename": "ONEMax", "name": "ONEMax_US", "source": "google-play"},
+    {"model": "ONEPro", "codename": "ONEPro", "name": "ONEPro", "source": "google-play"}
+  ]
+}

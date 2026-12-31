@@ -1,0 +1,6 @@
+{
+  "brand": "BITTAP",
+  "devices": [
+    {"model": "KST-BT-11-PRO", "codename": "M8775", "name": "BITTAP-KST11PRO-M8775", "source": "google-play"}
+  ]
+}

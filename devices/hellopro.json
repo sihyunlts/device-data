@@ -1,0 +1,7 @@
+{
+  "brand": "HelloPro",
+  "devices": [
+    {"model": "A900", "codename": "A900", "name": "A900", "source": "google-play"},
+    {"model": "PK81R", "codename": "PK81R", "name": "PK81R", "source": "google-play"}
+  ]
+}

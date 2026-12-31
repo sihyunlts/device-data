@@ -1,0 +1,7 @@
+{
+  "brand": "Antel",
+  "devices": [
+    {"model": "Antel Box2.0", "codename": "Antel_B866V2FAS", "name": "Antel Box2.0", "source": "google-play"},
+    {"model": "DV8547", "codename": "DV8547", "name": "DV8547", "source": "google-play"}
+  ]
+}

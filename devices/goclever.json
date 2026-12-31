@@ -1,0 +1,13 @@
+{
+  "brand": "GoClever",
+  "devices": [
+    {"model": "INSIGNIA_550i", "codename": "INSIGNIA_550i", "name": "INSIGNIA 550i", "source": "google-play"},
+    {"model": "QUANTUM_400_LITE", "codename": "QUANTUM_400_LITE", "name": "QUANTUM 400 LITE", "source": "google-play"},
+    {"model": "Quantum_500_STEEL", "codename": "FQ_500R", "name": "Quantum 500 STEEL", "source": "google-play"},
+    {"model": "QUANTUM_1010N", "codename": "QUANTUM_1010N", "name": "QUANTUM 1010N", "source": "google-play"},
+    {"model": "QUANTUM_3_1010_MOBILE", "codename": "TQ31010MO", "name": "QUANTUM_3_1010_MOBILE", "source": "google-play"},
+    {"model": "QUANTUM_550", "codename": "QUANTUM_550", "name": "QUANTUM_550", "source": "google-play"},
+    {"model": "QUANTUM_700S", "codename": "QUANTUM_700S", "name": "QUANTUM_700S/QUANTUM 700S", "source": "google-play"},
+    {"model": "TQ700", "codename": "TQ700", "name": "TQ700/QUANTUM 700/TAB", "source": "google-play"}
+  ]
+}

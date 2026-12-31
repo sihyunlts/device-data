@@ -1,0 +1,6 @@
+{
+  "brand": "jetfon",
+  "devices": [
+    {"model": "MS4GSA02", "codename": "MT1", "name": "MT1", "source": "google-play"}
+  ]
+}

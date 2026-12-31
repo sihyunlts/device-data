@@ -1,0 +1,10 @@
+{
+  "brand": "ATM (Brazil)",
+  "devices": [
+    {"model": "IT-1001A", "codename": "IT-1001A", "name": "IT-1001A", "source": "google-play"},
+    {"model": "R5", "codename": "R5", "name": "R5", "source": "google-play"},
+    {"model": "R5 Pro", "codename": "R5_Pro", "name": "R5_Pro", "source": "google-play"},
+    {"model": "R5Plus", "codename": "R5Plus", "name": "R5Plus", "source": "google-play"},
+    {"model": "X50u", "codename": "X50u", "name": "X50u", "source": "google-play"}
+  ]
+}

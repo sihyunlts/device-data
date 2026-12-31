@@ -1,0 +1,10 @@
+{
+  "brand": "Star-X",
+  "devices": [
+    {"model": "STAR-X 4K SMART TV", "codename": "marina", "name": "Europe", "source": "google-play"},
+    {"model": "STAR-X FHD Android TV", "codename": "tamachi", "name": "Middle East", "source": "google-play"},
+    {"model": "STAR-X UHD Android TV", "codename": "yeongdeungpo", "name": "Middle East", "source": "google-play"},
+    {"model": "STAR-X 2K SMART TV", "codename": "nagata", "name": "STAR-X 2K SMART TV", "source": "google-play"},
+    {"model": "STAR-X 2K Android TV", "codename": "martin", "name": "United Arab Emirates", "source": "google-play"}
+  ]
+}

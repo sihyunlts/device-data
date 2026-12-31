@@ -1,0 +1,7 @@
+{
+  "brand": "CONVERGE",
+  "devices": [
+    {"model": "T7045PS", "codename": "T7045PS", "name": "T7045PS", "source": "google-play"},
+    {"model": "T8045PS", "codename": "T8045PS", "name": "T8045PS", "source": "google-play"}
+  ]
+}

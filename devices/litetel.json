@@ -1,0 +1,8 @@
+{
+  "brand": "LiteTEL",
+  "devices": [
+    {"model": "X15", "codename": "X15", "name": "X15", "source": "google-play"},
+    {"model": "X20", "codename": "X20", "name": "X20", "source": "google-play"},
+    {"model": "X30", "codename": "X30", "name": "X30", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "NIKAI_PRO",
+  "devices": [
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "NIKAI_PRO", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "NIKAI_PRO", "source": "google-play"},
+    {"model": "NIKAI PRO Google TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "NIKAI PRO Google TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"}
+  ]
+}

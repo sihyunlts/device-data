@@ -1,0 +1,8 @@
+{
+  "brand": "Smartron",
+  "devices": [
+    {"model": "T5524", "codename": "rimo02a", "name": "Srtphone", "source": "google-play"},
+    {"model": "T5511", "codename": "rimo01a", "name": "tphone", "source": "google-play"},
+    {"model": "T5211", "codename": "P840F12", "name": "tphone P", "source": "google-play"}
+  ]
+}

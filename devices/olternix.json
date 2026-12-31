@@ -1,0 +1,7 @@
+{
+  "brand": "Olternix",
+  "devices": [
+    {"model": "Olternix_A11", "codename": "Olternix_A11", "name": "Olternix_A11", "source": "google-play"},
+    {"model": "Olternix_A16", "codename": "Olternix_A16", "name": "Olternix_A16", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "DingDong",
+  "devices": [
+    {"model": "IB101F_UAG", "codename": "IB101F_UAG", "name": "IB101F_UAG", "source": "google-play"}
+  ]
+}

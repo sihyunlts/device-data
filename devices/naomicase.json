@@ -1,0 +1,7 @@
+{
+  "brand": "naomicase",
+  "devices": [
+    {"model": "N4", "codename": "N4", "name": "N4", "source": "google-play"},
+    {"model": "N4MAX", "codename": "N4MAX", "name": "N4MAX", "source": "google-play"}
+  ]
+}

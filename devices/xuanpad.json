@@ -1,0 +1,6 @@
+{
+  "brand": "XuanPad",
+  "devices": [
+    {"model": "RD-811", "codename": "coorg", "name": "RD-811", "source": "google-play"}
+  ]
+}

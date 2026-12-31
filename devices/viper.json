@@ -1,0 +1,8 @@
+{
+  "brand": "VIPER",
+  "devices": [
+    {"model": "SZ11MK1", "codename": "SZ11MK1", "name": "SZ11MK1", "source": "google-play"},
+    {"model": "Z08MK", "codename": "VIPER-Z08MK", "name": "VIPER-Z08MK", "source": "google-play"},
+    {"model": "Z11MK", "codename": "Z11MK", "name": "Z11MK", "source": "google-play"}
+  ]
+}

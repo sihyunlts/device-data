@@ -1,0 +1,7 @@
+{
+  "brand": "DEYI",
+  "devices": [
+    {"model": "DEYI10M18A53", "codename": "DEYI10M18A53", "name": "DEYI10M18", "source": "google-play"},
+    {"model": "DEYI-10M18", "codename": "DEYI-10M18", "name": "DEYI-10M18", "source": "google-play"}
+  ]
+}

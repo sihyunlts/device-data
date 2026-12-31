@@ -1,0 +1,8 @@
+{
+  "brand": "Amplify",
+  "devices": [
+    {"model": "TL10RA3", "codename": "TL10RA3_1", "name": "TL10RA3", "source": "google-play"},
+    {"model": "TR10CD3", "codename": "TR10CD3_1", "name": "TR10CD3", "source": "google-play"},
+    {"model": "TR10CD3", "codename": "TR10CD3_2", "name": "TR10CD3", "source": "google-play"}
+  ]
+}

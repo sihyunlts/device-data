@@ -1,0 +1,10 @@
+{
+  "brand": "M-KOPA",
+  "devices": [
+    {"model": "M-KOPA M10", "codename": "NYX", "name": "M-KOPA M10", "source": "google-play"},
+    {"model": "S34", "codename": "S34", "name": "S34", "source": "google-play"},
+    {"model": "S50", "codename": "S50", "name": "S50", "source": "google-play"},
+    {"model": "X4", "codename": "X4", "name": "X4", "source": "google-play"},
+    {"model": "X4e", "codename": "X4e", "name": "X4e", "source": "google-play"}
+  ]
+}

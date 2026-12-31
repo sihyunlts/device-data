@@ -1,0 +1,17 @@
+{
+  "brand": "Hytera",
+  "devices": [
+    {"model": "PDC550", "codename": "PDC550", "name": "PDC550", "source": "google-play"},
+    {"model": "PDC680", "codename": "PDC680", "name": "PDC680", "source": "google-play"},
+    {"model": "PDC760", "codename": "PDC760", "name": "PDC760", "source": "google-play"},
+    {"model": "PDM680", "codename": "PDM680", "name": "PDM680", "source": "google-play"},
+    {"model": "PNC460", "codename": "PNC460", "name": "PNC460", "source": "google-play"},
+    {"model": "PNC460", "codename": "PNC460", "name": "PNC460_TR", "source": "google-play"},
+    {"model": "PNC550", "codename": "PNC550", "name": "PNC550", "source": "google-play"},
+    {"model": "PNC550", "codename": "PNC550", "name": "PNC550_P_TU", "source": "google-play"},
+    {"model": "PNC560", "codename": "PNC560", "name": "PNC560", "source": "google-play"},
+    {"model": "PNC660", "codename": "PNC660", "name": "PNC660", "source": "google-play"},
+    {"model": "PTC680", "codename": "PTC680", "name": "PTC680", "source": "google-play"},
+    {"model": "PTC760", "codename": "PTC760", "name": "PTC760", "source": "google-play"}
+  ]
+}

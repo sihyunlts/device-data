@@ -1,0 +1,6 @@
+{
+  "brand": "EasyPhone",
+  "devices": [
+    {"model": "100", "codename": "100", "name": "100", "source": "google-play"}
+  ]
+}

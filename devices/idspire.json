@@ -1,0 +1,7 @@
+{
+  "brand": "IDspire",
+  "devices": [
+    {"model": "IRA_Biometric", "codename": "TPSeries_1", "name": "IRA_Biometric", "source": "google-play"},
+    {"model": "TPSeries_1", "codename": "TPSeries_1", "name": "TPSeries_1", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Next Technologies",
+  "devices": [
+    {"model": "GO7BSC", "codename": "GO7BSC", "name": "GO7BSC", "source": "google-play"},
+    {"model": "N7526", "codename": "N7526", "name": "N7526", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "brand": "Ascom",
+  "devices": [
+    {"model": "Ascom Myco 3 Cellular Wi-Fi", "codename": "ACAA", "name": "Ascom Myco 3", "source": "google-play"},
+    {"model": "Ascom Myco 3 Cellular Wi-Fi EU", "codename": "ACBA", "name": "Ascom Myco 3", "source": "google-play"},
+    {"model": "Ascom Myco 3 DECT Wi-Fi", "codename": "ADAA", "name": "Ascom Myco 3", "source": "google-play"},
+    {"model": "Ascom Myco 3 DECT Wi-Fi EU", "codename": "ADAA", "name": "Ascom Myco 3", "source": "google-play"},
+    {"model": "Ascom Myco 3 Wi-Fi", "codename": "ABAA", "name": "Ascom Myco 3", "source": "google-play"},
+    {"model": "Ascom Myco 3 Wi-Fi EU", "codename": "ABBA", "name": "Ascom Myco 3", "source": "google-play"},
+    {"model": "Myco 4 Cellular Wi-Fi", "codename": "SH4-1", "name": "Ascom Myco 4", "source": "google-play"},
+    {"model": "Myco 4 Cellular Wi-Fi EEA", "codename": "SH4-1", "name": "Ascom Myco 4", "source": "google-play"},
+    {"model": "Myco 4 DECT Wi-Fi", "codename": "SH4-2", "name": "Ascom Myco 4", "source": "google-play"},
+    {"model": "Myco 4 DECT Wi-Fi EEA", "codename": "SH4-2", "name": "Ascom Myco 4", "source": "google-play"},
+    {"model": "Myco 4 Slim", "codename": "SH4-2", "name": "Ascom Myco 4", "source": "google-play"},
+    {"model": "Myco 4 Slim Cellular Wi-Fi", "codename": "SH4-1", "name": "Ascom Myco 4", "source": "google-play"},
+    {"model": "Myco 4 Slim Cellular Wi-Fi EEA", "codename": "SH4-1", "name": "Ascom Myco 4", "source": "google-play"},
+    {"model": "Myco 4 Slim EEA", "codename": "SH4-2", "name": "Ascom Myco 4", "source": "google-play"},
+    {"model": "Myco 4 Wi-Fi", "codename": "SH4-2", "name": "Ascom Myco 4", "source": "google-play"},
+    {"model": "Myco 4 Wi-Fi EEA", "codename": "SH4-2", "name": "Ascom Myco 4", "source": "google-play"}
+  ]
+}

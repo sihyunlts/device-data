@@ -1,0 +1,14 @@
+{
+  "brand": "OLAX",
+  "devices": [
+    {"model": "Magic Q1", "codename": "Magic_Q1", "name": "Magic_Q1", "source": "google-play"},
+    {"model": "Magic Q8", "codename": "Magic_Q8", "name": "Magic_Q8", "source": "google-play"},
+    {"model": "Magic Q8 Pro Plus", "codename": "Magic_Q8_Pro_Plus", "name": "Magic_Q8_Pro_Plus", "source": "google-play"},
+    {"model": "Ocean K8", "codename": "Ocean_K8", "name": "Ocean K8", "source": "google-play"},
+    {"model": "Ocean F8", "codename": "Ocean_F8", "name": "Ocean_F8", "source": "google-play"},
+    {"model": "Ocean K8", "codename": "Ocean_K8", "name": "Ocean_K8", "source": "google-play"},
+    {"model": "Ocean K8 Pro", "codename": "Ocean_K8_Pro", "name": "Ocean_K8_Pro", "source": "google-play"},
+    {"model": "Ocean K11 Pro Plus", "codename": "Ocean_K11_Pro_Plus", "name": "Ocean_K11_Pro_Plus", "source": "google-play"},
+    {"model": "Q101_EEA", "codename": "Q101_EEA", "name": "Q101_EEA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "brand": "BYYBUO",
+  "devices": [
+    {"model": "104S", "codename": "104S", "name": "104S", "source": "google-play"},
+    {"model": "A10_A16_UK", "codename": "A10_A16_UK", "name": "A10_A16_UK", "source": "google-play"},
+    {"model": "A10_A16_US", "codename": "A10_A16_US", "name": "A10_A16_US", "source": "google-play"},
+    {"model": "A10_EU", "codename": "A10_EU", "name": "A10_EU", "source": "google-play"},
+    {"model": "A10_L", "codename": "A10_L", "name": "A10_L", "source": "google-play"},
+    {"model": "A10_M_UK", "codename": "A10_M_UK", "name": "A10_M_UK", "source": "google-play"},
+    {"model": "A10_M_US", "codename": "A10_M_US", "name": "A10_M_US", "source": "google-play"},
+    {"model": "A70W_A_UK", "codename": "A70W_A_UK", "name": "A70W_A_UK", "source": "google-play"},
+    {"model": "BYYBUO_SmartPad_A10", "codename": "BYYBUO_SmartPad_A10", "name": "BYYBUO_SmartPad_A10", "source": "google-play"},
+    {"model": "BYYBUO_SmartPad_T10", "codename": "BYYBUO_SmartPad_T10", "name": "BYYBUO_SmartPad_T10", "source": "google-play"},
+    {"model": "E220_M_US", "codename": "E220_M_US", "name": "E220_M_US", "source": "google-play"},
+    {"model": "SmartPad_A10_EU", "codename": "SmartPad_A10_EU", "name": "SmartPad_A10_EU", "source": "google-play"},
+    {"model": "SmartPad_A10_L", "codename": "SmartPad_A10_L", "name": "SmartPad_A10_L", "source": "google-play"},
+    {"model": "SmartPad_A70W", "codename": "SmartPad_A70W", "name": "SmartPad_A70W", "source": "google-play"},
+    {"model": "SmartPad_A70W_EU", "codename": "SmartPad_A70W_EU", "name": "SmartPad_A70W_EU", "source": "google-play"},
+    {"model": "SmartPad_K7", "codename": "SmartPad_K7", "name": "SmartPad_K7", "source": "google-play"},
+    {"model": "SmartPad_K7_EU", "codename": "SmartPad_K7_EU", "name": "SmartPad_K7_EU", "source": "google-play"},
+    {"model": "SmartPad_T10_EU", "codename": "SmartPad_T10_EU", "name": "SmartPad_T10_EU", "source": "google-play"},
+    {"model": "SmartPad_T20", "codename": "SmartPad_T20", "name": "SmartPad_T20", "source": "google-play"},
+    {"model": "SmartPad_T20", "codename": "SmartPad_T20_EEA", "name": "SmartPad_T20_EEA", "source": "google-play"},
+    {"model": "TAB-Executive", "codename": "TAG-TAB-Executive", "name": "TAG-TAB-Executive", "source": "google-play"},
+    {"model": "TAG-Executive", "codename": "TAG-TAB-Executive", "name": "TAG-TAB-Executive", "source": "google-play"},
+    {"model": "TAG-TAB-LU", "codename": "TAG-TAB-LU", "name": "TAG-TAB-LU", "source": "google-play"}
+  ]
+}

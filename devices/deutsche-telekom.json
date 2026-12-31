@@ -1,0 +1,15 @@
+{
+  "brand": "Deutsche Telekom",
+  "devices": [
+    {"model": "T Phone", "codename": "Jaguar", "name": "T Phone", "source": "google-play"},
+    {"model": "T Phone 2", "codename": "PUMA", "name": "T Phone 2", "source": "google-play"},
+    {"model": "T Phone 2 Pro", "codename": "CHEETAH", "name": "T Phone 2 Pro", "source": "google-play"},
+    {"model": "T Phone 3", "codename": "Lynx", "name": "T Phone 3", "source": "google-play"},
+    {"model": "T Phone 3 Pro", "codename": "Caracal", "name": "T Phone 3 Pro", "source": "google-play"},
+    {"model": "T Phone Pro", "codename": "Lion", "name": "T Phone Pro", "source": "google-play"},
+    {"model": "T Phone Pro (2023)", "codename": "Tiger", "name": "T Phone Pro (2023)", "source": "google-play"},
+    {"model": "T Phone (2023)", "codename": "Leopard", "name": "T Phone （2023）", "source": "google-play"},
+    {"model": "T Tablet", "codename": "Hubbs", "name": "T Tablet", "source": "google-play"},
+    {"model": "TTablet2", "codename": "BELUGA", "name": "T Tablet 2", "source": "google-play"}
+  ]
+}

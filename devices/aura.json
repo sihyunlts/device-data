@@ -1,0 +1,8 @@
+{
+  "brand": "Aura",
+  "devices": [
+    {"model": "DemoPad", "codename": "DemoPad", "name": "DemoPad", "source": "google-play"},
+    {"model": "Lite8", "codename": "Lite8", "name": "Lite8", "source": "google-play"},
+    {"model": "Smart Landline AC7 Tablet", "codename": "SMART_LL_AC7", "name": "Smart_Landline_AC7", "source": "google-play"}
+  ]
+}

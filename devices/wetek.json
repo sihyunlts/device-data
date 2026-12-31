@@ -1,0 +1,7 @@
+{
+  "brand": "WeTek",
+  "devices": [
+    {"model": "Play", "codename": "Play", "name": "Play", "source": "google-play"},
+    {"model": "Air", "codename": "wh220", "name": "WeTek", "source": "google-play"}
+  ]
+}

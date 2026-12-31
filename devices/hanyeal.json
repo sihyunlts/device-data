@@ -1,0 +1,7 @@
+{
+  "brand": "HANYEAL",
+  "devices": [
+    {"model": "E101GC", "codename": "E101GC", "name": "E101GC", "source": "google-play"},
+    {"model": "E108GC4G", "codename": "E108GC4G", "name": "E108GC4G", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "ARISTOGEA",
+  "devices": [
+    {"model": "M258", "codename": "M258", "name": "M258", "source": "google-play"},
+    {"model": "M832", "codename": "M832", "name": "M832", "source": "google-play"}
+  ]
+}

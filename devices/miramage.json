@@ -1,0 +1,17 @@
+{
+  "brand": "Miramage",
+  "devices": [
+    {"model": "MF3D2211", "codename": "MF3D2211", "name": "MF3D2211", "source": "google-play"},
+    {"model": "Miramage AndroidTV KR", "codename": "barking", "name": "Miramage AndroidTV", "source": "google-play"},
+    {"model": "Smart TV", "codename": "surface", "name": "Miramage Google TV", "source": "google-play"},
+    {"model": "Miramage Smart Display", "codename": "beaudry", "name": "Miramage Smart Display", "source": "google-play"},
+    {"model": "Miramage Smart Display", "codename": "barking", "name": "MTJ-X43FLS", "source": "google-play"},
+    {"model": "Smart TV 2K", "codename": "alken", "name": "Smart TV 2K", "source": "google-play"},
+    {"model": "Smart TV E", "codename": "surface", "name": "Smart TV E", "source": "google-play"},
+    {"model": "Smart TV P", "codename": "surface", "name": "Smart TV P", "source": "google-play"},
+    {"model": "Smart TV", "codename": "dounam", "name": "SmartTV 4K L5", "source": "google-play"},
+    {"model": "SmartTV 4K M5", "codename": "dounam", "name": "SmartTV 4K M5", "source": "google-play"},
+    {"model": "Miramage AndroidTV", "codename": "beaudry", "name": "TV3223HDA11SMARTG", "source": "google-play"},
+    {"model": "Miramage AndroidTV", "codename": "barking", "name": "TV5023UHDA11SMARTG", "source": "google-play"}
+  ]
+}

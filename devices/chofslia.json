@@ -1,0 +1,7 @@
+{
+  "brand": "CHOFSLIA",
+  "devices": [
+    {"model": "A6", "codename": "A6", "name": "A6", "source": "google-play"},
+    {"model": "A6", "codename": "A6", "name": "A6_EEA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "brand": "Turbopad",
+  "devices": [
+    {"model": "Dream", "codename": "Dream", "name": "Dream", "source": "google-play"},
+    {"model": "Mercury", "codename": "Mercury", "name": "Mercury", "source": "google-play"},
+    {"model": "S5", "codename": "S5", "name": "S5", "source": "google-play"},
+    {"model": "Turbopad1015NEW", "codename": "Turbopad1015NEW", "name": "Turbopad1015NEW", "source": "google-play"},
+    {"model": "Turbopad1016", "codename": "Turbopad1016", "name": "Turbopad1016", "source": "google-play"},
+    {"model": "Turbopad1016NEW", "codename": "Turbopad1016NEW", "name": "Turbopad1016NEW", "source": "google-play"},
+    {"model": "TurboPadPro", "codename": "TurboPadPro", "name": "Turbopadpro", "source": "google-play"},
+    {"model": "TurboX_Ray", "codename": "TurboX_Ray", "name": "TurboX", "source": "google-play"},
+    {"model": "TurboX5Black", "codename": "TurboX5Black", "name": "TurboX5Black", "source": "google-play"}
+  ]
+}

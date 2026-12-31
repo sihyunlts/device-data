@@ -1,0 +1,6 @@
+{
+  "brand": "Naomi Phone",
+  "devices": [
+    {"model": "NAOMIPHONE Ambar", "codename": "NAOMIPHONE_Ambar", "name": "Ambar", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "ORCA",
+  "devices": [
+    {"model": "ORCA FHD Android TV", "codename": "tamachi", "name": "Kuwait", "source": "google-play"},
+    {"model": "ORCA UHD Android TV", "codename": "yeongdeungpo", "name": "Kuwait", "source": "google-play"},
+    {"model": "O-0202", "codename": "Orca_Display_2", "name": "O-0202", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "OR-50UX400S", "source": "google-play"},
+    {"model": "ORCA 2K Android TV", "codename": "lasalle", "name": "ORCA 2K Android TV", "source": "google-play"},
+    {"model": "ORCA 4K Android TV", "codename": "kenton", "name": "ORCA 4K Android TV", "source": "google-play"}
+  ]
+}

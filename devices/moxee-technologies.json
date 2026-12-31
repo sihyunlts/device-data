@@ -1,0 +1,12 @@
+{
+  "brand": "Moxee Technologies",
+  "devices": [
+    {"model": "m2307", "codename": "m2307", "name": "m2307", "source": "google-play"},
+    {"model": "MH-T6000", "codename": "MH-T6000", "name": "MH-T6000", "source": "google-play"},
+    {"model": "T2310", "codename": "T2310", "name": "Moxee_T2310", "source": "google-play"},
+    {"model": "MT-T8B22", "codename": "MT-T8B22", "name": "MT-T8B22", "source": "google-play"},
+    {"model": "MT-T800", "codename": "MT-T800", "name": "MT-T800", "source": "google-play"},
+    {"model": "X10", "codename": "X10", "name": "X10", "source": "google-play"},
+    {"model": "X100", "codename": "X100", "name": "X100", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "Hoffmann",
+  "devices": [
+    {"model": "X-Max", "codename": "X-Max", "name": "X Max", "source": "google-play"},
+    {"model": "X-Go", "codename": "X-Go", "name": "X-Go", "source": "google-play"},
+    {"model": "X_Ultra", "codename": "X_Ultra", "name": "X-Ultra", "source": "google-play"},
+    {"model": "HOFFMANN X-Prime", "codename": "X_Prime", "name": "X_Prime", "source": "google-play"}
+  ]
+}

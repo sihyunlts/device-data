@@ -1,0 +1,8 @@
+{
+  "brand": "Servicom IT",
+  "devices": [
+    {"model": "IT_1101S", "codename": "IT_1101S", "name": "IT-1101S", "source": "google-play"},
+    {"model": "Smart Class", "codename": "Smart_Class", "name": "Smart Class", "source": "google-play"},
+    {"model": "T6000", "codename": "T6000", "name": "T6000", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Pokini",
+  "devices": [
+    {"model": "K6", "codename": "K6", "name": "K6", "source": "google-play"}
+  ]
+}

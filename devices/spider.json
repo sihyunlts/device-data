@@ -1,0 +1,7 @@
+{
+  "brand": "Spider",
+  "devices": [
+    {"model": "Spider_A10", "codename": "Spider_A10", "name": "Spider_A10", "source": "google-play"},
+    {"model": "Spider_M10Pro", "codename": "Spider_M10Pro", "name": "Spider_M10Pro", "source": "google-play"}
+  ]
+}

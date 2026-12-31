@@ -1,0 +1,10 @@
+{
+  "brand": "Diva",
+  "devices": [
+    {"model": "QC804GM", "codename": "QC804GM", "name": "QC804GM", "source": "google-play"},
+    {"model": "QC1004GM", "codename": "QC1004GM", "name": "QC1004GM", "source": "google-play"},
+    {"model": "QC7704GM", "codename": "QC7704GM", "name": "QC7704GM", "source": "google-play"},
+    {"model": "T7K_PLUS_SE3_EEA", "codename": "T7K_PLUS_SE3_EEA", "name": "T7K_PLUS_SE3_EEA", "source": "google-play"},
+    {"model": "T10K_Plus", "codename": "T10K_Plus", "name": "T10K_Plus", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "Cavion",
+  "devices": [
+    {"model": "base10_3g_silver", "codename": "base10_3g_silver", "name": "base10.3g silver", "source": "google-play"},
+    {"model": "Cavion_Base_5_0", "codename": "Cavion_Base_5_0", "name": "Base_5.0", "source": "google-play"},
+    {"model": "Base_72_GO", "codename": "Base_72_GO", "name": "Base_72_GO", "source": "google-play"},
+    {"model": "M1092Q", "codename": "M1092Q", "name": "M1092Q", "source": "google-play"}
+  ]
+}

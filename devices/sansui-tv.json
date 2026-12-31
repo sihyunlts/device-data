@@ -1,0 +1,9 @@
+{
+  "brand": "Sansui TV",
+  "devices": [
+    {"model": "AiPlus4K", "codename": "yeongdeungpo", "name": "Canada", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "JSC43ASUHD", "source": "google-play"},
+    {"model": "SANSUITV", "codename": "shibuya", "name": "SANSUITV", "source": "google-play"},
+    {"model": "AiPlus4K", "codename": "yeongdeungpo", "name": "USA", "source": "google-play"}
+  ]
+}

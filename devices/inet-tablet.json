@@ -1,0 +1,7 @@
+{
+  "brand": "Inet-Tablet",
+  "devices": [
+    {"model": "D711HC_PG", "codename": "D711HC_PG", "name": "D711HC_PG", "source": "google-play"},
+    {"model": "D7911L3BC_OGS", "codename": "D7911L3BC_OGS", "name": "D7911L3BC_OGS", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "TIT(SA)",
+  "devices": [
+    {"model": "TIT SMART TV", "codename": "SW4H", "name": "TIT SMART TV", "source": "google-play"},
+    {"model": "TITTV", "codename": "shibuya", "name": "TITTV", "source": "google-play"}
+  ]
+}

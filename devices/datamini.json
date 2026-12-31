@@ -1,0 +1,26 @@
+{
+  "brand": "Datamini",
+  "devices": [
+    {"model": "K908H4G", "codename": "K908H4G", "name": "K908H4G", "source": "google-play"},
+    {"model": "K508101", "codename": "K508101", "name": "K508101", "source": "google-play"},
+    {"model": "T74G", "codename": "T74G", "name": "T74G", "source": "google-play"},
+    {"model": "T84G", "codename": "T84G", "name": "T84G", "source": "google-play"},
+    {"model": "T84G", "codename": "T84G_T310", "name": "T84G", "source": "google-play"},
+    {"model": "T84G_OC", "codename": "T84G_OC", "name": "T84G", "source": "google-play"},
+    {"model": "T84G_T310_332", "codename": "T84G_T310_332", "name": "T84G_T310_332", "source": "google-play"},
+    {"model": "T84G", "codename": "T84G_T310A14", "name": "T84G_T310A14", "source": "google-play"},
+    {"model": "T84G_T310A14", "codename": "T84G_T310A14", "name": "T84G_T310A14", "source": "google-play"},
+    {"model": "T104G", "codename": "T104G", "name": "T104G", "source": "google-play"},
+    {"model": "T104G", "codename": "T104G", "name": "T104G_DTIL", "source": "google-play"},
+    {"model": "T104G_T610", "codename": "T104G_T610", "name": "T104G_T610", "source": "google-play"},
+    {"model": "T104G", "codename": "T104G", "name": "T104G_T618", "source": "google-play"},
+    {"model": "T104G", "codename": "T104G_T618_A14", "name": "T104G_T618_A14", "source": "google-play"},
+    {"model": "T115G", "codename": "T115G", "name": "T115G", "source": "google-play"},
+    {"model": "T115G", "codename": "T115G_INC", "name": "T115G_INC", "source": "google-play"},
+    {"model": "T1004G", "codename": "T1004G", "name": "T1004G", "source": "google-play"},
+    {"model": "T1004G", "codename": "T1004GS", "name": "T1004GS", "source": "google-play"},
+    {"model": "T8004G", "codename": "T8004G", "name": "T8004G", "source": "google-play"},
+    {"model": "T8004G", "codename": "T8004GR", "name": "T8004GR", "source": "google-play"},
+    {"model": "TPOS74G-IGF720", "codename": "TPOS74G-IGF720", "name": "TPOS74G-IGF720", "source": "google-play"}
+  ]
+}

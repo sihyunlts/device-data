@@ -1,0 +1,6 @@
+{
+  "brand": "HemiltonPro",
+  "devices": [
+    {"model": "Tab1000", "codename": "Tab1000", "name": "Tab1000", "source": "google-play"}
+  ]
+}

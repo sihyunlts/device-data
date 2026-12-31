@@ -1,0 +1,10 @@
+{
+  "brand": "BLUEFOX",
+  "devices": [
+    {"model": "BF00A", "codename": "Aura_A1t", "name": "Aura_A1", "source": "google-play"},
+    {"model": "BF00A", "codename": "Aura_A1", "name": "Aura_A1_EEA", "source": "google-play"},
+    {"model": "BF00A", "codename": "Aura_A1", "name": "Aura_A1_US", "source": "google-play"},
+    {"model": "NX1", "codename": "BLUEFOX", "name": "BF001", "source": "google-play"},
+    {"model": "NX1", "codename": "BLUEFOX", "name": "BF001_EEA", "source": "google-play"}
+  ]
+}

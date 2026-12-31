@@ -1,0 +1,18 @@
+{
+  "brand": "LAGENIO",
+  "devices": [
+    {"model": "A10", "codename": "A10", "name": "A10_EEA", "source": "google-play"},
+    {"model": "A10 Pro", "codename": "A10_Pro", "name": "A10_Pro_EEA", "source": "google-play"},
+    {"model": "A11 Pro", "codename": "A11_Pro", "name": "A11_Pro_EEA", "source": "google-play"},
+    {"model": "A11", "codename": "A11", "name": "A11_V_EEA", "source": "google-play"},
+    {"model": "A12", "codename": "A12", "name": "A12_EEA", "source": "google-play"},
+    {"model": "A12 Pro", "codename": "A12_Pro", "name": "A12_Pro_EEA", "source": "google-play"},
+    {"model": "Eagle Pro", "codename": "Eagle_Pro", "name": "Eagle Pro", "source": "google-play"},
+    {"model": "Panther1", "codename": "Panther1", "name": "Panther1_EEA", "source": "google-play"},
+    {"model": "Panther2", "codename": "Panther2", "name": "Panther2_EEA", "source": "google-play"},
+    {"model": "Panther2 Pro", "codename": "Panther2_Pro", "name": "Panther2_Pro_EEA", "source": "google-play"},
+    {"model": "Panther 18 Pro", "codename": "Panther_18_Pro", "name": "Panther 18 Pro", "source": "google-play"},
+    {"model": "Rhino 1 Pro", "codename": "Rhino_1_Pro", "name": "Rhino 1 Pro", "source": "google-play"},
+    {"model": "Rhino 2", "codename": "Rhino_2", "name": "Rhino_2_EEA", "source": "google-play"}
+  ]
+}

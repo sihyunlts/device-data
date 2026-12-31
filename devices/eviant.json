@@ -1,0 +1,7 @@
+{
+  "brand": "Eviant",
+  "devices": [
+    {"model": "EVC8Q", "codename": "EVIANT_EVC8Q", "name": "EVC8Q", "source": "google-play"},
+    {"model": "EVIANT_EVT10Q", "codename": "EVIANT_EVT10Q", "name": "EVC10Q", "source": "google-play"}
+  ]
+}

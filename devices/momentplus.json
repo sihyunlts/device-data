@@ -1,0 +1,6 @@
+{
+  "brand": "momentplus",
+  "devices": [
+    {"model": "PAD001", "codename": "PAD001", "name": "PAD001", "source": "google-play"}
+  ]
+}

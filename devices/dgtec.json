@@ -1,0 +1,20 @@
+{
+  "brand": "DGTEC",
+  "devices": [
+    {"model": "DG11PROGN", "codename": "11_inch_tablet", "name": "11_inch_tablet", "source": "google-play"},
+    {"model": "DG7TBIPSBT", "codename": "DG7TBIPSBT", "name": "DG7TBIPSBT", "source": "google-play"},
+    {"model": "DG7TBIPSDG", "codename": "DG7TBIPSDG", "name": "DG7TBIPSDG", "source": "google-play"},
+    {"model": "DG7TBIPSG", "codename": "DG7TBIPSG", "name": "DG7TBIPSG", "source": "google-play"},
+    {"model": "DG7TBIPSPA", "codename": "DG7TBIPSPA", "name": "DG7TBIPSPA", "source": "google-play"},
+    {"model": "DG101HSTB", "codename": "DG101HSTB", "name": "DG101HSTB", "source": "google-play"},
+    {"model": "DG101SVCB", "codename": "DG101SVCB", "name": "DG101SVCB", "source": "google-play"},
+    {"model": "DG101SVGB6MB", "codename": "DG101SVGB6MB", "name": "DG101SVGB6MB", "source": "google-play"},
+    {"model": "DG101TBIPS", "codename": "DG101TBIPS", "name": "DG101TBIPS", "source": "google-play"},
+    {"model": "DG101TBLS", "codename": "101inch_tablet", "name": "DG101TBLS", "source": "google-play"},
+    {"model": "DG101TBLS", "codename": "DG101TBLS", "name": "DG101TBLS", "source": "google-play"},
+    {"model": "Dg_1522", "codename": "Dg_1522", "name": "Dg_1522", "source": "google-play"},
+    {"model": "Dg_1523", "codename": "Dg_1523", "name": "Dg_1523", "source": "google-play"},
+    {"model": "Dg_1524", "codename": "Dg_1524", "name": "Dg_1524", "source": "google-play"},
+    {"model": "DGIPS7", "codename": "DGIPS7", "name": "DGIPS7", "source": "google-play"}
+  ]
+}

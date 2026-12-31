@@ -1,0 +1,7 @@
+{
+  "brand": "MojaTV",
+  "devices": [
+    {"model": "B866V2H", "codename": "STB_B866V2H", "name": "B866V2H", "source": "google-play"},
+    {"model": "Moja TV", "codename": "SEI530BHT", "name": "MojaTV", "source": "google-play"}
+  ]
+}

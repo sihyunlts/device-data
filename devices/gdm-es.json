@@ -1,0 +1,10 @@
+{
+  "brand": "GDM (es)",
+  "devices": [
+    {"model": "MB9", "codename": "MB9", "name": "MB9", "source": "google-play"},
+    {"model": "MB9_PRO", "codename": "MB9_PRO", "name": "MB9_PRO", "source": "google-play"},
+    {"model": "MB10", "codename": "MB10", "name": "MB10", "source": "google-play"},
+    {"model": "P4R", "codename": "P4R", "name": "P4R", "source": "google-play"},
+    {"model": "P4R_PRO", "codename": "P4R_PRO", "name": "P4R_PRO", "source": "google-play"}
+  ]
+}

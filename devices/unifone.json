@@ -1,0 +1,8 @@
+{
+  "brand": "Unifone",
+  "devices": [
+    {"model": "Armor 5S", "codename": "Armor_5S", "name": "Armor_5S", "source": "google-play"},
+    {"model": "Q6511Y", "codename": "Q6511Y", "name": "Q6511Y", "source": "google-play"},
+    {"model": "U5_Breeze", "codename": "U5_Breeze", "name": "U5_Breeze", "source": "google-play"}
+  ]
+}

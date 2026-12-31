@@ -1,0 +1,7 @@
+{
+  "brand": "Seiki",
+  "devices": [
+    {"model": "Seiki Android TV", "codename": "hongik", "name": "North America", "source": "google-play"},
+    {"model": "Seiki Android TV 2K", "codename": "uguisudani", "name": "North America", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "brand": "Beko",
+  "devices": [
+    {"model": "Beko 2K Google TV", "codename": "awaza", "name": "Beko 2K Google TV", "source": "google-play"},
+    {"model": "Beko Android TV", "codename": "kunyang", "name": "Beko Android TV", "source": "google-play"},
+    {"model": "Beko Android TV", "codename": "millbrae", "name": "Beko Android TV", "source": "google-play"},
+    {"model": "Beko Android TV", "codename": "shinagawa", "name": "Beko Android TV", "source": "google-play"},
+    {"model": "Beko Android TV", "codename": "sinchon", "name": "Beko Android TV", "source": "google-play"},
+    {"model": "Beko Google TV", "codename": "wanchai", "name": "Beko Google TV", "source": "google-play"},
+    {"model": "Beko Google TV OLED", "codename": "wanchai", "name": "Beko Google TV OLED", "source": "google-play"},
+    {"model": "Beko Google TV QLED", "codename": "wanchai", "name": "Beko Google TV QLED", "source": "google-play"},
+    {"model": "Beko Google TV UHD+", "codename": "wanchai", "name": "Beko Google TV UHD+", "source": "google-play"},
+    {"model": "Beko Google UHD TV", "codename": "akropoli", "name": "Beko Google UHD TV", "source": "google-play"},
+    {"model": "Beko Nano QLED", "codename": "aberdeen", "name": "Beko Nano QLED", "source": "google-play"},
+    {"model": "Beko OLED Google TV", "codename": "aberdeen", "name": "Beko OLED Google TV", "source": "google-play"},
+    {"model": "Beko QLED Google TV", "codename": "akropoli", "name": "Beko QLED Google TV", "source": "google-play"},
+    {"model": "Beko Android UHD TV", "codename": "kunyang", "name": "Beko UHD Android TV", "source": "google-play"},
+    {"model": "Beko UHD pro TV", "codename": "cottongreen", "name": "Beko UHD pro TV", "source": "google-play"},
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"},
+    {"model": "Beko Android TV", "codename": "martin", "name": "Turkey", "source": "google-play"}
+  ]
+}

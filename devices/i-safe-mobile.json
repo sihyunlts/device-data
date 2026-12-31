@@ -1,0 +1,11 @@
+{
+  "brand": "i.safe MOBILE",
+  "devices": [
+    {"model": "IS330", "codename": "IS330", "name": "IS330", "source": "google-play"},
+    {"model": "IS530", "codename": "IS530", "name": "IS530", "source": "google-play"},
+    {"model": "IS540", "codename": "IS540", "name": "IS540", "source": "google-play"},
+    {"model": "IS541", "codename": "IS541", "name": "IS541", "source": "google-play"},
+    {"model": "IS930", "codename": "IS930", "name": "IS930", "source": "google-play"},
+    {"model": "IS941", "codename": "IS941", "name": "IS941", "source": "google-play"}
+  ]
+}

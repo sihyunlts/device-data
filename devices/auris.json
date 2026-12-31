@@ -1,0 +1,6 @@
+{
+  "brand": "Auris",
+  "devices": [
+    {"model": "TB-701", "codename": "TB-701", "name": "TB-701", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "brand": "FreeYond",
+  "devices": [
+    {"model": "F9", "codename": "F9", "name": "F9", "source": "google-play"},
+    {"model": "2306004M", "codename": "F9S", "name": "F9S", "source": "google-play"},
+    {"model": "F9S", "codename": "F9S", "name": "F9S", "source": "google-play"},
+    {"model": "F9S", "codename": "F9S_EEA", "name": "F9S", "source": "google-play"},
+    {"model": "A5", "codename": "FreeYondA5", "name": "FreeYondA5", "source": "google-play"},
+    {"model": "A5", "codename": "FreeYondA5", "name": "FreeYondA5_RU", "source": "google-play"},
+    {"model": "FreeYond P6", "codename": "FreeYondP6", "name": "FreeYondP6", "source": "google-play"},
+    {"model": "FreeYondP6", "codename": "FreeYondP6", "name": "FreeYondP6", "source": "google-play"},
+    {"model": "P6", "codename": "FreeYondP6", "name": "FreeYondP6", "source": "google-play"},
+    {"model": "P6", "codename": "FreeYondP6", "name": "FreeYondP6_RU", "source": "google-play"},
+    {"model": "M5", "codename": "M5", "name": "M5", "source": "google-play"},
+    {"model": "2305003M", "codename": "M5A", "name": "M5A", "source": "google-play"},
+    {"model": "2308005M", "codename": "M6", "name": "M6", "source": "google-play"}
+  ]
+}

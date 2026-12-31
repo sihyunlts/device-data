@@ -1,0 +1,18 @@
+{
+  "brand": "KTC",
+  "devices": [
+    {"model": "EcoTV1 J", "codename": "catlins", "name": "EcoTV1 J", "source": "google-play"},
+    {"model": "EcoTV C", "codename": "lavender", "name": "EcoTVCOL", "source": "google-play"},
+    {"model": "EcoTV D", "codename": "lavender", "name": "EcoTVDVB", "source": "google-play"},
+    {"model": "EcoTV", "codename": "lavender", "name": "EcoTVISDB", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "jagalchi", "name": "KTC", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "KTC", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "KTC", "source": "google-play"},
+    {"model": "Eco Smart Display Pro", "codename": "Pisces", "name": "Pisces", "source": "google-play"},
+    {"model": "Eco Smart Display", "codename": "Capricorn", "name": "SD_GM01", "source": "google-play"},
+    {"model": "Eco Smart Display ME", "codename": "Leo", "name": "SD_GM02", "source": "google-play"},
+    {"model": "Eco Smart Display Lite", "codename": "Sagittarius", "name": "SD_GM03", "source": "google-play"},
+    {"model": "W83B-F2-RK3576", "codename": "W83B-F2-RK3576", "name": "W83B-LANGO3576", "source": "google-play"},
+    {"model": "W93B_A", "codename": "W93B_A", "name": "W93B_A", "source": "google-play"}
+  ]
+}

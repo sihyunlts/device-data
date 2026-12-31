@@ -1,0 +1,22 @@
+{
+  "brand": "FFFSMARTLIFE",
+  "devices": [
+    {"model": "F3T7B1", "codename": "F3T7B1", "name": "F3T7B1", "source": "google-play"},
+    {"model": "F3T10A3", "codename": "F3T10A3", "name": "F3T10A3", "source": "google-play"},
+    {"model": "F3T10B1", "codename": "F3T10B1", "name": "F3T10B1", "source": "google-play"},
+    {"model": "F3T10-WCE4", "codename": "F3T10WCE4", "name": "F3T10WCE4", "source": "google-play"},
+    {"model": "F3T10WD4", "codename": "F3T10WD4", "name": "F3T10WD4", "source": "google-play"},
+    {"model": "F3T11-WG4", "codename": "F3T11-WG4", "name": "F3T11-WG4", "source": "google-play"},
+    {"model": "FFFTAB7", "codename": "FFFTAB7", "name": "FFFTAB7", "source": "google-play"},
+    {"model": "FFFTAB8", "codename": "FFFTAB8", "name": "FFFTAB8", "source": "google-play"},
+    {"model": "FFFTAB10", "codename": "FFFTAB10", "name": "FFFTAB10", "source": "google-play"},
+    {"model": "FFFTAB10a0", "codename": "FFFTAB10a0", "name": "FFFTAB10a0", "source": "google-play"},
+    {"model": "FFFTAB10a1", "codename": "FFFTAB10a1", "name": "FFFTAB10a1", "source": "google-play"},
+    {"model": "FFFTAB10a2", "codename": "FFFTAB10a2", "name": "FFFTAB10a2", "source": "google-play"},
+    {"model": "FFFTAB10a3", "codename": "FFFTAB10a3", "name": "FFFTAB10a3", "source": "google-play"},
+    {"model": "FFFTAB10a4", "codename": "FFFTAB10a4", "name": "FFFTAB10a4", "source": "google-play"},
+    {"model": "FFFTAB10b0", "codename": "FFFTAB10b0", "name": "FFFTAB10b0", "source": "google-play"},
+    {"model": "FFFTAB10b1", "codename": "FFFTAB10b1", "name": "FFFTAB10b1", "source": "google-play"},
+    {"model": "FFFTAB10b3", "codename": "FFFTAB10b3", "name": "FFFTAB10b3", "source": "google-play"}
+  ]
+}

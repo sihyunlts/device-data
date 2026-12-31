@@ -1,0 +1,6 @@
+{
+  "brand": "ICE_Board",
+  "devices": [
+    {"model": "ICE_Board_X", "codename": "ICE_Board_X", "name": "ICE_Board_X_2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "ANEE",
+  "devices": [
+    {"model": "A1_Neo", "codename": "A1_Neo", "name": "A1 Neo", "source": "google-play"}
+  ]
+}

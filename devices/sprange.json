@@ -1,0 +1,8 @@
+{
+  "brand": "SPRANGE",
+  "devices": [
+    {"model": "M20 PLUS", "codename": "M20_PLUS", "name": "M20_PLUS", "source": "google-play"},
+    {"model": "M30_PLUS", "codename": "M30_PLUS", "name": "M30_PLUS", "source": "google-play"},
+    {"model": "Sprange_L8", "codename": "Sprange_L8", "name": "Sprange_L8", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Affix",
+  "devices": [
+    {"model": "AFFIX T737", "codename": "AFFIX_T737", "name": "T737", "source": "google-play"}
+  ]
+}

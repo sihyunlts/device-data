@@ -1,0 +1,19 @@
+{
+  "brand": "Akai",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "stanford", "name": "AKAI", "source": "google-play"},
+    {"model": "AKAI", "codename": "eleonas", "name": "AKAI", "source": "google-play"},
+    {"model": "AKAI 4K Android TV", "codename": "bangbae", "name": "AKAI", "source": "google-play"},
+    {"model": "AKAI 4K SMART TV", "codename": "anaheim", "name": "AKAI 4K SMART TV", "source": "google-play"},
+    {"model": "AKAI 4K SMART TV", "codename": "SW6H", "name": "AKAI 4K SMART TV", "source": "google-play"},
+    {"model": "AKAI FF", "codename": "eleonas", "name": "AKAI FF", "source": "google-play"},
+    {"model": "AKAI  SMART TV", "codename": "umeda", "name": "AKAI SMART TV", "source": "google-play"},
+    {"model": "FZ101", "codename": "FZ101", "name": "FZ101", "source": "google-play"},
+    {"model": "FZ701", "codename": "FZ701", "name": "FZ701", "source": "google-play"},
+    {"model": "FZ702", "codename": "FZ702", "name": "FZ702", "source": "google-play"},
+    {"model": "FZ703", "codename": "FZ703", "name": "FZ703", "source": "google-play"},
+    {"model": "MD1063", "codename": "MD1063", "name": "MD1063", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "SP5504G", "codename": "SP5504G", "name": "SP5504G", "source": "google-play"}
+  ]
+}

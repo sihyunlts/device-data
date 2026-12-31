@@ -1,0 +1,8 @@
+{
+  "brand": "Astro",
+  "devices": [
+    {"model": "Genesis_S8", "codename": "Astro_Genesis_S8", "name": "Genesis_S8", "source": "google-play"},
+    {"model": "Nova_Phab_M9", "codename": "Nova_Phab_M9", "name": "Nova_Phab_M9", "source": "google-play"},
+    {"model": "sooka-TV-v1", "codename": "sooka-TV_v1", "name": "sooka-TV-v1", "source": "google-play"}
+  ]
+}

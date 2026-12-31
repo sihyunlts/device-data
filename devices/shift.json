@@ -1,0 +1,8 @@
+{
+  "brand": "SHIFT",
+  "devices": [
+    {"model": "SHIFT6m", "codename": "SHIFT6m", "name": "SHIFT6m", "source": "google-play"},
+    {"model": "SHIFT6mq", "codename": "axolotl", "name": "SHIFT6mq", "source": "google-play"},
+    {"model": "SHIFTphone 8", "codename": "otter", "name": "SHIFTphone 8", "source": "google-play"}
+  ]
+}

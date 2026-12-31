@@ -1,0 +1,14 @@
+{
+  "brand": "Xplore Technologies",
+  "devices": [
+    {"model": "M6", "codename": "M6", "name": "M6", "source": "google-play"},
+    {"model": "iX101T1", "codename": "iX101T1", "name": "RangerX", "source": "google-play"},
+    {"model": "iX101T1-2G", "codename": "iX101T1_2G", "name": "RangerX", "source": "google-play"},
+    {"model": "XP8105", "codename": "XP8105", "name": "XP8105", "source": "google-play"},
+    {"model": "XP8105A", "codename": "XP8105A", "name": "XP8105A", "source": "google-play"},
+    {"model": "XP8776", "codename": "XP8776", "name": "XP8776", "source": "google-play"},
+    {"model": "iX101B1", "codename": "XSLATE_D10", "name": "XSLATE_D10", "source": "google-play"},
+    {"model": "iX101D1", "codename": "XSLATE_D10", "name": "XSLATE_D10", "source": "google-play"},
+    {"model": "iX101D1-FIOS", "codename": "XSLATE_D10", "name": "XSLATE_D10", "source": "google-play"}
+  ]
+}

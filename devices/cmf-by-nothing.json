@@ -1,0 +1,7 @@
+{
+  "brand": "CMF by Nothing",
+  "devices": [
+    {"model": "A015", "codename": "Tetris", "name": "CMF by Nothing Phone 1", "source": "google-play"},
+    {"model": "A001", "codename": "Galaga", "name": "CMF Phone 2 Pro", "source": "google-play"}
+  ]
+}

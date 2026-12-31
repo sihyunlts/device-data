@@ -1,0 +1,6 @@
+{
+  "brand": "VBox",
+  "devices": [
+    {"model": "XTi", "codename": "DTP9539", "name": "XTi", "source": "google-play"}
+  ]
+}

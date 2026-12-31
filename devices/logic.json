@@ -1,0 +1,26 @@
+{
+  "brand": "LOGIC",
+  "devices": [
+    {"model": "Logic_LT_IRXXHX", "codename": "rk3576_u", "name": "AZ_Series", "source": "google-play"},
+    {"model": "LT-IR65EX", "codename": "RK3576", "name": "EX_Series", "source": "google-play"},
+    {"model": "Logic_LT_IRXXHX", "codename": "MTK9679", "name": "HX_Series", "source": "google-play"},
+    {"model": "L65 Pro", "codename": "L65_Pro", "name": "L65 Pro", "source": "google-play"},
+    {"model": "L65E", "codename": "L65E", "name": "L65E", "source": "google-play"},
+    {"model": "L66F", "codename": "L66F", "name": "L66F", "source": "google-play"},
+    {"model": "L67 Ultra", "codename": "L67_Ultra", "name": "L67 Ultra", "source": "google-play"},
+    {"model": "Logic L-PAD_PRO", "codename": "Logic_L-PAD_PRO", "name": "L-PAD-PRO-BK", "source": "google-play"},
+    {"model": "Logic_L-PAD_PRO", "codename": "Logic_L-PAD_PRO", "name": "L-PAD-PRO-BK", "source": "google-play"},
+    {"model": "LOGIC L66M", "codename": "LOGIC_L66M", "name": "LOGIC L66M", "source": "google-play"},
+    {"model": "Logic L67 PRO MAX", "codename": "Logic_L67_PRO_MAX", "name": "Logic L67 PRO MAX", "source": "google-play"},
+    {"model": "Logic_L68C", "codename": "Logic_L68C", "name": "Logic L68C", "source": "google-play"},
+    {"model": "Logic L68M Plus", "codename": "Logic_L68M_Plus", "name": "Logic L68M Plus", "source": "google-play"},
+    {"model": "LOGIC G2L", "codename": "LOGIC_G2L", "name": "LOGIC_G2L", "source": "google-play"},
+    {"model": "LOGIC_L55V", "codename": "LOGIC_L55V", "name": "LOGIC_L55V", "source": "google-play"},
+    {"model": "Logic L-PAD_PRO", "codename": "Logic_L-PAD_PRO", "name": "Logic_L-PAD_PRO", "source": "google-play"},
+    {"model": "LOGIC_L_PAD_ULTRA", "codename": "LOGIC_L_PAD_ULTRA", "name": "LOGIC_L_PAD_ULTRA_NEU", "source": "google-play"},
+    {"model": "T10MW", "codename": "LOGIC_T10MW", "name": "LOGIC_T10MW", "source": "google-play"},
+    {"model": "NEO_X1_PRO", "codename": "NEO_X1_PRO", "name": "NEO_X1_PRO", "source": "google-play"},
+    {"model": "Logic_LT_IRXXHX", "codename": "rk3576_u", "name": "Online Instruments India Pvt. Ltd.", "source": "google-play"},
+    {"model": "Logic_LT_IRXXZX", "codename": "rk3576_u", "name": "ZX_Series", "source": "google-play"}
+  ]
+}

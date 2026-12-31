@@ -1,0 +1,21 @@
+{
+  "brand": "Janam",
+  "devices": [
+    {"model": "HT1", "codename": "HT1", "name": "HT1", "source": "google-play"},
+    {"model": "HT2", "codename": "HT2", "name": "HT2", "source": "google-play"},
+    {"model": "XG4", "codename": "XG4", "name": "XG4", "source": "google-play"},
+    {"model": "XG5", "codename": "XG5", "name": "XG5", "source": "google-play"},
+    {"model": "XG200", "codename": "XG200", "name": "XG200", "source": "google-play"},
+    {"model": "XM75", "codename": "XM75", "name": "XM75", "source": "google-play"},
+    {"model": "XM75", "codename": "XM75P", "name": "XM75", "source": "google-play"},
+    {"model": "XR2", "codename": "XR2", "name": "XR2", "source": "google-play"},
+    {"model": "XT2", "codename": "XT2", "name": "XT2", "source": "google-play"},
+    {"model": "XT3", "codename": "XT3", "name": "XT3", "source": "google-play"},
+    {"model": "XT4", "codename": "XT4", "name": "XT4", "source": "google-play"},
+    {"model": "XT30", "codename": "XT30", "name": "XT30", "source": "google-play"},
+    {"model": "XT40", "codename": "XT40", "name": "XT40", "source": "google-play"},
+    {"model": "XM75", "codename": "XM75", "name": "XT75", "source": "google-play"},
+    {"model": "XT100", "codename": "XT100", "name": "XT100", "source": "google-play"},
+    {"model": "XT200", "codename": "XT200", "name": "XT200", "source": "google-play"}
+  ]
+}

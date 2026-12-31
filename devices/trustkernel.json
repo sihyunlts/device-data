@@ -1,0 +1,6 @@
+{
+  "brand": "TrustKernel",
+  "devices": [
+    {"model": "PS01", "codename": "PS01", "name": "PS01", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "BDQ",
+  "devices": [
+    {"model": "Destiny", "codename": "Destiny", "name": "Destiny", "source": "google-play"},
+    {"model": "Destiny-4G", "codename": "Destiny-4G", "name": "Destiny-4G", "source": "google-play"},
+    {"model": "SMART_B19", "codename": "SMART_B19", "name": "SMART_B19", "source": "google-play"},
+    {"model": "Smart_Camon", "codename": "Smart_Camon", "name": "Smart_Camon", "source": "google-play"}
+  ]
+}

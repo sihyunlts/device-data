@@ -1,0 +1,8 @@
+{
+  "brand": "Sts-tottori",
+  "devices": [
+    {"model": "JR-500", "codename": "JR-500", "name": "JR-500", "source": "google-play"},
+    {"model": "JR-P2000", "codename": "JR-P2000", "name": "JR-P2000", "source": "google-play"},
+    {"model": "TAB-A03-SD", "codename": "TAB-A03", "name": "TAB-A03", "source": "google-play"}
+  ]
+}

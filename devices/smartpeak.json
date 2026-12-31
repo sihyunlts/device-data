@@ -1,0 +1,6 @@
+{
+  "brand": "SmartPeak",
+  "devices": [
+    {"model": "P3000", "codename": "P3000", "name": "P3000", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "ARRQW",
+  "devices": [
+    {"model": "AI PONT", "codename": "samseong", "name": "RO-55LCS", "source": "google-play"},
+    {"model": "ARRQW FHD Android TV", "codename": "tamachi", "name": "Saudi Arabia", "source": "google-play"},
+    {"model": "ARRQW UHD Android TV", "codename": "yeongdeungpo", "name": "Saudi Arabia", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"}
+  ]
+}

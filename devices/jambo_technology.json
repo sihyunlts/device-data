@@ -1,0 +1,7 @@
+{
+  "brand": "Jambo_Technology",
+  "devices": [
+    {"model": "JP1", "codename": "JP1", "name": "JamboPhone", "source": "google-play"},
+    {"model": "JP2", "codename": "JP2", "name": "JamboPhone2", "source": "google-play"}
+  ]
+}

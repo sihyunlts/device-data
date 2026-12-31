@@ -1,0 +1,10 @@
+{
+  "brand": "Palm",
+  "devices": [
+    {"model": "PVG100C", "codename": "Pepito", "name": "Palm", "source": "google-play"},
+    {"model": "PVG100E_RU", "codename": "Pepito", "name": "Palm", "source": "google-play"},
+    {"model": "PVG100EU", "codename": "Pepito", "name": "Palm", "source": "google-play"},
+    {"model": "PVG100", "codename": "Pepito", "name": "PVG100", "source": "google-play"},
+    {"model": "PVG100E", "codename": "Pepito", "name": "PVG100E", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "brand": "Doppio",
+  "devices": [
+    {"model": "Doppio DP355", "codename": "Doppio_DP355", "name": "Allure M2", "source": "google-play"},
+    {"model": "Doppio Capuchino", "codename": "Doppio_S4128", "name": "Doppio Capuchino", "source": "google-play"},
+    {"model": "SL548", "codename": "Doppio_SL548", "name": "Doppio SL548", "source": "google-play"},
+    {"model": "SL505", "codename": "Doppio_SL505", "name": "Doppio_SL505", "source": "google-play"},
+    {"model": "DP500", "codename": "DP500", "name": "DP500", "source": "google-play"},
+    {"model": "SG402", "codename": "SG402", "name": "SG402", "source": "google-play"},
+    {"model": "SG504", "codename": "SG504", "name": "SG504", "source": "google-play"},
+    {"model": "SL452", "codename": "SL452", "name": "SL452", "source": "google-play"},
+    {"model": "SL513", "codename": "SL513", "name": "SL513", "source": "google-play"},
+    {"model": "SL558", "codename": "Doppio_SL558", "name": "SL558", "source": "google-play"},
+    {"model": "U400", "codename": "U400", "name": "U400", "source": "google-play"},
+    {"model": "U450", "codename": "U450", "name": "U450", "source": "google-play"},
+    {"model": "U500", "codename": "U500", "name": "U500", "source": "google-play"},
+    {"model": "U503", "codename": "U503", "name": "U503", "source": "google-play"}
+  ]
+}

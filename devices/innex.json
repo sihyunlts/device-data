@@ -1,0 +1,8 @@
+{
+  "brand": "innex",
+  "devices": [
+    {"model": "Eu_Lite", "codename": "innex_Meeting_Hub", "name": "EU_Lite_3576", "source": "google-play"},
+    {"model": "EU15", "codename": "oversea_v", "name": "innex_Meeting_Hub_EU", "source": "google-play"},
+    {"model": "EU", "codename": "EU_3588", "name": "Meeting_hub_EU", "source": "google-play"}
+  ]
+}

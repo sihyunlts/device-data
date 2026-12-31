@@ -1,0 +1,7 @@
+{
+  "brand": "Metro",
+  "devices": [
+    {"model": "E2", "codename": "E2", "name": "E2", "source": "google-play"},
+    {"model": "Pro5", "codename": "Pro5", "name": "Pro5", "source": "google-play"}
+  ]
+}

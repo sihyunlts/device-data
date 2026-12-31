@@ -1,0 +1,11 @@
+{
+  "brand": "NOGA",
+  "devices": [
+    {"model": "NOGAPAD7G", "codename": "NOGAPAD7G", "name": "NOGA7", "source": "google-play"},
+    {"model": "NOGAPAD7G", "codename": "NOGA7G", "name": "NOGA7G", "source": "google-play"},
+    {"model": "NOGAPAD101GHD", "codename": "NOGA101GHD", "name": "NOGA101GHD", "source": "google-play"},
+    {"model": "NOGAPAD7G", "codename": "NOGAPAD7G", "name": "NOGAPAD7G", "source": "google-play"},
+    {"model": "NOGAPAD101GHD", "codename": "NOGAPAD101GHD", "name": "NOGAPAD101GHD", "source": "google-play"},
+    {"model": "NOGAPAD101XTREME", "codename": "NOGAPAD101XTREME", "name": "NOGAPAD101XTREME", "source": "google-play"}
+  ]
+}

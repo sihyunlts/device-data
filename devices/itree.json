@@ -1,0 +1,8 @@
+{
+  "brand": "iTree",
+  "devices": [
+    {"model": "S898", "codename": "S898", "name": "S898", "source": "google-play"},
+    {"model": "S988", "codename": "S988", "name": "S988", "source": "google-play"},
+    {"model": "S988", "codename": "S988_itree", "name": "S988", "source": "google-play"}
+  ]
+}

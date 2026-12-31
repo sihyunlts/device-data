@@ -1,0 +1,8 @@
+{
+  "brand": "Logik",
+  "devices": [
+    {"model": "LOGIK 2K Android TV", "codename": "tabata", "name": "LOGIK", "source": "google-play"},
+    {"model": "LOGIK 4K Android TV", "codename": "sadang", "name": "LOGIK", "source": "google-play"},
+    {"model": "2K Android TV", "codename": "ueno", "name": "Smart TV", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "MobiVista",
+  "devices": [
+    {"model": "MVT-1001", "codename": "MVT_1001", "name": "MVT_1001", "source": "google-play"},
+    {"model": "MVT_1001", "codename": "MVT_1001", "name": "MVT_1001", "source": "google-play"},
+    {"model": "VisioTab 10", "codename": "VisioTab_10", "name": "VisioTab_10", "source": "google-play"}
+  ]
+}

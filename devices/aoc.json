@@ -1,0 +1,27 @@
+{
+  "brand": "AOC",
+  "devices": [
+    {"model": "A110_E", "codename": "A110_E", "name": "A110_E", "source": "google-play"},
+    {"model": "A731-N1", "codename": "A731-N1", "name": "A731", "source": "google-play"},
+    {"model": "A731-N2", "codename": "A731-N2", "name": "A731-N2", "source": "google-play"},
+    {"model": "A741", "codename": "A741", "name": "A741", "source": "google-play"},
+    {"model": "A941", "codename": "A941", "name": "A941", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "AOC", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "AOC", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "AOC", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "khardi", "name": "AOC", "source": "google-play"},
+    {"model": "A731", "codename": "A731", "name": "AOC", "source": "google-play"},
+    {"model": "A731-H1", "codename": "A731-H1", "name": "AOC", "source": "google-play"},
+    {"model": "A732G", "codename": "A732G", "name": "AOC", "source": "google-play"},
+    {"model": "A831L-D", "codename": "AOC_A831L-D", "name": "AOC", "source": "google-play"},
+    {"model": "AOC Android TV", "codename": "PH0M_EA_T32", "name": "AOC Android TV", "source": "google-play"},
+    {"model": "AOC Google TV TA7", "codename": "PH3M_AL_T32", "name": "AOC Google TV TA7", "source": "google-play"},
+    {"model": "AOC Smart Gaming Monitor", "codename": "wulong", "name": "AOC Smart Gaming Monitor", "source": "google-play"},
+    {"model": "M10_EEA", "codename": "M10_EEA", "name": "M10_EEA", "source": "google-play"},
+    {"model": "M10", "codename": "M10c", "name": "M10c", "source": "google-play"},
+    {"model": "M21", "codename": "M21", "name": "M21", "source": "google-play"},
+    {"model": "Q8108L-ME", "codename": "Q8108L-ME", "name": "Q8108L-ME", "source": "google-play"},
+    {"model": "Q10107L-ME", "codename": "Q10107L-ME", "name": "Q10107L-ME", "source": "google-play"},
+    {"model": "Q10107LW-ME", "codename": "Q10107LW-ME", "name": "Q10107LW-ME", "source": "google-play"}
+  ]
+}

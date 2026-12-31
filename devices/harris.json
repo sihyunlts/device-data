@@ -1,0 +1,8 @@
+{
+  "brand": "Harris",
+  "devices": [
+    {"model": "Harris 12131-1000", "codename": "msm8660_cougar", "name": "12131-1000", "source": "google-play"},
+    {"model": "LMC-1000", "codename": "granite", "name": "LMC-1000", "source": "google-play"},
+    {"model": "Harris 12131-1000", "codename": "msm8660_cougar", "name": "RF-3590-RT", "source": "google-play"}
+  ]
+}

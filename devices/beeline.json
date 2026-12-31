@@ -1,0 +1,24 @@
+{
+  "brand": "Beeline",
+  "devices": [
+    {"model": "SWG2001A-A", "codename": "SWG2001A", "name": "Beebox", "source": "google-play"},
+    {"model": "Beeline Pro 4", "codename": "Beeline_Pro_4", "name": "Beeline Pro 4", "source": "google-play"},
+    {"model": "Beeline Tab Fast 2", "codename": "z701", "name": "Beeline Tab Fast 2", "source": "google-play"},
+    {"model": "Beeline Tab Pro", "codename": "BeelineTabPro", "name": "Beeline Tab Pro", "source": "google-play"},
+    {"model": "Beeline Fast", "codename": "Fast", "name": "Fast", "source": "google-play"},
+    {"model": "Beeline Fast HD", "codename": "Beeline_Fast_HD", "name": "Fast HD", "source": "google-play"},
+    {"model": "Beeline Fast +", "codename": "Fast_Plus", "name": "Fast-Plus", "source": "google-play"},
+    {"model": "A451", "codename": "Beeline_Pro_5", "name": "Pro5", "source": "google-play"},
+    {"model": "Beeline Pro 2", "codename": "Beeline_Pro_2", "name": "Pro 2", "source": "google-play"},
+    {"model": "Beeline_Pro_3", "codename": "Pro_3", "name": "Pro 3", "source": "google-play"},
+    {"model": "Beeline_Pro_6", "codename": "Beeline_Pro_6", "name": "Pro 6", "source": "google-play"},
+    {"model": "Beeline Smart 6", "codename": "Beeline_Smart_6", "name": "Smart 6", "source": "google-play"},
+    {"model": "Beeline Smart Dual", "codename": "Beeline", "name": "Smart Dual", "source": "google-play"},
+    {"model": "A221", "codename": "Beeline_Smart_8", "name": "Smart_8", "source": "google-play"},
+    {"model": "A239", "codename": "Beeline_Smart_8", "name": "Smart_8", "source": "google-play"},
+    {"model": "Beeline Tab", "codename": "Beeline_Tab", "name": "Tab", "source": "google-play"},
+    {"model": "Tab_2", "codename": "Tab_2", "name": "Tab 2", "source": "google-play"},
+    {"model": "Beeline_Tab_IS", "codename": "Beeline_Tab_IS", "name": "Tab IS", "source": "google-play"},
+    {"model": "Beeline_Tab_Fast", "codename": "Beeline_Tab_Fast", "name": "Tab_Fast", "source": "google-play"}
+  ]
+}

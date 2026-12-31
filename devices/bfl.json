@@ -1,0 +1,6 @@
+{
+  "brand": "BFL",
+  "devices": [
+    {"model": "BFL PO728M", "codename": "PO728M", "name": "PO728M", "source": "google-play"}
+  ]
+}

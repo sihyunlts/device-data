@@ -1,0 +1,7 @@
+{
+  "brand": "Revo",
+  "devices": [
+    {"model": "Pearl", "codename": "Pearl", "name": "Pearl", "source": "google-play"},
+    {"model": "Power", "codename": "Power", "name": "Power", "source": "google-play"}
+  ]
+}

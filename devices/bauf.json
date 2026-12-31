@@ -1,0 +1,7 @@
+{
+  "brand": "Bauf",
+  "devices": [
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "BAUF", "source": "google-play"},
+    {"model": "SMART TV", "codename": "stanford", "name": "BAUF", "source": "google-play"}
+  ]
+}

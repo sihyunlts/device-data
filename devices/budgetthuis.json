@@ -1,0 +1,6 @@
+{
+  "brand": "BudgetThuis",
+  "devices": [
+    {"model": "DIW253V", "codename": "DIW253V", "name": "BTV", "source": "google-play"}
+  ]
+}

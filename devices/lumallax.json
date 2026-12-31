@@ -1,0 +1,7 @@
+{
+  "brand": "Lumallax",
+  "devices": [
+    {"model": "G127D", "codename": "G127D", "name": "G127D", "source": "google-play"},
+    {"model": "G127D", "codename": "G127D-ROM", "name": "G127D-ROM", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Seleco",
+  "devices": [
+    {"model": "Seleco AndroidTV", "codename": "beaudry", "name": "Seleco 2K Smart TV", "source": "google-play"},
+    {"model": "Seleco AndroidTV", "codename": "barking", "name": "Seleco 4K Smart TV", "source": "google-play"}
+  ]
+}

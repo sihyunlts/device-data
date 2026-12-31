@@ -1,0 +1,7 @@
+{
+  "brand": "STARSHINE",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "STARSHINE", "source": "google-play"},
+    {"model": "STARSHINE  2K Google TV", "codename": "capitolhill", "name": "STARSHINE 2K Google TV", "source": "google-play"}
+  ]
+}

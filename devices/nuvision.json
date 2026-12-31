@@ -1,0 +1,19 @@
+{
+  "brand": "Nuvision",
+  "devices": [
+    {"model": "TM101A530L", "codename": "TM101A530L", "name": "TM101A530L", "source": "google-play"},
+    {"model": "TM101A540N", "codename": "mid1008a-l", "name": "TM101A540N", "source": "google-play"},
+    {"model": "TM101A730M", "codename": "TM101AM", "name": "TM101A730M", "source": "google-play"},
+    {"model": "TM106A510L", "codename": "TM106A510L", "name": "TM106A510L", "source": "google-play"},
+    {"model": "TM700A520L", "codename": "TM700A", "name": "TM700A520L", "source": "google-play"},
+    {"model": "TM785M3", "codename": "TM785M3", "name": "TM785M3", "source": "google-play"},
+    {"model": "TM800A510L", "codename": "TM800A", "name": "TM800A510L", "source": "google-play"},
+    {"model": "TM800A550L", "codename": "TM800A550L", "name": "TM800A550L", "source": "google-play"},
+    {"model": "TM800A730M", "codename": "TM800AM", "name": "TM800A730M", "source": "google-play"},
+    {"model": "TM800A740M", "codename": "TM800AM", "name": "TM800A740M", "source": "google-play"},
+    {"model": "CT1000", "codename": "fiber-wifibt", "name": "TM1088", "source": "google-play"},
+    {"model": "Endeavour101", "codename": "fiber-wifibt", "name": "TM1088", "source": "google-play"},
+    {"model": "TM1088", "codename": "fiber-wifibt", "name": "TM1088", "source": "google-play"},
+    {"model": "WEBPAD1002", "codename": "fiber-wifibt", "name": "TM1088", "source": "google-play"}
+  ]
+}

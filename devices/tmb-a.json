@@ -1,0 +1,6 @@
+{
+  "brand": "TMB(A)",
+  "devices": [
+    {"model": "Max", "codename": "Max", "name": "Max", "source": "google-play"}
+  ]
+}

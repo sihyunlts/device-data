@@ -1,0 +1,20 @@
+{
+  "brand": "GFive",
+  "devices": [
+    {"model": "Gpad701", "codename": "Gpad701", "name": "Gpad701", "source": "google-play"},
+    {"model": "Vision Pro", "codename": "Vision_Pro", "name": "HS6605", "source": "google-play"},
+    {"model": "Note_25", "codename": "Note_25", "name": "Note_25", "source": "google-play"},
+    {"model": "Note_25_ULTRA", "codename": "Note_25_ULTRA", "name": "Note_25_ULTRA", "source": "google-play"},
+    {"model": "President_Classic_9", "codename": "President_Classic_9", "name": "President_Classic_9", "source": "google-play"},
+    {"model": "PRESIDENT_GOLD_9", "codename": "PRESIDENT_GOLD_9", "name": "PRESIDENT_GOLD_9", "source": "google-play"},
+    {"model": "PRESIDENT_GOLD_10", "codename": "PRESIDENT_GOLD_10", "name": "PRESIDENT_GOLD_10", "source": "google-play"},
+    {"model": "President_smart_5", "codename": "President_smart_5", "name": "President_smart_5", "source": "google-play"},
+    {"model": "PRO_16", "codename": "PRO_16", "name": "PRO_16", "source": "google-play"},
+    {"model": "Speedo", "codename": "Speedo", "name": "Speedo", "source": "google-play"},
+    {"model": "Speedo_1", "codename": "Speedo_1", "name": "Speedo_1", "source": "google-play"},
+    {"model": "Stark", "codename": "Stark", "name": "Stark", "source": "google-play"},
+    {"model": "Thunder", "codename": "Thunder", "name": "Thunder", "source": "google-play"},
+    {"model": "Vision 1", "codename": "Vision_1", "name": "Vision 1", "source": "google-play"},
+    {"model": "Xhero_7", "codename": "Xhero_7", "name": "Xhero_7", "source": "google-play"}
+  ]
+}

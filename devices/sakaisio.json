@@ -1,0 +1,7 @@
+{
+  "brand": "SAKAISIO",
+  "devices": [
+    {"model": "FP-U320-711-WIFI", "codename": "U320-WF", "name": "FP-U320-711-WIFI", "source": "google-play"},
+    {"model": "FP-U320-711-WWAN", "codename": "U320-3G", "name": "FP-U320-711-WWAN", "source": "google-play"}
+  ]
+}

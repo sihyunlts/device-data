@@ -1,0 +1,15 @@
+{
+  "brand": "OASYS",
+  "devices": [
+    {"model": "AudeaTablet", "codename": "AudeaTablet", "name": "AudeaTablet", "source": "google-play"},
+    {"model": "OAS_9301", "codename": "OAS_9301", "name": "OAS_9301", "source": "google-play"},
+    {"model": "OASTN_9301", "codename": "OASTN_9301", "name": "OASTN_9301", "source": "google-play"},
+    {"model": "TEG9300-AL", "codename": "TEG9300-AL", "name": "OASYS TEG9300", "source": "google-play"},
+    {"model": "TEG9300", "codename": "TEG9300", "name": "TEG9300", "source": "google-play"},
+    {"model": "TEG9300-4", "codename": "TEG9300-4", "name": "TEG9300-4", "source": "google-play"},
+    {"model": "TEG9300-4A", "codename": "TEG9300-4A", "name": "TEG9300-4A", "source": "google-play"},
+    {"model": "TEG9300-5", "codename": "TEG9300-5", "name": "TEG9300-5", "source": "google-play"},
+    {"model": "TEG9300-5A", "codename": "TEG9300-5A", "name": "TEG9300-5A", "source": "google-play"},
+    {"model": "TEG9300-M", "codename": "TEG9300-M", "name": "TEG9300-M", "source": "google-play"}
+  ]
+}

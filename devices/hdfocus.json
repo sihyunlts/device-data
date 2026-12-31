@@ -1,0 +1,6 @@
+{
+  "brand": "HDFocus",
+  "devices": [
+    {"model": "HDFocusC8", "codename": "t7_an400", "name": "Interactive-Board", "source": "google-play"}
+  ]
+}

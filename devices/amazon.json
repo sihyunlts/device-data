@@ -1,0 +1,8 @@
+{
+  "brand": "Amazon",
+  "devices": [
+    {"model": "ATROWI", "codename": "roselite", "name": "Alexa Tablet 8, Amazon Kids Tablet 8", "source": "google-play"},
+    {"model": "ATTQUWI", "codename": "turquoise", "name": "Alexa Tablet 11, Amazon Kids Tablet 11", "source": "google-play"},
+    {"model": "ATSPUWI", "codename": "spinel", "name": "Alexa Tablet 12 Pro", "source": "google-play"}
+  ]
+}

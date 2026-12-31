@@ -1,0 +1,6 @@
+{
+  "brand": "Metro_Eye",
+  "devices": [
+    {"model": "Metro_Eye_M50_L10", "codename": "Metro_Eye_M50_L10", "name": "M50_L10", "source": "google-play"}
+  ]
+}

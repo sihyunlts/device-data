@@ -1,0 +1,15 @@
+{
+  "brand": "Stylus",
+  "devices": [
+    {"model": "AT703", "codename": "AT703", "name": "AT703", "source": "google-play"},
+    {"model": "Comet_SP5002G", "codename": "Comet_SP5002G", "name": "Comet_SP5002G", "source": "google-play"},
+    {"model": "ETAB I1041G", "codename": "ETAB_I1041G", "name": "FUNDA", "source": "google-play"},
+    {"model": "ETAB_I7041G", "codename": "ETAB_I7041G", "name": "FUNDA", "source": "google-play"},
+    {"model": "IFS100", "codename": "IFS100", "name": "IFS100", "source": "google-play"},
+    {"model": "Rida_SP5003G_LTE", "codename": "Rida_SP5003G_LTE", "name": "Rida SP5003G LTE", "source": "google-play"},
+    {"model": "Sumo_SP5201G_LTE", "codename": "Sumo_SP5201G_LTE", "name": "Sumo SP5201G LTE", "source": "google-play"},
+    {"model": "Sumo_XL_SP5501G_LTE", "codename": "Sumo_XL_SP5501G_LTE", "name": "Sumo_XL_SP5501G_LTE", "source": "google-play"},
+    {"model": "Symbol_SP4002G", "codename": "Symbol_SP4002G", "name": "Symbol SP4002G", "source": "google-play"},
+    {"model": "WIN4", "codename": "WIN4", "name": "Wintech", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "brand": "Fluo",
+  "devices": [
+    {"model": "F", "codename": "F", "name": "F", "source": "google-play"},
+    {"model": "F2", "codename": "F2", "name": "F2", "source": "google-play"},
+    {"model": "F_Plus", "codename": "F_Plus", "name": "F Plus", "source": "google-play"},
+    {"model": "S504050", "codename": "S504050", "name": "Fluo", "source": "google-play"},
+    {"model": "N", "codename": "N", "name": "N", "source": "google-play"},
+    {"model": "N", "codename": "S574020S", "name": "N", "source": "google-play"},
+    {"model": "S554020", "codename": "S554020", "name": "S554020", "source": "google-play"},
+    {"model": "S574010S", "codename": "S574010S", "name": "S574010S", "source": "google-play"},
+    {"model": "T100020_EEA", "codename": "T100020_EEA", "name": "T100020_EEA", "source": "google-play"},
+    {"model": "T100020_TR", "codename": "T100020_TR", "name": "T100020_TR", "source": "google-play"},
+    {"model": "X2 Max", "codename": "S624010S", "name": "X2 Max", "source": "google-play"},
+    {"model": "X2 Max", "codename": "X2_Max", "name": "X2_Max", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Frekuent",
+  "devices": [
+    {"model": "FS-C1", "codename": "spotcompact", "name": "Frekuent Spot Compact", "source": "google-play"},
+    {"model": "FS-P1", "codename": "spotpro", "name": "Frekuent Spot Pro", "source": "google-play"}
+  ]
+}

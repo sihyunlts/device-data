@@ -1,0 +1,8 @@
+{
+  "brand": "ALT(IN)",
+  "devices": [
+    {"model": "ALT-SR10-PRO", "codename": "ALT-SR10-PRO", "name": "ALT-SR10-PRO", "source": "google-play"},
+    {"model": "L1", "codename": "L1", "name": "L1", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"}
+  ]
+}

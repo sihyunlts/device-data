@@ -1,0 +1,6 @@
+{
+  "brand": "InstoreScreen",
+  "devices": [
+    {"model": "INFLEX156", "codename": "INFLEX156", "name": "INFLEX", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Fastway",
+  "devices": [
+    {"model": "AR-5003MSB", "codename": "FW_SMART_4K_Box", "name": "AR-5003MSB", "source": "google-play"},
+    {"model": "FW-Plus Ultra 4K Box1", "codename": "DV8545-C-KIF", "name": "FW-Plus Ultra 4K Box1", "source": "google-play"}
+  ]
+}

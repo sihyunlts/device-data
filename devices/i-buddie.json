@@ -1,0 +1,25 @@
+{
+  "brand": "i-Buddie",
+  "devices": [
+    {"model": "TA10CA1", "codename": "TA10CA1", "name": "TA10CA1", "source": "google-play"},
+    {"model": "TA10CA2", "codename": "TA10CA2", "name": "TA10CA2", "source": "google-play"},
+    {"model": "TA10CA3", "codename": "TA10CA3", "name": "TA10CA3", "source": "google-play"},
+    {"model": "TA10CA4", "codename": "TA10CA4", "name": "TA10CA4", "source": "google-play"},
+    {"model": "TA71CA1", "codename": "TA71CA1", "name": "TA71CA1", "source": "google-play"},
+    {"model": "TA71CA5", "codename": "TA71CA5", "name": "TA71CA5", "source": "google-play"},
+    {"model": "TA80CA1", "codename": "TA80CA1", "name": "TA80CA1", "source": "google-play"},
+    {"model": "TG08RK", "codename": "TG08RK", "name": "TG08RK", "source": "google-play"},
+    {"model": "TG08RK1", "codename": "TG08RK1", "name": "TG08RK1", "source": "google-play"},
+    {"model": "TM75A-V2", "codename": "TM75A-V2", "name": "TM75A-V2", "source": "google-play"},
+    {"model": "TR10CD1", "codename": "TR10CD1_2", "name": "TR10CD1", "source": "google-play"},
+    {"model": "TR10CD1", "codename": "TR10CD1_4", "name": "TR10CD1", "source": "google-play"},
+    {"model": "TR10CD1", "codename": "TR10CD1", "name": "TR10CD1_P", "source": "google-play"},
+    {"model": "TR10CS1", "codename": "TR10CS1_2", "name": "TR10CS1", "source": "google-play"},
+    {"model": "TR10CS1", "codename": "TR10CS1_12", "name": "TR10CS1", "source": "google-play"},
+    {"model": "TR10CS1", "codename": "TR10CS1", "name": "TR10CS1_P", "source": "google-play"},
+    {"model": "TU10MK1", "codename": "TU10MK1", "name": "TU10MK1", "source": "google-play"},
+    {"model": "TU10MK1_1", "codename": "TU10MK1_1", "name": "TU10MK1_1", "source": "google-play"},
+    {"model": "TU11MK1_1", "codename": "TU11MK1_1", "name": "TU11MK1_1", "source": "google-play"},
+    {"model": "TU11MK1_2", "codename": "TU11MK1_2", "name": "TU11MK1_2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "rephone",
+  "devices": [
+    {"model": "2000_000170_00", "codename": "rephone", "name": "rephone", "source": "google-play"},
+    {"model": "2000_000176_00", "codename": "rephone5G", "name": "rephone5G", "source": "google-play"}
+  ]
+}

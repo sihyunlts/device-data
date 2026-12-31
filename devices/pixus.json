@@ -1,0 +1,26 @@
+{
+  "brand": "Pixus",
+  "devices": [
+    {"model": "Pixus_Arena", "codename": "Pixus_Arena", "name": "Pixus_Arena", "source": "google-play"},
+    {"model": "Pixus_BigTab", "codename": "Pixus_BigTab", "name": "Pixus_BigTab", "source": "google-play"},
+    {"model": "Pixus_Blast", "codename": "Pixus_Blast", "name": "Pixus_Blast", "source": "google-play"},
+    {"model": "Pixus Combo", "codename": "Pixus_Combo", "name": "Pixus_Combo", "source": "google-play"},
+    {"model": "Pixus_Deon", "codename": "Pixus_Deon", "name": "Pixus_Deon", "source": "google-play"},
+    {"model": "Pixus_Drive", "codename": "Pixus_Drive", "name": "Pixus_Drive", "source": "google-play"},
+    {"model": "Pixus_Falcon", "codename": "Pixus_Falcon", "name": "Pixus_Falcon", "source": "google-play"},
+    {"model": "Pixus_Folio", "codename": "Pixus_Folio", "name": "Pixus_Folio", "source": "google-play"},
+    {"model": "Pixus_Hammer", "codename": "Pixus_Hammer", "name": "Pixus_Hammer", "source": "google-play"},
+    {"model": "Pixus_Joker", "codename": "Pixus_Joker", "name": "Pixus_Joker", "source": "google-play"},
+    {"model": "Pixus Line", "codename": "Pixus_Line_v2", "name": "Pixus_Line", "source": "google-play"},
+    {"model": "Pixus Line v2", "codename": "Pixus_Line_v2", "name": "Pixus_Line", "source": "google-play"},
+    {"model": "Pixus_Line", "codename": "Pixus_Line", "name": "Pixus_Line", "source": "google-play"},
+    {"model": "Pixus Loga", "codename": "Pixus_Loga", "name": "Pixus_Loga", "source": "google-play"},
+    {"model": "Pixus_PocketTab", "codename": "PocketTab", "name": "Pixus_PocketTab", "source": "google-play"},
+    {"model": "Pixus_Sprint", "codename": "Sprint", "name": "Pixus_Sprint", "source": "google-play"},
+    {"model": "Pixus_Sprint_2_16", "codename": "Sprint_2_16", "name": "Pixus_Sprint_2_16", "source": "google-play"},
+    {"model": "Pixus_Titan", "codename": "Pixus_Titan", "name": "Pixus_Titan", "source": "google-play"},
+    {"model": "Pixus_Touch_7_3G", "codename": "Pixus_Touch_7_3G", "name": "Pixus_Touch_7_3G", "source": "google-play"},
+    {"model": "Pixus_Wing", "codename": "Pixus_Wing", "name": "Pixus_Wing", "source": "google-play"},
+    {"model": "PixusJoker", "codename": "PixusJoker", "name": "PixusJoker", "source": "google-play"}
+  ]
+}

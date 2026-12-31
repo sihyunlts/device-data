@@ -1,0 +1,6 @@
+{
+  "brand": "TASKPHONE",
+  "devices": [
+    {"model": "T20", "codename": "T20P", "name": "T20", "source": "google-play"}
+  ]
+}

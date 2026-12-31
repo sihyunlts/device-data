@@ -1,0 +1,12 @@
+{
+  "brand": "Kruger_Matz",
+  "devices": [
+    {"model": "DRIVE 11", "codename": "DRIVE_11", "name": "DRIVE_11_EEA", "source": "google-play"},
+    {"model": "KM1077", "codename": "KM1077", "name": "EAGLE_1077", "source": "google-play"},
+    {"model": "KM1077S", "codename": "KM1077S", "name": "EAGLE_1077S", "source": "google-play"},
+    {"model": "KM1078", "codename": "KM1078", "name": "EAGLE_1078", "source": "google-play"},
+    {"model": "KM1078S", "codename": "KM1078S", "name": "EAGLE_1078S", "source": "google-play"},
+    {"model": "FLOW 12", "codename": "FLOW_12", "name": "FLOW_12_EEA", "source": "google-play"},
+    {"model": "LIVE 12", "codename": "LIVE_12", "name": "LIVE_12_EEA", "source": "google-play"}
+  ]
+}

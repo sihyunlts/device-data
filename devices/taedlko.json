@@ -1,0 +1,6 @@
+{
+  "brand": "Taedlko",
+  "devices": [
+    {"model": "LP868", "codename": "LP868", "name": "LP868", "source": "google-play"}
+  ]
+}

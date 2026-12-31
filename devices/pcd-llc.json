@@ -1,0 +1,15 @@
+{
+  "brand": "PCD LLC",
+  "devices": [
+    {"model": "Bengal Max", "codename": "Bengal_Max_iW", "name": "Bengal Max", "source": "google-play"},
+    {"model": "Bengal Max", "codename": "Bengal_Max", "name": "Bengal_Max", "source": "google-play"},
+    {"model": "P41PR", "codename": "P41PR", "name": "P41PR", "source": "google-play"},
+    {"model": "P55 US", "codename": "P55_US", "name": "P55 US", "source": "google-play"},
+    {"model": "P62", "codename": "P62", "name": "P62", "source": "google-play"},
+    {"model": "P65", "codename": "P65", "name": "P65", "source": "google-play"},
+    {"model": "P65L", "codename": "P65L", "name": "P65L", "source": "google-play"},
+    {"model": "P65PR", "codename": "P65PR", "name": "P65PR", "source": "google-play"},
+    {"model": "T85", "codename": "T85", "name": "T85", "source": "google-play"},
+    {"model": "T85US", "codename": "T85US", "name": "T85US", "source": "google-play"}
+  ]
+}

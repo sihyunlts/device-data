@@ -1,0 +1,9 @@
+{
+  "brand": "J:COM",
+  "devices": [
+    {"model": "KSTB7043", "codename": "KSTB6165", "name": "KSTB7043", "source": "google-play"},
+    {"model": "XA401", "codename": "XA401", "name": "XA401", "source": "google-play"},
+    {"model": "XA402", "codename": "XA402", "name": "XA402", "source": "google-play"},
+    {"model": "XA403", "codename": "sti6260d195", "name": "XA403", "source": "google-play"}
+  ]
+}

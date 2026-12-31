@@ -1,0 +1,6 @@
+{
+  "brand": "Shuttle",
+  "devices": [
+    {"model": "PNT-7045", "codename": "PNT-7045", "name": "PNT-7045", "source": "google-play"}
+  ]
+}

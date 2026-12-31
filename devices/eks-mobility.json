@@ -1,0 +1,13 @@
+{
+  "brand": "Eks Mobility",
+  "devices": [
+    {"model": "S5LS", "codename": "S5LS", "name": "S5LS", "source": "google-play"},
+    {"model": "S5US", "codename": "S5US", "name": "S5US", "source": "google-play"},
+    {"model": "EKS S45U", "codename": "S45U", "name": "S45U", "source": "google-play"},
+    {"model": "T4", "codename": "T4", "name": "T4", "source": "google-play"},
+    {"model": "X4UPlus", "codename": "X4UPlus", "name": "X4U+", "source": "google-play"},
+    {"model": "X6", "codename": "X6", "name": "X6", "source": "google-play"},
+    {"model": "X7", "codename": "X7", "name": "x7", "source": "google-play"},
+    {"model": "Z5", "codename": "Z5", "name": "Z5", "source": "google-play"}
+  ]
+}

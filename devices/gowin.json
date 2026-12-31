@@ -1,0 +1,6 @@
+{
+  "brand": "Gowin",
+  "devices": [
+    {"model": "QT8", "codename": "QT8-T310", "name": "QT8-T310", "source": "google-play"}
+  ]
+}

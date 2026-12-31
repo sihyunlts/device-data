@@ -1,0 +1,6 @@
+{
+  "brand": "XPLORE",
+  "devices": [
+    {"model": "XPLORE X7U", "codename": "X7U", "name": "XPLORE X7U", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Netgear",
+  "devices": [
+    {"model": "GTV100", "codename": "NeoTV", "name": "NeoTVPrime", "source": "google-play"}
+  ]
+}

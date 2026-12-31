@@ -1,0 +1,6 @@
+{
+  "brand": "EnergySistem",
+  "devices": [
+    {"model": "Energy Tablet Pro 4", "codename": "adelroth", "name": "adelroth", "source": "google-play"}
+  ]
+}

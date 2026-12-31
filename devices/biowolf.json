@@ -1,0 +1,6 @@
+{
+  "brand": "BioWolf",
+  "devices": [
+    {"model": "DEZ", "codename": "DEZ", "name": "DEZ", "source": "google-play"}
+  ]
+}

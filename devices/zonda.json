@@ -1,0 +1,6 @@
+{
+  "brand": "Zonda",
+  "devices": [
+    {"model": "AWM533", "codename": "AWM533", "name": "AWM533", "source": "google-play"}
+  ]
+}

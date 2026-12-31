@@ -1,0 +1,24 @@
+{
+  "brand": "Xmobile",
+  "devices": [
+    {"model": "X1", "codename": "X1", "name": "X1", "source": "google-play"},
+    {"model": "X3", "codename": "Xmobile_X3", "name": "X3", "source": "google-play"},
+    {"model": "X6Pro", "codename": "X6_Pro", "name": "X6_Pro", "source": "google-play"},
+    {"model": "XMOBILE X7", "codename": "X7", "name": "X7", "source": "google-play"},
+    {"model": "X8Max", "codename": "X8Max", "name": "X8Max", "source": "google-play"},
+    {"model": "X8Pro", "codename": "X8Pro", "name": "X8Pro", "source": "google-play"},
+    {"model": "X8Pro", "codename": "X8Pronus", "name": "X8Pro", "source": "google-play"},
+    {"model": "X8Pro", "codename": "X8ProUSNal", "name": "X8ProUSNal", "source": "google-play"},
+    {"model": "X10", "codename": "XMOBILE", "name": "X10", "source": "google-play"},
+    {"model": "X10Max", "codename": "X10Max", "name": "X10Max", "source": "google-play"},
+    {"model": "X55", "codename": "X55NALU", "name": "X55", "source": "google-play"},
+    {"model": "X55", "codename": "X_55_A", "name": "X55", "source": "google-play"},
+    {"model": "X55", "codename": "X55_C", "name": "X55_C", "source": "google-play"},
+    {"model": "X55", "codename": "X55USA", "name": "X55USA", "source": "google-play"},
+    {"model": "X63", "codename": "X_63_A", "name": "X63", "source": "google-play"},
+    {"model": "X63Pro", "codename": "X63Pro", "name": "X63Pro", "source": "google-play"},
+    {"model": "X63Pro", "codename": "X_63_ProA", "name": "X63Pro", "source": "google-play"},
+    {"model": "X55", "codename": "X_55B", "name": "X_55B", "source": "google-play"},
+    {"model": "X8", "codename": "Xmovi_X8", "name": "Xmovi_X8", "source": "google-play"}
+  ]
+}

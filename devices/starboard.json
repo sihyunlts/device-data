@@ -1,0 +1,12 @@
+{
+  "brand": "StarBoard",
+  "devices": [
+    {"model": "TE_YL", "codename": "TE_YL", "name": "Starboard Solution Inc", "source": "google-play"},
+    {"model": "TE_QS", "codename": "TE_QS", "name": "TE_QS", "source": "google-play"},
+    {"model": "TE_QS_LL", "codename": "TE_QS_LL", "name": "TE_QS_LL", "source": "google-play"},
+    {"model": "TE_QS_PRO", "codename": "TE_QS_PRO", "name": "TE_QS_PRO", "source": "google-play"},
+    {"model": "TE_YL_PRO", "codename": "TE_YL_PRO", "name": "TE_YL_PRO", "source": "google-play"},
+    {"model": "TE_YL_SE", "codename": "TE_YL_SE", "name": "TE_YL_SE", "source": "google-play"},
+    {"model": "YL", "codename": "YL", "name": "YL", "source": "google-play"}
+  ]
+}

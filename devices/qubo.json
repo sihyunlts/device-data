@@ -1,0 +1,23 @@
+{
+  "brand": "QUBO",
+  "devices": [
+    {"model": "BIG1", "codename": "BIG1", "name": "BIG1", "source": "google-play"},
+    {"model": "Hermes", "codename": "Hermes", "name": "Hermes", "source": "google-play"},
+    {"model": "MINERVA", "codename": "MINERVA", "name": "MINERVA", "source": "google-play"},
+    {"model": "MINERVA_32GB", "codename": "MINERVA_32GB", "name": "MINERVA_32GB", "source": "google-play"},
+    {"model": "P6", "codename": "P6", "name": "P6", "source": "google-play"},
+    {"model": "P19", "codename": "P19", "name": "P19", "source": "google-play"},
+    {"model": "P_545BL", "codename": "P_545BL_EEA", "name": "P_545BL_EEA", "source": "google-play"},
+    {"model": "Q7_Tablet", "codename": "Q7_Tablet", "name": "Q7_Tablet", "source": "google-play"},
+    {"model": "SP510", "codename": "SP510", "name": "SP510", "source": "google-play"},
+    {"model": "T3G_Q07", "codename": "T3G_Q07", "name": "T3G_Q07", "source": "google-play"},
+    {"model": "T10_32GB", "codename": "T10_32GB", "name": "T10_32GB", "source": "google-play"},
+    {"model": "T104_64GB", "codename": "T104_64GB", "name": "T104_64GB", "source": "google-play"},
+    {"model": "THOR", "codename": "THOR", "name": "THOR", "source": "google-play"},
+    {"model": "X626", "codename": "X626", "name": "X626", "source": "google-play"},
+    {"model": "X626_4G", "codename": "X626_4G", "name": "X626_4G", "source": "google-play"},
+    {"model": "X668_32GB", "codename": "X668_32GB", "name": "X668_32GB", "source": "google-play"},
+    {"model": "X668_64GB", "codename": "X668_64GB", "name": "X668_64GB", "source": "google-play"},
+    {"model": "TKIDS_100", "codename": "TKIDS_100_EEA", "name": "YKIDS_100_EEA", "source": "google-play"}
+  ]
+}

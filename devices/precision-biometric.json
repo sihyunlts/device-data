@@ -1,0 +1,8 @@
+{
+  "brand": "Precision Biometric",
+  "devices": [
+    {"model": "PBTAB100-1G3", "codename": "PBTAB100-1G3", "name": "PBTAB100-1G3", "source": "google-play"},
+    {"model": "PBTAB100-2G4", "codename": "PBTAB100-2G4", "name": "PBTAB100-2G4", "source": "google-play"},
+    {"model": "PBTAB-100", "codename": "PBTAB-100", "name": "PBTAB-100", "source": "google-play"}
+  ]
+}

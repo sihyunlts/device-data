@@ -1,0 +1,6 @@
+{
+  "brand": "newsan",
+  "devices": [
+    {"model": "N405", "codename": "N405", "name": "N405", "source": "google-play"}
+  ]
+}

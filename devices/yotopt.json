@@ -1,0 +1,15 @@
+{
+  "brand": "YOTOPT",
+  "devices": [
+    {"model": "M60_EEA", "codename": "M60_EEA", "name": "M60_EEA", "source": "google-play"},
+    {"model": "Q11-EEA", "codename": "Q11-EEA", "name": "Q11-EEA", "source": "google-play"},
+    {"model": "X109", "codename": "X109", "name": "X109", "source": "google-play"},
+    {"model": "Y3-EEA", "codename": "Y3-EEA", "name": "Y3-EEA", "source": "google-play"},
+    {"model": "Y5-EEA", "codename": "Y5-EEA", "name": "Y5-EEA", "source": "google-play"},
+    {"model": "Y8-EEA", "codename": "Y8-EEA", "name": "Y8-EEA", "source": "google-play"},
+    {"model": "Y61", "codename": "Y61", "name": "Y61", "source": "google-play"},
+    {"model": "Y61-EEA", "codename": "Y61-EEA", "name": "Y61-EEA", "source": "google-play"},
+    {"model": "Y103_EEA", "codename": "Y103_EEA", "name": "Y103_EEA", "source": "google-play"},
+    {"model": "Y121-EEA", "codename": "Y121-EEA", "name": "Y121-EEA", "source": "google-play"}
+  ]
+}

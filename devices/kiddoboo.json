@@ -1,0 +1,10 @@
+{
+  "brand": "kiddoboo",
+  "devices": [
+    {"model": "KB82P", "codename": "KB82P", "name": "KB82P", "source": "google-play"},
+    {"model": "KB101", "codename": "KB101", "name": "KB101", "source": "google-play"},
+    {"model": "KB101B", "codename": "KB101B", "name": "KB101B", "source": "google-play"},
+    {"model": "KB102", "codename": "KB102", "name": "KB102", "source": "google-play"},
+    {"model": "Kiddoboo Plus KB80P", "codename": "KB80P", "name": "Kiddoboo Plus KB80P", "source": "google-play"}
+  ]
+}

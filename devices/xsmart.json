@@ -1,0 +1,12 @@
+{
+  "brand": "Xsmart",
+  "devices": [
+    {"model": "CORE_X", "codename": "CORE_X", "name": "CORE_X", "source": "google-play"},
+    {"model": "Mate 20", "codename": "XsmartMate20", "name": "Mate 20", "source": "google-play"},
+    {"model": "Mate 10", "codename": "Mate_10", "name": "Mate_10", "source": "google-play"},
+    {"model": "Nova_10", "codename": "Xsmart_Nova_10", "name": "Nova 10", "source": "google-play"},
+    {"model": "NOVA_7", "codename": "NOVA_7", "name": "NOVA_7", "source": "google-play"},
+    {"model": "Xsmart Nova 7", "codename": "NOVA_7", "name": "NOVA_7", "source": "google-play"},
+    {"model": "Xsmart Nova 8", "codename": "Xsmart_Nova_8", "name": "Nova_8", "source": "google-play"}
+  ]
+}

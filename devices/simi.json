@@ -1,0 +1,11 @@
+{
+  "brand": "SIMI",
+  "devices": [
+    {"model": "COOL2", "codename": "COOL2", "name": "COOL2", "source": "google-play"},
+    {"model": "Edge X2", "codename": "COOL2", "name": "COOL2", "source": "google-play"},
+    {"model": "Edge_X2", "codename": "COOL2", "name": "COOL2", "source": "google-play"},
+    {"model": "DREAM2", "codename": "DREAM2", "name": "DREAM2", "source": "google-play"},
+    {"model": "Dream2", "codename": "DREAM2", "name": "DREAM2", "source": "google-play"},
+    {"model": "simi X3", "codename": "simi_X3", "name": "simi X3", "source": "google-play"}
+  ]
+}

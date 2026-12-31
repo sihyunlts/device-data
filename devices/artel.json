@@ -1,0 +1,33 @@
+{
+  "brand": "Artel",
+  "devices": [
+    {"model": "ALO", "codename": "ALO", "name": "ALO", "source": "google-play"},
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "Artel 2K TV", "codename": "shinagawa", "name": "Artel 2K TV", "source": "google-play"},
+    {"model": "Artel Air", "codename": "Artel_Air", "name": "Artel Air", "source": "google-play"},
+    {"model": "Artel Android TV", "codename": "SW4H", "name": "Artel Android TV", "source": "google-play"},
+    {"model": "Artel Quadro", "codename": "Artel_Quadro", "name": "Artel Quadro", "source": "google-play"},
+    {"model": "Artel Quadro Pro", "codename": "Artel_Quadro_Pro", "name": "Artel Quadro Pro", "source": "google-play"},
+    {"model": "Artel Tesla", "codename": "Artel_Tesla", "name": "Artel Tesla", "source": "google-play"},
+    {"model": "Artel Tomchi", "codename": "Artel_Tomchi", "name": "Artel Tomchi", "source": "google-play"},
+    {"model": "U5", "codename": "U5", "name": "Artel U5", "source": "google-play"},
+    {"model": "Artel Premium", "codename": "Artel_Premium", "name": "Artel_Premium", "source": "google-play"},
+    {"model": "Artel T10", "codename": "Artel_T10", "name": "Artel_T10", "source": "google-play"},
+    {"model": "GAP YOQ", "codename": "GAP_YOQ", "name": "GAP YOQ", "source": "google-play"},
+    {"model": "GAP", "codename": "GAPYOQ", "name": "GAPYOQ", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R3G", "codename": "R3_GTV", "name": "R3_GTV", "source": "google-play"},
+    {"model": "R3GS", "codename": "R3GS", "name": "R3GS", "source": "google-play"},
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"},
+    {"model": "R4G", "codename": "R4_GTV", "name": "R4_GTV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "Starpad_T-181", "codename": "Starpad", "name": "Starpad_T-181", "source": "google-play"},
+    {"model": "U1", "codename": "U1", "name": "U1", "source": "google-play"},
+    {"model": "U1 MINI", "codename": "U1_MINI", "name": "U1_MINI", "source": "google-play"},
+    {"model": "U2", "codename": "U2", "name": "U2", "source": "google-play"},
+    {"model": "U3", "codename": "U3", "name": "U3", "source": "google-play"},
+    {"model": "U3_4G", "codename": "U3_4G", "name": "U3 4G", "source": "google-play"},
+    {"model": "U4", "codename": "U4", "name": "U4", "source": "google-play"}
+  ]
+}

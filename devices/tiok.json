@@ -1,0 +1,6 @@
+{
+  "brand": "TIOK",
+  "devices": [
+    {"model": "S32", "codename": "S32", "name": "S32", "source": "google-play"}
+  ]
+}

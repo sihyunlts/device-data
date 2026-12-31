@@ -1,0 +1,13 @@
+{
+  "brand": "F-Plus",
+  "devices": [
+    {"model": "R570E", "codename": "R570E", "name": "R570E", "source": "google-play"},
+    {"model": "RT800", "codename": "RT800", "name": "RT800", "source": "google-play"},
+    {"model": "SA50_21620", "codename": "SA50_21620", "name": "SA50_21620", "source": "google-play"},
+    {"model": "SA55 2GB/16GB 2400mAh GMS", "codename": "SA55_21624", "name": "SA55_21624", "source": "google-play"},
+    {"model": "SH60_23230", "codename": "SH60_23230", "name": "SH60_23230", "source": "google-play"},
+    {"model": "SH65 2GB/32GB 4800mAh GMS", "codename": "SH65_23248", "name": "SH65_23248", "source": "google-play"},
+    {"model": "SH65_23248", "codename": "SH65_23248", "name": "SH65_23248", "source": "google-play"},
+    {"model": "T1100", "codename": "T1100", "name": "T1100", "source": "google-play"}
+  ]
+}

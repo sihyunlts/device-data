@@ -1,0 +1,22 @@
+{
+  "brand": "Unnecto",
+  "devices": [
+    {"model": "Bolt 1", "codename": "Bolt1", "name": "Bolt1", "source": "google-play"},
+    {"model": "Bolt 1U", "codename": "Bolt_1U", "name": "Bolt 1U", "source": "google-play"},
+    {"model": "Eco_1", "codename": "Eco_1", "name": "Eco 1", "source": "google-play"},
+    {"model": "Neo One", "codename": "Neo_One", "name": "Neo One", "source": "google-play"},
+    {"model": "QUATTRO_M-3", "codename": "QUATTRO_M-3", "name": "QUATTRO_M-3", "source": "google-play"},
+    {"model": "U4560", "codename": "U4560", "name": "U4560", "source": "google-play"},
+    {"model": "UB101", "codename": "Bolt10", "name": "UB101", "source": "google-play"},
+    {"model": "UB101", "codename": "Bolt10", "name": "UB101_albssl", "source": "google-play"},
+    {"model": "UB202", "codename": "Bolt20", "name": "UB202", "source": "google-play"},
+    {"model": "UB202", "codename": "Bolt20", "name": "UB202_albssl", "source": "google-play"},
+    {"model": "UB501", "codename": "Bolt_5G", "name": "UB501_enetnp", "source": "google-play"},
+    {"model": "UB501", "codename": "Bolt_5G", "name": "UB501_licar", "source": "google-play"},
+    {"model": "UB501", "codename": "Bolt_5G", "name": "UB501_openesm", "source": "google-play"},
+    {"model": "UB501", "codename": "Bolt_5G", "name": "UB501_openla", "source": "google-play"},
+    {"model": "UE010", "codename": "ECO_10", "name": "UE010", "source": "google-play"},
+    {"model": "UE020", "codename": "ECO_20", "name": "UE020", "source": "google-play"},
+    {"model": "UE020", "codename": "ECO_20", "name": "UE020_albssl", "source": "google-play"}
+  ]
+}

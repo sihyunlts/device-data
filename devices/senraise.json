@@ -1,0 +1,7 @@
+{
+  "brand": "SENRAISE",
+  "devices": [
+    {"model": "H10", "codename": "H10", "name": "H10", "source": "google-play"},
+    {"model": "H10", "codename": "H10", "name": "H10_EEA", "source": "google-play"}
+  ]
+}

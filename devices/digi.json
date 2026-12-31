@@ -1,0 +1,15 @@
+{
+  "brand": "Digi",
+  "devices": [
+    {"model": "Comtrend-S3A", "codename": "Comtrend-S3A", "name": "Comtrend-S3A", "source": "google-play"},
+    {"model": "Digi C1", "codename": "Digi_C1", "name": "Digi C1", "source": "google-play"},
+    {"model": "Digi C2", "codename": "Digi_C2", "name": "Digi C2", "source": "google-play"},
+    {"model": "Digi K2", "codename": "Digi_K2", "name": "Digi K2", "source": "google-play"},
+    {"model": "Digi R1", "codename": "Digi_R1", "name": "Digi R1", "source": "google-play"},
+    {"model": "Digi R2", "codename": "Digi_R2", "name": "Digi R2", "source": "google-play"},
+    {"model": "DIGI R2A", "codename": "DIGI_R2A", "name": "DIGI R2A", "source": "google-play"},
+    {"model": "Digi K2", "codename": "Digi_K2", "name": "Digi_K2_EEA", "source": "google-play"},
+    {"model": "Digiking 4K Google TV", "codename": "keoneae", "name": "Digiking 4K Google TV", "source": "google-play"},
+    {"model": "DIGIT INFINITY MAX", "codename": "DIGIT_INFINITY_MAX", "name": "INFINITY MAX", "source": "google-play"}
+  ]
+}

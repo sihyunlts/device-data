@@ -1,0 +1,7 @@
+{
+  "brand": "Kids_and_Us",
+  "devices": [
+    {"model": "KIDSPAD", "codename": "Kids_and_Us", "name": "KIDSPAD", "source": "google-play"},
+    {"model": "KIDSPAD_V2", "codename": "KIDSPAD_V2", "name": "KIDSPAD_V2", "source": "google-play"}
+  ]
+}

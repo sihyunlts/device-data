@@ -1,0 +1,7 @@
+{
+  "brand": "HIMADE",
+  "devices": [
+    {"model": "HIMADE4KAndroidTV", "codename": "shilin", "name": "HIMADE", "source": "google-play"},
+    {"model": "AI PONT", "codename": "sindorim", "name": "UHD Android TV", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "brand": "Wpawa",
+  "devices": [
+    {"model": "HT10-A", "codename": "HT10-A", "name": "HT10-A", "source": "google-play"},
+    {"model": "HT10-AB", "codename": "HT10-AB", "name": "HT10-AB", "source": "google-play"},
+    {"model": "HT10-PRO", "codename": "HT10-AB", "name": "HT10-AB", "source": "google-play"},
+    {"model": "HT10-PRO", "codename": "HT10-PRO", "name": "HT10-PRO", "source": "google-play"},
+    {"model": "HT10_Plus", "codename": "HT10_Plus", "name": "HT10_Plus", "source": "google-play"},
+    {"model": "HT10_Plus_A17", "codename": "HT10_Plus_A17", "name": "HT10_Plus_A17", "source": "google-play"},
+    {"model": "HT10_Ultra", "codename": "HT10_Ultra", "name": "HT10_Ultra", "source": "google-play"},
+    {"model": "HT10_Ultra_A17", "codename": "HT10_Ultra_A17", "name": "HT10_Ultra_A17", "source": "google-play"},
+    {"model": "HT20", "codename": "HT20", "name": "HT20", "source": "google-play"}
+  ]
+}

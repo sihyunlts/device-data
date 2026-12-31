@@ -1,0 +1,9 @@
+{
+  "brand": "Wizphone",
+  "devices": [
+    {"model": "WIZ Arc 8", "codename": "Arc8", "name": "Arc8", "source": "google-play"},
+    {"model": "Slate 10", "codename": "Slate10", "name": "Slate10", "source": "google-play"},
+    {"model": "WP003", "codename": "WP003", "name": "WP003", "source": "google-play"},
+    {"model": "WP005", "codename": "WP005", "name": "WP005", "source": "google-play"}
+  ]
+}

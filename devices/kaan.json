@@ -1,0 +1,7 @@
+{
+  "brand": "KAAN",
+  "devices": [
+    {"model": "KAAN_A1", "codename": "KAAN_A1", "name": "A1", "source": "google-play"},
+    {"model": "KAAN_N2", "codename": "KAAN_N2", "name": "KAAN_N2", "source": "google-play"}
+  ]
+}

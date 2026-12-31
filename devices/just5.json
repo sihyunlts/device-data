@@ -1,0 +1,16 @@
+{
+  "brand": "Just5",
+  "devices": [
+    {"model": "CF8", "codename": "CF8", "name": "CF8", "source": "google-play"},
+    {"model": "COSMO_L707", "codename": "COSMO_L707", "name": "COSMO L707", "source": "google-play"},
+    {"model": "COSMO L808", "codename": "COSMO_L808", "name": "COSMO_L808", "source": "google-play"},
+    {"model": "FREEDOM C100", "codename": "FREEDOM_C100", "name": "FREEDOM C100", "source": "google-play"},
+    {"model": "FREEDOM C105", "codename": "FREEDOM_C105", "name": "FREEDOM C100", "source": "google-play"},
+    {"model": "FREEDOM_M303", "codename": "FREEDOM_M303", "name": "Freedom M303", "source": "google-play"},
+    {"model": "FREEDOM X1", "codename": "FREEDOM_X1", "name": "FREEDOM X1", "source": "google-play"},
+    {"model": "GINI_Tab_V7", "codename": "GINI_Tab_V7", "name": "GINI Tab V7", "source": "google-play"},
+    {"model": "Just5", "codename": "Konrow", "name": "Konrow", "source": "google-play"},
+    {"model": "M503", "codename": "M503", "name": "M503", "source": "google-play"},
+    {"model": "MD-02P", "codename": "MD-02P", "name": "Mode1 MD-02P", "source": "google-play"}
+  ]
+}

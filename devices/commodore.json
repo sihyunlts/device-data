@@ -1,0 +1,6 @@
+{
+  "brand": "Commodore",
+  "devices": [
+    {"model": "CTAB-MAX", "codename": "CTABMAX", "name": "CTABMAX_EEA", "source": "google-play"}
+  ]
+}

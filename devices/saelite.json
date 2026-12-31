@@ -1,0 +1,7 @@
+{
+  "brand": "SAELITE",
+  "devices": [
+    {"model": "MD1063B", "codename": "MD1063B", "name": "MD1063B", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "SAELITE", "source": "google-play"}
+  ]
+}

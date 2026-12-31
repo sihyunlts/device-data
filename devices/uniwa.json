@@ -1,0 +1,13 @@
+{
+  "brand": "UNIWA",
+  "devices": [
+    {"model": "K626", "codename": "K626", "name": "K626_EEA", "source": "google-play"},
+    {"model": "M101", "codename": "M101", "name": "M101", "source": "google-play"},
+    {"model": "UNIWA M101", "codename": "M101", "name": "M101", "source": "google-play"},
+    {"model": "W888", "codename": "UNIWA_W888", "name": "UNIWA W888", "source": "google-play"},
+    {"model": "UNIWA_F400", "codename": "UNIWA_F400", "name": "UNIWA_F400", "source": "google-play"},
+    {"model": "UNIWA_F400", "codename": "UNIWA_F400", "name": "UNIWA_F400_EEA", "source": "google-play"},
+    {"model": "UNIWA_W999", "codename": "UNIWA_W999", "name": "UNIWA_W999", "source": "google-play"},
+    {"model": "W555", "codename": "W555", "name": "W555", "source": "google-play"}
+  ]
+}

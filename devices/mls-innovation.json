@@ -1,0 +1,29 @@
+{
+  "brand": "MLS Innovation",
+  "devices": [
+    {"model": "iQ411M", "codename": "iQ411M", "name": "iQ411M", "source": "google-play"},
+    {"model": "iQ1060M", "codename": "iQ1060M", "name": "iQ1060M", "source": "google-play"},
+    {"model": "iQ1568", "codename": "iQ1568", "name": "iQ1568", "source": "google-play"},
+    {"model": "iQ1653", "codename": "iQ1653", "name": "iQ1653", "source": "google-play"},
+    {"model": "iQ8011", "codename": "iQ8011", "name": "iQ8011", "source": "google-play"},
+    {"model": "iQ8225", "codename": "iQ8225", "name": "iQ8225_EEA", "source": "google-play"},
+    {"model": "iQD10S", "codename": "iQD10S", "name": "iQD10S", "source": "google-play"},
+    {"model": "iQG550", "codename": "iQG550", "name": "iQG550", "source": "google-play"},
+    {"model": "iQL550", "codename": "iQL550", "name": "iQL550", "source": "google-play"},
+    {"model": "iQL626", "codename": "iQL626", "name": "iQL626", "source": "google-play"},
+    {"model": "iQM960L", "codename": "iQM960L", "name": "iQM960L", "source": "google-play"},
+    {"model": "iQM1518", "codename": "iQM1518", "name": "iQM1518", "source": "google-play"},
+    {"model": "iQME100", "codename": "iQME100", "name": "iQME100", "source": "google-play"},
+    {"model": "iQN700", "codename": "iQN700", "name": "iQN700", "source": "google-play"},
+    {"model": "iQS801", "codename": "iQS801", "name": "iQS801", "source": "google-play"},
+    {"model": "iQS805", "codename": "iQS805", "name": "IQS805", "source": "google-play"},
+    {"model": "iQS1001", "codename": "iQS1001", "name": "iQS1001", "source": "google-play"},
+    {"model": "iQT610", "codename": "iQT610", "name": "iQT610", "source": "google-play"},
+    {"model": "iQT1161", "codename": "iQT1161", "name": "iQT1161", "source": "google-play"},
+    {"model": "iQW511T", "codename": "iQW511T", "name": "iQW511T", "source": "google-play"},
+    {"model": "iQW570", "codename": "iQW570", "name": "IQW570", "source": "google-play"},
+    {"model": "iQW608", "codename": "iQW608", "name": "iQW608", "source": "google-play"},
+    {"model": "iQW626", "codename": "iQW626", "name": "iQW626", "source": "google-play"},
+    {"model": "iQE200", "codename": "iQE200", "name": "PTB7QSG_3G", "source": "google-play"}
+  ]
+}

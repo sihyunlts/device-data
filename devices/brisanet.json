@@ -1,0 +1,6 @@
+{
+  "brand": "Brisanet",
+  "devices": [
+    {"model": "IMTM4000RA", "codename": "IMTM4000RA", "name": "brisaboxTV", "source": "google-play"}
+  ]
+}

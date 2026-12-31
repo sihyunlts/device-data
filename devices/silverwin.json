@@ -1,0 +1,8 @@
+{
+  "brand": "SILVERWIN",
+  "devices": [
+    {"model": "SWA8E2", "codename": "SWA8E2", "name": "SWA8E2", "source": "google-play"},
+    {"model": "SWA8F1K", "codename": "SWA8F1K", "name": "SWA8F1K", "source": "google-play"},
+    {"model": "SWA10E5LTE", "codename": "SWA10E5LTE", "name": "SWA10E5LTE", "source": "google-play"}
+  ]
+}

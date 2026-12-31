@@ -1,0 +1,6 @@
+{
+  "brand": "RAINBOX",
+  "devices": [
+    {"model": "K90", "codename": "K90", "name": "K90", "source": "google-play"}
+  ]
+}

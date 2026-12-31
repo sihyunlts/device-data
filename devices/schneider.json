@@ -1,0 +1,16 @@
+{
+  "brand": "SCHNEIDER",
+  "devices": [
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "Schneider 2K Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "Schneider 2K Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "SCHNEIDER AndroidTV", "codename": "barking", "name": "GMS55A1G", "source": "google-play"},
+    {"model": "SCHNEIDER 2K Android TV", "codename": "komagome", "name": "SCHNEIDER", "source": "google-play"},
+    {"model": "SCHNEIDER 4K Android TV", "codename": "bangbae", "name": "SCHNEIDER", "source": "google-play"},
+    {"model": "SCHNEIDER AndroidTV", "codename": "beaudry", "name": "SCHNEIDER AndroidTV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT DZ", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "Wave 3", "codename": "Wave_3", "name": "Wave 3", "source": "google-play"}
+  ]
+}

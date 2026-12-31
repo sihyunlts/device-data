@@ -1,0 +1,6 @@
+{
+  "brand": "JTYPDA",
+  "devices": [
+    {"model": "X20L", "codename": "X20L", "name": "X20L", "source": "google-play"}
+  ]
+}

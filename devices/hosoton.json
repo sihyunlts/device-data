@@ -1,0 +1,7 @@
+{
+  "brand": "Hosoton",
+  "devices": [
+    {"model": "H101", "codename": "H101", "name": "H101_EEA", "source": "google-play"},
+    {"model": "H-H101_EEA", "codename": "H-H101_EEA", "name": "H-H101_EEA", "source": "google-play"}
+  ]
+}

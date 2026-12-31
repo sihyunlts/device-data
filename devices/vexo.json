@@ -1,0 +1,6 @@
+{
+  "brand": "VEXO",
+  "devices": [
+    {"model": "VEXO_X1PRO", "codename": "rk3588_t", "name": "VEXO_SMART_INTERACTIVE_PANEL", "source": "google-play"}
+  ]
+}

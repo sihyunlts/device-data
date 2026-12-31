@@ -1,0 +1,9 @@
+{
+  "brand": "kozen",
+  "devices": [
+    {"model": "D1", "codename": "D1", "name": "D1", "source": "google-play"},
+    {"model": "D8", "codename": "D8", "name": "D8", "source": "google-play"},
+    {"model": "P18", "codename": "P18", "name": "P18", "source": "google-play"},
+    {"model": "T5", "codename": "T05", "name": "T5", "source": "google-play"}
+  ]
+}

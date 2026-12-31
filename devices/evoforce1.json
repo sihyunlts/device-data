@@ -1,0 +1,25 @@
+{
+  "brand": "EVOFORCE1",
+  "devices": [
+    {"model": "FRC1-ABB", "codename": "SEI800ABB", "name": "FRC1-ABB", "source": "google-play"},
+    {"model": "FRC1-Armstrong", "codename": "SEI800AS", "name": "FRC1-Armstrong", "source": "google-play"},
+    {"model": "FRC1-BlueRidge", "codename": "SEI800BR", "name": "FRC1-BlueRidge", "source": "google-play"},
+    {"model": "FRC1-BlueStream", "codename": "SEI800BS", "name": "FRC1-BlueStream", "source": "google-play"},
+    {"model": "FRC1-CableCo", "codename": "SEI800TV", "name": "FRC1-CableCo", "source": "google-play"},
+    {"model": "FRC1-CBT", "codename": "SEI800CB", "name": "FRC1-CBT", "source": "google-play"},
+    {"model": "FRC1-Eastlink", "codename": "SEI800ESTL", "name": "FRC1-Eastlink", "source": "google-play"},
+    {"model": "FRC1-ESTL", "codename": "SEI800ESTL", "name": "FRC1-Eastlink", "source": "google-play"},
+    {"model": "FRC1-BlueRidge", "codename": "SEI800MDCOM", "name": "FRC1-MDCOM", "source": "google-play"},
+    {"model": "FRC1-MDCOM", "codename": "SEI800MDCOM", "name": "FRC1-MDCOM", "source": "google-play"},
+    {"model": "FRC1-Midco", "codename": "SEI800MC", "name": "FRC1-Midco", "source": "google-play"},
+    {"model": "FRC1-MOBI", "codename": "SEI800MOBI", "name": "FRC1-MOBI", "source": "google-play"},
+    {"model": "FRC1-RCN", "codename": "SEI800RCN", "name": "FRC1-RCN", "source": "google-play"},
+    {"model": "FRC1-SECV", "codename": "SEI800SECV", "name": "FRC1-SECV", "source": "google-play"},
+    {"model": "FRC1-SHENTEL", "codename": "SEI800MOBI", "name": "FRC1-SHENTEL", "source": "google-play"},
+    {"model": "FRC1-TDS", "codename": "SEI800TDS", "name": "FRC1-TDS", "source": "google-play"},
+    {"model": "FRC1-MOBI", "codename": "SEI800MOBI", "name": "MOBI-Buckeye", "source": "google-play"},
+    {"model": "MOBI-Buckeye", "codename": "SEI800MOBI", "name": "MOBI-Buckeye", "source": "google-play"},
+    {"model": "FRC1-MOBI", "codename": "SEI800MOBI", "name": "MOBI-SECTV", "source": "google-play"},
+    {"model": "MOBI-SECTV", "codename": "SEI800MOBI", "name": "MOBI-SECTV", "source": "google-play"}
+  ]
+}

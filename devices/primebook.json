@@ -1,0 +1,8 @@
+{
+  "brand": "Primebook",
+  "devices": [
+    {"model": "Primebook Duo Pro", "codename": "PB1310", "name": "PB1310", "source": "google-play"},
+    {"model": "Primebook Duo Max", "codename": "PB1380", "name": "PB1380", "source": "google-play"},
+    {"model": "Primebook Duo Max", "codename": "PB1380", "name": "PB1380_US", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Vcivik",
+  "devices": [
+    {"model": "K11Pro", "codename": "K11Pro", "name": "K11Pro", "source": "google-play"},
+    {"model": "KT156MAX", "codename": "KT156MAX", "name": "KT156MAX", "source": "google-play"}
+  ]
+}

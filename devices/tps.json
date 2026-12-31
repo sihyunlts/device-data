@@ -1,0 +1,15 @@
+{
+  "brand": "TPS",
+  "devices": [
+    {"model": "ALTAB08", "codename": "ALTAB08", "name": "ALTAB08", "source": "google-play"},
+    {"model": "K1091F", "codename": "K1091F", "name": "K1091F", "source": "google-play"},
+    {"model": "KF7", "codename": "KF7", "name": "KF7", "source": "google-play"},
+    {"model": "MTC_982O", "codename": "MTC_982O", "name": "MTC 982o", "source": "google-play"},
+    {"model": "S10-9863", "codename": "S10-9863", "name": "S10-9863", "source": "google-play"},
+    {"model": "BT-S50", "codename": "S50", "name": "S50", "source": "google-play"},
+    {"model": "SMART Sprint", "codename": "SMARTSprint", "name": "SMART Sprint", "source": "google-play"},
+    {"model": "A101", "codename": "A101", "name": "SZTPS", "source": "google-play"},
+    {"model": "P98", "codename": "A101", "name": "SZTPS", "source": "google-play"},
+    {"model": "TPS-SC10", "codename": "TPS-SC10", "name": "TPS-SC10", "source": "google-play"}
+  ]
+}

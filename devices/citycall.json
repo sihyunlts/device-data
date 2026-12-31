@@ -1,0 +1,10 @@
+{
+  "brand": "Citycall",
+  "devices": [
+    {"model": "Life Lite 4G", "codename": "KL5011C", "name": "Life Lite 4G", "source": "google-play"},
+    {"model": "Life Power 9", "codename": "Life_Power_9", "name": "Life Power 9", "source": "google-play"},
+    {"model": "Life 10 Pro", "codename": "Life_10_Pro", "name": "Life_10_Pro", "source": "google-play"},
+    {"model": "Life Pro 7", "codename": "Life_Pro_7", "name": "Life_Pro_7", "source": "google-play"},
+    {"model": "SS5007C", "codename": "SS5007C", "name": "SS5007C", "source": "google-play"}
+  ]
+}

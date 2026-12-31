@@ -1,0 +1,6 @@
+{
+  "brand": "BLUESTAR",
+  "devices": [
+    {"model": "B850J", "codename": "B850J", "name": "B850J", "source": "google-play"}
+  ]
+}

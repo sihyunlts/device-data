@@ -1,0 +1,7 @@
+{
+  "brand": "Wistron",
+  "devices": [
+    {"model": "DW-21(A)", "codename": "DA-21", "name": "DW-21(A)", "source": "google-play"},
+    {"model": "W1011A", "codename": "w1011a", "name": "W1011A", "source": "google-play"}
+  ]
+}

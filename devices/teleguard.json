@@ -1,0 +1,6 @@
+{
+  "brand": "Teleguard",
+  "devices": [
+    {"model": "TF_GZ5100", "codename": "TF_GZ5100", "name": "TF_GZ5100", "source": "google-play"}
+  ]
+}

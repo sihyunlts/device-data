@@ -1,0 +1,6 @@
+{
+  "brand": "ModeEarnPhone",
+  "devices": [
+    {"model": "MEP2Q421G", "codename": "MEP2", "name": "MEP2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "PateplayLab",
+  "devices": [
+    {"model": "PatePhone 01", "codename": "PatePhone01", "name": "PatePhone_01_EEA", "source": "google-play"}
+  ]
+}

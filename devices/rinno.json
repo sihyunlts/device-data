@@ -1,0 +1,10 @@
+{
+  "brand": "Rinno",
+  "devices": [
+    {"model": "K27p", "codename": "K27p", "name": "K27p", "source": "google-play"},
+    {"model": "R455", "codename": "R455", "name": "R455", "source": "google-play"},
+    {"model": "R505", "codename": "Rinno_R505", "name": "R505", "source": "google-play"},
+    {"model": "R520", "codename": "R520", "name": "R520", "source": "google-play"},
+    {"model": "R550", "codename": "R550", "name": "R550", "source": "google-play"}
+  ]
+}

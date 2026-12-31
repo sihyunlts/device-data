@@ -1,0 +1,6 @@
+{
+  "brand": "Harman TV",
+  "devices": [
+    {"model": "JBL LINK BAR", "codename": "atom", "name": "JBL link bar", "source": "google-play"}
+  ]
+}

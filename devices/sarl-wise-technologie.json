@@ -1,0 +1,8 @@
+{
+  "brand": "SARL WISE TECHNOLOGIE",
+  "devices": [
+    {"model": "P1+", "codename": "P1_Plus", "name": "P1_Plus", "source": "google-play"},
+    {"model": "Wise_Tab", "codename": "Wise_Tab", "name": "Wise_Tab", "source": "google-play"},
+    {"model": "Wise Tech Wifi", "codename": "Wise_Tech_Wifi", "name": "Wise_Tech_Wifi", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "BOE",
+  "devices": [
+    {"model": "Smart TV", "codename": "auber", "name": "Smart TV", "source": "google-play"}
+  ]
+}

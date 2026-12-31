@@ -1,0 +1,7 @@
+{
+  "brand": "Phoenix Note",
+  "devices": [
+    {"model": "M701A", "codename": "M701A", "name": "M701A", "source": "google-play"},
+    {"model": "PPS2022-P156", "codename": "PPS2022-P156", "name": "PPS2022-P156", "source": "google-play"}
+  ]
+}

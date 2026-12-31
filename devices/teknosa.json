@@ -1,0 +1,6 @@
+{
+  "brand": "Teknosa",
+  "devices": [
+    {"model": "Preo_P2", "codename": "Preo_P2", "name": "Preo P2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Funkwerk",
+  "devices": [
+    {"model": "focX2", "codename": "focX2", "name": "focX2", "source": "google-play"},
+    {"model": "focX2_Row", "codename": "focX2", "name": "focX2_Row", "source": "google-play"}
+  ]
+}

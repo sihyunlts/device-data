@@ -1,0 +1,21 @@
+{
+  "brand": "Ginzzu",
+  "devices": [
+    {"model": "GT-1015", "codename": "GT-1015", "name": "GT-1015", "source": "google-play"},
+    {"model": "GT-1045", "codename": "GT-1045", "name": "GT-1045", "source": "google-play"},
+    {"model": "Ginzzu GT-1050", "codename": "GT-1050", "name": "GT-1050", "source": "google-play"},
+    {"model": "GT-7100", "codename": "GT-7100", "name": "GT-7100", "source": "google-play"},
+    {"model": "Ginzzu GT-7115", "codename": "GT-7115", "name": "GT-7115", "source": "google-play"},
+    {"model": "GT-7205", "codename": "GT-7205", "name": "GT-7205", "source": "google-play"},
+    {"model": "Ginzzu GT-7210", "codename": "GT-7210", "name": "GT-7210", "source": "google-play"},
+    {"model": "GT-8105", "codename": "GT-8105", "name": "GT-8105", "source": "google-play"},
+    {"model": "Ginzzu GT-8110", "codename": "GT-8110", "name": "GT-8110", "source": "google-play"},
+    {"model": "RS8501", "codename": "RS8501", "name": "RS8501", "source": "google-play"},
+    {"model": "RS8502", "codename": "RS8502", "name": "RS8502", "source": "google-play"},
+    {"model": "RS9602", "codename": "RS9602", "name": "RS9602", "source": "google-play"},
+    {"model": "S5002", "codename": "S5002", "name": "S5002", "source": "google-play"},
+    {"model": "S5021", "codename": "S5021", "name": "S5021", "source": "google-play"},
+    {"model": "S5230", "codename": "S5230", "name": "S5230", "source": "google-play"},
+    {"model": "SMART Race 4G", "codename": "x2605b_fm45_mtc", "name": "SMART Race 4G", "source": "google-play"}
+  ]
+}

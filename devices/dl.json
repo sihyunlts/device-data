@@ -1,0 +1,26 @@
+{
+  "brand": "DL",
+  "devices": [
+    {"model": "Tablet DL 3406", "codename": "G02DL", "name": "3406", "source": "google-play"},
+    {"model": "Tablet DL 3420", "codename": "Tablet_DL_3420", "name": "3420", "source": "google-play"},
+    {"model": "Tablet_DL_3420", "codename": "Tablet_DL_3420", "name": "3420", "source": "google-play"},
+    {"model": "Tablet_DL_3903", "codename": "Tablet_DL_3903", "name": "3903", "source": "google-play"},
+    {"model": "Tablet_DL_3721", "codename": "Tablet_DL_3721", "name": "Creative Kids", "source": "google-play"},
+    {"model": "Tablet_DL_3725", "codename": "Tablet_DL_3725", "name": "Creative kids", "source": "google-play"},
+    {"model": "Tablet_DL_3723", "codename": "Tablet_DL_3723", "name": "Creative Tab", "source": "google-play"},
+    {"model": "Tablet_DL_3920", "codename": "Tablet_DL_3920", "name": "DL3920", "source": "google-play"},
+    {"model": "Smartphone DL Horizon H8", "codename": "DL_Horizon_H8", "name": "Horizon H8", "source": "google-play"},
+    {"model": "Tablet_DL_4010", "codename": "Tablet_DL_4010", "name": "Horizon Tab T10", "source": "google-play"},
+    {"model": "Tablet_DL_3910", "codename": "Tablet_DL_3910", "name": "i-Player_KIDS", "source": "google-play"},
+    {"model": "Tablet_DL_2810", "codename": "Tablet_DL_2810", "name": "Mobi Tab", "source": "google-play"},
+    {"model": "Tablet_DL_2811", "codename": "Tablet_DL_2811", "name": "Mobi Tab", "source": "google-play"},
+    {"model": "Tablet_DL_3722", "codename": "Tablet_DL_3722", "name": "Sabichões", "source": "google-play"},
+    {"model": "DL_Horizon_Selfie", "codename": "DL_Horizon_Selfie", "name": "Smartphone DL Horizon Selfie", "source": "google-play"},
+    {"model": "Tablet_DL_2820", "codename": "Tablet_DL_2820", "name": "TabFácil", "source": "google-play"},
+    {"model": "Tablet DL 3411", "codename": "TabKids_Plus", "name": "TabKids Plus", "source": "google-play"},
+    {"model": "Tablet_DL_3724", "codename": "Tablet_DL_3724", "name": "Tablet_DL_3724", "source": "google-play"},
+    {"model": "Tablet DL 3421", "codename": "Tablet_DL_3421", "name": "TabPhone 710 pro", "source": "google-play"},
+    {"model": "Tablet DL 3410", "codename": "X_Quad_Pro", "name": "X_Quad_Pro", "source": "google-play"},
+    {"model": "Smartphone_YZU_DS53", "codename": "Smartphone_YZU_DS53", "name": "YZU_DS53", "source": "google-play"}
+  ]
+}

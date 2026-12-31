@@ -1,0 +1,8 @@
+{
+  "brand": "Qlink",
+  "devices": [
+    {"model": "Scepter8", "codename": "Scepter8", "name": "scepter8", "source": "google-play"},
+    {"model": "Scepter 8 Tablet", "codename": "Scepter8_tablet", "name": "Scepter 8 Tablet", "source": "google-play"},
+    {"model": "Scepter 8 Tablet", "codename": "Scepter_8", "name": "Scepter_8", "source": "google-play"}
+  ]
+}

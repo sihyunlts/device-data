@@ -1,0 +1,6 @@
+{
+  "brand": "KOOLMAAX",
+  "devices": [
+    {"model": "GEMINI", "codename": "GEMINI", "name": "GEMINI", "source": "google-play"}
+  ]
+}

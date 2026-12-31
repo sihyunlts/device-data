@@ -1,0 +1,7 @@
+{
+  "brand": "OVERTECH",
+  "devices": [
+    {"model": "OX7A", "codename": "OX7A", "name": "OX7A", "source": "google-play"},
+    {"model": "OX7S", "codename": "OX7S", "name": "OX7S", "source": "google-play"}
+  ]
+}

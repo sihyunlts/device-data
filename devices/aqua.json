@@ -1,0 +1,20 @@
+{
+  "brand": "Aqua",
+  "devices": [
+    {"model": "AQUA Android TV 2K", "codename": "nippori", "name": "APAC", "source": "google-play"},
+    {"model": "AQUA Android TV", "codename": "hanyang", "name": "AQUA android TV", "source": "google-play"},
+    {"model": "AQUA Android TV DVB", "codename": "dupont", "name": "AQUA Android TV DVB", "source": "google-play"},
+    {"model": "AQUA Android TV DVB2K", "codename": "broadway", "name": "AQUA Android TV DVB2K", "source": "google-play"},
+    {"model": "AQUA Android TV FF Pro", "codename": "daan", "name": "AQUA Android TV FF Pro", "source": "google-play"},
+    {"model": "AQUA MatrixTV AE", "codename": "irvine", "name": "AQUA MatrixTV AE", "source": "google-play"},
+    {"model": "AQUA MatrixTV BE", "codename": "jordan", "name": "AQUA MatrixTV BE", "source": "google-play"},
+    {"model": "AQUA MatrixTV CE", "codename": "deto", "name": "AQUA MatrixTV CE", "source": "google-play"},
+    {"model": "AQUA MatrixTV DE", "codename": "omonia", "name": "AQUA MatrixTV DE", "source": "google-play"},
+    {"model": "AQUA MatrixTV EE", "codename": "omonia", "name": "AQUA MatrixTV EE", "source": "google-play"},
+    {"model": "AQUA MatrixTV FE", "codename": "burrard", "name": "AQUA MatrixTV FE", "source": "google-play"},
+    {"model": "AQUA MatrixTV GE", "codename": "haeundae", "name": "AQUA MatrixTV GE", "source": "google-play"},
+    {"model": "AQUA MatrixTV GE1", "codename": "haeundae", "name": "AQUA MatrixTV GE1", "source": "google-play"},
+    {"model": "AQUA MatrixTV HE", "codename": "monastiraki", "name": "AQUA MatrixTV HE", "source": "google-play"},
+    {"model": "S1 Jazz", "codename": "S1_Jazz", "name": "S1 Jazz", "source": "google-play"}
+  ]
+}

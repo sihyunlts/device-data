@@ -1,0 +1,16 @@
+{
+  "brand": "StarMobile",
+  "devices": [
+    {"model": "Mobiistar Zumbo J2", "codename": "Mobiistar_Zumbo_J2", "name": "Mobiistar_Zumbo_J2", "source": "google-play"},
+    {"model": "PLAY Click LTE", "codename": "PLAY_Click_LTE", "name": "PLAY Click LTE", "source": "google-play"},
+    {"model": "Starmobile PLAY GO", "codename": "PLAY_GO", "name": "Play Go", "source": "google-play"},
+    {"model": "UP_Groove", "codename": "UP_Groove", "name": "UP Groove", "source": "google-play"},
+    {"model": "UP Prime", "codename": "UP_Prime", "name": "UP Prime", "source": "google-play"},
+    {"model": "UP_Selfie", "codename": "UP_Selfie", "name": "UP Selfie", "source": "google-play"},
+    {"model": "UP_Xtreme", "codename": "UP_Xtreme", "name": "UP Xtreme", "source": "google-play"},
+    {"model": "UP Octa", "codename": "UP_Octa", "name": "up_octa", "source": "google-play"},
+    {"model": "UP_XL", "codename": "UP_XL", "name": "UP_XL", "source": "google-play"},
+    {"model": "Y11", "codename": "Y11", "name": "Y11", "source": "google-play"},
+    {"model": "Y15", "codename": "Y15", "name": "Y15", "source": "google-play"}
+  ]
+}

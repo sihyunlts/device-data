@@ -1,0 +1,16 @@
+{
+  "brand": "K-Touch",
+  "devices": [
+    {"model": "W808", "codename": "whistler", "name": "", "source": "google-play"},
+    {"model": "K-Touch K3", "codename": "K3", "name": "K3", "source": "google-play"},
+    {"model": "K-Touch 920", "codename": "KTOUCH920", "name": "K-Touch920", "source": "google-play"},
+    {"model": "L5", "codename": "L5", "name": "L5", "source": "google-play"},
+    {"model": "K-Touch L930i", "codename": "L930i", "name": "L930i", "source": "google-play"},
+    {"model": "K-Touch M2s", "codename": "M2s", "name": "M2s", "source": "google-play"},
+    {"model": "Pace 2", "codename": "Pace_2", "name": "Pace 2", "source": "google-play"},
+    {"model": "Pace 2 Lite", "codename": "Pace_2_Lite", "name": "Pace 2 Lite", "source": "google-play"},
+    {"model": "S5", "codename": "S5", "name": "S5", "source": "google-play"},
+    {"model": "S6", "codename": "S6", "name": "S6", "source": "google-play"},
+    {"model": "K-Touch Tou ch 2c", "codename": "Touch2c", "name": "Touch 2C", "source": "google-play"}
+  ]
+}

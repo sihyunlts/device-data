@@ -1,0 +1,7 @@
+{
+  "brand": "TOKECY",
+  "devices": [
+    {"model": "T847", "codename": "T847", "name": "T847", "source": "google-play"},
+    {"model": "T847_EEA", "codename": "T847_EEA", "name": "T847_EEA", "source": "google-play"}
+  ]
+}

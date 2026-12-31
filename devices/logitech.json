@@ -1,0 +1,7 @@
+{
+  "brand": "Logitech",
+  "devices": [
+    {"model": "GR0006", "codename": "GR0006", "name": "GR0006", "source": "google-play"},
+    {"model": "Revue", "codename": "ka", "name": "Revue", "source": "google-play"}
+  ]
+}

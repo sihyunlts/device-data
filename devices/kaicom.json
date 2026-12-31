@@ -1,0 +1,10 @@
+{
+  "brand": "Kaicom",
+  "devices": [
+    {"model": "H702", "codename": "H702", "name": "H702", "source": "google-play"},
+    {"model": "K7-40", "codename": "K7-40", "name": "K7-40", "source": "google-play"},
+    {"model": "K901", "codename": "K901", "name": "K901", "source": "google-play"},
+    {"model": "K901", "codename": "K901_2", "name": "K901", "source": "google-play"},
+    {"model": "W660", "codename": "W660", "name": "KAICOM W660", "source": "google-play"}
+  ]
+}

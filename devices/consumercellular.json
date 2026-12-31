@@ -1,0 +1,9 @@
+{
+  "brand": "ConsumerCellular",
+  "devices": [
+    {"model": "SN512CC", "codename": "SN512CC", "name": "IRIS Connect 2", "source": "google-play"},
+    {"model": "PN500CC", "codename": "PN500CC", "name": "IRIS Tab", "source": "google-play"},
+    {"model": "SN512CC", "codename": "SN512CC", "name": "IRlS Connect 2", "source": "google-play"},
+    {"model": "SN512CCM", "codename": "SN512CC", "name": "SpeakEasy Smart", "source": "google-play"}
+  ]
+}

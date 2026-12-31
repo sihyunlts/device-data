@@ -1,0 +1,14 @@
+{
+  "brand": "Custom",
+  "devices": [
+    {"model": "Ares", "codename": "Ares", "name": "Ares", "source": "google-play"},
+    {"model": "CUSTOM_G700", "codename": "CUSTOM_G700", "name": "CUSTOM_G700", "source": "google-play"},
+    {"model": "K-Ranger", "codename": "K-Ranger", "name": "K-Ranger", "source": "google-play"},
+    {"model": "K-Ranger_ROW", "codename": "K-Ranger", "name": "K-Ranger", "source": "google-play"},
+    {"model": "K-Ranger_RU", "codename": "K-Ranger", "name": "K-Ranger", "source": "google-play"},
+    {"model": "P-Ranger", "codename": "P-Ranger", "name": "P-Ranger", "source": "google-play"},
+    {"model": "P-Ranger", "codename": "P_Ranger", "name": "P-Ranger", "source": "google-play"},
+    {"model": "P-Ranger_ROW", "codename": "P-Ranger", "name": "P-Ranger", "source": "google-play"},
+    {"model": "P-Ranger_RU", "codename": "P-Ranger", "name": "P-Ranger", "source": "google-play"}
+  ]
+}

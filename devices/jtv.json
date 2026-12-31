@@ -1,0 +1,7 @@
+{
+  "brand": "JTV",
+  "devices": [
+    {"model": "JTV Google TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "JTV Google TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"}
+  ]
+}

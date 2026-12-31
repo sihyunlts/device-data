@@ -1,0 +1,6 @@
+{
+  "brand": "viwoods",
+  "devices": [
+    {"model": "T18A", "codename": "T18A", "name": "T18A", "source": "google-play"}
+  ]
+}

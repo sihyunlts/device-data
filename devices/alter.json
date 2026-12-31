@@ -1,0 +1,6 @@
+{
+  "brand": "alter",
+  "devices": [
+    {"model": "MIG", "codename": "MIG", "name": "MIG", "source": "google-play"}
+  ]
+}

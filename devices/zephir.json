@@ -1,0 +1,16 @@
+{
+  "brand": "Zephir",
+  "devices": [
+    {"model": "Zephir 2K Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "Zephir 2K Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "Zephir 4K Android TV", "codename": "guandu", "name": "Italy", "source": "google-play"},
+    {"model": "Zephir FHD Android TV", "codename": "tamachi", "name": "Italy", "source": "google-play"},
+    {"model": "Zephir UHD Android TV", "codename": "yeongdeungpo", "name": "Italy", "source": "google-play"},
+    {"model": "Zephir 2K Android TV", "codename": "komagome", "name": "Zephir", "source": "google-play"},
+    {"model": "ZEPHIR 2K Android TV", "codename": "stanford", "name": "ZEPHIR", "source": "google-play"},
+    {"model": "Zephir 4K Android TV", "codename": "bangbae", "name": "Zephir", "source": "google-play"},
+    {"model": "ZEPHIR 4K Android TV", "codename": "zhongshan", "name": "ZEPHIR", "source": "google-play"},
+    {"model": "ZEPHIR Android TV 2K", "codename": "nippori", "name": "Zephir 2K android TV", "source": "google-play"},
+    {"model": "ZEPHIR Android TV", "codename": "hanyang", "name": "Zephir android TV", "source": "google-play"}
+  ]
+}

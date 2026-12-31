@@ -1,0 +1,7 @@
+{
+  "brand": "fiscat",
+  "devices": [
+    {"model": "fap5_rk76", "codename": "fap5_rk76", "name": "fap5_rk76", "source": "google-play"},
+    {"model": "fap6_rk76", "codename": "fap6_rk76", "name": "fap6_rk76", "source": "google-play"}
+  ]
+}

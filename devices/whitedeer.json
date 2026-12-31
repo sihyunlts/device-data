@@ -1,0 +1,28 @@
+{
+  "brand": "Whitedeer",
+  "devices": [
+    {"model": "G13", "codename": "G13", "name": "G13", "source": "google-play"},
+    {"model": "G13", "codename": "G13", "name": "G13_EEA", "source": "google-play"},
+    {"model": "G13A", "codename": "G13A", "name": "G13A", "source": "google-play"},
+    {"model": "G13A", "codename": "G13A", "name": "G13A_EEA", "source": "google-play"},
+    {"model": "G13L", "codename": "G13L", "name": "G13L", "source": "google-play"},
+    {"model": "G13L", "codename": "G13L", "name": "G13L_EEA", "source": "google-play"},
+    {"model": "K7", "codename": "K7", "name": "K7", "source": "google-play"},
+    {"model": "K7", "codename": "K7", "name": "K7_EEA", "source": "google-play"},
+    {"model": "KT1028", "codename": "KT1028", "name": "KT1028", "source": "google-play"},
+    {"model": "KT1028", "codename": "KT1028", "name": "KT1028_EEA", "source": "google-play"},
+    {"model": "KT1028", "codename": "KT1028", "name": "KT1028A", "source": "google-play"},
+    {"model": "KT1028", "codename": "KT1028", "name": "KT1028A_EEA", "source": "google-play"},
+    {"model": "X7L", "codename": "X7L", "name": "X7", "source": "google-play"},
+    {"model": "X7L", "codename": "X7L", "name": "X7_EEA", "source": "google-play"},
+    {"model": "X7K", "codename": "X7K", "name": "X7K_E", "source": "google-play"},
+    {"model": "X7K", "codename": "X7K", "name": "X7K_G", "source": "google-play"},
+    {"model": "X7K", "codename": "X7K", "name": "X7K_U", "source": "google-play"},
+    {"model": "X7T", "codename": "X7T", "name": "X7T_E", "source": "google-play"},
+    {"model": "X7T", "codename": "X7T", "name": "X7T_G", "source": "google-play"},
+    {"model": "X7T", "codename": "X7T", "name": "X7T_US", "source": "google-play"},
+    {"model": "X13L", "codename": "X13L", "name": "X13L_EEA", "source": "google-play"},
+    {"model": "X13L", "codename": "X13L", "name": "X13LG", "source": "google-play"},
+    {"model": "X13L", "codename": "X13L", "name": "X13LU", "source": "google-play"}
+  ]
+}

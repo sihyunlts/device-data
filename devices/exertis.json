@@ -1,0 +1,7 @@
+{
+  "brand": "Exertis",
+  "devices": [
+    {"model": "7GW", "codename": "7GW", "name": "7GW_eea", "source": "google-play"},
+    {"model": "SMB-H8009", "codename": "SMB-H8009", "name": "SMB-H8009", "source": "google-play"}
+  ]
+}

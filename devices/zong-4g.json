@@ -1,0 +1,7 @@
+{
+  "brand": "Zong 4G",
+  "devices": [
+    {"model": "Z1", "codename": "Z1", "name": "Z1", "source": "google-play"},
+    {"model": "Z2", "codename": "Z2", "name": "Z2", "source": "google-play"}
+  ]
+}

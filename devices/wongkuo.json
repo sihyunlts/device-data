@@ -1,0 +1,7 @@
+{
+  "brand": "WONGKUO",
+  "devices": [
+    {"model": "T10", "codename": "T10", "name": "T10", "source": "google-play"},
+    {"model": "T20", "codename": "T20", "name": "T20", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "MPman",
+  "devices": [
+    {"model": "MPDC706", "codename": "MPDC706", "name": "MPDC706", "source": "google-play"},
+    {"model": "MPDC1006", "codename": "MPDC1006", "name": "MPDC1006", "source": "google-play"}
+  ]
+}

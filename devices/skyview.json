@@ -1,0 +1,8 @@
+{
+  "brand": "Skyview",
+  "devices": [
+    {"model": "SKYVIEW Android TV", "codename": "tamachi", "name": "KENYA", "source": "google-play"},
+    {"model": "SKYVIEW Android TV", "codename": "yeongdeungpo", "name": "KENYA", "source": "google-play"},
+    {"model": "M5", "codename": "M5", "name": "M5", "source": "google-play"}
+  ]
+}

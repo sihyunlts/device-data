@@ -1,0 +1,7 @@
+{
+  "brand": "Extrem",
+  "devices": [
+    {"model": "Infinity", "codename": "Infinity", "name": "Infinity", "source": "google-play"},
+    {"model": "ROCK_X11", "codename": "ROCK_X11", "name": "Rock_X11", "source": "google-play"}
+  ]
+}

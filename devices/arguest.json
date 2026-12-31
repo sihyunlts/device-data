@@ -1,0 +1,7 @@
+{
+  "brand": "ARGUEST",
+  "devices": [
+    {"model": "Arguest Android TV", "codename": "millbrae", "name": "Arguest Android TV", "source": "google-play"},
+    {"model": "Arguest Android UHD TV", "codename": "kunyang", "name": "Arguest Android UHD TV", "source": "google-play"}
+  ]
+}

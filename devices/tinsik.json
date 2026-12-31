@@ -1,0 +1,6 @@
+{
+  "brand": "TINSIK",
+  "devices": [
+    {"model": "A19 Plus", "codename": "A19_Plus", "name": "A19_Plus", "source": "google-play"}
+  ]
+}

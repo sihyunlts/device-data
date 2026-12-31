@@ -1,0 +1,6 @@
+{
+  "brand": "Zilo",
+  "devices": [
+    {"model": "Zilo", "codename": "Zilo", "name": "Zilo", "source": "google-play"}
+  ]
+}

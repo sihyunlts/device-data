@@ -1,0 +1,6 @@
+{
+  "brand": "YSFPHONE",
+  "devices": [
+    {"model": "Rugged_tablet", "codename": "Rugged_tablet", "name": "Rugged tablet", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Mobile Initiative",
+  "devices": [
+    {"model": "ETHOS", "codename": "ETHOS", "name": "ETHOS", "source": "google-play"}
+  ]
+}

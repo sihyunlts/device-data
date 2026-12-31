@@ -1,0 +1,17 @@
+{
+  "brand": "Digicel",
+  "devices": [
+    {"model": "Digi_K1", "codename": "Digi_K1", "name": "Digi K1", "source": "google-play"},
+    {"model": "DL4", "codename": "DL4_2022", "name": "Digicel DL4", "source": "google-play"},
+    {"model": "DL3", "codename": "DL3", "name": "DL3", "source": "google-play"},
+    {"model": "DL3_3G", "codename": "DL3_3G", "name": "DL3_3G", "source": "google-play"},
+    {"model": "DL3Plus", "codename": "DL3Plus", "name": "DL3Plus", "source": "google-play"},
+    {"model": "DL3PlusPro", "codename": "DL3Plus", "name": "DL3Plus", "source": "google-play"},
+    {"model": "DL3PlusPro", "codename": "DL3PlusPro", "name": "DL3PlusPro", "source": "google-play"},
+    {"model": "DL4 Plus", "codename": "DL4_Plus", "name": "DL4_Plus", "source": "google-play"},
+    {"model": "DL4s-TC", "codename": "DL4s_TC", "name": "DL4s_TC", "source": "google-play"},
+    {"model": "DL5 Pro", "codename": "DL5_Pro", "name": "DL5_Pro", "source": "google-play"},
+    {"model": "DL501", "codename": "DL501", "name": "DL501", "source": "google-play"},
+    {"model": "GO Onyx", "codename": "GO_Onyx", "name": "GO Onyx", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "brand": "IMO(In My Opinion)",
+  "devices": [
+    {"model": "IMO Q", "codename": "IMO_Q", "name": "IMO Q", "source": "google-play"},
+    {"model": "IMO Q2 Plus", "codename": "IMO_Q2_Plus", "name": "IMO Q2 Plus", "source": "google-play"},
+    {"model": "IMO Q2 Pro", "codename": "IMO_Q2_Pro", "name": "IMO Q2 Pro", "source": "google-play"},
+    {"model": "IMO Q3 Plus", "codename": "IMO_Q3_Plus", "name": "IMO Q3 Plus", "source": "google-play"},
+    {"model": "IMO Q4 Pro", "codename": "IMO_Q4_Pro", "name": "IMO Q4 Pro", "source": "google-play"},
+    {"model": "IMO Q5", "codename": "IMO_Q5", "name": "IMO Q5", "source": "google-play"},
+    {"model": "IMO S2", "codename": "S2", "name": "IMO S2", "source": "google-play"},
+    {"model": "IMO Q6 Pro", "codename": "Q6_Pro", "name": "Q6_Pro", "source": "google-play"}
+  ]
+}

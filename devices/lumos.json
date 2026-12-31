@@ -1,0 +1,9 @@
+{
+  "brand": "LUMOS",
+  "devices": [
+    {"model": "LUMOS_KIDS_TABLET", "codename": "LUMOS_KIDS_TABLET", "name": "LUMOS_KIDS_TABLET", "source": "google-play"},
+    {"model": "LUMOS_TABLET", "codename": "LUMOS_TABLET", "name": "LUMOS_TABLET", "source": "google-play"},
+    {"model": "LUMOS_TABLET_PRO", "codename": "LUMOS_TABLET_PRO", "name": "LUMOS_TABLET_PRO", "source": "google-play"},
+    {"model": "LUMOS_TABLET_ULTRA", "codename": "LUMOS_TABLET_ULTRA", "name": "LUMOS_TABLET_ULTRA", "source": "google-play"}
+  ]
+}

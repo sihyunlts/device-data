@@ -1,0 +1,6 @@
+{
+  "brand": "Adesa",
+  "devices": [
+    {"model": "Adesa_AD33", "codename": "rk3588_t", "name": "AD33", "source": "google-play"}
+  ]
+}

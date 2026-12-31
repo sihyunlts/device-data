@@ -1,0 +1,6 @@
+{
+  "brand": "TravelWifi",
+  "devices": [
+    {"model": "S_TAB", "codename": "Sapphire_Tablet", "name": "Sapphire Tablet", "source": "google-play"}
+  ]
+}

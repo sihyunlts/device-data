@@ -1,0 +1,10 @@
+{
+  "brand": "AMobile",
+  "devices": [
+    {"model": "PD470", "codename": "PD470", "name": "PD470", "source": "google-play"},
+    {"model": "PD602", "codename": "PD602", "name": "PD602", "source": "google-play"},
+    {"model": "RT080", "codename": "RT080", "name": "RT080", "source": "google-play"},
+    {"model": "RT101", "codename": "RT101", "name": "RT101", "source": "google-play"},
+    {"model": "TC1560M-G510", "codename": "tc1560m_g510", "name": "TC1560M-G510", "source": "google-play"}
+  ]
+}

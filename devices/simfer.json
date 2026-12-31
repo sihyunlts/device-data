@@ -1,0 +1,7 @@
+{
+  "brand": "simfer",
+  "devices": [
+    {"model": "simfer 2K Android TV", "codename": "lasalle", "name": "simfer 2K Android TV", "source": "google-play"},
+    {"model": "simfer 4K Android TV", "codename": "kenton", "name": "simfer 4K Android TV", "source": "google-play"}
+  ]
+}

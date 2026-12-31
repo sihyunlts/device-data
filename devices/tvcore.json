@@ -1,0 +1,7 @@
+{
+  "brand": "TVCore",
+  "devices": [
+    {"model": "TV StickL", "codename": "ts401", "name": "ts401l", "source": "google-play"},
+    {"model": "TV Stick", "codename": "ts401", "name": "TV Stick", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "BALMUDA",
+  "devices": [
+    {"model": "A101BM", "codename": "A101BM", "name": "BALMUDA Phone", "source": "google-play"},
+    {"model": "X01A", "codename": "X01A", "name": "BALMUDA Phone", "source": "google-play"}
+  ]
+}

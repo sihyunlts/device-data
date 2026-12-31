@@ -1,0 +1,9 @@
+{
+  "brand": "Maxtron",
+  "devices": [
+    {"model": "MAXTRON Genio", "codename": "MAXTRON_Genio", "name": "MAXTRON Genio", "source": "google-play"},
+    {"model": "MAXTRON M2", "codename": "MAXTRON_M2", "name": "MAXTRON_M2", "source": "google-play"},
+    {"model": "S9", "codename": "S9", "name": "S9", "source": "google-play"},
+    {"model": "smart", "codename": "smart", "name": "smart", "source": "google-play"}
+  ]
+}

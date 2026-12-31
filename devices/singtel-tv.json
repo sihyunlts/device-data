@@ -1,0 +1,6 @@
+{
+  "brand": "Singtel TV",
+  "devices": [
+    {"model": "VIP7702", "codename": "f561", "name": "VIP7702", "source": "google-play"}
+  ]
+}

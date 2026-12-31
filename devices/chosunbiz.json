@@ -1,0 +1,6 @@
+{
+  "brand": "Chosunbiz",
+  "devices": [
+    {"model": "kPad", "codename": "kPad", "name": "Chosunbiz", "source": "google-play"}
+  ]
+}

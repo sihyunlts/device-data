@@ -1,0 +1,7 @@
+{
+  "brand": "SINAL",
+  "devices": [
+    {"model": "SA08_310", "codename": "SA08_310", "name": "SA08_310", "source": "google-play"},
+    {"model": "SA08_3100", "codename": "SA08_3100", "name": "SA08_3100", "source": "google-play"}
+  ]
+}

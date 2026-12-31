@@ -1,0 +1,7 @@
+{
+  "brand": "stc myhome",
+  "devices": [
+    {"model": "myHome", "codename": "SEI560STC", "name": "myHome", "source": "google-play"},
+    {"model": "HP44J-stc-tv-3.0", "codename": "HP44J", "name": "stc-tv", "source": "google-play"}
+  ]
+}

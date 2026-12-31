@@ -1,0 +1,7 @@
+{
+  "brand": "PBS Kids",
+  "devices": [
+    {"model": "PBDV704DVDB", "codename": "PBDV704DVDB", "name": "PBDV704DVDB", "source": "google-play"},
+    {"model": "PBS700DVD", "codename": "PBS700DVD", "name": "PBS700DVD", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "brand": "GDL(BD)",
+  "devices": [
+    {"model": "G200", "codename": "G200", "name": "G200", "source": "google-play"},
+    {"model": "Gigax Y10", "codename": "Gigax_Y10", "name": "GDL Gigax Y10", "source": "google-play"},
+    {"model": "GDL GigaX Y21", "codename": "GigaX_Y21", "name": "GDL GigaX Y21", "source": "google-play"},
+    {"model": "Xtreme 6", "codename": "Xtreme_6", "name": "GDL Xtreme6", "source": "google-play"},
+    {"model": "GigaX Y11", "codename": "Y11", "name": "GigaX Y11", "source": "google-play"},
+    {"model": "GigaX Y30", "codename": "Y30", "name": "GigaX Y30", "source": "google-play"},
+    {"model": "GigaX Y31", "codename": "GigaX_Y31", "name": "GigaX Y31", "source": "google-play"},
+    {"model": "GigaX Y32", "codename": "Y32", "name": "GigaX Y32", "source": "google-play"},
+    {"model": "GigaX Y50", "codename": "GigaX_Y50", "name": "GigaX Y50", "source": "google-play"},
+    {"model": "GigaX Y51", "codename": "GigaX_Y51", "name": "GigaX Y51", "source": "google-play"},
+    {"model": "GigaX F19", "codename": "GigaX_F19", "name": "GigaX_F19", "source": "google-play"},
+    {"model": "GigaX S7", "codename": "GigaX_S7", "name": "GigaX_S7", "source": "google-play"},
+    {"model": "GigaX S7 Plus", "codename": "GigaX_S7_Plus", "name": "GigaX_S7_Plus", "source": "google-play"},
+    {"model": "Note Air", "codename": "Note_Air", "name": "Note_Air", "source": "google-play"}
+  ]
+}

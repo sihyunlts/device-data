@@ -1,0 +1,10 @@
+{
+  "brand": "Clarmin",
+  "devices": [
+    {"model": "B5Pro", "codename": "B5Pro", "name": "B5Pro", "source": "google-play"},
+    {"model": "B8", "codename": "B8", "name": "B8", "source": "google-play"},
+    {"model": "B8Lite", "codename": "B8Lite", "name": "B8Lite", "source": "google-play"},
+    {"model": "B8plus", "codename": "B8plus", "name": "B8plus", "source": "google-play"},
+    {"model": "CLARMIN C1", "codename": "CLARMIN_C1", "name": "CLARMIN C1", "source": "google-play"}
+  ]
+}

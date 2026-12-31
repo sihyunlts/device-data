@@ -1,0 +1,22 @@
+{
+  "brand": "Motorola Solutions",
+  "devices": [
+    {"model": "EVOLVE", "codename": "EVOLVE", "name": "EVOLVE", "source": "google-play"},
+    {"model": "LEX F10", "codename": "LEXF10", "name": "LEX F10", "source": "google-play"},
+    {"model": "LEX L10g", "codename": "lexl10g", "name": "LEX L10g", "source": "google-play"},
+    {"model": "LEX L10ig", "codename": "lexl10ig", "name": "LEX L10ig", "source": "google-play"},
+    {"model": "LEX L11", "codename": "lexl11g_64", "name": "LEX L11", "source": "google-play"},
+    {"model": "LEX L11a", "codename": "lexl11g_64", "name": "LEX L11", "source": "google-play"},
+    {"model": "LEX L11e", "codename": "lexl11g_64", "name": "LEX L11", "source": "google-play"},
+    {"model": "LEX L11j", "codename": "lexl11g_64", "name": "LEX L11", "source": "google-play"},
+    {"model": "LEX L11l", "codename": "lexl11g_64", "name": "LEX L11", "source": "google-play"},
+    {"model": "LEX L30", "codename": "lexl30", "name": "LEX L30", "source": "google-play"},
+    {"model": "MSLB-MKZ900", "codename": "mkz_sdm660_64", "name": "MOTOTRBO ION", "source": "google-play"},
+    {"model": "MSLB-MKZ900i", "codename": "mkz_sdm660_64", "name": "MOTOTRBO ION", "source": "google-play"},
+    {"model": "MSLB-MKZ900ti", "codename": "mkz_sdm660_64", "name": "MOTOTRBO ION", "source": "google-play"},
+    {"model": "MSLB-MKZ920", "codename": "mkz_sdm660_64", "name": "MOTOTRBO ION", "source": "google-play"},
+    {"model": "MSLB-MKZ920ti", "codename": "mkz_sdm660_64", "name": "MOTOTRBO ION", "source": "google-play"},
+    {"model": "TC55", "codename": "TC55", "name": "TC55", "source": "google-play"},
+    {"model": "TC55CH", "codename": "TC55CH", "name": "TC55CH", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Coppel",
+  "devices": [
+    {"model": "ROCKET", "codename": "ROCKET", "name": "ROCKET", "source": "google-play"}
+  ]
+}

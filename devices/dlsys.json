@@ -1,0 +1,6 @@
+{
+  "brand": "DLSYS",
+  "devices": [
+    {"model": "DLSI-86CJC", "codename": "oversea_v", "name": "IFPD_86", "source": "google-play"}
+  ]
+}

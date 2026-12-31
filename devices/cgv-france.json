@@ -1,0 +1,6 @@
+{
+  "brand": "CGV (France)",
+  "devices": [
+    {"model": "CGV_Ultimate T8", "codename": "Ultimate_T8", "name": "Ultimate T8", "source": "google-play"}
+  ]
+}

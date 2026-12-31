@@ -1,0 +1,6 @@
+{
+  "brand": "SAMA",
+  "devices": [
+    {"model": "M1039A", "codename": "M1039A", "name": "M1039A", "source": "google-play"}
+  ]
+}

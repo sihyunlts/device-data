@@ -1,0 +1,15 @@
+{
+  "brand": "S-tell",
+  "devices": [
+    {"model": "M555i", "codename": "M555i", "name": "M555i", "source": "google-play"},
+    {"model": "M558", "codename": "M558", "name": "M558", "source": "google-play"},
+    {"model": "M578", "codename": "M578", "name": "M578", "source": "google-play"},
+    {"model": "M580", "codename": "M580", "name": "M580", "source": "google-play"},
+    {"model": "M630", "codename": "M630", "name": "M630", "source": "google-play"},
+    {"model": "M655", "codename": "M655", "name": "M655", "source": "google-play"},
+    {"model": "P750i", "codename": "P750i", "name": "P750i", "source": "google-play"},
+    {"model": "P760", "codename": "P760", "name": "P760", "source": "google-play"},
+    {"model": "P771", "codename": "S-TELL", "name": "P771", "source": "google-play"},
+    {"model": "P850", "codename": "P850", "name": "P850", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "brand": "Swipe",
+  "devices": [
+    {"model": "Elite 4G", "codename": "Elite_4G", "name": "Elite 4G", "source": "google-play"},
+    {"model": "EliteDual", "codename": "EliteDual", "name": "Elite Dual", "source": "google-play"},
+    {"model": "Elite_VR", "codename": "Elite_VR", "name": "Elite VR", "source": "google-play"},
+    {"model": "Razor", "codename": "Swipe_Razor", "name": "Razor", "source": "google-play"},
+    {"model": "Slate2", "codename": "Slate2", "name": "Slate2", "source": "google-play"},
+    {"model": "Strike", "codename": "Strike", "name": "Strike", "source": "google-play"},
+    {"model": "Strike", "codename": "Swipe_Strike", "name": "Strike", "source": "google-play"},
+    {"model": "Swipe_Slate_3", "codename": "Swipe_Slate_3", "name": "Swipe_Slate_3", "source": "google-play"},
+    {"model": "Swipe_Slate_3_WiFi", "codename": "Swipe_Slate_3_WiFi", "name": "Swipe_Slate_3_WiFi", "source": "google-play"},
+    {"model": "Swipe_Strike8", "codename": "Swipe_Strike8", "name": "Swipe_Strike8", "source": "google-play"},
+    {"model": "Swipe_X1", "codename": "Swipe_X1", "name": "Swipe_X1", "source": "google-play"}
+  ]
+}

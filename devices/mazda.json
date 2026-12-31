@@ -1,0 +1,7 @@
+{
+  "brand": "Mazda",
+  "devices": [
+    {"model": "MAZDA CONNECT", "codename": "MAZDA_CONNECT_AA_G12", "name": "Mazda Connect", "source": "google-play"},
+    {"model": "MAZDA CONNECT", "codename": "MAZDA_CONNECT_AA_G15", "name": "Mazda Connect", "source": "google-play"}
+  ]
+}

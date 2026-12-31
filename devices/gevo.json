@@ -1,0 +1,11 @@
+{
+  "brand": "Gevo",
+  "devices": [
+    {"model": "E30", "codename": "E30", "name": "E30", "source": "google-play"},
+    {"model": "GEVO E10", "codename": "E10", "name": "Gevo E10", "source": "google-play"},
+    {"model": "Gevo S6801", "codename": "V20", "name": "Gevo V20", "source": "google-play"},
+    {"model": "GX30", "codename": "GX30", "name": "GX30", "source": "google-play"},
+    {"model": "V10", "codename": "Gevo_V10", "name": "V10", "source": "google-play"},
+    {"model": "V30", "codename": "V30", "name": "V30", "source": "google-play"}
+  ]
+}

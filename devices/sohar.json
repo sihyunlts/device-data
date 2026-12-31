@@ -1,0 +1,6 @@
+{
+  "brand": "Sohar",
+  "devices": [
+    {"model": "S67", "codename": "S67", "name": "S67", "source": "google-play"}
+  ]
+}

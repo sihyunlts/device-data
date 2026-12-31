@@ -1,0 +1,11 @@
+{
+  "brand": "Red-X",
+  "devices": [
+    {"model": "RX3503", "codename": "RX3503", "name": "RX3503", "source": "google-play"},
+    {"model": "RX4505", "codename": "RED-X_RX4505", "name": "RX4505", "source": "google-play"},
+    {"model": "RX4559", "codename": "RED-X_RX4559", "name": "RX4559", "source": "google-play"},
+    {"model": "RX4618", "codename": "RX4618", "name": "RX4618", "source": "google-play"},
+    {"model": "RX4702", "codename": "RX4702", "name": "RX4702", "source": "google-play"},
+    {"model": "RX4802", "codename": "RX4802", "name": "RX4802", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "MOVI",
+  "devices": [
+    {"model": "Movi Projector Phone", "codename": "Movi", "name": "Movi Projector Phone", "source": "google-play"}
+  ]
+}

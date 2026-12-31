@@ -1,0 +1,6 @@
+{
+  "brand": "Ratel",
+  "devices": [
+    {"model": "CELL", "codename": "Cell", "name": "Cell", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Xwave",
+  "devices": [
+    {"model": "Xpad_M9_3G", "codename": "Xpad", "name": "Xpad", "source": "google-play"}
+  ]
+}

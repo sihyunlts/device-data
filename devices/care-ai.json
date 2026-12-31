@@ -1,0 +1,8 @@
+{
+  "brand": "care.ai",
+  "devices": [
+    {"model": "AIM H1", "codename": "AIM-H1", "name": "AIM H1", "source": "google-play"},
+    {"model": "AMS-R2O", "codename": "AMS_R2O", "name": "AMS-R2O", "source": "google-play"},
+    {"model": "AMS-R2C", "codename": "AMS_R2C", "name": "AMS_R2C", "source": "google-play"}
+  ]
+}

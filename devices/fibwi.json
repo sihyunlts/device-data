@@ -1,0 +1,6 @@
+{
+  "brand": "fibwi",
+  "devices": [
+    {"model": "fibwi", "codename": "fibwi_B866W12M", "name": "fibwi", "source": "google-play"}
+  ]
+}

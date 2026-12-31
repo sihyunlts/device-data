@@ -1,0 +1,12 @@
+{
+  "brand": "ENIE",
+  "devices": [
+    {"model": "E4Pro", "codename": "E4Pro", "name": "E4Pro", "source": "google-play"},
+    {"model": "E6", "codename": "E6", "name": "E6", "source": "google-play"},
+    {"model": "EH3", "codename": "EH3", "name": "EH3", "source": "google-play"},
+    {"model": "ENIE_E2", "codename": "ENIE_E2", "name": "ENIE_E2", "source": "google-play"},
+    {"model": "SKT119", "codename": "SKT119", "name": "SKT119", "source": "google-play"},
+    {"model": "SKT706", "codename": "SKT706", "name": "SKT706", "source": "google-play"},
+    {"model": "VT8216", "codename": "VT8216", "name": "VT8216", "source": "google-play"}
+  ]
+}

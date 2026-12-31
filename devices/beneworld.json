@@ -1,0 +1,6 @@
+{
+  "brand": "BENEWORLD",
+  "devices": [
+    {"model": "BW768", "codename": "BW768", "name": "BW768_EEA", "source": "google-play"}
+  ]
+}

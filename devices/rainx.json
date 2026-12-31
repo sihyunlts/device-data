@@ -1,0 +1,7 @@
+{
+  "brand": "rainx",
+  "devices": [
+    {"model": "the101loop", "codename": "the101loop", "name": "Loop", "source": "google-play"},
+    {"model": "theloop", "codename": "theloop", "name": "Loop", "source": "google-play"}
+  ]
+}

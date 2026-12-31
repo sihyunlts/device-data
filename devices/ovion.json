@@ -1,0 +1,13 @@
+{
+  "brand": "Ovion",
+  "devices": [
+    {"model": "N50_Pro", "codename": "N50_Pro", "name": "N50_Pro", "source": "google-play"},
+    {"model": "OVION_V8_LITE", "codename": "OVION_V8_LITE", "name": "V8_LITE", "source": "google-play"},
+    {"model": "V11 Lite", "codename": "V11_Lite", "name": "V11_Lite_TR", "source": "google-play"},
+    {"model": "V15_LITE", "codename": "V15_LITE", "name": "V15_LITE", "source": "google-play"},
+    {"model": "V20 PRO", "codename": "V20_PRO", "name": "V20_PRO_TR", "source": "google-play"},
+    {"model": "V21_Pro", "codename": "V21_Pro", "name": "V21_Pro", "source": "google-play"},
+    {"model": "V30 Ultra", "codename": "V30_Ultra", "name": "V30 Ultra", "source": "google-play"},
+    {"model": "V40 Ultra", "codename": "V40_ULTRA", "name": "V40_ULTRA_TR", "source": "google-play"}
+  ]
+}

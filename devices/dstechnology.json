@@ -1,0 +1,6 @@
+{
+  "brand": "DSTechnology",
+  "devices": [
+    {"model": "MO_Series", "codename": "MO_Pro", "name": "MATE ONE", "source": "google-play"}
+  ]
+}

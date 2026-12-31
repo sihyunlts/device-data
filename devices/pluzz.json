@@ -1,0 +1,9 @@
+{
+  "brand": "Pluzz",
+  "devices": [
+    {"model": "P13", "codename": "P13", "name": "P13", "source": "google-play"},
+    {"model": "PLUZZ_PL4010", "codename": "PL4010", "name": "PL4010", "source": "google-play"},
+    {"model": "PLUZZ_PL5010", "codename": "PL5010", "name": "PLUZZ_PL5010", "source": "google-play"},
+    {"model": "PLUZZ_PL5510", "codename": "PLUZZ_PL5510", "name": "PLUZZ_PL5510", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "brand": "hoco",
+  "devices": [
+    {"model": "hoco_A15", "codename": "hoco_A15", "name": "hoco_A15", "source": "google-play"},
+    {"model": "A523 PRO", "codename": "hoco_HI10", "name": "hoco_HI10", "source": "google-play"},
+    {"model": "hoco_HI10", "codename": "hoco_HI10", "name": "hoco_HI10", "source": "google-play"},
+    {"model": "K108", "codename": "hoco_HI10", "name": "hoco_HI10", "source": "google-play"},
+    {"model": "hoco_HI10_EEA", "codename": "hoco_HI10_EEA", "name": "hoco_HI10_EEA", "source": "google-play"},
+    {"model": "hoco_HI10_R", "codename": "hoco_HI10_R", "name": "hoco_HI10_R", "source": "google-play"},
+    {"model": "hoco_A14", "codename": "hoco_HI11", "name": "hoco_HI11", "source": "google-play"},
+    {"model": "hoco_HI11", "codename": "hoco_HI11", "name": "hoco_HI11", "source": "google-play"},
+    {"model": "hoco_HI12", "codename": "hoco_HI12", "name": "hoco_HI12", "source": "google-play"},
+    {"model": "hoco_HI14", "codename": "hoco_HI14", "name": "hoco_HI14", "source": "google-play"},
+    {"model": "hoco_HI15", "codename": "hoco_HI15", "name": "hoco_HI15", "source": "google-play"}
+  ]
+}

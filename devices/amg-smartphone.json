@@ -1,0 +1,6 @@
+{
+  "brand": "AMG-Smartphone",
+  "devices": [
+    {"model": "ASPWR24", "codename": "ASPWR24", "name": "AMG_WR24", "source": "google-play"}
+  ]
+}

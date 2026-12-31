@@ -1,0 +1,9 @@
+{
+  "brand": "Mobiola",
+  "devices": [
+    {"model": "MS55L1", "codename": "MOBIOLA_MS55L1", "name": "Gaia", "source": "google-play"},
+    {"model": "MS50L1", "codename": "MS50L1", "name": "MS50L1", "source": "google-play"},
+    {"model": "MS55E1", "codename": "MS55E1", "name": "MS55E1", "source": "google-play"},
+    {"model": "POLYS_MS45L1", "codename": "POLYS_MS45L1", "name": "POLYS_MS45L1", "source": "google-play"}
+  ]
+}

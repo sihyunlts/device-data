@@ -1,0 +1,6 @@
+{
+  "brand": "Thinpad",
+  "devices": [
+    {"model": "TH805", "codename": "TH805", "name": "TH805", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "Jettom",
+  "devices": [
+    {"model": "P2000", "codename": "P2000", "name": "P2000", "source": "google-play"},
+    {"model": "P2000_EEA", "codename": "P2000_EEA", "name": "P2000_EEA", "source": "google-play"},
+    {"model": "RobotPad-A1", "codename": "RobotPad-A1", "name": "RobotPad-A1", "source": "google-play"},
+    {"model": "RobotPad-A1_EEA", "codename": "RobotPad-A1_EEA", "name": "RobotPad-A1_EEA", "source": "google-play"}
+  ]
+}

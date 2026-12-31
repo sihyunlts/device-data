@@ -1,0 +1,9 @@
+{
+  "brand": "Opticon",
+  "devices": [
+    {"model": "H-27", "codename": "H-27", "name": "H-27", "source": "google-play"},
+    {"model": "h31", "codename": "h31", "name": "H-31", "source": "google-play"},
+    {"model": "h33", "codename": "h33", "name": "H-33", "source": "google-play"},
+    {"model": "H-35", "codename": "H-35", "name": "H-35", "source": "google-play"}
+  ]
+}

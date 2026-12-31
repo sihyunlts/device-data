@@ -1,0 +1,25 @@
+{
+  "brand": "Lephone",
+  "devices": [
+    {"model": "lephone P1", "codename": "lephone_P1", "name": "lephone P1", "source": "google-play"},
+    {"model": "lephoneP1", "codename": "lephoneP1", "name": "lephone P1", "source": "google-play"},
+    {"model": "lephoneP1", "codename": "lephoneP1O", "name": "lephone P1", "source": "google-play"},
+    {"model": "lephone P2", "codename": "lephone_P2AF", "name": "Lephone P2", "source": "google-play"},
+    {"model": "lephone P2", "codename": "lephone_P2B", "name": "lephone P2", "source": "google-play"},
+    {"model": "lephone P5", "codename": "lephone_P5", "name": "lephone P5", "source": "google-play"},
+    {"model": "lephone P5", "codename": "lephone_P5B", "name": "lephone P5", "source": "google-play"},
+    {"model": "lephone_W7", "codename": "lephone_W7", "name": "lephone W7", "source": "google-play"},
+    {"model": "lephone_W7", "codename": "lephone_W7s", "name": "lephone W7", "source": "google-play"},
+    {"model": "lephone_W7_plus", "codename": "lephone_W7_plus", "name": "lephone W7+", "source": "google-play"},
+    {"model": "lephone_W7R", "codename": "lephone_W7R", "name": "lephone W7R", "source": "google-play"},
+    {"model": "lephone_W8", "codename": "lephone_W8", "name": "Lephone W8", "source": "google-play"},
+    {"model": "lephone_W10", "codename": "lephone_W10", "name": "lephone W10", "source": "google-play"},
+    {"model": "lephone_W11", "codename": "lephone_W11", "name": "lephone W11", "source": "google-play"},
+    {"model": "lephone_W15", "codename": "lephone_W15", "name": "lephone W15", "source": "google-play"},
+    {"model": "lephone_W15", "codename": "lephone_W15a", "name": "lephone W15", "source": "google-play"},
+    {"model": "lephone_W21", "codename": "lephone_W21", "name": "lephone W21", "source": "google-play"},
+    {"model": "lephone P2Plus", "codename": "lephone_P2Plus", "name": "lephone_P2Plus", "source": "google-play"},
+    {"model": "lephone_W10", "codename": "lephone_W10b", "name": "lephone_W10b", "source": "google-play"},
+    {"model": "S104G", "codename": "S104G", "name": "S104G", "source": "google-play"}
+  ]
+}

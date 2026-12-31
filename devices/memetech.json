@@ -1,0 +1,6 @@
+{
+  "brand": "memetech",
+  "devices": [
+    {"model": "P30", "codename": "P30", "name": "P30", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Silent Circle",
+  "devices": [
+    {"model": "Blackphone 2", "codename": "BP2", "name": "Blackphone 2", "source": "google-play"}
+  ]
+}

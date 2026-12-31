@@ -1,0 +1,8 @@
+{
+  "brand": "Teeno",
+  "devices": [
+    {"model": "A1", "codename": "A1_EEA", "name": "A1", "source": "google-play"},
+    {"model": "TEENO_S9", "codename": "TEENO_S9", "name": "TEENO S9", "source": "google-play"},
+    {"model": "TEENO_i12", "codename": "TEENO_i12", "name": "TEENO_i12", "source": "google-play"}
+  ]
+}

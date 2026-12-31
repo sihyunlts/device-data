@@ -1,0 +1,8 @@
+{
+  "brand": "Jimi",
+  "devices": [
+    {"model": "K108", "codename": "K108", "name": "K108", "source": "google-play"},
+    {"model": "JIMI_KNC4", "codename": "JIMI_KNC4", "name": "KN C4", "source": "google-play"},
+    {"model": "S471", "codename": "Senwa_S471", "name": "Senwa S471", "source": "google-play"}
+  ]
+}

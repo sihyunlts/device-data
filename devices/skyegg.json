@@ -1,0 +1,26 @@
+{
+  "brand": "SKYEGG",
+  "devices": [
+    {"model": "K11_EEA", "codename": "K11_EEA", "name": "K11_EEA", "source": "google-play"},
+    {"model": "K11_US", "codename": "K11_US", "name": "K11_US", "source": "google-play"},
+    {"model": "K13-EEA", "codename": "K13-U-EEA", "name": "K13-U-EEA", "source": "google-play"},
+    {"model": "K13-U-EEA", "codename": "K13-U-EEA", "name": "K13-U-EEA", "source": "google-play"},
+    {"model": "K13-U-US", "codename": "K13-U-US", "name": "K13-U-US", "source": "google-play"},
+    {"model": "K13-US", "codename": "K13-U-US", "name": "K13-U-US", "source": "google-play"},
+    {"model": "K13_C", "codename": "K13_C", "name": "K13_C", "source": "google-play"},
+    {"model": "K13_E", "codename": "K13_E", "name": "K13_E", "source": "google-play"},
+    {"model": "K13_EEA", "codename": "K13_EEA", "name": "K13_EEA", "source": "google-play"},
+    {"model": "K13_U", "codename": "K13_U", "name": "K13_U", "source": "google-play"},
+    {"model": "K13_US", "codename": "K13_US", "name": "K13_US", "source": "google-play"},
+    {"model": "K15_EEA", "codename": "K15_EEA", "name": "K15_EEA", "source": "google-play"},
+    {"model": "K15_US", "codename": "K15_US", "name": "K15_US", "source": "google-play"},
+    {"model": "K16_C", "codename": "K16_C", "name": "K16_C", "source": "google-play"},
+    {"model": "K16_E", "codename": "K16_E", "name": "K16_E", "source": "google-play"},
+    {"model": "K16_U", "codename": "K16_U", "name": "K16_U", "source": "google-play"},
+    {"model": "K16_US", "codename": "K16_US", "name": "K16_US", "source": "google-play"},
+    {"model": "X2_EEA", "codename": "X2_EEA", "name": "X2_S_EEA", "source": "google-play"},
+    {"model": "X2_S_EEA", "codename": "X2_EEA", "name": "X2_S_EEA", "source": "google-play"},
+    {"model": "X2_S_US", "codename": "X2_US", "name": "X2_S_US", "source": "google-play"},
+    {"model": "X2_US", "codename": "X2_US", "name": "X2_S_US", "source": "google-play"}
+  ]
+}

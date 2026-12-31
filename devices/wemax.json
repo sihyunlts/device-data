@@ -1,0 +1,7 @@
+{
+  "brand": "Wemax",
+  "devices": [
+    {"model": "C015OGN-WE1", "codename": "tianshan", "name": "WEMAX VP01", "source": "google-play"},
+    {"model": "C025OGN-WE1", "codename": "tianshan", "name": "WEMAX VP02", "source": "google-play"}
+  ]
+}

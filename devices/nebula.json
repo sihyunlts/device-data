@@ -1,0 +1,19 @@
+{
+  "brand": "Nebula",
+  "devices": [
+    {"model": "D4112", "codename": "taihang", "name": "Capsule Air", "source": "google-play"},
+    {"model": "D2342", "codename": "lavasa", "name": "Cosmos_4K_SE", "source": "google-play"},
+    {"model": "D0480", "codename": "CJU", "name": "D0480", "source": "google-play"},
+    {"model": "D2130", "codename": "D2140-Cosmos", "name": "D2130", "source": "google-play"},
+    {"model": "D2140", "codename": "D2140-Cosmos", "name": "D2140", "source": "google-play"},
+    {"model": "D2150", "codename": "D2140-Cosmos", "name": "D2150", "source": "google-play"},
+    {"model": "D2160", "codename": "D2140-Cosmos", "name": "D2160", "source": "google-play"},
+    {"model": "D2241", "codename": "DM8260", "name": "D2241", "source": "google-play"},
+    {"model": "D2421", "codename": "DM8261", "name": "D2421", "source": "google-play"},
+    {"model": "D2351", "codename": "lavasa", "name": "Nebula X1", "source": "google-play"},
+    {"model": "D2151", "codename": "lavasa", "name": "Nebula X1 Pro", "source": "google-play"},
+    {"model": "D2425", "codename": "taihang", "name": "Nebula_Capsule_3", "source": "google-play"},
+    {"model": "D2426", "codename": "matheran", "name": "Nebula_Capsule_3_Laser", "source": "google-play"},
+    {"model": "D2325", "codename": "taihang", "name": "Nebula_Mars_2_V2", "source": "google-play"}
+  ]
+}

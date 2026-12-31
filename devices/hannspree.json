@@ -1,0 +1,27 @@
+{
+  "brand": "HannSpree",
+  "devices": [
+    {"model": "Hannspad", "codename": "Hannspad", "name": "Hannspad", "source": "google-play"},
+    {"model": "HannspadPro", "codename": "HannspadPro", "name": "HannspadPro", "source": "google-play"},
+    {"model": "HannsNote2", "codename": "Reader", "name": "HSD0001", "source": "google-play"},
+    {"model": "HannsNote2", "codename": "Reader", "name": "HSD0001A", "source": "google-play"},
+    {"model": "HSG1279", "codename": "HANNSpad", "name": "HSG1279", "source": "google-play"},
+    {"model": "HSG1341", "codename": "mid1024_e", "name": "HSG1341", "source": "google-play"},
+    {"model": "HSG1351", "codename": "HSG1351", "name": "HSG1351", "source": "google-play"},
+    {"model": "HSG1351", "codename": "rk3368_32", "name": "HSG1351", "source": "google-play"},
+    {"model": "HSG1360", "codename": "HANNSPAD", "name": "HSG1360", "source": "google-play"},
+    {"model": "HSG1376", "codename": "HSG1376_MT8163", "name": "HSG1376", "source": "google-play"},
+    {"model": "HSG1415", "codename": "HSG1415", "name": "HSG1415", "source": "google-play"},
+    {"model": "HSG1416", "codename": "HANNSPAD", "name": "HSG1416", "source": "google-play"},
+    {"model": "HSG1472", "codename": "HSG1472", "name": "HSG1472", "source": "google-play"},
+    {"model": "HSG1500", "codename": "HSG1500", "name": "HSG1500", "source": "google-play"},
+    {"model": "HSG1501", "codename": "HSG1501", "name": "HSG1501", "source": "google-play"},
+    {"model": "HSG1501A", "codename": "HSG1501A", "name": "HSG1501A", "source": "google-play"},
+    {"model": "HSG1507", "codename": "HSG1507", "name": "HSG1507", "source": "google-play"},
+    {"model": "HSG1416A", "codename": "HSG1416A", "name": "Product Name HSG1416A", "source": "google-play"},
+    {"model": "SN08HD1B", "codename": "SN08HD1B", "name": "SN08HD1B", "source": "google-play"},
+    {"model": "SN08HD1B", "codename": "SN08HD1B", "name": "SN08HD1B_EEA", "source": "google-play"},
+    {"model": "SN10HD1B", "codename": "SN10HD1B", "name": "SN10HD1B", "source": "google-play"},
+    {"model": "HSD0008", "codename": "Ambi_Paper_Tablet", "name": "SN10HR4B", "source": "google-play"}
+  ]
+}

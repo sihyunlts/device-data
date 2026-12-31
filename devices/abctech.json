@@ -1,0 +1,9 @@
+{
+  "brand": "ABCTECH",
+  "devices": [
+    {"model": "PG11", "codename": "PG11", "name": "PG11", "source": "google-play"},
+    {"model": "X5", "codename": "X5", "name": "X5", "source": "google-play"},
+    {"model": "X20", "codename": "X20", "name": "X20", "source": "google-play"},
+    {"model": "X20_Pro", "codename": "X20_Pro", "name": "X20_Pro", "source": "google-play"}
+  ]
+}

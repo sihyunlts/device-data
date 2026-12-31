@@ -1,0 +1,6 @@
+{
+  "brand": "MengalTab",
+  "devices": [
+    {"model": "ANZATECH", "codename": "Mengaltab_Echague_anzatech", "name": "ANZATECH", "source": "google-play"}
+  ]
+}

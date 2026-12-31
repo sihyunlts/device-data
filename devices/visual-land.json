@@ -1,0 +1,23 @@
+{
+  "brand": "Visual Land",
+  "devices": [
+    {"model": "Prestige_10QH_Plus", "codename": "Prestige_10QH_Plus", "name": "10QH_Plus", "source": "google-play"},
+    {"model": "Elite10QH", "codename": "Elite10QH", "name": "Elite10QH", "source": "google-play"},
+    {"model": "Elite10QHPro", "codename": "Elite10QHPro", "name": "Elite10QHPro", "source": "google-play"},
+    {"model": "Prestige_P10_Plus", "codename": "Prestige_P10_Plus", "name": "P10_Plus", "source": "google-play"},
+    {"model": "Prestige_P11_Pro", "codename": "Prestige_P11_Pro", "name": "P11P", "source": "google-play"},
+    {"model": "Elite7QL", "codename": "Elite7QL", "name": "Prestige Elite7QL", "source": "google-play"},
+    {"model": "Elite7QS", "codename": "Elite7QS", "name": "Prestige Elite7QS", "source": "google-play"},
+    {"model": "Elite8QI", "codename": "Elite8QI", "name": "Prestige Elite8QI", "source": "google-play"},
+    {"model": "Elite8QL", "codename": "Elite8QL", "name": "Prestige Elite8QL", "source": "google-play"},
+    {"model": "Elite9QL", "codename": "Elite9QL", "name": "Prestige Elite9QL", "source": "google-play"},
+    {"model": "Elite10QI", "codename": "Elite10QI", "name": "Prestige Elite10QI", "source": "google-play"},
+    {"model": "Elite10QL", "codename": "Elite10QL", "name": "Prestige Elite10QL", "source": "google-play"},
+    {"model": "Elite10QS", "codename": "Elite10QS", "name": "Prestige Elite10QS", "source": "google-play"},
+    {"model": "Elite11Q", "codename": "Elite11Q", "name": "Prestige Elite11Q", "source": "google-play"},
+    {"model": "Elite13Q", "codename": "Elite13Q", "name": "Prestige Elite13Q", "source": "google-play"},
+    {"model": "Prime10ES", "codename": "Prime10ES", "name": "Prestige Prime10ES", "source": "google-play"},
+    {"model": "Prime10SE", "codename": "Prime10SE", "name": "Prestige Prime10SE", "source": "google-play"},
+    {"model": "Prime11E", "codename": "Prime11E", "name": "Prestige Prime11E", "source": "google-play"}
+  ]
+}

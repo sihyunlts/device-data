@@ -1,0 +1,6 @@
+{
+  "brand": "GE Appliances",
+  "devices": [
+    {"model": "uvh1301", "codename": "syklone", "name": "Kitchen Hub", "source": "google-play"}
+  ]
+}

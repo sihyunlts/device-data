@@ -1,0 +1,8 @@
+{
+  "brand": "Novinsun",
+  "devices": [
+    {"model": "N11", "codename": "N11", "name": "N11", "source": "google-play"},
+    {"model": "TN618", "codename": "TN618", "name": "TN618", "source": "google-play"},
+    {"model": "TN618pro", "codename": "TN618pro", "name": "TN618pro", "source": "google-play"}
+  ]
+}

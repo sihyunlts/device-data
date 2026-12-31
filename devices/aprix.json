@@ -1,0 +1,16 @@
+{
+  "brand": "Aprix",
+  "devices": [
+    {"model": "Tab64_T", "codename": "Tab64_T2", "name": "Aprix_Tab64_T2", "source": "google-play"},
+    {"model": "Aprix_Phat6", "codename": "Aprix_Phat6", "name": "Phat6", "source": "google-play"},
+    {"model": "Phat6", "codename": "Phat6", "name": "Phat6", "source": "google-play"},
+    {"model": "Tab8ii", "codename": "Tab8ii", "name": "Tab8ii", "source": "google-play"},
+    {"model": "Aprix Tab64", "codename": "AprixTab64", "name": "Tab64", "source": "google-play"},
+    {"model": "Tab64_T", "codename": "Tab64_T", "name": "Tab64_T", "source": "google-play"},
+    {"model": "Tab1066", "codename": "Tab1066", "name": "Tab1066", "source": "google-play"},
+    {"model": "Tab_X1", "codename": "Tab_X1", "name": "Tab_X1", "source": "google-play"},
+    {"model": "Tab_X2", "codename": "Tab_X2", "name": "Tab_X2", "source": "google-play"},
+    {"model": "TabX4", "codename": "TabX4", "name": "TabX4", "source": "google-play"},
+    {"model": "Aprix_X4", "codename": "Aprix_X4", "name": "X4", "source": "google-play"}
+  ]
+}

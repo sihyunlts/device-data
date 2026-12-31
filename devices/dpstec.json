@@ -1,0 +1,7 @@
+{
+  "brand": "DPSTec",
+  "devices": [
+    {"model": "DKM651-4G", "codename": "DKM651_4G", "name": "DKM651_4G", "source": "google-play"},
+    {"model": "DTB", "codename": "DTB", "name": "DTB", "source": "google-play"}
+  ]
+}

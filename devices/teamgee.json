@@ -1,0 +1,6 @@
+{
+  "brand": "TEAMGEE",
+  "devices": [
+    {"model": "G2", "codename": "G2", "name": "Touch-Screen-Monitor", "source": "google-play"}
+  ]
+}

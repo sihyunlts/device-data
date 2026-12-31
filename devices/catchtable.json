@@ -1,0 +1,8 @@
+{
+  "brand": "CATCHTABLE",
+  "devices": [
+    {"model": "AZ101FC", "codename": "AZ101FC", "name": "AZ101FC", "source": "google-play"},
+    {"model": "AZ101FCN", "codename": "AZ101FCN", "name": "AZ101FCN", "source": "google-play"},
+    {"model": "CW10", "codename": "CW10", "name": "CW10", "source": "google-play"}
+  ]
+}

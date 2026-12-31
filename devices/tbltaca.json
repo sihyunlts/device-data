@@ -1,0 +1,7 @@
+{
+  "brand": "Tbltaca",
+  "devices": [
+    {"model": "KIDS02", "codename": "KIDS02", "name": "KIDS02", "source": "google-play"},
+    {"model": "Y108", "codename": "Y108", "name": "Y108", "source": "google-play"}
+  ]
+}

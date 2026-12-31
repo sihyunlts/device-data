@@ -1,0 +1,7 @@
+{
+  "brand": "Snopow",
+  "devices": [
+    {"model": "M10", "codename": "M10", "name": "M10", "source": "google-play"},
+    {"model": "ServiceChecKIT_EEA", "codename": "ServiceChecKIT_EEA", "name": "ServiceChecKIT", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "PS",
+  "devices": [
+    {"model": "PS101", "codename": "PS101", "name": "PS101", "source": "google-play"}
+  ]
+}

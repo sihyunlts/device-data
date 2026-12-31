@@ -1,0 +1,13 @@
+{
+  "brand": "Kbro",
+  "devices": [
+    {"model": "A0_S905X2", "codename": "sti6160d19", "name": "A0_S905X2", "source": "google-play"},
+    {"model": "A0BRTD1325", "codename": "A0B_RTD1325", "name": "A0BRTD1325", "source": "google-play"},
+    {"model": "A2S905X4", "codename": "A2_S905X4", "name": "A2S905X4", "source": "google-play"},
+    {"model": "A25751P", "codename": "A2_5751P", "name": "A25751P", "source": "google-play"},
+    {"model": "KG4101", "codename": "KG4101", "name": "KG4101", "source": "google-play"},
+    {"model": "N97_A1_3796", "codename": "A1_3796", "name": "N97_A1_3796", "source": "google-play"},
+    {"model": "N97_A1B_72115", "codename": "A1B_72115", "name": "N97_A1B_72115", "source": "google-play"},
+    {"model": "A2X4N", "codename": "A2_X4_N", "name": "Taiwan", "source": "google-play"}
+  ]
+}

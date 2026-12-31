@@ -1,0 +1,8 @@
+{
+  "brand": "Gfast",
+  "devices": [
+    {"model": "MD_97_S464A", "codename": "MD_97_S464A", "name": "MD_97_S464A", "source": "google-play"},
+    {"model": "T-104KC", "codename": "T-104KC", "name": "T-104KC", "source": "google-play"},
+    {"model": "T_106", "codename": "T_106", "name": "T_106", "source": "google-play"}
+  ]
+}

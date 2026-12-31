@@ -1,0 +1,6 @@
+{
+  "brand": "Ditigron",
+  "devices": [
+    {"model": "TR10CD1", "codename": "TR10CD1_11", "name": "i-Buddie", "source": "google-play"}
+  ]
+}

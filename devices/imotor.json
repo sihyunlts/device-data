@@ -1,0 +1,6 @@
+{
+  "brand": "IMOTOR",
+  "devices": [
+    {"model": "IMTOS Pro", "codename": "auto_rk_t60", "name": "TP Serials", "source": "google-play"}
+  ]
+}

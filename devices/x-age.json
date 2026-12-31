@@ -1,0 +1,16 @@
+{
+  "brand": "X-Age",
+  "devices": [
+    {"model": "A1", "codename": "A1", "name": "A1", "source": "google-play"},
+    {"model": "ACE", "codename": "ACE", "name": "ACE", "source": "google-play"},
+    {"model": "G1", "codename": "G1", "name": "G1", "source": "google-play"},
+    {"model": "G1LITE", "codename": "G1LITE", "name": "G1LITE", "source": "google-play"},
+    {"model": "G2", "codename": "G2", "name": "G2", "source": "google-play"},
+    {"model": "X-AGE", "codename": "Leap_Plus", "name": "Leap_Plus", "source": "google-play"},
+    {"model": "Tab40", "codename": "Tab40", "name": "Tab40", "source": "google-play"},
+    {"model": "Tab_31", "codename": "Tab_31", "name": "Tab_31", "source": "google-play"},
+    {"model": "X_AGE_Leap", "codename": "X_AGE_Leap", "name": "X_AGE_Leap", "source": "google-play"},
+    {"model": "X-AGE Leap 1", "codename": "X_AGE_Leap_1", "name": "X_AGE_Leap_1", "source": "google-play"},
+    {"model": "X-AGE Snap 1", "codename": "X_AGE_Snap_1", "name": "X_AGE_Snap_1", "source": "google-play"}
+  ]
+}

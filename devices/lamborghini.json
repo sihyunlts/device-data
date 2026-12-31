@@ -1,0 +1,6 @@
+{
+  "brand": "Lamborghini",
+  "devices": [
+    {"model": "Lamborghini tablet", "codename": "sdis1", "name": "SDIS1", "source": "google-play"}
+  ]
+}

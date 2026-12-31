@@ -1,0 +1,19 @@
+{
+  "brand": "YU",
+  "devices": [
+    {"model": "YU5530", "codename": "YUNICORN", "name": "YUNICORN", "source": "google-play"},
+    {"model": "YU4711", "codename": "YU4711", "name": "YUNIQUE", "source": "google-play"},
+    {"model": "YU5011", "codename": "YU5011", "name": "Yunique 2", "source": "google-play"},
+    {"model": "YU5010", "codename": "YUPHORIA", "name": "YUPHORIA", "source": "google-play"},
+    {"model": "YU5010A", "codename": "YUPHORIA", "name": "YUPHORIA", "source": "google-play"},
+    {"model": "AO5510", "codename": "YUREKA", "name": "Yureka", "source": "google-play"},
+    {"model": "YU5510", "codename": "YUREKA", "name": "YUREKA", "source": "google-play"},
+    {"model": "YU5510", "codename": "YUREKA", "name": "Yureka", "source": "google-play"},
+    {"model": "YU5510A", "codename": "YUREKA", "name": "Yureka", "source": "google-play"},
+    {"model": "YUREKA", "codename": "YUREKA", "name": "Yureka", "source": "google-play"},
+    {"model": "YU5040", "codename": "YU5040", "name": "Yureka Black", "source": "google-play"},
+    {"model": "YU5041", "codename": "YU5041", "name": "Yureka Black", "source": "google-play"},
+    {"model": "YU 6000", "codename": "YU6000", "name": "Yureka Note", "source": "google-play"},
+    {"model": "YU5200", "codename": "YUREKAS", "name": "YUREKAS", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "brand": "Strong",
+  "devices": [
+    {"model": "AI PONT", "codename": "redwood", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "4K Android TV Box", "codename": "YYC", "name": "KM2 PLUS DELUXE", "source": "google-play"},
+    {"model": "UHD Google TV Stick", "codename": "KHH", "name": "LEAP-NEVE", "source": "google-play"},
+    {"model": "UHD Google TV Stick", "codename": "CXR", "name": "LEAP-NOVA", "source": "google-play"},
+    {"model": "LEAP-S1", "codename": "LAS", "name": "LEAP-S1", "source": "google-play"},
+    {"model": "4K Google TV Box", "codename": "YDA", "name": "Leap-S3", "source": "google-play"},
+    {"model": "UHD Google TV STB", "codename": "RMQ", "name": "LEAP-S3 PRO", "source": "google-play"},
+    {"model": "UHD Streaming STB", "codename": "DAD", "name": "LEAP-S4", "source": "google-play"},
+    {"model": "FHD Google TV Stick", "codename": "BKK", "name": "LEAP-UNA+", "source": "google-play"},
+    {"model": "FHD Streaming Stick", "codename": "BKK", "name": "LEAP-UNA+", "source": "google-play"},
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "4K Google TV Stick", "codename": "YYT", "name": "SRT41", "source": "google-play"},
+    {"model": "4K Hybrid STB", "codename": "ZRH", "name": "SRT420", "source": "google-play"},
+    {"model": "Strong 2K Android TV", "codename": "komagome", "name": "Strong", "source": "google-play"},
+    {"model": "Strong 4K Android TV", "codename": "bangbae", "name": "Strong", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Vitsmo",
+  "devices": [
+    {"model": "Zero_Spin", "codename": "Zero_Spin", "name": "Zero Spin", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Bluemake",
+  "devices": [
+    {"model": "BM-12WTN", "codename": "BM-12WTN", "name": "BM-12WTN", "source": "google-play"}
+  ]
+}

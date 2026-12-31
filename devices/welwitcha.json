@@ -1,0 +1,6 @@
+{
+  "brand": "Welwitcha",
+  "devices": [
+    {"model": "P20", "codename": "P20", "name": "P20", "source": "google-play"}
+  ]
+}

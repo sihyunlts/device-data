@@ -1,0 +1,6 @@
+{
+  "brand": "K-LEADTONE",
+  "devices": [
+    {"model": "K2", "codename": "K2", "name": "K2", "source": "google-play"}
+  ]
+}

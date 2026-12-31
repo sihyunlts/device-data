@@ -1,0 +1,10 @@
+{
+  "brand": "HumaxDigital",
+  "devices": [
+    {"model": "Descodificador Orange TV", "codename": "b604tnw", "name": "Descodificador Orange TV", "source": "google-play"},
+    {"model": "FVP-4KGTR", "codename": "fvp4kgtr", "name": "FVP-4KGTR", "source": "google-play"},
+    {"model": "H5_DLIVE", "codename": "h5mini", "name": "H5_DLIVE", "source": "google-play"},
+    {"model": "tmau400", "codename": "tmau400", "name": "TMAU400", "source": "google-play"},
+    {"model": "VISION W1", "codename": "vision", "name": "VISION W1", "source": "google-play"}
+  ]
+}

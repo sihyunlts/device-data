@@ -1,0 +1,6 @@
+{
+  "brand": "iDea USA",
+  "devices": [
+    {"model": "CT8", "codename": "CT8", "name": "CT8", "source": "google-play"}
+  ]
+}

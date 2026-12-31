@@ -1,0 +1,7 @@
+{
+  "brand": "AVA(USA)",
+  "devices": [
+    {"model": "RX1", "codename": "AVA-RM-RX1", "name": "AVA-RM-RX1-EU", "source": "google-play"},
+    {"model": "RX2", "codename": "AVA-RM-RX2-US", "name": "AVA-RM-RX2-US", "source": "google-play"}
+  ]
+}

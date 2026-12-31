@@ -1,0 +1,7 @@
+{
+  "brand": "SiAL",
+  "devices": [
+    {"model": "Si01BB", "codename": "Si01BB", "name": "Bic camera", "source": "google-play"},
+    {"model": "Si01BE", "codename": "Si01BE", "name": "Si01BE", "source": "google-play"}
+  ]
+}

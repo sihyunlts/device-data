@@ -1,0 +1,11 @@
+{
+  "brand": "AcerPure",
+  "devices": [
+    {"model": "Acerone Liquid S162E4", "codename": "Acerone_Liquid_2", "name": "Acer Acerpure", "source": "google-play"},
+    {"model": "Acerone Liquid S262F5", "codename": "Acerone_Liquid_S262F5", "name": "Acer Acerpure", "source": "google-play"},
+    {"model": "ACP65P", "codename": "jialu", "name": "ACERPURE INDIA CE PRIVATE LIMITED", "source": "google-play"},
+    {"model": "ACP65PAV", "codename": "jialu", "name": "ACERPURE INDIA CE PRIVATE LIMITED", "source": "google-play"},
+    {"model": "ACP75P", "codename": "chester", "name": "ACERPURE INDIA CE PRIVATE LIMITED", "source": "google-play"},
+    {"model": "ADZ75P", "codename": "chester", "name": "ACERPURE INDIA CE PRIVATE LIMITED", "source": "google-play"}
+  ]
+}

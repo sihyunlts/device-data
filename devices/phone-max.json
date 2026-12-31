@@ -1,0 +1,23 @@
+{
+  "brand": "Phone Max",
+  "devices": [
+    {"model": "M1_P", "codename": "M1_P", "name": "M1_P", "source": "google-play"},
+    {"model": "M3PRO", "codename": "M3PRO", "name": "M3PRO", "source": "google-play"},
+    {"model": "M10", "codename": "M10", "name": "M10", "source": "google-play"},
+    {"model": "P20 Pro", "codename": "P20_Pro", "name": "P20 Pro", "source": "google-play"},
+    {"model": "P1000", "codename": "P1000", "name": "P1000", "source": "google-play"},
+    {"model": "R4 GT", "codename": "R4_GT", "name": "R4 GT", "source": "google-play"},
+    {"model": "Rocky 2", "codename": "Rocky_2", "name": "Rocky 2", "source": "google-play"},
+    {"model": "Rocky_1", "codename": "Rocky_1", "name": "Rocky_1", "source": "google-play"},
+    {"model": "S4G", "codename": "S4G", "name": "S4G", "source": "google-play"},
+    {"model": "T1", "codename": "T1", "name": "T1_N", "source": "google-play"},
+    {"model": "T11", "codename": "T11", "name": "T11_EEA", "source": "google-play"},
+    {"model": "T12", "codename": "T12", "name": "T12", "source": "google-play"},
+    {"model": "X1", "codename": "X1", "name": "X1", "source": "google-play"},
+    {"model": "X1 Pro", "codename": "X1_Pro", "name": "X1_Pro", "source": "google-play"},
+    {"model": "X3Pro", "codename": "X3Pro", "name": "X3Pro", "source": "google-play"},
+    {"model": "X5_G", "codename": "X5_G", "name": "X5_G_EEA", "source": "google-play"},
+    {"model": "X5_T", "codename": "X5_T", "name": "X5_T_EEA", "source": "google-play"},
+    {"model": "X10", "codename": "X10", "name": "X10_EEA", "source": "google-play"}
+  ]
+}

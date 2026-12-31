@@ -1,0 +1,6 @@
+{
+  "brand": "Carpe_Iter",
+  "devices": [
+    {"model": "CIAP-01EU", "codename": "CIAP1", "name": "Adventure Pad", "source": "google-play"}
+  ]
+}

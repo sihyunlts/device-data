@@ -1,0 +1,31 @@
+{
+  "brand": "SPC Universe",
+  "devices": [
+    {"model": "Blink 10.1", "codename": "Blink_10_1", "name": "Blink_10_1", "source": "google-play"},
+    {"model": "FLOW 7", "codename": "FLOW_7", "name": "FLOW_7", "source": "google-play"},
+    {"model": "GRAVITY", "codename": "GRAVITY", "name": "GRAVITY", "source": "google-play"},
+    {"model": "GRAVITY 3G", "codename": "GRAVITY3G", "name": "GRAVITY3G", "source": "google-play"},
+    {"model": "GRAVITY 4G", "codename": "GRAVITY4G", "name": "GRAVITY4G", "source": "google-play"},
+    {"model": "GRAVITY 4G_2019", "codename": "GRAVITY_4G", "name": "GRAVITY_4G_2019_eea", "source": "google-play"},
+    {"model": "GRAVITY_2019", "codename": "GRAVITY_2019", "name": "Gravity_2019", "source": "google-play"},
+    {"model": "GRAVITY PRO", "codename": "GRAVITY_PRO", "name": "GRAVITY_ PRO", "source": "google-play"},
+    {"model": "Gravity Max", "codename": "Gravity_Max", "name": "Gravity_Max", "source": "google-play"},
+    {"model": "GRAVITY_OCTACORE", "codename": "GRAVITY_OCTACORE", "name": "GRAVITY_OCTACORE", "source": "google-play"},
+    {"model": "HEAVEN 10.1", "codename": "heaven-10_1", "name": "heaven_10_1", "source": "google-play"},
+    {"model": "LAIKA", "codename": "LAIKA", "name": "LAIKA", "source": "google-play"},
+    {"model": "Laika", "codename": "Laika", "name": "Laika", "source": "google-play"},
+    {"model": "Lightyear", "codename": "Lightyear", "name": "Lightyear", "source": "google-play"},
+    {"model": "SMART_3", "codename": "SMART_3", "name": "SMART_3", "source": "google-play"},
+    {"model": "SMART_MAX_3", "codename": "SMART_MAX_3", "name": "SMART_MAX_3", "source": "google-play"},
+    {"model": "SPC GEN", "codename": "SPC_GEN", "name": "SPC GEN", "source": "google-play"},
+    {"model": "SPC GEN LITE", "codename": "SPC_GEN_LITE", "name": "SPC GEN LITE", "source": "google-play"},
+    {"model": "SPC GEN MAX", "codename": "SPC_GEN_MAX", "name": "SPC GEN MAX", "source": "google-play"},
+    {"model": "SPC GEN PLUS", "codename": "SPC_GEN_PLUS", "name": "SPC GEN PLUS", "source": "google-play"},
+    {"model": "SPC SMART", "codename": "SPC_SMART", "name": "SPC SMART", "source": "google-play"},
+    {"model": "SPC SMART LITE", "codename": "SPC_SMART_LITE", "name": "SPC SMART LITE", "source": "google-play"},
+    {"model": "SPC SMART MAX", "codename": "SPC_SMART_MAX", "name": "SPC SMART MAX", "source": "google-play"},
+    {"model": "SPC SMART PLUS", "codename": "SPC_SMART_PLUS", "name": "SPC SMART PLUS", "source": "google-play"},
+    {"model": "ZEUS_4G", "codename": "ZEUS_4G", "name": "ZEUS_4G", "source": "google-play"},
+    {"model": "ZEUS_4G_PRO", "codename": "ZEUS_4G_PRO", "name": "ZEUS_4G_PRO", "source": "google-play"}
+  ]
+}

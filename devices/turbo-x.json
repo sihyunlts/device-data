@@ -1,0 +1,12 @@
+{
+  "brand": "Turbo-X",
+  "devices": [
+    {"model": "TURBO-X Android TV", "codename": "guandu", "name": "EUROPE", "source": "google-play"},
+    {"model": "TURBO-X Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "TURBO-X FHD Android TV", "codename": "tamachi", "name": "Greece", "source": "google-play"},
+    {"model": "TURBO-X UHD Android TV", "codename": "yeongdeungpo", "name": "Greek and Bulgarian", "source": "google-play"},
+    {"model": "Fire_II_WiFi", "codename": "Fire_II_WiFi", "name": "Turbo-X Fire II (2GB) Tablet 10.1\" WIFI", "source": "google-play"},
+    {"model": "Turbo-X Smart TV", "codename": "dongnae", "name": "Turbo-X Smart TV", "source": "google-play"},
+    {"model": "Turbo_X8", "codename": "Turbo_X8", "name": "Turbo_X8", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "brand": "CHiQ",
+  "devices": [
+    {"model": "AI PONT", "codename": "redwood", "name": "H7", "source": "google-play"},
+    {"model": "AI PONT", "codename": "sindorim", "name": "H7", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "H7A", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "M7A", "source": "google-play"},
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "bridgeport", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dundas", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "hakata", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT CO", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT FF", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT NA", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT PLUS FF", "codename": "bridgeport", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT SA", "codename": "osaka", "name": "Smart TV", "source": "google-play"}
+  ]
+}

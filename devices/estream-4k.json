@@ -1,0 +1,21 @@
+{
+  "brand": "eSTREAM 4K",
+  "devices": [
+    {"model": "EVOPRO", "codename": "SEI500EV", "name": "EVOPRO", "source": "google-play"},
+    {"model": "IPA1104HDW-02", "codename": "kunlun", "name": "IPA1104HDW-02", "source": "google-play"},
+    {"model": "IPA-1104HDH-01", "codename": "eSTREAM4K_4x4", "name": "IPA-1104HDH-01", "source": "google-play"},
+    {"model": "Pyxis", "codename": "SEI500TV", "name": "Pyxis", "source": "google-play"},
+    {"model": "Pyxis-ABB", "codename": "SEI500ABB", "name": "Pyxis-ABB", "source": "google-play"},
+    {"model": "Pyxis-ARMSTRONG", "codename": "SEI500AS", "name": "Pyxis-ARMSTRONG", "source": "google-play"},
+    {"model": "Pyxis-BlueRidge", "codename": "SEI500BR", "name": "Pyxis-BlueRidge", "source": "google-play"},
+    {"model": "Pyxis-BlueStream", "codename": "SEI500BS", "name": "Pyxis-BlueStream", "source": "google-play"},
+    {"model": "Pyxis-CBT", "codename": "SEI500CB", "name": "Pyxis-CBT", "source": "google-play"},
+    {"model": "Pyxis-GRANDE", "codename": "SEI500GD", "name": "Pyxis-GRANDE", "source": "google-play"},
+    {"model": "Pyxis-MetroNet", "codename": "SEI500MN", "name": "Pyxis-MetroNet", "source": "google-play"},
+    {"model": "Pyxis-Midco", "codename": "SEI500MC", "name": "Pyxis-Midco", "source": "google-play"},
+    {"model": "Pyxis-RCN", "codename": "SEI500RCN", "name": "Pyxis-RCN", "source": "google-play"},
+    {"model": "Pyxis-SECV", "codename": "SEI500SECV", "name": "Pyxis-SECV", "source": "google-play"},
+    {"model": "Pyxis-TDS", "codename": "SEI500TDS", "name": "Pyxis-TDS", "source": "google-play"},
+    {"model": "TiVo Stream 4K", "codename": "SEI400TV", "name": "TiVo Stream 4K", "source": "google-play"}
+  ]
+}

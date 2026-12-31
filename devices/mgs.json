@@ -1,0 +1,10 @@
+{
+  "brand": "MGS",
+  "devices": [
+    {"model": "2K MGS Google TV", "codename": "tennoji", "name": "MGS", "source": "google-play"},
+    {"model": "4K MGS Google TV", "codename": "expo", "name": "MGS", "source": "google-play"},
+    {"model": "MGS2KAndroidTV", "codename": "bruno", "name": "MGS", "source": "google-play"},
+    {"model": "MGS 2K Android TV", "codename": "komagome", "name": "MGS", "source": "google-play"},
+    {"model": "MGS 4K Android TV", "codename": "bangbae", "name": "MGS", "source": "google-play"}
+  ]
+}

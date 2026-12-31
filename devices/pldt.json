@@ -1,0 +1,7 @@
+{
+  "brand": "PLDT",
+  "devices": [
+    {"model": "PLDT-GMB8260", "codename": "DS8942-KPP", "name": "PLDT-GMB8260", "source": "google-play"},
+    {"model": "Smart_Page_8_Pro", "codename": "Smart_Page_8_Pro", "name": "Smart Page 8 Pro", "source": "google-play"}
+  ]
+}

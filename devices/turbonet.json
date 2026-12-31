@@ -1,0 +1,12 @@
+{
+  "brand": "Turbonet",
+  "devices": [
+    {"model": "ADR1776", "codename": "ADR1776", "name": "ADR1776", "source": "google-play"},
+    {"model": "TN451A1", "codename": "TN451A1", "name": "TN451A1", "source": "google-play"},
+    {"model": "TN451A1", "codename": "TN451A1-RF", "name": "TN451A1", "source": "google-play"},
+    {"model": "TN500A1", "codename": "TN500A1", "name": "TN500A1", "source": "google-play"},
+    {"model": "TN500A2", "codename": "TN500A2", "name": "TN500A2", "source": "google-play"},
+    {"model": "TN502A1", "codename": "TN502A1", "name": "TN502A1", "source": "google-play"},
+    {"model": "TN800A1", "codename": "TN800A1", "name": "TurboTab E1", "source": "google-play"}
+  ]
+}

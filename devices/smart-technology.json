@@ -1,0 +1,9 @@
+{
+  "brand": "SMART TECHNOLOGY",
+  "devices": [
+    {"model": "Airpro4KS", "codename": "halandri", "name": "Airpro4KS", "source": "google-play"},
+    {"model": "Google TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "Google TV", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "Smarttech TV", "codename": "dongnae", "name": "Smarttech TV", "source": "google-play"}
+  ]
+}

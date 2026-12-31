@@ -1,0 +1,9 @@
+{
+  "brand": "Teachmint_X",
+  "devices": [
+    {"model": "Teachmint_X", "codename": "IIP", "name": "Teachmint_X", "source": "google-play"},
+    {"model": "Teachmint_X_L", "codename": "Teachmint_X_L", "name": "Teachmint_X_L", "source": "google-play"},
+    {"model": "Teachmint_XC", "codename": "Teachmint_XC", "name": "Teachmint_XC", "source": "google-play"},
+    {"model": "Teachmint_XT", "codename": "Teachmint_XT", "name": "Teachmint_XT", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Telenet",
+  "devices": [
+    {"model": "TADAAM Box", "codename": "sti6160d332", "name": "Tadaam", "source": "google-play"},
+    {"model": "TADAAM Box", "codename": "sti6160d332", "name": "TADAAM Box", "source": "google-play"}
+  ]
+}

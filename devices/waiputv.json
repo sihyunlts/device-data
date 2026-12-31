@@ -1,0 +1,9 @@
+{
+  "brand": "waiputv",
+  "devices": [
+    {"model": "Hybrid Stick", "codename": "SEI730WP", "name": "Hybrid Stick", "source": "google-play"},
+    {"model": "waipu tv stick", "codename": "SEI700WP", "name": "waipu tv stick", "source": "google-play"},
+    {"model": "waipu.tv Box", "codename": "SEID00BWP", "name": "waipu.tv Box", "source": "google-play"},
+    {"model": "waipu.tv Stick (G2)", "codename": "SEID00DWP", "name": "waipu.tv Stick (G2)", "source": "google-play"}
+  ]
+}

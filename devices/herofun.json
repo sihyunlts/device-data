@@ -1,0 +1,12 @@
+{
+  "brand": "HEROFUN",
+  "devices": [
+    {"model": "BH502G", "codename": "BH502G", "name": "BH502G", "source": "google-play"},
+    {"model": "BH518", "codename": "BH513", "name": "BH518", "source": "google-play"},
+    {"model": "BH558G", "codename": "BH558G", "name": "BH558G", "source": "google-play"},
+    {"model": "BH805G", "codename": "BH805G", "name": "BH805G", "source": "google-play"},
+    {"model": "BH1002G", "codename": "BH1002G", "name": "BH1002G", "source": "google-play"},
+    {"model": "BH1002H", "codename": "BH1002H", "name": "BH1002H", "source": "google-play"},
+    {"model": "MO137G", "codename": "MO137G", "name": "MO137G", "source": "google-play"}
+  ]
+}

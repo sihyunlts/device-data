@@ -1,0 +1,6 @@
+{
+  "brand": "Best Buy",
+  "devices": [
+    {"model": "K010", "codename": "K010", "name": "Transformer Pad (TF103C)", "source": "google-play"}
+  ]
+}

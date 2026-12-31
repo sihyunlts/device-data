@@ -1,0 +1,6 @@
+{
+  "brand": "JTWORKS",
+  "devices": [
+    {"model": "JTW", "codename": "rk3588_t", "name": "JTWORKS-IFPD", "source": "google-play"}
+  ]
+}

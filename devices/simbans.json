@@ -1,0 +1,21 @@
+{
+  "brand": "Simbans",
+  "devices": [
+    {"model": "ExcelloTab", "codename": "ExcelloTab", "name": "Excello", "source": "google-play"},
+    {"model": "PicassoTab", "codename": "PicassoTab", "name": "PicassoTab", "source": "google-play"},
+    {"model": "PicassoTab8s", "codename": "PicassoTab8s", "name": "PicassoTab8s", "source": "google-play"},
+    {"model": "PicassoTab_9", "codename": "PicassoTab_9", "name": "PicassoTab_9", "source": "google-play"},
+    {"model": "PicassoTab_A12", "codename": "PicassoTab_A12", "name": "PicassoTab_A12", "source": "google-play"},
+    {"model": "PicassoTab_X", "codename": "PicassoTab_X", "name": "PicassoTab_X", "source": "google-play"},
+    {"model": "PicassoTab_X", "codename": "PicassoTab_X12", "name": "PicassoTab_X12", "source": "google-play"},
+    {"model": "PicassoTab_XL", "codename": "PicassoTab_XL", "name": "PicassoTab_XL", "source": "google-play"},
+    {"model": "PICASSOTABX14", "codename": "PICASSOTABX14", "name": "PICASSOTABX14", "source": "google-play"},
+    {"model": "RestoTab", "codename": "RestoTab", "name": "RestoTab", "source": "google-play"},
+    {"model": "TangoTab_9", "codename": "TangoTab_9", "name": "TANGO", "source": "google-play"},
+    {"model": "TangoTab", "codename": "TangoTab", "name": "TangoTab", "source": "google-play"},
+    {"model": "TangoTab8", "codename": "TangoTab8", "name": "TangoTab8", "source": "google-play"},
+    {"model": "TangoTab_364", "codename": "TangoTab_364", "name": "TangoTab_364", "source": "google-play"},
+    {"model": "TangoTab_X", "codename": "TangoTab_X", "name": "TangoTab_X", "source": "google-play"},
+    {"model": "TangoTab_XL", "codename": "TangoTab_XL", "name": "TangoTab_XL", "source": "google-play"}
+  ]
+}

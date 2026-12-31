@@ -1,0 +1,6 @@
+{
+  "brand": "Gertec",
+  "devices": [
+    {"model": "SK-210", "codename": "SK-210", "name": "SK-210", "source": "google-play"}
+  ]
+}

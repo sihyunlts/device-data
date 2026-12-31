@@ -1,0 +1,8 @@
+{
+  "brand": "EWIS",
+  "devices": [
+    {"model": "EWIS OCTA-T700M", "codename": "OCTA-T700M", "name": "OCTA-T700M", "source": "google-play"},
+    {"model": "OCTA-T700M-T2", "codename": "OCTA-T700M-T2", "name": "OCTA-T700M-T2", "source": "google-play"},
+    {"model": "T800MC", "codename": "T800MC", "name": "T800MC", "source": "google-play"}
+  ]
+}

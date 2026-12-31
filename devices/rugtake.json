@@ -1,0 +1,7 @@
+{
+  "brand": "RUGTAKE",
+  "devices": [
+    {"model": "T1", "codename": "RUGTAKE_T1", "name": "RUGTAKE_T1", "source": "google-play"},
+    {"model": "RUGTAKE_T5 Pro", "codename": "RUGTAKE_T5Pro", "name": "RUGTAKE_T5Pro", "source": "google-play"}
+  ]
+}

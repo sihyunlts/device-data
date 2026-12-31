@@ -1,0 +1,12 @@
+{
+  "brand": "Vega",
+  "devices": [
+    {"model": "D2120", "codename": "D2140-Cosmos", "name": "D2120", "source": "google-play"},
+    {"model": "VEGA Smart TV", "codename": "marina", "name": "Europe", "source": "google-play"},
+    {"model": "VEGA 4K Android TV", "codename": "guandu", "name": "European and African countries", "source": "google-play"},
+    {"model": "VEGA FHD Android TV", "codename": "tamachi", "name": "Tunisa, Europe and Algeria", "source": "google-play"},
+    {"model": "VEGA UHD Android TV", "codename": "yeongdeungpo", "name": "Tunisa, Europe and Algeria", "source": "google-play"},
+    {"model": "Vega Q7128", "codename": "Vega_Q7128", "name": "Vega Q7128", "source": "google-play"},
+    {"model": "VEGA Smart TV", "codename": "nagata", "name": "VEGA Smart TV", "source": "google-play"}
+  ]
+}

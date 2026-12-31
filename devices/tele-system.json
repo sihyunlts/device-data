@@ -1,0 +1,10 @@
+{
+  "brand": "TELE System",
+  "devices": [
+    {"model": "TELESYSTEM 2K Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "TELESYSTEM 4K Android TV", "codename": "guandu", "name": "Italy，Poland,Czech,BeNeLux", "source": "google-play"},
+    {"model": "ONT2HD", "codename": "ONT2HD", "name": "ON T2 HD", "source": "google-play"},
+    {"model": "UP1", "codename": "ROM", "name": "UP1", "source": "google-play"},
+    {"model": "UPT24K", "codename": "UPT24K", "name": "UPT24K", "source": "google-play"}
+  ]
+}

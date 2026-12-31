@@ -1,0 +1,20 @@
+{
+  "brand": "Amgoo",
+  "devices": [
+    {"model": "AM350", "codename": "AM350", "name": "AM350", "source": "google-play"},
+    {"model": "AM402", "codename": "AM402", "name": "AM402", "source": "google-play"},
+    {"model": "AM410", "codename": "AM410", "name": "AM410", "source": "google-play"},
+    {"model": "AM412", "codename": "AM412", "name": "AM412", "source": "google-play"},
+    {"model": "AM415", "codename": "AM415", "name": "AM415", "source": "google-play"},
+    {"model": "AM506", "codename": "AM506", "name": "AM506", "source": "google-play"},
+    {"model": "AM508", "codename": "AM508", "name": "AM508", "source": "google-play"},
+    {"model": "AM509", "codename": "AM509", "name": "AM509", "source": "google-play"},
+    {"model": "AM509", "codename": "AM509-A", "name": "AM509", "source": "google-play"},
+    {"model": "AM515", "codename": "AM515", "name": "AM515", "source": "google-play"},
+    {"model": "AM520", "codename": "AM520", "name": "AM520", "source": "google-play"},
+    {"model": "AM530", "codename": "AM530", "name": "AM530", "source": "google-play"},
+    {"model": "AM535", "codename": "AM535", "name": "AM535", "source": "google-play"},
+    {"model": "AM518", "codename": "AM518", "name": "AMGOO", "source": "google-play"},
+    {"model": "AM518", "codename": "AM518", "name": "Amgoo", "source": "google-play"}
+  ]
+}

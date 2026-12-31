@@ -1,0 +1,9 @@
+{
+  "brand": "iYOU",
+  "devices": [
+    {"model": "A10", "codename": "A10", "name": "A10", "source": "google-play"},
+    {"model": "A30", "codename": "A30", "name": "A30", "source": "google-play"},
+    {"model": "A60S", "codename": "A60_S", "name": "A60_S", "source": "google-play"},
+    {"model": "iYOU_M1", "codename": "iYOU_M1", "name": "iYOU_M1", "source": "google-play"}
+  ]
+}

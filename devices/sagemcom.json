@@ -1,0 +1,6 @@
+{
+  "brand": "Sagemcom",
+  "devices": [
+    {"model": "m384wb", "codename": "dtiw384wb", "name": "Wibox", "source": "google-play"}
+  ]
+}

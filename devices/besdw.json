@@ -1,0 +1,7 @@
+{
+  "brand": "BesDW",
+  "devices": [
+    {"model": "Note 15", "codename": "BesDW_Note_15", "name": "Note 15", "source": "google-play"},
+    {"model": "X10", "codename": "X10_ROW", "name": "X10_ROW", "source": "google-play"}
+  ]
+}

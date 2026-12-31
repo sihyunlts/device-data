@@ -1,0 +1,6 @@
+{
+  "brand": "FANCYAUG",
+  "devices": [
+    {"model": "XT50", "codename": "XT50", "name": "XT50", "source": "google-play"}
+  ]
+}

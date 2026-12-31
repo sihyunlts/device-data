@@ -1,0 +1,6 @@
+{
+  "brand": "FLEX MOBILE",
+  "devices": [
+    {"model": "S9", "codename": "S9", "name": "S9", "source": "google-play"}
+  ]
+}

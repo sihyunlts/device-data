@@ -1,0 +1,8 @@
+{
+  "brand": "Unifi-TV",
+  "devices": [
+    {"model": "unifi-TV", "codename": "HP4BF-TM", "name": "Unifi-TV", "source": "google-play"},
+    {"model": "unifi-TV", "codename": "HP40A3", "name": "unifi-TV", "source": "google-play"},
+    {"model": "unifi-TV", "codename": "HP43A", "name": "unifi-TV", "source": "google-play"}
+  ]
+}

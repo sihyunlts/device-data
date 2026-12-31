@@ -1,0 +1,9 @@
+{
+  "brand": "COMBUSTECH",
+  "devices": [
+    {"model": "COMBUS_IB4", "codename": "COMBUS_IFPD", "name": "BCQ_IFPD", "source": "google-play"},
+    {"model": "COMBUS_IB3", "codename": "COMBUS_IB3", "name": "COMBUS_IB3", "source": "google-play"},
+    {"model": "COMBUS_IB", "codename": "rk3588_t", "name": "COMBUSTECH-IFPD", "source": "google-play"},
+    {"model": "COMBUS_IB2", "codename": "oversea_v", "name": "COMBUSTECH-IFPD", "source": "google-play"}
+  ]
+}

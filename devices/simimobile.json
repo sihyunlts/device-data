@@ -1,0 +1,16 @@
+{
+  "brand": "SimiMobile",
+  "devices": [
+    {"model": "G507", "codename": "G507", "name": "G507", "source": "google-play"},
+    {"model": "Hot1-z", "codename": "Hot1-z", "name": "Hot1-z", "source": "google-play"},
+    {"model": "Mecha", "codename": "Mecha", "name": "Mecha", "source": "google-play"},
+    {"model": "S10Y", "codename": "S10Y", "name": "S10Y", "source": "google-play"},
+    {"model": "S501", "codename": "S501", "name": "S501", "source": "google-play"},
+    {"model": "S501plus-Z", "codename": "S501plus-Z", "name": "S501plus", "source": "google-play"},
+    {"model": "S502", "codename": "S502", "name": "S502", "source": "google-play"},
+    {"model": "S507", "codename": "S507", "name": "S507", "source": "google-play"},
+    {"model": "S630", "codename": "S630", "name": "S630", "source": "google-play"},
+    {"model": "S630M", "codename": "S630M", "name": "S630M", "source": "google-play"},
+    {"model": "S8001", "codename": "S8001", "name": "S8001", "source": "google-play"}
+  ]
+}

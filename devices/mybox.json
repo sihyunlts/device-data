@@ -1,0 +1,6 @@
+{
+  "brand": "MyBox",
+  "devices": [
+    {"model": "MBIF-H533", "codename": "DV8020", "name": "MBIF-H533", "source": "google-play"}
+  ]
+}

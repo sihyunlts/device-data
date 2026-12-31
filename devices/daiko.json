@@ -1,0 +1,10 @@
+{
+  "brand": "DAIKO",
+  "devices": [
+    {"model": "DAIKO UHD TV", "codename": "OD0M_EA_T32", "name": "DAIKO UHD TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "ASTECH Google TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "Daiko Google TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "Daiko Google TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"}
+  ]
+}

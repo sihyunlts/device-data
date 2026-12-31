@@ -1,0 +1,6 @@
+{
+  "brand": "TESPRO",
+  "devices": [
+    {"model": "Mayumi U1", "codename": "Mayumi_U1", "name": "Mayumi U1", "source": "google-play"}
+  ]
+}

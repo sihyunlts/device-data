@@ -1,0 +1,7 @@
+{
+  "brand": "DEVOPS",
+  "devices": [
+    {"model": "DEVOPS_MT9679", "codename": "DEVOPS_IFPD", "name": "DEVOPS", "source": "google-play"},
+    {"model": "DEVOPS_RK3576", "codename": "DEVOPS_RK3576", "name": "DEVOPS-RK3576", "source": "google-play"}
+  ]
+}

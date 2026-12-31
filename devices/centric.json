@@ -1,0 +1,9 @@
+{
+  "brand": "Centric",
+  "devices": [
+    {"model": "Centric CM3331", "codename": "L3", "name": "Centric L3", "source": "google-play"},
+    {"model": "Centric L4", "codename": "Centric_L4", "name": "Centric L4", "source": "google-play"},
+    {"model": "CM4331", "codename": "CM4331", "name": "G1", "source": "google-play"},
+    {"model": "G1", "codename": "CM4331", "name": "G1", "source": "google-play"}
+  ]
+}

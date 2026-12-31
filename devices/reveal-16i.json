@@ -1,0 +1,7 @@
+{
+  "brand": "Reveal 16i",
+  "devices": [
+    {"model": "Reveal 16i", "codename": "rk3399_reveal16i_box", "name": "rk3399_rvl_box", "source": "google-play"},
+    {"model": "Reveal 16i", "codename": "rk3399_reveal16i_box", "name": "rk3399_rvlEEA_box", "source": "google-play"}
+  ]
+}

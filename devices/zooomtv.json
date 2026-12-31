@@ -1,0 +1,6 @@
+{
+  "brand": "ZooomTV",
+  "devices": [
+    {"model": "OrbitMall", "codename": "DV8529-T2_S2-KSI", "name": "OrbitMall", "source": "google-play"}
+  ]
+}

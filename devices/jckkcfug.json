@@ -1,0 +1,21 @@
+{
+  "brand": "Jckkcfug",
+  "devices": [
+    {"model": "A10 PLUS", "codename": "A10_PLUS", "name": "A10_PLUS_EEA", "source": "google-play"},
+    {"model": "A10 PLUS", "codename": "A10_PLUS", "name": "A10_PLUS_ROW", "source": "google-play"},
+    {"model": "A10 PLUS", "codename": "A10PLUS_US", "name": "A10PLUS_US", "source": "google-play"},
+    {"model": "A10Pro_EEA", "codename": "A10Pro_EEA", "name": "A10Pro_EEA", "source": "google-play"},
+    {"model": "A10Pro_ROW", "codename": "A10Pro_ROW", "name": "A10Pro_ROW", "source": "google-play"},
+    {"model": "A20", "codename": "A20_YK", "name": "A20_EEA_YK", "source": "google-play"},
+    {"model": "A20", "codename": "A20_YK", "name": "A20_ROW_YK", "source": "google-play"},
+    {"model": "A20", "codename": "A20_YK", "name": "A20_US_YK", "source": "google-play"},
+    {"model": "A20_EEA", "codename": "A20Pro_EEA", "name": "A20Pro_EEA", "source": "google-play"},
+    {"model": "A20Plus_EEA", "codename": "A20Pro_EEA", "name": "A20Pro_EEA", "source": "google-play"},
+    {"model": "A20Pro_EEA", "codename": "A20Pro_EEA", "name": "A20Pro_EEA", "source": "google-play"},
+    {"model": "A20_ROW", "codename": "A20Pro_ROW", "name": "A20Pro_ROW", "source": "google-play"},
+    {"model": "A20Plus_ROW", "codename": "A20Pro_ROW", "name": "A20Pro_ROW", "source": "google-play"},
+    {"model": "A20Pro_ROW", "codename": "A20Pro_ROW", "name": "A20Pro_ROW", "source": "google-play"},
+    {"model": "B10", "codename": "B10_US", "name": "B10_US", "source": "google-play"},
+    {"model": "M70", "codename": "M70_B", "name": "M70_B", "source": "google-play"}
+  ]
+}

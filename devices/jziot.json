@@ -1,0 +1,6 @@
+{
+  "brand": "JZIOT",
+  "devices": [
+    {"model": "Handheld_Terminal", "codename": "Handheld_Terminal", "name": "Handheld_Terminal_EEA", "source": "google-play"}
+  ]
+}

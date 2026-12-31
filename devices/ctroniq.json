@@ -1,0 +1,16 @@
+{
+  "brand": "Ctroniq",
+  "devices": [
+    {"model": "CTRONIQ-SNOOK-X10", "codename": "CTRONIQ-SNOOK-X10", "name": "CTRONIQ-SNOOK-X10", "source": "google-play"},
+    {"model": "CTRONIQ-SNOOK-X10L", "codename": "CTRONIQ-SNOOK-X10L", "name": "CTRONIQ-SNOOK-X10L", "source": "google-play"},
+    {"model": "CTRONIQ-SNOOK-X10S", "codename": "CTRONIQ-SNOOK-X10S", "name": "CTRONIQ-SNOOK-X10S", "source": "google-play"},
+    {"model": "Ctroniq_Snook_B70", "codename": "Ctroniq_B70", "name": "Ctroniq_Snook_B70", "source": "google-play"},
+    {"model": "Ctroniq_Snook_W10", "codename": "Ctroniq_Snook_W10", "name": "Ctroniq_Snook_W10", "source": "google-play"},
+    {"model": "Ctroniq_Snook_W70", "codename": "Ctroniq_Snook_W70", "name": "Ctroniq_Snook_W70", "source": "google-play"},
+    {"model": "K9", "codename": "K9", "name": "K9", "source": "google-play"},
+    {"model": "SNOOK-X10", "codename": "4G_TABLET", "name": "SNOOK-X10", "source": "google-play"},
+    {"model": "SNOOK-X10", "codename": "SNOOK-X10", "name": "SNOOK-X10", "source": "google-play"},
+    {"model": "SNOOK-X75", "codename": "SNOOK-X75", "name": "SNOOK-X75", "source": "google-play"},
+    {"model": "SNOOK-X80", "codename": "SNOOK-X80", "name": "SNOOK-X80", "source": "google-play"}
+  ]
+}

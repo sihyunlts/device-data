@@ -1,0 +1,6 @@
+{
+  "brand": "Upserve",
+  "devices": [
+    {"model": "5-Inches", "codename": "5-Inches", "name": "5-Inches", "source": "google-play"}
+  ]
+}

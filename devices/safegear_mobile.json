@@ -1,0 +1,6 @@
+{
+  "brand": "SafeGear_Mobile",
+  "devices": [
+    {"model": "SG390", "codename": "SG390", "name": "SG390", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "ULCOOL",
+  "devices": [
+    {"model": "U1", "codename": "U1", "name": "U1", "source": "google-play"},
+    {"model": "U2", "codename": "U2", "name": "U2", "source": "google-play"}
+  ]
+}

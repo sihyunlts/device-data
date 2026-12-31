@@ -1,0 +1,6 @@
+{
+  "brand": "Veld",
+  "devices": [
+    {"model": "SXX01G", "codename": "Veld_Board", "name": "Veld Board", "source": "google-play"}
+  ]
+}

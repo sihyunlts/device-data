@@ -1,0 +1,6 @@
+{
+  "brand": "LeiaInc",
+  "devices": [
+    {"model": "LPD-20W", "codename": "LumePad", "name": "Lume Pad", "source": "google-play"}
+  ]
+}

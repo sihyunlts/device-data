@@ -1,0 +1,6 @@
+{
+  "brand": "KanDao",
+  "devices": [
+    {"model": "MT1001", "codename": "MT1001", "name": "Kandao Meeting Ultra", "source": "google-play"}
+  ]
+}

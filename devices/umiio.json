@@ -1,0 +1,6 @@
+{
+  "brand": "Umiio",
+  "devices": [
+    {"model": "Q2", "codename": "Q2", "name": "Q2", "source": "google-play"}
+  ]
+}

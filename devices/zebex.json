@@ -1,0 +1,6 @@
+{
+  "brand": "Zebex",
+  "devices": [
+    {"model": "Z-2252", "codename": "Z-2252", "name": "Z-2252", "source": "google-play"}
+  ]
+}

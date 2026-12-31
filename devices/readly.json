@@ -1,0 +1,6 @@
+{
+  "brand": "Readly",
+  "devices": [
+    {"model": "ReadlyReaderOne", "codename": "ReadlyReaderOne", "name": "ReadlyReaderOne", "source": "google-play"}
+  ]
+}

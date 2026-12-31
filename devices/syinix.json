@@ -1,0 +1,17 @@
+{
+  "brand": "Syinix",
+  "devices": [
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "32A1S", "source": "google-play"},
+    {"model": "Syinix AndroidTV", "codename": "beaudry", "name": "43A51", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "55A1S", "source": "google-play"},
+    {"model": "Syinix AndroidTV", "codename": "barking", "name": "55U51", "source": "google-play"},
+    {"model": "Syinix UHD Android TV", "codename": "yeongdeungpo", "name": "Africa", "source": "google-play"},
+    {"model": "Glory TV", "codename": "SW6H", "name": "Glory TV", "source": "google-play"},
+    {"model": "Glory TV", "codename": "umeda", "name": "Glory TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"},
+    {"model": "Syinix Google TV", "codename": "alken", "name": "Syinix Google TV", "source": "google-play"},
+    {"model": "Syinix TV", "codename": "eleonas", "name": "Syinix TV", "source": "google-play"},
+    {"model": "Syinix TV", "codename": "katehaki", "name": "Syinix TV", "source": "google-play"}
+  ]
+}

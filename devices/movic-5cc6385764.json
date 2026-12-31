@@ -1,0 +1,12 @@
+{
+  "brand": "MOVIC",
+  "devices": [
+    {"model": "A5501", "codename": "A5501", "name": "A5501", "source": "google-play"},
+    {"model": "Dual", "codename": "Dual", "name": "Dual", "source": "google-play"},
+    {"model": "F5003", "codename": "F5003", "name": "F5003", "source": "google-play"},
+    {"model": "K4", "codename": "K4", "name": "K4", "source": "google-play"},
+    {"model": "Movic F4501", "codename": "F4501", "name": "Movic F4501", "source": "google-play"},
+    {"model": "MOVIC-W2", "codename": "MOVIC-W2", "name": "MOVIC-W2", "source": "google-play"},
+    {"model": "S5501", "codename": "S5501", "name": "S5501", "source": "google-play"}
+  ]
+}

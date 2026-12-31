@@ -1,0 +1,10 @@
+{
+  "brand": "Claresta",
+  "devices": [
+    {"model": "F3", "codename": "F3", "name": "F3", "source": "google-play"},
+    {"model": "G4", "codename": "G4", "name": "G4", "source": "google-play"},
+    {"model": "G5", "codename": "G5", "name": "G5", "source": "google-play"},
+    {"model": "G6", "codename": "G6", "name": "G6", "source": "google-play"},
+    {"model": "S6Plus", "codename": "S6Plus", "name": "S6Plus", "source": "google-play"}
+  ]
+}

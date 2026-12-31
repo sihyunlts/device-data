@@ -1,0 +1,6 @@
+{
+  "brand": "Bestreha",
+  "devices": [
+    {"model": "BRN01", "codename": "BRN01", "name": "BRN01", "source": "google-play"}
+  ]
+}

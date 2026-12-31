@@ -1,0 +1,8 @@
+{
+  "brand": "MOVISUN",
+  "devices": [
+    {"model": "Astro_Pad10", "codename": "Astro_Pad10", "name": "Astro_Pad10", "source": "google-play"},
+    {"model": "ASTROA1", "codename": "ASTROA1", "name": "ASTROA1", "source": "google-play"},
+    {"model": "TAB-S1", "codename": "TAB-S1", "name": "TAB-S1", "source": "google-play"}
+  ]
+}

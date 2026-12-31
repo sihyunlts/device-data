@@ -1,0 +1,6 @@
+{
+  "brand": "ElectroMax",
+  "devices": [
+    {"model": "EMU 21", "codename": "EMU_21", "name": "YE2647170W", "source": "google-play"}
+  ]
+}

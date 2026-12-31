@@ -1,0 +1,8 @@
+{
+  "brand": "Wobble",
+  "devices": [
+    {"model": "WB25SPMTA15P2", "codename": "WB25SPMTA15P2", "name": "WB25SPMTA15P2", "source": "google-play"},
+    {"model": "WBSP26MT6A16F2", "codename": "Wobble_Speed", "name": "WBSP26MT6A16F2", "source": "google-play"},
+    {"model": "WB25SPMTA15P2", "codename": "Wobble_One", "name": "Wobble_One", "source": "google-play"}
+  ]
+}

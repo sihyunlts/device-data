@@ -1,0 +1,6 @@
+{
+  "brand": "Askey",
+  "devices": [
+    {"model": "RC40", "codename": "RC40", "name": "RC40", "source": "google-play"}
+  ]
+}

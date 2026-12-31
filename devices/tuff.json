@@ -1,0 +1,6 @@
+{
+  "brand": "TUFF",
+  "devices": [
+    {"model": "T500", "codename": "T500", "name": "T500", "source": "google-play"}
+  ]
+}

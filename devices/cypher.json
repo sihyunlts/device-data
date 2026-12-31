@@ -1,0 +1,9 @@
+{
+  "brand": "cypher",
+  "devices": [
+    {"model": "Cypher C10", "codename": "Cypher_C10", "name": "Cypher_C10", "source": "google-play"},
+    {"model": "Cypher C20", "codename": "Cypher_C20", "name": "Cypher_C20", "source": "google-play"},
+    {"model": "Cypher C50", "codename": "Cypher_C50", "name": "Cypher_C50", "source": "google-play"},
+    {"model": "Cypher C70", "codename": "Cypher_C70", "name": "Cypher_C70", "source": "google-play"}
+  ]
+}

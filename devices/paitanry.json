@@ -1,0 +1,25 @@
+{
+  "brand": "PAITANRY",
+  "devices": [
+    {"model": "C40", "codename": "C40", "name": "C40", "source": "google-play"},
+    {"model": "C95", "codename": "C95", "name": "C95", "source": "google-play"},
+    {"model": "CH10", "codename": "CH10", "name": "CH10", "source": "google-play"},
+    {"model": "CH10", "codename": "CH10_EEA", "name": "CH10_EEA", "source": "google-play"},
+    {"model": "CH10", "codename": "CH10_ROW", "name": "CH10_ROW", "source": "google-play"},
+    {"model": "CH10_PRO", "codename": "CH10PRO", "name": "CH10PRO", "source": "google-play"},
+    {"model": "CH10PROMAX", "codename": "CH10PROMAX", "name": "CH10PROMAX", "source": "google-play"},
+    {"model": "H40_EEA", "codename": "H40_EEA", "name": "H40_EEA", "source": "google-play"},
+    {"model": "R16", "codename": "R16", "name": "R16", "source": "google-play"},
+    {"model": "R16 PRO", "codename": "R16-PRO", "name": "R16-PRO", "source": "google-play"},
+    {"model": "R16Pro_PAD_EEA", "codename": "R16Pro_PAD_EEA", "name": "R16Pro_PAD_EEA", "source": "google-play"},
+    {"model": "R16Pro_PAD_ROW", "codename": "R16Pro_PAD_ROW", "name": "R16Pro_PAD_ROW", "source": "google-play"},
+    {"model": "R16PROMAX", "codename": "R16PROMAX", "name": "R16PROMAX", "source": "google-play"},
+    {"model": "N868", "codename": "R95", "name": "R95", "source": "google-play"},
+    {"model": "SSK10", "codename": "SSK10", "name": "SSK10", "source": "google-play"},
+    {"model": "Y85", "codename": "Y85", "name": "Y85", "source": "google-play"},
+    {"model": "Y85Pro", "codename": "Y85Pro", "name": "Y85Pro", "source": "google-play"},
+    {"model": "Y86", "codename": "Y86", "name": "Y86", "source": "google-play"},
+    {"model": "Y86", "codename": "Y86_EEA", "name": "Y86_EEA", "source": "google-play"},
+    {"model": "Y95", "codename": "Y95", "name": "Y95", "source": "google-play"}
+  ]
+}

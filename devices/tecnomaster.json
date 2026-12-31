@@ -1,0 +1,13 @@
+{
+  "brand": "Tecnomaster",
+  "devices": [
+    {"model": "EDT800", "codename": "EDT800", "name": "EDT800", "source": "google-play"},
+    {"model": "AI PONT NA", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "Tecnomaster 2K Android TV", "codename": "sugamo", "name": "Tecnomaster", "source": "google-play"},
+    {"model": "Tecnomaster 4K Android TV", "codename": "seocho", "name": "Tecnomaster", "source": "google-play"},
+    {"model": "Tecnomaster 2K Android TV", "codename": "lasalle", "name": "Tecnomaster 2K Android TV", "source": "google-play"},
+    {"model": "Tecnomaster 4K Android TV", "codename": "kenton", "name": "Tecnomaster 4K Android TV", "source": "google-play"},
+    {"model": "TESHM1863", "codename": "TESHM1863", "name": "TESHM1863", "source": "google-play"},
+    {"model": "TESHM8863", "codename": "TESHM8863", "name": "TESHM8863", "source": "google-play"}
+  ]
+}

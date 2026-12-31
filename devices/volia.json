@@ -1,0 +1,6 @@
+{
+  "brand": "VOLIA",
+  "devices": [
+    {"model": "VOL001", "codename": "VOL001", "name": "VOL001", "source": "google-play"}
+  ]
+}

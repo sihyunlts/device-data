@@ -1,0 +1,13 @@
+{
+  "brand": "SMART Technologies",
+  "devices": [
+    {"model": "AM60 series", "codename": "komodo", "name": "AM60 series", "source": "google-play"},
+    {"model": "SMART AM60", "codename": "komodo", "name": "AM60 series", "source": "google-play"},
+    {"model": "AMG series", "codename": "komodo", "name": "AMG1", "source": "google-play"},
+    {"model": "SMART Board GX (V4) Plus Series", "codename": "sorbet", "name": "GX1xxG-V4", "source": "google-play"},
+    {"model": "SMART Board GX (V4) Plus Series NA", "codename": "sherbet", "name": "gxv4na", "source": "google-play"},
+    {"model": "SMART AMG1", "codename": "komodo", "name": "SMART AMG series", "source": "google-play"},
+    {"model": "SMART Board MX Series (V5)", "codename": "groundhog", "name": "SMART Board MX Series (V5)", "source": "google-play"},
+    {"model": "SMART Board Interactive Display", "codename": "groundhog", "name": "SMART Board® RX Series", "source": "google-play"}
+  ]
+}

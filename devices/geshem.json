@@ -1,0 +1,11 @@
+{
+  "brand": "Geshem",
+  "devices": [
+    {"model": "GS81TE", "codename": "GS81TE", "name": "GS81TE", "source": "google-play"},
+    {"model": "GS109M2A", "codename": "GS109M2A", "name": "GS109M2A_EEA", "source": "google-play"},
+    {"model": "GS109M3A", "codename": "GS109M3A", "name": "GS109M3A_EEA", "source": "google-play"},
+    {"model": "GS0882T", "codename": "GS0882T", "name": "GS0882T", "source": "google-play"},
+    {"model": "GS0883T", "codename": "GS0883T", "name": "GS0883T", "source": "google-play"},
+    {"model": "GS1081T", "codename": "GS1081T", "name": "GS1081T", "source": "google-play"}
+  ]
+}

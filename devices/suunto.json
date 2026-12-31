@@ -1,0 +1,6 @@
+{
+  "brand": "Suunto",
+  "devices": [
+    {"model": "Suunto 7", "codename": "salmon", "name": "Suunto 7", "source": "google-play"}
+  ]
+}

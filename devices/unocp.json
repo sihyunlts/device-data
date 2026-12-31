@@ -1,0 +1,6 @@
+{
+  "brand": "UNOCP",
+  "devices": [
+    {"model": "Premier", "codename": "Premier", "name": "Premier", "source": "google-play"}
+  ]
+}

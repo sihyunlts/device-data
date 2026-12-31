@@ -1,0 +1,6 @@
+{
+  "brand": "EyePay",
+  "devices": [
+    {"model": "IG-EP100", "codename": "IG-EP100", "name": "IG-EP100", "source": "google-play"}
+  ]
+}

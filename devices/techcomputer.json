@@ -1,0 +1,12 @@
+{
+  "brand": "TECHcomputer",
+  "devices": [
+    {"model": "F102-T610-EEA", "codename": "F102-T610-EEA", "name": "F102-T610-EEA", "source": "google-play"},
+    {"model": "F102-T610-EEA-GG5", "codename": "F102-T610-EEA-GG5", "name": "F102-T610-EEA-GG5", "source": "google-play"},
+    {"model": "F102-T618-EEA", "codename": "F102-T618-EEA", "name": "F102-T618-EEA", "source": "google-play"},
+    {"model": "P11-F102-MT8781-EEA", "codename": "F102-MT8781-EEA", "name": "P11 F102-MT8781-EEA", "source": "google-play"},
+    {"model": "P11-F102-MT8781-EEA-WIFI", "codename": "P11-F102", "name": "P11-F102-MT8781-EEA-WIFI", "source": "google-play"},
+    {"model": "P31-F102-T606-EEA", "codename": "P31-F102-T606", "name": "P31-F102-T606-EEA", "source": "google-play"},
+    {"model": "TEC-M1310", "codename": "TEC-M1310", "name": "TEC-M1310", "source": "google-play"}
+  ]
+}

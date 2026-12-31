@@ -1,0 +1,7 @@
+{
+  "brand": "Witooth",
+  "devices": [
+    {"model": "AI PONT NA", "codename": "longshan", "name": "Android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "sindorim", "name": "UHD Android TV", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Maxfone",
+  "devices": [
+    {"model": "MAX 1X", "codename": "MAX_1X", "name": "MAX 1X", "source": "google-play"},
+    {"model": "Maxfone", "codename": "Maxfone", "name": "Maxfone", "source": "google-play"}
+  ]
+}

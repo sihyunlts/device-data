@@ -1,0 +1,7 @@
+{
+  "brand": "Parrot Mobile",
+  "devices": [
+    {"model": "Prestige", "codename": "Prestige", "name": "Prestige", "source": "google-play"},
+    {"model": "Xplorer_2", "codename": "Xplorer_2", "name": "Xplorer_2", "source": "google-play"}
+  ]
+}

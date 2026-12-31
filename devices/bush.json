@@ -1,0 +1,26 @@
+{
+  "brand": "Bush",
+  "devices": [
+    {"model": "Bush 5 Android", "codename": "ac50cpl", "name": "5 android", "source": "google-play"},
+    {"model": "AQUOS-TVE19L", "codename": "ewha", "name": "BUSH", "source": "google-play"},
+    {"model": "BUSH-TVE19L", "codename": "ewha", "name": "BUSH", "source": "google-play"},
+    {"model": "BUSH-TVE19N", "codename": "sindang", "name": "Bush", "source": "google-play"},
+    {"model": "Bush10Nou", "codename": "Bush10Nou", "name": "Bush10Nou", "source": "google-play"},
+    {"model": "BUSH SPIRA B3 8 TABLET", "codename": "ac80oxv2", "name": "BUSH SPIRA B3 8 TABLET", "source": "google-play"},
+    {"model": "BUSH SPIRA B3 10 TABLET", "codename": "ac101boxv2", "name": "BUSH SPIRA B3 10 TABLET", "source": "google-play"},
+    {"model": "BUSH SPIRA B3 10 TABLET", "codename": "ac101boxv3", "name": "BUSH SPIRA B3 10 TABLET", "source": "google-play"},
+    {"model": "BUSH SPIRA B5.5 POWER", "codename": "ac55crp", "name": "BUSH SPIRA B5.5 POWER", "source": "google-play"},
+    {"model": "BUSH 7.85 TABLET", "codename": "ac79bu", "name": "MyTablet 79", "source": "google-play"},
+    {"model": "Bush Spira B2 7 tablet", "codename": "ac70ox", "name": "Spira B2 7 tablet", "source": "google-play"},
+    {"model": "Bush Spira B2 10 tablet", "codename": "ac101box", "name": "Spira B2 10 tablet", "source": "google-play"},
+    {"model": "BUSH SPIRA B3 5", "codename": "ac50co", "name": "SPIRA B3 5", "source": "google-play"},
+    {"model": "BUSH SPIRA B4 5", "codename": "ac50fhe", "name": "SPIRA B4 5", "source": "google-play"},
+    {"model": "BUSH SPIRA B4 5.5", "codename": "ac55bhe", "name": "SPIRA B4 5.5", "source": "google-play"},
+    {"model": "BUSH SPIRA D3 5.5", "codename": "ac55diplus", "name": "SPIRA D3 5.5", "source": "google-play"},
+    {"model": "BUSH SPIRA D4 5", "codename": "ac50bco", "name": "SPIRA D4 5", "source": "google-play"},
+    {"model": "BUSH SPIRA D4 5.5", "codename": "ac55bco", "name": "Spira D4 5.5", "source": "google-play"},
+    {"model": "Bush Spira E2X 5\" Smartphone", "codename": "ac50dis", "name": "Spira E2X 5\\'\\'", "source": "google-play"},
+    {"model": "BUSH SPIRA E3X 5.5", "codename": "ac55di2plus", "name": "SPIRA E3X 5.5", "source": "google-play"},
+    {"model": "BUSH SPIRA E4X", "codename": "ac55diselfie", "name": "SPIRA E4X", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "AZBox",
+  "devices": [
+    {"model": "AZDroid", "codename": "AZDroid", "name": "AZDroid", "source": "google-play"}
+  ]
+}

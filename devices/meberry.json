@@ -1,0 +1,20 @@
+{
+  "brand": "Meberry",
+  "devices": [
+    {"model": "M6", "codename": "M6", "name": "M6", "source": "google-play"},
+    {"model": "M6", "codename": "M6", "name": "M6_V_EEA", "source": "google-play"},
+    {"model": "M6_EEA", "codename": "M6", "name": "M6_V_EEA", "source": "google-play"},
+    {"model": "M6", "codename": "M6", "name": "M6_V_US", "source": "google-play"},
+    {"model": "M7", "codename": "M7", "name": "M7", "source": "google-play"},
+    {"model": "M7_EEA", "codename": "M7_EEA", "name": "M7_EEA", "source": "google-play"},
+    {"model": "M7_M", "codename": "M7_M", "name": "M7_M", "source": "google-play"},
+    {"model": "M7_US", "codename": "M7_US", "name": "M7_US", "source": "google-play"},
+    {"model": "M7", "codename": "M7", "name": "M7_V_EEA", "source": "google-play"},
+    {"model": "M7_EEA", "codename": "M7", "name": "M7_V_EEA", "source": "google-play"},
+    {"model": "M7", "codename": "M7", "name": "M7_V_US", "source": "google-play"},
+    {"model": "M7Pro", "codename": "M7Pro", "name": "M7Pro", "source": "google-play"},
+    {"model": "M8", "codename": "M8_EEA", "name": "M8_EEA", "source": "google-play"},
+    {"model": "M8_EEA", "codename": "M8_EEA", "name": "M8_EEA", "source": "google-play"},
+    {"model": "M8_US", "codename": "M8_US", "name": "M8_US", "source": "google-play"}
+  ]
+}

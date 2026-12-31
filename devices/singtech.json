@@ -1,0 +1,15 @@
+{
+  "brand": "Singtech",
+  "devices": [
+    {"model": "H1s", "codename": "H1s", "name": "H1s", "source": "google-play"},
+    {"model": "H2", "codename": "Singtech_H2", "name": "H2", "source": "google-play"},
+    {"model": "i-Tab Mini 3", "codename": "iTab", "name": "i-Tab Mini 3", "source": "google-play"},
+    {"model": "Infinity_I1", "codename": "Infinity_I1", "name": "Infinity_I1", "source": "google-play"},
+    {"model": "Infinity_I_Mix", "codename": "Infinity_I_Mix", "name": "Infinity_I_Mix", "source": "google-play"},
+    {"model": "Q3", "codename": "Q3", "name": "Q3", "source": "google-play"},
+    {"model": "Q7", "codename": "Q7", "name": "Q7", "source": "google-play"},
+    {"model": "S2 Pro", "codename": "S2_Pro", "name": "S2 Pro", "source": "google-play"},
+    {"model": "H51", "codename": "H51", "name": "SAPPHIRE H51", "source": "google-play"},
+    {"model": "Z500", "codename": "Z500", "name": "Z500", "source": "google-play"}
+  ]
+}

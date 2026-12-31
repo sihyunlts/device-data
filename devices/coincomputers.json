@@ -1,0 +1,9 @@
+{
+  "brand": "CoinComputers",
+  "devices": [
+    {"model": "1100AS_plus", "codename": "1100AS_plus", "name": "1100AS_plus", "source": "google-play"},
+    {"model": "1200AS", "codename": "1200AS", "name": "1200AS", "source": "google-play"},
+    {"model": "1200AS_plus", "codename": "1200AS_plus", "name": "1200AS_plus", "source": "google-play"},
+    {"model": "TF10EA2", "codename": "TF10EA2_5", "name": "TF10EA2", "source": "google-play"}
+  ]
+}

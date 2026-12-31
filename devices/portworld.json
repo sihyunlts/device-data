@@ -1,0 +1,6 @@
+{
+  "brand": "Portworld",
+  "devices": [
+    {"model": "YC-M10", "codename": "YC-M10", "name": "YC-M10", "source": "google-play"}
+  ]
+}

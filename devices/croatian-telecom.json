@@ -1,0 +1,6 @@
+{
+  "brand": "Croatian Telecom",
+  "devices": [
+    {"model": "KSTB6044", "codename": "KSTB6044", "name": "KSTB6044", "source": "google-play"}
+  ]
+}

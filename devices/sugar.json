@@ -1,0 +1,30 @@
+{
+  "brand": "Sugar",
+  "devices": [
+    {"model": "SUGAR", "codename": "s9121", "name": "Sugar", "source": "google-play"},
+    {"model": "SUGAR C11", "codename": "v12bns", "name": "SUGAR C11", "source": "google-play"},
+    {"model": "SUGAR C12", "codename": "SUGAR_C12", "name": "SUGAR C12", "source": "google-play"},
+    {"model": "SUGAR C13", "codename": "p210cn", "name": "SUGAR C13", "source": "google-play"},
+    {"model": "SUGAR C60", "codename": "SUGAR_C60", "name": "SUGAR C60", "source": "google-play"},
+    {"model": "SUGAR F20", "codename": "p700as", "name": "SUGAR F20", "source": "google-play"},
+    {"model": "SUGAR P1", "codename": "SUGAR_P1", "name": "SUGAR P1", "source": "google-play"},
+    {"model": "SUGAR S11", "codename": "i9071ae", "name": "SUGAR S11", "source": "google-play"},
+    {"model": "SUGAR S20", "codename": "x600as_hk", "name": "SUGAR S20", "source": "google-play"},
+    {"model": "SUGAR S20s", "codename": "x600as", "name": "SUGAR S20s", "source": "google-play"},
+    {"model": "SUGAR S30", "codename": "x800as", "name": "Sugar S30", "source": "google-play"},
+    {"model": "SUGAR S50", "codename": "SUGAR_S50", "name": "SUGAR S50", "source": "google-play"},
+    {"model": "SUGAR S55", "codename": "SUGAR_S55", "name": "SUGAR S55", "source": "google-play"},
+    {"model": "SUGAR T10", "codename": "p312cs_tw", "name": "SUGAR T10", "source": "google-play"},
+    {"model": "SUGAR T20", "codename": "v730_64", "name": "SUGAR T20", "source": "google-play"},
+    {"model": "SUGAR T30", "codename": "v830_64", "name": "SUGAR T30", "source": "google-play"},
+    {"model": "SUGAR T35", "codename": "v830_64", "name": "SUGAR T35", "source": "google-play"},
+    {"model": "SUGAR T50", "codename": "p611bn", "name": "Sugar T50", "source": "google-play"},
+    {"model": "SUGAR Y12", "codename": "p101bs", "name": "SUGAR Y12", "source": "google-play"},
+    {"model": "SUGAR Y12s", "codename": "SUGAR_Y12s", "name": "SUGAR Y12s", "source": "google-play"},
+    {"model": "SUGAR Y13s", "codename": "SUGAR_Y13s", "name": "SUGAR Y13s", "source": "google-play"},
+    {"model": "SUGAR Y15", "codename": "p201as", "name": "SUGAR Y15", "source": "google-play"},
+    {"model": "SUGAR Y16", "codename": "SUGAR_Y16", "name": "SUGAR Y16", "source": "google-play"},
+    {"model": "SUGAR_P11", "codename": "SUGAR_P11", "name": "SUGAR_P11", "source": "google-play"},
+    {"model": "SUGAR_Y18", "codename": "SUGAR_Y18", "name": "SUGAR_Y18", "source": "google-play"}
+  ]
+}

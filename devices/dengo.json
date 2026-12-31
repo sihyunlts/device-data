@@ -1,0 +1,6 @@
+{
+  "brand": "Dengo",
+  "devices": [
+    {"model": "Dengo D25", "codename": "Dengo_D25", "name": "Dengo D25", "source": "google-play"}
+  ]
+}

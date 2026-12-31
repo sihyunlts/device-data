@@ -1,0 +1,16 @@
+{
+  "brand": "iSWAG",
+  "devices": [
+    {"model": "Alpha", "codename": "Alpha", "name": "ALPHA", "source": "google-play"},
+    {"model": "APOLLO", "codename": "APOLLO", "name": "APOLLO", "source": "google-play"},
+    {"model": "BLINK", "codename": "BLINK", "name": "BLINK", "source": "google-play"},
+    {"model": "iSWAG ACTIV", "codename": "iSWAG_ACTIV", "name": "iSWAG ACTIV", "source": "google-play"},
+    {"model": "ISWAG_NEMESIS", "codename": "ISWAG_NEMESIS", "name": "ISWAG_NEMESIS", "source": "google-play"},
+    {"model": "ISWAG VIPER", "codename": "ISWAG_VIPER", "name": "ISWAG_VIPER", "source": "google-play"},
+    {"model": "ISWAG MATRIX", "codename": "ISWAG_MATRIX", "name": "MATRIX", "source": "google-play"},
+    {"model": "ISWAG NEO", "codename": "ISWAG_NEO", "name": "NEO", "source": "google-play"},
+    {"model": "ODIN", "codename": "ODIN", "name": "ODIN", "source": "google-play"},
+    {"model": "STREAM7", "codename": "STREAM7", "name": "STREAM7", "source": "google-play"},
+    {"model": "STREAM7", "codename": "STREAM7Plus", "name": "STREAM7Plus", "source": "google-play"}
+  ]
+}

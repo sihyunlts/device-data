@@ -1,0 +1,8 @@
+{
+  "brand": "SOWLY",
+  "devices": [
+    {"model": "AG_1088_A133", "codename": "AG_1088_A133", "name": "AG_1088_A133", "source": "google-play"},
+    {"model": "AG_1088_A133P", "codename": "AG_1088_A133P", "name": "AG_1088_A133P", "source": "google-play"},
+    {"model": "AG_1088_A523P", "codename": "AG_1088_A523P", "name": "AG_1088_A523P", "source": "google-play"}
+  ]
+}

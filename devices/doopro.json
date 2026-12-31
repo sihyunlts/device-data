@@ -1,0 +1,25 @@
+{
+  "brand": "Doopro",
+  "devices": [
+    {"model": "C1", "codename": "C1", "name": "C1", "source": "google-play"},
+    {"model": "C1_Pro", "codename": "C1_Pro", "name": "C1_Pro", "source": "google-play"},
+    {"model": "G8", "codename": "RK3_2", "name": "G8", "source": "google-play"},
+    {"model": "G8 Kid", "codename": "RK3KID_2", "name": "G8 Kid", "source": "google-play"},
+    {"model": "G10", "codename": "T1_2", "name": "G10", "source": "google-play"},
+    {"model": "G11", "codename": "P4_2", "name": "G11", "source": "google-play"},
+    {"model": "G20", "codename": "P1TE", "name": "G20", "source": "google-play"},
+    {"model": "P1", "codename": "P1", "name": "P1", "source": "google-play"},
+    {"model": "P1_Pro", "codename": "P1_Pro", "name": "P1_Pro", "source": "google-play"},
+    {"model": "P2", "codename": "br6580_weg_n", "name": "P2", "source": "google-play"},
+    {"model": "P2_Pro", "codename": "P2_Pro", "name": "P2_Pro", "source": "google-play"},
+    {"model": "P4", "codename": "P4", "name": "P4", "source": "google-play"},
+    {"model": "P4_Pro", "codename": "P4_Pro", "name": "P4_Pro", "source": "google-play"},
+    {"model": "Play 10 Pro", "codename": "P3_Mini_TE", "name": "Play 10 Pro", "source": "google-play"},
+    {"model": "Play 11", "codename": "P3F", "name": "Play 11", "source": "google-play"},
+    {"model": "Play 11 Pro", "codename": "P3_2", "name": "Play 11 Pro", "source": "google-play"},
+    {"model": "Y10", "codename": "P3A", "name": "Y10", "source": "google-play"},
+    {"model": "Y10 Plus", "codename": "P3AE", "name": "Y10 Plus", "source": "google-play"},
+    {"model": "Y10 Pro", "codename": "P3D_3", "name": "Y10 Pro", "source": "google-play"},
+    {"model": "Y10 Ultra", "codename": "P3AS", "name": "Y10 Ultra", "source": "google-play"}
+  ]
+}

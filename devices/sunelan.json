@@ -1,0 +1,11 @@
+{
+  "brand": "Sunelan",
+  "devices": [
+    {"model": "Mountain M8", "codename": "Mountain_M8", "name": "Mountain M8", "source": "google-play"},
+    {"model": "River X1", "codename": "River_X1", "name": "River X1", "source": "google-play"},
+    {"model": "River X3", "codename": "River_X3", "name": "River X3", "source": "google-play"},
+    {"model": "S826", "codename": "S826", "name": "S826", "source": "google-play"},
+    {"model": "S818", "codename": "Sunelan_S818", "name": "Sunelan_S818", "source": "google-play"},
+    {"model": "S827", "codename": "Sunelan_S827", "name": "Sunelan_S827", "source": "google-play"}
+  ]
+}

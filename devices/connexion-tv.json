@@ -1,0 +1,6 @@
+{
+  "brand": "Connexion TV",
+  "devices": [
+    {"model": "VIP6102W", "codename": "vip6102w", "name": "VIP6102W FCGOV", "source": "google-play"}
+  ]
+}

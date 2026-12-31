@@ -1,0 +1,7 @@
+{
+  "brand": "Proximus",
+  "devices": [
+    {"model": "decoder", "codename": "uiw4020pxm", "name": "Proximus TV", "source": "google-play"},
+    {"model": "tvbox", "codename": "uiw4068pxm", "name": "Proximus TV", "source": "google-play"}
+  ]
+}

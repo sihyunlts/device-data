@@ -1,0 +1,25 @@
+{
+  "brand": "Vision",
+  "devices": [
+    {"model": "B866V2", "codename": "MediaBox_B866V2", "name": "B866V2", "source": "google-play"},
+    {"model": "B866V2F", "codename": "B866V2F", "name": "B866V2F", "source": "google-play"},
+    {"model": "VISION 4K Google TV", "codename": "sepolia", "name": "Bangladesh", "source": "google-play"},
+    {"model": "Vision Android TV", "codename": "guandu", "name": "Bangladesh", "source": "google-play"},
+    {"model": "Vision FHD Android TV", "codename": "tamachi", "name": "Bangladesh", "source": "google-play"},
+    {"model": "Vision Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "VISION", "codename": "shibuya", "name": "VISION", "source": "google-play"},
+    {"model": "VISION 2K Google TV", "codename": "dongnae", "name": "VISION 2K Google TV", "source": "google-play"},
+    {"model": "VISION 2K SMART TV", "codename": "nagata", "name": "VISION 2K SMART TV", "source": "google-play"},
+    {"model": "VISION 4K SMART TV", "codename": "marina", "name": "VISION 4K SMART TV", "source": "google-play"},
+    {"model": "Vision G 4K dongle", "codename": "YQX", "name": "Vision G 4K dongle", "source": "google-play"},
+    {"model": "VISION GALAXY 4K TV", "codename": "eleonas", "name": "VISION GALAXY 4K TV", "source": "google-play"},
+    {"model": "VISION GALAXY 4K TV FF", "codename": "eleonas", "name": "VISION GALAXY 4K TV FF", "source": "google-play"},
+    {"model": "VISION GSMART 2KTV", "codename": "umeda", "name": "VISION GSMART 2KTV", "source": "google-play"},
+    {"model": "VISION GSMART 4KTV", "codename": "SW6H", "name": "VISION GSMART 4KTV", "source": "google-play"},
+    {"model": "VISION GSMART 4KTV FF", "codename": "anaheim", "name": "VISION GSMART 4KTV FF", "source": "google-play"},
+    {"model": "VISION GSMART 4KTV FF", "codename": "SW6H", "name": "VISION GSMART 4KTV FF", "source": "google-play"},
+    {"model": "VISION LED TV", "codename": "beomil", "name": "VISION LED TV", "source": "google-play"},
+    {"model": "VISION SMART TV", "codename": "SW4H", "name": "VISION SMART TV", "source": "google-play"},
+    {"model": "V1", "codename": "VISION_V1", "name": "Vision V1", "source": "google-play"}
+  ]
+}

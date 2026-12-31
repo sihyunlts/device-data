@@ -1,0 +1,20 @@
+{
+  "brand": "Telma",
+  "devices": [
+    {"model": "TELMA F1+4G", "codename": "TELMA_F1_4G", "name": "F1+4G", "source": "google-play"},
+    {"model": "F1x4G", "codename": "F1x4G", "name": "F1x4G", "source": "google-play"},
+    {"model": "Feel_Plus", "codename": "Feel_Plus", "name": "Feel_Plus", "source": "google-play"},
+    {"model": "TELMA IFEEL MAX", "codename": "TELMA_IFEEL_MAX", "name": "IFEEL MAX", "source": "google-play"},
+    {"model": "Telma IFeel Max 4G", "codename": "IFeel_Max_4G", "name": "IFeel_Max_4G", "source": "google-play"},
+    {"model": "S_Max", "codename": "S_Max", "name": "S_Max", "source": "google-play"},
+    {"model": "Telma EGO", "codename": "Telma_EGO", "name": "Telma EGO", "source": "google-play"},
+    {"model": "Telma F1XS4G", "codename": "Telma_F1XS4G", "name": "Telma F1XS4G", "source": "google-play"},
+    {"model": "TELMA FEEL", "codename": "TELMA_FEEL", "name": "TELMA FEEL", "source": "google-play"},
+    {"model": "telma i401", "codename": "telma_i401", "name": "Telma i401", "source": "google-play"},
+    {"model": "Telma_F1_Max_4G", "codename": "Telma_F1_Max_4G", "name": "Telma_F1_Max_4G", "source": "google-play"},
+    {"model": "F1 Prime 4G", "codename": "Telma_F1Prime4G", "name": "Telma_F1Prime4G", "source": "google-play"},
+    {"model": "telma i401", "codename": "telma_i401", "name": "telma_i401", "source": "google-play"},
+    {"model": "Telma_S_Prime", "codename": "Telma_S_Prime", "name": "Telma_S_Prime", "source": "google-play"},
+    {"model": "Telma_Titan_4G", "codename": "Telma_Titan_4G", "name": "TITAN", "source": "google-play"}
+  ]
+}

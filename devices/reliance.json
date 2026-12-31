@@ -1,0 +1,19 @@
+{
+  "brand": "Reliance",
+  "devices": [
+    {"model": "FL7008", "codename": "FL7008", "name": "FL7008", "source": "google-play"},
+    {"model": "LS-4008", "codename": "LS-4008", "name": "LS-4008", "source": "google-play"},
+    {"model": "LS-5506", "codename": "LS-5506", "name": "LS-5506", "source": "google-play"},
+    {"model": "LS-5512", "codename": "LS-5512", "name": "LS-5512", "source": "google-play"},
+    {"model": "IPSetTopBox", "codename": "MCM3000", "name": "MCM3000", "source": "google-play"},
+    {"model": "RC505L-RW", "codename": "RC505L-RW", "name": "Orbic RC505L-RW", "source": "google-play"},
+    {"model": "RC500L", "codename": "RC500L", "name": "RC500L", "source": "google-play"},
+    {"model": "RC501L", "codename": "RC501L", "name": "RC501L", "source": "google-play"},
+    {"model": "RC555L", "codename": "RC555L", "name": "RC555L", "source": "google-play"},
+    {"model": "RC608L", "codename": "RC608L", "name": "RC608L", "source": "google-play"},
+    {"model": "BPL Smart", "codename": "chester", "name": "Reliance Retail Limited", "source": "google-play"},
+    {"model": "BPL Smart", "codename": "landen", "name": "Reliance Retail Limited", "source": "google-play"},
+    {"model": "BPL Smart TV", "codename": "chester", "name": "Reliance Retail Limited", "source": "google-play"},
+    {"model": "LS-5010", "codename": "LS-5010", "name": "Smartphone JS LS-5010", "source": "google-play"}
+  ]
+}

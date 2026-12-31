@@ -1,0 +1,6 @@
+{
+  "brand": "Hime TV",
+  "devices": [
+    {"model": "PANZTE-0001", "codename": "HIME_B866V2FAS", "name": "PANZTE-0001", "source": "google-play"}
+  ]
+}

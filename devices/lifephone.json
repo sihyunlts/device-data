@@ -1,0 +1,15 @@
+{
+  "brand": "LIFEPHONE",
+  "devices": [
+    {"model": "a1", "codename": "a1", "name": "a1", "source": "google-play"},
+    {"model": "F1", "codename": "F1", "name": "F1", "source": "google-play"},
+    {"model": "HERO", "codename": "LIFEPHONE_HERO", "name": "HERO", "source": "google-play"},
+    {"model": "IDOL", "codename": "LIFEPHONE_IDOL", "name": "IDOL", "source": "google-play"},
+    {"model": "K1", "codename": "K1", "name": "K1", "source": "google-play"},
+    {"model": "SIMPLE", "codename": "LIFEPHONE_SIMPLE", "name": "SIMPLE", "source": "google-play"},
+    {"model": "STAR", "codename": "LIFEPHONE_STAR", "name": "STAR", "source": "google-play"},
+    {"model": "VISION", "codename": "LIFEPHONE_VISION", "name": "VISION", "source": "google-play"},
+    {"model": "WATER", "codename": "WATER", "name": "WATER", "source": "google-play"},
+    {"model": "WORLD", "codename": "WORLD", "name": "WORLD", "source": "google-play"}
+  ]
+}

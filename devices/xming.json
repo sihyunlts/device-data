@@ -1,0 +1,7 @@
+{
+  "brand": "Xming",
+  "devices": [
+    {"model": "Xming Google TV", "codename": "tianshan", "name": "Page One Smart Projector", "source": "google-play"},
+    {"model": "Xming Google TV", "codename": "tianshan", "name": "Xming Episode One Smart Projector", "source": "google-play"}
+  ]
+}

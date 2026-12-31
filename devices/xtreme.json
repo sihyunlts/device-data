@@ -1,0 +1,14 @@
+{
+  "brand": "Xtreme",
+  "devices": [
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"},
+    {"model": "Xtreme 2K Smart TV", "codename": "umeda", "name": "Xtreme 2K Smart TV", "source": "google-play"},
+    {"model": "Xtreme 4K Smart TV", "codename": "SW6H", "name": "Xtreme 4K Smart TV", "source": "google-play"},
+    {"model": "Xtreme 4K Smart TV FF", "codename": "SW6H", "name": "Xtreme 4K Smart TV FF", "source": "google-play"},
+    {"model": "XTREME 4K TV", "codename": "SW4H", "name": "XTREME 4K TV", "source": "google-play"},
+    {"model": "XTREME AI TV", "codename": "sunnyvale", "name": "XTREME AI TV", "source": "google-play"},
+    {"model": "XTREME TV", "codename": "shinjuku", "name": "XTREME TV", "source": "google-play"}
+  ]
+}

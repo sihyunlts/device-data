@@ -1,0 +1,6 @@
+{
+  "brand": "MoshiMore",
+  "devices": [
+    {"model": "RG1", "codename": "RG1", "name": "RG1", "source": "google-play"}
+  ]
+}

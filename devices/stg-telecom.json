@@ -1,0 +1,25 @@
+{
+  "brand": "STG Telecom",
+  "devices": [
+    {"model": "STG A1", "codename": "STG_A1", "name": "STG A1", "source": "google-play"},
+    {"model": "STG A1 Pro", "codename": "STG_A1_Pro", "name": "STG A1 Pro", "source": "google-play"},
+    {"model": "STG A2 Pro", "codename": "STG_A2_Pro", "name": "STG A2 Pro", "source": "google-play"},
+    {"model": "STG H10", "codename": "STG_H10", "name": "STG H10", "source": "google-play"},
+    {"model": "STG S1", "codename": "STG_S1", "name": "STG S1", "source": "google-play"},
+    {"model": "STG S10", "codename": "STG_S10", "name": "STG S10", "source": "google-play"},
+    {"model": "STG X1", "codename": "STG_X1", "name": "STG X1", "source": "google-play"},
+    {"model": "STG X2", "codename": "STG_X2", "name": "STG X2", "source": "google-play"},
+    {"model": "STG X3", "codename": "STG_X3", "name": "STG X3", "source": "google-play"},
+    {"model": "STG X20", "codename": "STG_X20", "name": "STG X20", "source": "google-play"},
+    {"model": "STG-KeyTab", "codename": "STG-KeyTab", "name": "STG-KeyTab", "source": "google-play"},
+    {"model": "STG A1", "codename": "STG_A1", "name": "STG_A1", "source": "google-play"},
+    {"model": "STG_B10", "codename": "STG_B10", "name": "STG_B10", "source": "google-play"},
+    {"model": "STG_C10", "codename": "STG_C10", "name": "STG_C10", "source": "google-play"},
+    {"model": "STG_K10", "codename": "STG_K10", "name": "STG_K10", "source": "google-play"},
+    {"model": "STG_P10", "codename": "STG_P10", "name": "STG_P10", "source": "google-play"},
+    {"model": "STG S1", "codename": "STG_S1", "name": "STG_S1", "source": "google-play"},
+    {"model": "STG S20", "codename": "STG_S20", "name": "STG_S20", "source": "google-play"},
+    {"model": "STG S30", "codename": "STG_S30", "name": "STG_S30", "source": "google-play"},
+    {"model": "STG X1", "codename": "STG_X1", "name": "STG_X1", "source": "google-play"}
+  ]
+}

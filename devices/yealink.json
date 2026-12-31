@@ -1,0 +1,6 @@
+{
+  "brand": "Yealink",
+  "devices": [
+    {"model": "MeetingBoardC", "codename": "MeetingBoardC", "name": "MeetingBoardC", "source": "google-play"}
+  ]
+}

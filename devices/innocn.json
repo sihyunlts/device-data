@@ -1,0 +1,9 @@
+{
+  "brand": "INNOCN",
+  "devices": [
+    {"model": "32S1U_Pro", "codename": "32S1U_Pro", "name": "32S1U Pro", "source": "google-play"},
+    {"model": "32S1U_Pro", "codename": "32S1U_Pro", "name": "32S1U_Pro", "source": "google-play"},
+    {"model": "32S2U Pro", "codename": "32S2U_Pro", "name": "32S2U_Pro", "source": "google-play"},
+    {"model": "S1", "codename": "YUL", "name": "S1", "source": "google-play"}
+  ]
+}

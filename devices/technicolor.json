@@ -1,0 +1,16 @@
+{
+  "brand": "Technicolor",
+  "devices": [
+    {"model": "T-Hub2", "codename": "omap4_WT3", "name": "", "source": "google-play"},
+    {"model": "Elisa Elamus", "codename": "uzw4026ele", "name": "Elisa Elamus", "source": "google-play"},
+    {"model": "cooper", "codename": "dci765ekt", "name": "Euskaltel", "source": "google-play"},
+    {"model": "skipper", "codename": "dwt765lmt", "name": "LMT viedtelevīzijas iekārta", "source": "google-play"},
+    {"model": "pearl", "codename": "uiw4030dnm", "name": "NETBOX", "source": "google-play"},
+    {"model": "uiw4030dnm", "codename": "uiw4030dnm", "name": "NETBOX", "source": "google-play"},
+    {"model": "Shortcut", "codename": "dwt765ltt", "name": "Shortcut", "source": "google-play"},
+    {"model": "Tv Hub", "codename": "uzx8020chm", "name": "Tv Hub", "source": "google-play"},
+    {"model": "WIND", "codename": "uzw4030wnh", "name": "Wind", "source": "google-play"},
+    {"model": "Wind", "codename": "uzw4030wnh", "name": "Wind", "source": "google-play"},
+    {"model": "CWM19", "codename": "uiw4020wow", "name": "WOW! Sapphire", "source": "google-play"}
+  ]
+}

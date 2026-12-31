@@ -1,0 +1,10 @@
+{
+  "brand": "Kioto",
+  "devices": [
+    {"model": "KIOTO 2K Android TV", "codename": "martin", "name": "Chile", "source": "google-play"},
+    {"model": "KIOTO 4K Android TV", "codename": "patrick", "name": "CHILE", "source": "google-play"},
+    {"model": "MID1021", "codename": "MID1021", "name": "MID1021", "source": "google-play"},
+    {"model": "MID1028", "codename": "MID1028", "name": "MID1028", "source": "google-play"},
+    {"model": "MID1036", "codename": "MID1036", "name": "MID1036", "source": "google-play"}
+  ]
+}

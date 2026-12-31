@@ -1,0 +1,8 @@
+{
+  "brand": "MOXNICE",
+  "devices": [
+    {"model": "P50-EEA", "codename": "P50-EEA", "name": "P50-EEA", "source": "google-play"},
+    {"model": "P50-ROW", "codename": "P50-ROW", "name": "P50-ROW", "source": "google-play"},
+    {"model": "P63", "codename": "P63", "name": "P63_EEA", "source": "google-play"}
+  ]
+}

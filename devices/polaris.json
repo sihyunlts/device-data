@@ -1,0 +1,6 @@
+{
+  "brand": "Polaris",
+  "devices": [
+    {"model": "Condroid_X7", "codename": "polaris-Condroid_X7", "name": "Condroid_X7", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "HAOWEI",
+  "devices": [
+    {"model": "HBDC-822", "codename": "HBDC-822", "name": "HBDC-822", "source": "google-play"},
+    {"model": "HBDC-1122", "codename": "HBDC-1122", "name": "HBDC-1122", "source": "google-play"}
+  ]
+}

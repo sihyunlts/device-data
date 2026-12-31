@@ -1,0 +1,7 @@
+{
+  "brand": "Hanshow",
+  "devices": [
+    {"model": "HT5", "codename": "HT5", "name": "HT5", "source": "google-play"},
+    {"model": "CT10-W0C3", "codename": "Clip-on_Smart_Trolley", "name": "VisCart", "source": "google-play"}
+  ]
+}

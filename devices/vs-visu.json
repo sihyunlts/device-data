@@ -1,0 +1,8 @@
+{
+  "brand": "VS Visu",
+  "devices": [
+    {"model": "VS-DUAL-86", "codename": "t7_an400", "name": "VS-DUAL-86", "source": "google-play"},
+    {"model": "VS_S_P4", "codename": "oversea_v", "name": "VS_S_P4", "source": "google-play"},
+    {"model": "VS_SA14", "codename": "oversea_v", "name": "VS_SA14", "source": "google-play"}
+  ]
+}

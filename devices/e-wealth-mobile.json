@@ -1,0 +1,7 @@
+{
+  "brand": "E-Wealth Mobile",
+  "devices": [
+    {"model": "E508", "codename": "E508", "name": "E508", "source": "google-play"},
+    {"model": "E5701", "codename": "E5701", "name": "E5701", "source": "google-play"}
+  ]
+}

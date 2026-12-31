@@ -1,0 +1,17 @@
+{
+  "brand": "N-one",
+  "devices": [
+    {"model": "TAB011", "codename": "Npad_mini", "name": "Npad_mini", "source": "google-play"},
+    {"model": "TAB012", "codename": "Npad_ultra", "name": "Npad_ultra", "source": "google-play"},
+    {"model": "NpadAir", "codename": "NpadAir", "name": "NpadAir", "source": "google-play"},
+    {"model": "Npadplus", "codename": "Npadplus", "name": "Npadplus", "source": "google-play"},
+    {"model": "NpadQ", "codename": "NpadQ", "name": "NpadQ", "source": "google-play"},
+    {"model": "NpadS", "codename": "NpadS", "name": "NpadS", "source": "google-play"},
+    {"model": "Npad S1", "codename": "NpadS1", "name": "NpadS1", "source": "google-play"},
+    {"model": "NpadSE", "codename": "NpadSE", "name": "NpadSE", "source": "google-play"},
+    {"model": "Npad X1", "codename": "TAB005", "name": "NpadX1", "source": "google-play"},
+    {"model": "Npad Y1", "codename": "NpadY", "name": "NpadY", "source": "google-play"},
+    {"model": "NpadY", "codename": "NpadY", "name": "NpadY", "source": "google-play"},
+    {"model": "NpadY1", "codename": "NpadY1", "name": "NpadY1", "source": "google-play"}
+  ]
+}

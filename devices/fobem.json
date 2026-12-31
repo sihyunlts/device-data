@@ -1,0 +1,7 @@
+{
+  "brand": "Fobem",
+  "devices": [
+    {"model": "Fobem 2K SMART TV", "codename": "nagata", "name": "2K SMART TV", "source": "google-play"},
+    {"model": "Fobem 4K SMART TV", "codename": "marina", "name": "Fobem 4K SMART TV", "source": "google-play"}
+  ]
+}

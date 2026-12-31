@@ -1,0 +1,6 @@
+{
+  "brand": "Electroneum",
+  "devices": [
+    {"model": "electroneumM1", "codename": "electroneumM1", "name": "electroneumM1", "source": "google-play"}
+  ]
+}

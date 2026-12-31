@@ -1,0 +1,6 @@
+{
+  "brand": "Delta",
+  "devices": [
+    {"model": "TH_series", "codename": "rk3576_u", "name": "TH_series", "source": "google-play"}
+  ]
+}

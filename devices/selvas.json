@@ -1,0 +1,12 @@
+{
+  "brand": "Selvas",
+  "devices": [
+    {"model": "H732B", "codename": "BrailleSense7", "name": "BrailleSense7", "source": "google-play"},
+    {"model": "H732B", "codename": "BrailleSense7", "name": "BrailleSense7_EEA", "source": "google-play"},
+    {"model": "BrailleSensePolaris", "codename": "polaris", "name": "BrailleSense Polaris", "source": "google-play"},
+    {"model": "H632B", "codename": "BrailleSense", "name": "BrailleSense_EEA", "source": "google-play"},
+    {"model": "H620B", "codename": "BrailleSenseMini", "name": "BrailleSenseMini", "source": "google-play"},
+    {"model": "H620B", "codename": "BrailleSenseMini", "name": "H620B", "source": "google-play"},
+    {"model": "H632B", "codename": "BrailleSense", "name": "H632B", "source": "google-play"}
+  ]
+}

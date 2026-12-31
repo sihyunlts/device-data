@@ -1,0 +1,6 @@
+{
+  "brand": "Handsfree",
+  "devices": [
+    {"model": "R5", "codename": "R5", "name": "R5", "source": "google-play"}
+  ]
+}

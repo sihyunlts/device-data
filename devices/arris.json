@@ -1,0 +1,8 @@
+{
+  "brand": "Arris",
+  "devices": [
+    {"model": "VIP6102W", "codename": "vip6102w", "name": "VIP6102W Genesis", "source": "google-play"},
+    {"model": "VIP7100 A", "codename": "SFO", "name": "VIP7100 A", "source": "google-play"},
+    {"model": "VIP7300", "codename": "f503", "name": "VIP7300", "source": "google-play"}
+  ]
+}

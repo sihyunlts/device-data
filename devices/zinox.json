@@ -1,0 +1,8 @@
+{
+  "brand": "Zinox",
+  "devices": [
+    {"model": "Zinox_Zirra_Pro", "codename": "Zinox_Zirra_Pro", "name": "Zinox_Zirra_Pro_Tablet", "source": "google-play"},
+    {"model": "Zpad-X8", "codename": "Zpad-X8", "name": "Zpad-X8", "source": "google-play"},
+    {"model": "Zpad-X8-PRO", "codename": "Zpad-X8-PRO", "name": "Zpad-X8-PRO", "source": "google-play"}
+  ]
+}

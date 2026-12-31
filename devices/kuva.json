@@ -1,0 +1,6 @@
+{
+  "brand": "KUVA",
+  "devices": [
+    {"model": "KUVA Pad", "codename": "Pad", "name": "Pad", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Chenrui",
+  "devices": [
+    {"model": "M40", "codename": "M40", "name": "M40", "source": "google-play"}
+  ]
+}

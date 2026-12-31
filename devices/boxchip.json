@@ -1,0 +1,6 @@
+{
+  "brand": "boxchip",
+  "devices": [
+    {"model": "S900Plus", "codename": "S900Plus", "name": "S900Plus", "source": "google-play"}
+  ]
+}

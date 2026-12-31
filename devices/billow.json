@@ -1,0 +1,8 @@
+{
+  "brand": "Billow",
+  "devices": [
+    {"model": "X101PRO+", "codename": "X101PRO", "name": "X101PRO+", "source": "google-play"},
+    {"model": "X103PRO", "codename": "X103PRO", "name": "X103PRO", "source": "google-play"},
+    {"model": "X703", "codename": "X703", "name": "X703", "source": "google-play"}
+  ]
+}

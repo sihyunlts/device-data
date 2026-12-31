@@ -1,0 +1,6 @@
+{
+  "brand": "METHOD_XI",
+  "devices": [
+    {"model": "METHOD_XI_8600", "codename": "KW_RK3588", "name": "KW_IWB", "source": "google-play"}
+  ]
+}

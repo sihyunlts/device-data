@@ -1,0 +1,10 @@
+{
+  "brand": "Arçelik",
+  "devices": [
+    {"model": "Arcelik Android TV", "codename": "shinagawa", "name": "Arcelik Android TV", "source": "google-play"},
+    {"model": "Arcelik Android TV", "codename": "kunyang", "name": "Arçelik Android TV", "source": "google-play"},
+    {"model": "Arcelik Android TV", "codename": "millbrae", "name": "Arçelik Android TV", "source": "google-play"},
+    {"model": "Arcelik Android TV", "codename": "sinchon", "name": "Arçelik Android TV", "source": "google-play"},
+    {"model": "Arcelik Android UHD TV", "codename": "kunyang", "name": "Arçelik UHD Android TV", "source": "google-play"}
+  ]
+}

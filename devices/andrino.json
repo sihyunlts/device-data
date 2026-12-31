@@ -1,0 +1,7 @@
+{
+  "brand": "ANDRINO",
+  "devices": [
+    {"model": "andrino 2K Android TV", "codename": "komagome", "name": "Andrino", "source": "google-play"},
+    {"model": "andrino 4K Android TV", "codename": "bangbae", "name": "Andrino", "source": "google-play"}
+  ]
+}

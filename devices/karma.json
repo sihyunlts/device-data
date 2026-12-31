@@ -1,0 +1,7 @@
+{
+  "brand": "Karma",
+  "devices": [
+    {"model": "KG555 Pro", "codename": "KG555_Pro", "name": "KG555 Pro", "source": "google-play"},
+    {"model": "KG777 Pro", "codename": "KG777Pro", "name": "KG777 Pro", "source": "google-play"}
+  ]
+}

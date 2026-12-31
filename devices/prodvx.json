@@ -1,0 +1,7 @@
+{
+  "brand": "ProDVX",
+  "devices": [
+    {"model": "APPC-10SLBe", "codename": "rk3399_Android11", "name": "APPC-10SLBe", "source": "google-play"},
+    {"model": "APPC-10Se", "codename": "APPC_10Se", "name": "APPC_10Se", "source": "google-play"}
+  ]
+}

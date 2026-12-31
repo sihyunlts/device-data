@@ -1,0 +1,8 @@
+{
+  "brand": "Supraim",
+  "devices": [
+    {"model": "AQ21", "codename": "AQ21", "name": "AQ21", "source": "google-play"},
+    {"model": "AYCON", "codename": "AYCON", "name": "AYCON", "source": "google-play"},
+    {"model": "SN10", "codename": "SN10", "name": "SN10", "source": "google-play"}
+  ]
+}

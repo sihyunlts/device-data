@@ -1,0 +1,13 @@
+{
+  "brand": "KDDI",
+  "devices": [
+    {"model": "C02AS5", "codename": "C02AS5", "name": "C02AS5", "source": "google-play"},
+    {"model": "C02AS", "codename": "C02AS", "name": "CablePlus STB", "source": "google-play"},
+    {"model": "C02AS5", "codename": "C02AS5", "name": "Cableplus STB-2", "source": "google-play"},
+    {"model": "C02BB1", "codename": "C02BB1", "name": "Power Up Unit", "source": "google-play"},
+    {"model": "SMARTTVBOX", "codename": "C01AS", "name": "SmartTV Box", "source": "google-play"},
+    {"model": "ST4000G", "codename": "sti3210d111", "name": "ST4000G", "source": "google-play"},
+    {"model": "STA3000", "codename": "sti6030d111", "name": "STA3000", "source": "google-play"},
+    {"model": "STW2000", "codename": "H02ST1", "name": "STW2000", "source": "google-play"}
+  ]
+}

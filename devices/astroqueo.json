@@ -1,0 +1,6 @@
+{
+  "brand": "AstroQueo",
+  "devices": [
+    {"model": "A912", "codename": "polaris-wifionly", "name": "polaris_wifionly", "source": "google-play"}
+  ]
+}

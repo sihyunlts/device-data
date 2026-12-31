@@ -1,0 +1,6 @@
+{
+  "brand": "MiraTab",
+  "devices": [
+    {"model": "MT8", "codename": "MT8", "name": "MT8", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Gladwin",
+  "devices": [
+    {"model": "GLAD140Series", "codename": "mensa_an64", "name": "All_IN_ONE_ADPM", "source": "google-play"},
+    {"model": "GLADWIN101", "codename": "GLADWIN101", "name": "GLADWIN101", "source": "google-play"}
+  ]
+}

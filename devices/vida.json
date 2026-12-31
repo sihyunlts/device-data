@@ -1,0 +1,17 @@
+{
+  "brand": "Vida",
+  "devices": [
+    {"model": "EGO plus", "codename": "EGO_plus", "name": "EGO_plus", "source": "google-play"},
+    {"model": "GINI_D9", "codename": "GINI_D9", "name": "GINI_D9", "source": "google-play"},
+    {"model": "VIDA-i401", "codename": "VIDA-i401", "name": "i401", "source": "google-play"},
+    {"model": "i-450", "codename": "i-450", "name": "i-450", "source": "google-play"},
+    {"model": "ORION", "codename": "ORION", "name": "ORION", "source": "google-play"},
+    {"model": "S63Plus", "codename": "S63Plus", "name": "S63Plus", "source": "google-play"},
+    {"model": "VIDA-V401", "codename": "VIDA_V401", "name": "V401", "source": "google-play"},
+    {"model": "V555K", "codename": "V555K", "name": "V555K", "source": "google-play"},
+    {"model": "VIDA_i512", "codename": "i512", "name": "VIDA - i512", "source": "google-play"},
+    {"model": "VIDA_i450", "codename": "VIDA_i450", "name": "VIDA_i450", "source": "google-play"},
+    {"model": "VIDA_i501", "codename": "VIDA_i501", "name": "VIDA_i501", "source": "google-play"},
+    {"model": "VIDA_V555Plus", "codename": "VIDA_V555Plus", "name": "VIDA_V555Plus", "source": "google-play"}
+  ]
+}

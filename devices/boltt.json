@@ -1,0 +1,7 @@
+{
+  "brand": "Boltt",
+  "devices": [
+    {"model": "Ace", "codename": "Ace", "name": "Ace", "source": "google-play"},
+    {"model": "Evo", "codename": "Evo", "name": "Evo", "source": "google-play"}
+  ]
+}

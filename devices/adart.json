@@ -1,0 +1,13 @@
+{
+  "brand": "Adart",
+  "devices": [
+    {"model": "ALIGATOR RX510", "codename": "RX510", "name": "ALIGATOR RX510", "source": "google-play"},
+    {"model": "ALIGATOR S4080", "codename": "ALIGATOR_S4080", "name": "ALIGATOR S4080 Duo", "source": "google-play"},
+    {"model": "S4082 Duo", "codename": "S4082Duo", "name": "ALIGATOR S4082 Duo", "source": "google-play"},
+    {"model": "S5062 Duo", "codename": "S5062Duo", "name": "ALIGATOR S5062 Duo", "source": "google-play"},
+    {"model": "Aligator S5510", "codename": "Aligator_S5510", "name": "ALIGATOR S5510 Duo", "source": "google-play"},
+    {"model": "RX550", "codename": "ALIGATOR_RX550", "name": "RX550", "source": "google-play"},
+    {"model": "S4090", "codename": "S4090", "name": "S4090", "source": "google-play"},
+    {"model": "ALIGATOR S5060", "codename": "ALIGATOR_S5060", "name": "S5060 Duo", "source": "google-play"}
+  ]
+}

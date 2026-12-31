@@ -1,0 +1,12 @@
+{
+  "brand": "Unistrong",
+  "devices": [
+    {"model": "UT10", "codename": "UT10", "name": "UT10", "source": "google-play"},
+    {"model": "UT12", "codename": "UT12", "name": "UT12", "source": "google-play"},
+    {"model": "UT12P", "codename": "UT12P", "name": "UT12P", "source": "google-play"},
+    {"model": "UT30", "codename": "UT30", "name": "UT30", "source": "google-play"},
+    {"model": "UT30", "codename": "UT30", "name": "UT30_EEA", "source": "google-play"},
+    {"model": "UT32", "codename": "UT32", "name": "UT32", "source": "google-play"},
+    {"model": "UT56", "codename": "UT56", "name": "UT56", "source": "google-play"}
+  ]
+}

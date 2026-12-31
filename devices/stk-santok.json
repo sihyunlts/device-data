@@ -1,0 +1,33 @@
+{
+  "brand": "STK(Santok)",
+  "devices": [
+    {"model": "STK Ace", "codename": "cayenne", "name": "cayenne", "source": "google-play"},
+    {"model": "Evo 2", "codename": "Evo_2", "name": "Evo_2", "source": "google-play"},
+    {"model": "STK_Hero_X", "codename": "STK_Hero_X", "name": "Hero X", "source": "google-play"},
+    {"model": "Life 8S", "codename": "Life_8S", "name": "Life 8S", "source": "google-play"},
+    {"model": "Life 9", "codename": "Life_9", "name": "Life_9", "source": "google-play"},
+    {"model": "STK Ace Plus", "codename": "Ace_Plus", "name": "STK Ace Plus", "source": "google-play"},
+    {"model": "STK Ace Plus", "codename": "STK_Ace_Plus", "name": "STK Ace Plus", "source": "google-play"},
+    {"model": "STK EVO", "codename": "STK_EVO", "name": "STK EVO", "source": "google-play"},
+    {"model": "STK EVO", "codename": "STK_EVO_US", "name": "STK EVO", "source": "google-play"},
+    {"model": "Helix", "codename": "Helix", "name": "STK Helix", "source": "google-play"},
+    {"model": "STK Hero Lite", "codename": "Hero_Lite", "name": "STK Hero Lite", "source": "google-play"},
+    {"model": "STK Hero Lite", "codename": "STK_Hero_Lite", "name": "STK Hero Lite", "source": "google-play"},
+    {"model": "STK Life 5", "codename": "STK_Life_5", "name": "STK Life 5", "source": "google-play"},
+    {"model": "STK Life 7 3G", "codename": "Life_7_3G", "name": "STK Life 7 3G", "source": "google-play"},
+    {"model": "STK Life 7 4G", "codename": "STK_Life_7_4G", "name": "STK Life 7 4G", "source": "google-play"},
+    {"model": "STK Life 8", "codename": "STK_Life_8", "name": "STK Life 8", "source": "google-play"},
+    {"model": "STK Life Plus S", "codename": "Life_Plus_S", "name": "STK Life Plus S", "source": "google-play"},
+    {"model": "STK Life Plus S", "codename": "STK_Life_Plus_S", "name": "STK Life Plus S", "source": "google-play"},
+    {"model": "STK X2", "codename": "STK_X2", "name": "STK X2", "source": "google-play"},
+    {"model": "X3", "codename": "X3", "name": "STKX3", "source": "google-play"},
+    {"model": "Storm 2e Plus", "codename": "Storm_2e_Plus", "name": "Storm 2e  Plus", "source": "google-play"},
+    {"model": "Storm 2e Pluz", "codename": "Storm_2e_Pluz", "name": "Storm 2e Pluz", "source": "google-play"},
+    {"model": "STK Storm 3", "codename": "W230", "name": "Storm 3", "source": "google-play"},
+    {"model": "STK_Sync_5c", "codename": "STK_Sync_5c", "name": "SYNC 5C", "source": "google-play"},
+    {"model": "STK_Sync_5e", "codename": "STK_Sync_5e", "name": "Sync 5e", "source": "google-play"},
+    {"model": "STK Sync 5z", "codename": "STK_Sync_5z", "name": "Sync 5z", "source": "google-play"},
+    {"model": "STK_Transporter_1", "codename": "STK_Transporter_1", "name": "Transporter 1", "source": "google-play"},
+    {"model": "X3", "codename": "X3", "name": "X3", "source": "google-play"}
+  ]
+}

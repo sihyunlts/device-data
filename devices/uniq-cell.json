@@ -1,0 +1,16 @@
+{
+  "brand": "UNIQ-CELL",
+  "devices": [
+    {"model": "D7", "codename": "D7", "name": "D7", "source": "google-play"},
+    {"model": "D7PRO", "codename": "D7PRO", "name": "D7PRO", "source": "google-play"},
+    {"model": "D10", "codename": "D10", "name": "D10", "source": "google-play"},
+    {"model": "K7pro", "codename": "K7_PRO", "name": "K7_PRO", "source": "google-play"},
+    {"model": "UNIQ0122", "codename": "UNIQ0122", "name": "UNIQ0122", "source": "google-play"},
+    {"model": "UNIQ0222", "codename": "UNIQ0222", "name": "UNIQ0222", "source": "google-play"},
+    {"model": "UNIQCELL_A4", "codename": "UNIQCELL_A4", "name": "UNIQCELL_A4", "source": "google-play"},
+    {"model": "UNIQCELL_A5", "codename": "UNIQCELL_A5", "name": "UNIQCELL_A5", "source": "google-play"},
+    {"model": "UNIQCELL_A55", "codename": "UNIQCELL_A55", "name": "UNIQCELL_A55", "source": "google-play"},
+    {"model": "W7", "codename": "W7", "name": "W7", "source": "google-play"},
+    {"model": "ZX_001", "codename": "ZX_001", "name": "ZX_001", "source": "google-play"}
+  ]
+}

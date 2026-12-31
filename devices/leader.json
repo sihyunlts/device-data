@@ -1,0 +1,7 @@
+{
+  "brand": "LEADER",
+  "devices": [
+    {"model": "LEADER 2K Android TV", "codename": "lasalle", "name": "LEADER 2K Android TV", "source": "google-play"},
+    {"model": "LEADER 4K Android TV", "codename": "kenton", "name": "LEADER 4K Android TV", "source": "google-play"}
+  ]
+}

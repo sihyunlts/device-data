@@ -1,0 +1,32 @@
+{
+  "brand": "ONERugged",
+  "devices": [
+    {"model": "M10X", "codename": "M10X", "name": "M10X", "source": "google-play"},
+    {"model": "M10XE", "codename": "M10XE", "name": "M10XE", "source": "google-play"},
+    {"model": "M19TE", "codename": "M19TE", "name": "M19TE", "source": "google-play"},
+    {"model": "M80X", "codename": "M80X", "name": "M80X", "source": "google-play"},
+    {"model": "M80XE", "codename": "M80XE", "name": "M80XE", "source": "google-play"},
+    {"model": "M86X", "codename": "M86X", "name": "M86X", "source": "google-play"},
+    {"model": "M86XE", "codename": "M86XE", "name": "M86XE", "source": "google-play"},
+    {"model": "M87X", "codename": "M87X", "name": "M87X", "source": "google-play"},
+    {"model": "M87XE", "codename": "M87XE", "name": "M87XE", "source": "google-play"},
+    {"model": "M89T", "codename": "M89T", "name": "M89T", "source": "google-play"},
+    {"model": "M185QE", "codename": "M185QE", "name": "M185QE", "source": "google-play"},
+    {"model": "M195T", "codename": "M195T", "name": "M195T", "source": "google-play"},
+    {"model": "M195TE", "codename": "M195TE", "name": "M195TE", "source": "google-play"},
+    {"model": "MP1T", "codename": "MP1T", "name": "MP1T", "source": "google-play"},
+    {"model": "MP1TE", "codename": "MP1TE", "name": "MP1TE", "source": "google-play"},
+    {"model": "MP2ProT", "codename": "MP2ProT", "name": "MP2ProT", "source": "google-play"},
+    {"model": "MP2ProTE", "codename": "MP2ProTE", "name": "MP2ProTE", "source": "google-play"},
+    {"model": "MPC10T", "codename": "MPC10T", "name": "MPC10T", "source": "google-play"},
+    {"model": "MPC80T", "codename": "MPC80T", "name": "MPC80T", "source": "google-play"},
+    {"model": "MT1E", "codename": "MT1E", "name": "MT1E", "source": "google-play"},
+    {"model": "MT1MAX", "codename": "MT1MAX", "name": "MT1MAX", "source": "google-play"},
+    {"model": "MT1MAXE", "codename": "MT1MAXE", "name": "MT1MAXE", "source": "google-play"},
+    {"model": "MT1N", "codename": "MT1N", "name": "MT1N", "source": "google-play"},
+    {"model": "MT2U", "codename": "MT2U", "name": "MT2U", "source": "google-play"},
+    {"model": "MT2UE", "codename": "MT2UE", "name": "MT2UE", "source": "google-play"},
+    {"model": "MT50C", "codename": "MT50C", "name": "MT50C", "source": "google-play"},
+    {"model": "MT50CE", "codename": "MT50CE", "name": "MT50CE", "source": "google-play"}
+  ]
+}

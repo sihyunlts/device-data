@@ -1,0 +1,9 @@
+{
+  "brand": "Cellecor",
+  "devices": [
+    {"model": "S2", "codename": "S2", "name": "S2", "source": "google-play"},
+    {"model": "S3", "codename": "S3", "name": "S3", "source": "google-play"},
+    {"model": "S3pro", "codename": "S3pro", "name": "S3pro", "source": "google-play"},
+    {"model": "S4", "codename": "S4", "name": "S4", "source": "google-play"}
+  ]
+}

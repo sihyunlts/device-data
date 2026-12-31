@@ -1,0 +1,6 @@
+{
+  "brand": "InfiRay",
+  "devices": [
+    {"model": "PX1", "codename": "PX1", "name": "PX1", "source": "google-play"}
+  ]
+}

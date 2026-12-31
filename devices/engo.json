@@ -1,0 +1,6 @@
+{
+  "brand": "enGo",
+  "devices": [
+    {"model": "SmartPad_01", "codename": "SmartPad", "name": "SmartPad", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "brand": "Ainmel",
+  "devices": [
+    {"model": "A10S", "codename": "A10S", "name": "A10S_EEA", "source": "google-play"},
+    {"model": "KB07", "codename": "KB07", "name": "KB07", "source": "google-play"},
+    {"model": "KB07", "codename": "KB07", "name": "KB07_EEA", "source": "google-play"},
+    {"model": "KB08", "codename": "KB08", "name": "KB08_EEA", "source": "google-play"},
+    {"model": "KB1001", "codename": "KB1001", "name": "KB1001", "source": "google-play"},
+    {"model": "KB1001", "codename": "KB1001", "name": "KB1001_EEA", "source": "google-play"},
+    {"model": "KB1001", "codename": "KB1001", "name": "KB1001A", "source": "google-play"},
+    {"model": "KB1001", "codename": "KB1001", "name": "KB1001A_EEA", "source": "google-play"},
+    {"model": "KB1001T", "codename": "KB1001T", "name": "KB1001T_G", "source": "google-play"},
+    {"model": "KB1001T", "codename": "KB1001T", "name": "KB1001T_US", "source": "google-play"},
+    {"model": "KB1003", "codename": "KB1003", "name": "KB1003_EEA", "source": "google-play"},
+    {"model": "KB1004", "codename": "KB1004", "name": "KB1004", "source": "google-play"},
+    {"model": "KB1004", "codename": "KB1004", "name": "KB1004A", "source": "google-play"},
+    {"model": "KB1004", "codename": "KB1004", "name": "KB1004A_EEA", "source": "google-play"},
+    {"model": "KB1004S", "codename": "KB1004S", "name": "KB1004S", "source": "google-play"},
+    {"model": "KB1004S", "codename": "KB1004S", "name": "KB1004S_EEA", "source": "google-play"},
+    {"model": "KB1005", "codename": "KB1005", "name": "KB1005", "source": "google-play"},
+    {"model": "KB1005", "codename": "KB1005", "name": "KB1005_EEA", "source": "google-play"}
+  ]
+}

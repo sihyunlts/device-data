@@ -1,0 +1,7 @@
+{
+  "brand": "SKY_Brasil",
+  "devices": [
+    {"model": "EV-9157-ISDBT", "codename": "EV-9157-ISDBT", "name": "EV-9157-ISDBT", "source": "google-play"},
+    {"model": "SKR02", "codename": "usw8052skb", "name": "Sky Brazil", "source": "google-play"}
+  ]
+}

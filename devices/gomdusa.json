@@ -1,0 +1,8 @@
+{
+  "brand": "GOMDUSA",
+  "devices": [
+    {"model": "X23", "codename": "X23", "name": "X23", "source": "google-play"},
+    {"model": "X23_Pro", "codename": "X23_Pro", "name": "X23_Pro", "source": "google-play"},
+    {"model": "X23 TAB", "codename": "X23_TAB", "name": "X23_TAB", "source": "google-play"}
+  ]
+}

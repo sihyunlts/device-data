@@ -1,0 +1,8 @@
+{
+  "brand": "iNFONE",
+  "devices": [
+    {"model": "infone X", "codename": "infone_X", "name": "infone X", "source": "google-play"},
+    {"model": "INFONE XE", "codename": "INFONE_XE", "name": "INFONE XE", "source": "google-play"},
+    {"model": "X_RAINBOW", "codename": "X_RAINBOW", "name": "X_RAINBOW", "source": "google-play"}
+  ]
+}

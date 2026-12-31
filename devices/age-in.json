@@ -1,0 +1,10 @@
+{
+  "brand": "AGE (in)",
+  "devices": [
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "AGE", "source": "google-play"},
+    {"model": "40D", "codename": "stanford", "name": "Age", "source": "google-play"},
+    {"model": "43F", "codename": "zhongshan", "name": "AGE", "source": "google-play"},
+    {"model": "AGE FHD Android TV", "codename": "tamachi", "name": "India", "source": "google-play"},
+    {"model": "AGE UHD Android TV", "codename": "yeongdeungpo", "name": "India", "source": "google-play"}
+  ]
+}

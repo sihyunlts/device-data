@@ -1,0 +1,7 @@
+{
+  "brand": "Warner Bros",
+  "devices": [
+    {"model": "Avengers", "codename": "Avengers", "name": "Avengers", "source": "google-play"},
+    {"model": "DC_Comics_G9", "codename": "DC_Comics_G9", "name": "DC_Comics_G9", "source": "google-play"}
+  ]
+}

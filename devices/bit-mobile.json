@@ -1,0 +1,6 @@
+{
+  "brand": "BIT Mobile",
+  "devices": [
+    {"model": "Phenix XT", "codename": "Phenix_XT", "name": "Phenix XT", "source": "google-play"}
+  ]
+}

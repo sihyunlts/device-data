@@ -1,0 +1,8 @@
+{
+  "brand": "intelkom",
+  "devices": [
+    {"model": "meanIT_C1", "codename": "meanIT_C1", "name": "meanIT_C1", "source": "google-play"},
+    {"model": "meanIT_C2", "codename": "meanIT_C2", "name": "meanIT_C2", "source": "google-play"},
+    {"model": "meanIT_X2", "codename": "meanIT_X2", "name": "meanIT_X2", "source": "google-play"}
+  ]
+}

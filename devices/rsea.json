@@ -1,0 +1,6 @@
+{
+  "brand": "RSEA",
+  "devices": [
+    {"model": "RSE E1", "codename": "RSE_E1", "name": "RSE E1", "source": "google-play"}
+  ]
+}

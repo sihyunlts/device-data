@@ -1,0 +1,13 @@
+{
+  "brand": "AngelTech",
+  "devices": [
+    {"model": "ATKSLIM", "codename": "ATKSLIM", "name": "ATKSLIM", "source": "google-play"},
+    {"model": "E80M", "codename": "E80M", "name": "E80M", "source": "google-play"},
+    {"model": "E109GCM", "codename": "E109GCM", "name": "E109GCM", "source": "google-play"},
+    {"model": "P80", "codename": "P80", "name": "P80", "source": "google-play"},
+    {"model": "PRO_II_16", "codename": "PRO_II_16", "name": "PRO_II_16", "source": "google-play"},
+    {"model": "PRO_MAX_16", "codename": "PRO_MAX_16", "name": "PRO_MAX_16", "source": "google-play"},
+    {"model": "PRO_MAX_16", "codename": "PRO_MAX_16", "name": "PRO_MAX_16_EEA", "source": "google-play"},
+    {"model": "SWAYTOSH_16", "codename": "SWAYTOSH_16", "name": "SWAYTOSH_16", "source": "google-play"}
+  ]
+}

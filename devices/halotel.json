@@ -1,0 +1,6 @@
+{
+  "brand": "halotel",
+  "devices": [
+    {"model": "H8502", "codename": "H8502", "name": "H8502", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "SenlinTech",
+  "devices": [
+    {"model": "pad6_EEA", "codename": "pad6_EEA", "name": "pad6_EEA", "source": "google-play"},
+    {"model": "S12_Pro", "codename": "S12_Pro", "name": "S12_Pro", "source": "google-play"},
+    {"model": "S12_Pro", "codename": "S12_Pro_EEA", "name": "S12_Pro_EEA", "source": "google-play"},
+    {"model": "hoco_A15", "codename": "S30-Pro", "name": "S30-Pro", "source": "google-play"},
+    {"model": "S30-Pro", "codename": "S30-Pro", "name": "S30-Pro", "source": "google-play"},
+    {"model": "T50PRO", "codename": "S30-Pro", "name": "S30-Pro", "source": "google-play"}
+  ]
+}

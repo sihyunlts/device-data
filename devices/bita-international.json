@@ -1,0 +1,6 @@
+{
+  "brand": "Bita-International",
+  "devices": [
+    {"model": "MC66", "codename": "MC66", "name": "MC66", "source": "google-play"}
+  ]
+}

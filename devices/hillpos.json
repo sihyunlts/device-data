@@ -1,0 +1,6 @@
+{
+  "brand": "Hillpos",
+  "devices": [
+    {"model": "HT65", "codename": "HT65", "name": "HT65", "source": "google-play"}
+  ]
+}

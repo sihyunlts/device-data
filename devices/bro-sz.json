@@ -1,0 +1,7 @@
+{
+  "brand": "Bro(SZ)",
+  "devices": [
+    {"model": "Bro_s_II", "codename": "Bro_s_II", "name": "Bro_s_II", "source": "google-play"},
+    {"model": "Bro_s_III", "codename": "Bro_s_III", "name": "Bro_s_III", "source": "google-play"}
+  ]
+}

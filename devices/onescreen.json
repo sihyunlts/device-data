@@ -1,0 +1,11 @@
+{
+  "brand": "OneScreen",
+  "devices": [
+    {"model": "T7", "codename": "rk3588_t", "name": "OneScreen T7", "source": "google-play"},
+    {"model": "Titan", "codename": "oversea_v", "name": "OneScreen Titan", "source": "google-play"},
+    {"model": "OneScreen_Android_OPS_2", "codename": "oversea_v", "name": "OneScreen_Android_OPS_2", "source": "google-play"},
+    {"model": "Core", "codename": "OneScreen_Core", "name": "OneScreen_Core", "source": "google-play"},
+    {"model": "OneScreen-OPS-LFA", "codename": "OneScreen-OPS-LF", "name": "OPS LF with Android", "source": "google-play"},
+    {"model": "OneScreen Wandr", "codename": "Wandr", "name": "Wandr_W1", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Handtop",
+  "devices": [
+    {"model": "HTA11", "codename": "HTA11", "name": "HTA11", "source": "google-play"}
+  ]
+}

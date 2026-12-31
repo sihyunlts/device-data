@@ -1,0 +1,6 @@
+{
+  "brand": "LYOTECH_LABS",
+  "devices": [
+    {"model": "LFi ONE", "codename": "LFi_ONE", "name": "LFi_ONE_EEA", "source": "google-play"}
+  ]
+}

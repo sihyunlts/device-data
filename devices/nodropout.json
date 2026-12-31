@@ -1,0 +1,6 @@
+{
+  "brand": "noDROPOUT",
+  "devices": [
+    {"model": "T25", "codename": "T25", "name": "T25", "source": "google-play"}
+  ]
+}

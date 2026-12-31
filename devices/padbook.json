@@ -1,0 +1,6 @@
+{
+  "brand": "PadBook",
+  "devices": [
+    {"model": "PadBook", "codename": "PadBook", "name": "PadBook", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "C5 Mobile",
+  "devices": [
+    {"model": "noa X2 Plus", "codename": "noa_x2_Plus", "name": "noa X2 Plus", "source": "google-play"},
+    {"model": "noa X plus", "codename": "noa_X_plus", "name": "noa X Plus", "source": "google-play"},
+    {"model": "noaXPower", "codename": "noaXPower", "name": "Noa X Power", "source": "google-play"},
+    {"model": "noa_G1", "codename": "noa_G1", "name": "noa_G1", "source": "google-play"},
+    {"model": "NOATAB", "codename": "NOATAB", "name": "NOATAB", "source": "google-play"}
+  ]
+}

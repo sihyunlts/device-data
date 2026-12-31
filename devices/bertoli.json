@@ -1,0 +1,6 @@
+{
+  "brand": "Bertoli",
+  "devices": [
+    {"model": "B20X", "codename": "B20X", "name": "B20X", "source": "google-play"}
+  ]
+}

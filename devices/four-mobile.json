@@ -1,0 +1,10 @@
+{
+  "brand": "Four Mobile",
+  "devices": [
+    {"model": "S62_Eco_3", "codename": "S62_Eco_3", "name": "S62_Eco_3", "source": "google-play"},
+    {"model": "S186_Sky_3", "codename": "S186_Sky_3", "name": "S186_Sky_3", "source": "google-play"},
+    {"model": "S710 Ruby", "codename": "S710_Ruby", "name": "S710 Ruby", "source": "google-play"},
+    {"model": "Sapphire", "codename": "S750", "name": "Sapphire", "source": "google-play"},
+    {"model": "Thunder", "codename": "S350", "name": "Thunder", "source": "google-play"}
+  ]
+}

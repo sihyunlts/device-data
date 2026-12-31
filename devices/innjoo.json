@@ -1,0 +1,27 @@
+{
+  "brand": "Innjoo",
+  "devices": [
+    {"model": "InnJoo_3", "codename": "InnJoo_3", "name": "3", "source": "google-play"},
+    {"model": "Fire_5_LTE", "codename": "Fire_5_LTE", "name": "Elite Dual", "source": "google-play"},
+    {"model": "F5", "codename": "F5", "name": "F5", "source": "google-play"},
+    {"model": "F102", "codename": "F102", "name": "F102", "source": "google-play"},
+    {"model": "F104", "codename": "F104", "name": "F104", "source": "google-play"},
+    {"model": "F106", "codename": "F106", "name": "F106", "source": "google-play"},
+    {"model": "F106_Plus", "codename": "F106_Plus", "name": "F106_Plus", "source": "google-play"},
+    {"model": "F702", "codename": "F702", "name": "F702", "source": "google-play"},
+    {"model": "Fire 4", "codename": "Fire_4", "name": "Fire 4", "source": "google-play"},
+    {"model": "Fire 4 Plus", "codename": "Fire_4_Plus", "name": "Fire 4 Plus", "source": "google-play"},
+    {"model": "Fire 4 Pro", "codename": "Fire_4_Pro", "name": "Fire 4 Pro", "source": "google-play"},
+    {"model": "Halo2 3G", "codename": "Halo2_3G", "name": "Halo2 3G", "source": "google-play"},
+    {"model": "Halo2 LTE", "codename": "Halo2_LTE", "name": "Halo2 LTE", "source": "google-play"},
+    {"model": "Halo_4_mini_LTE", "codename": "Halo_4_mini_LTE", "name": "Halo4 mini LTE", "source": "google-play"},
+    {"model": "Halo 4 LTE", "codename": "Halo_4_LTE", "name": "Halo 4 LTE", "source": "google-play"},
+    {"model": "Halo 5 3G", "codename": "Halo_5_3G", "name": "Halo 5 3 G", "source": "google-play"},
+    {"model": "InnJoo-5", "codename": "InnJoo-5", "name": "InnJoo-5", "source": "google-play"},
+    {"model": "Max3_LTE", "codename": "Max3_LTE", "name": "Max3 LTE", "source": "google-play"},
+    {"model": "Max 4 Pro", "codename": "Max_4_Pro", "name": "Max 4 Pro", "source": "google-play"},
+    {"model": "Superb", "codename": "Superb", "name": "Superb", "source": "google-play"},
+    {"model": "VISION LTE", "codename": "VISION_LTE", "name": "VISION LTE", "source": "google-play"},
+    {"model": "VOOM_TAB_LTE", "codename": "VOOM_TAB_LTE", "name": "VOOM_TAB_LTE", "source": "google-play"}
+  ]
+}

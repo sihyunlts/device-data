@@ -1,0 +1,6 @@
+{
+  "brand": "Sunbrite",
+  "devices": [
+    {"model": "SmartTV 4K", "codename": "huangshan", "name": "huangshan_sunbrite", "source": "google-play"}
+  ]
+}

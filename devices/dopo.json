@@ -1,0 +1,11 @@
+{
+  "brand": "Dopo",
+  "devices": [
+    {"model": "DP7856K", "codename": "DP7856K", "name": "DP7856K", "source": "google-play"},
+    {"model": "DPA23D", "codename": "polaris-wifionly", "name": "DPA23D", "source": "google-play"},
+    {"model": "DPM1081", "codename": "RCT6203W46", "name": "DPM1081", "source": "google-play"},
+    {"model": "DPM7827", "codename": "RCT6773W22", "name": "DPM7827", "source": "google-play"},
+    {"model": "EM63", "codename": "EM63", "name": "EM63 Tablet", "source": "google-play"},
+    {"model": "GS-918", "codename": "GS_918", "name": "GS-918", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "PHILCO (ar)",
+  "devices": [
+    {"model": "P510", "codename": "P510", "name": "P510", "source": "google-play"},
+    {"model": "P610", "codename": "P610", "name": "P610", "source": "google-play"},
+    {"model": "TP10A464D", "codename": "TP10A464D", "name": "TP10A464D", "source": "google-play"},
+    {"model": "TP10A664", "codename": "TP10A664", "name": "TP10A664", "source": "google-play"}
+  ]
+}

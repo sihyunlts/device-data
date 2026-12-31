@@ -1,0 +1,16 @@
+{
+  "brand": "CILICO",
+  "devices": [
+    {"model": "C6", "codename": "C6_R", "name": "C6", "source": "google-play"},
+    {"model": "C6", "codename": "C6", "name": "C6_P", "source": "google-play"},
+    {"model": "C7X", "codename": "C7X", "name": "C7X", "source": "google-play"},
+    {"model": "C7X", "codename": "C7X_R", "name": "C7X", "source": "google-play"},
+    {"model": "C80", "codename": "C80", "name": "C80", "source": "google-play"},
+    {"model": "CX10", "codename": "CX10", "name": "CX10", "source": "google-play"},
+    {"model": "CX60", "codename": "CX60", "name": "CX60", "source": "google-play"},
+    {"model": "F750", "codename": "F750", "name": "F750", "source": "google-play"},
+    {"model": "F880", "codename": "F880", "name": "F880", "source": "google-play"},
+    {"model": "M95", "codename": "M95", "name": "M95", "source": "google-play"},
+    {"model": "V5", "codename": "V5", "name": "V5", "source": "google-play"}
+  ]
+}

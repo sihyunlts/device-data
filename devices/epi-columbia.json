@@ -1,0 +1,6 @@
+{
+  "brand": "EPI(Columbia)",
+  "devices": [
+    {"model": "TAB-001", "codename": "TAB-001", "name": "TAB-001", "source": "google-play"}
+  ]
+}

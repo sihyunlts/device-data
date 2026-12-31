@@ -1,0 +1,10 @@
+{
+  "brand": "LENIX",
+  "devices": [
+    {"model": "GH6121", "codename": "LENIX_Standard", "name": "LENIX 100", "source": "google-play"},
+    {"model": "H67A2", "codename": "LENIX_MAX", "name": "LENIX MAX", "source": "google-play"},
+    {"model": "H67M1", "codename": "LENIX_100_Pro", "name": "LENIX Pro", "source": "google-play"},
+    {"model": "LENIX Pro", "codename": "LENIX_Pro", "name": "LENIX Pro", "source": "google-play"},
+    {"model": "LENIX Standard", "codename": "LENIX_Standard", "name": "LENIX Standard", "source": "google-play"}
+  ]
+}

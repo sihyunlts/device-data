@@ -1,0 +1,8 @@
+{
+  "brand": "Ophone",
+  "devices": [
+    {"model": "Active 5.0", "codename": "Active_5_0", "name": "Active 5.0", "source": "google-play"},
+    {"model": "Beeta_4_0", "codename": "Beeta_4_0", "name": "Beeta_4_0", "source": "google-play"},
+    {"model": "Sigma_4_0", "codename": "Sigma_4_0", "name": "Sigma_4_0", "source": "google-play"}
+  ]
+}

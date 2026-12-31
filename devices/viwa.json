@@ -1,0 +1,13 @@
+{
+  "brand": "Viwa",
+  "devices": [
+    {"model": "LIGHT ONE", "codename": "VIWA_LIGHT_ONE", "name": "LIGHT ONE", "source": "google-play"},
+    {"model": "LIGHT PLUS", "codename": "VIWA_LIGHT_PLUS", "name": "LIGHT PLUS", "source": "google-play"},
+    {"model": "LIGHT X", "codename": "LIGHT_X", "name": "LIGHT X", "source": "google-play"},
+    {"model": "M4", "codename": "M4", "name": "M4", "source": "google-play"},
+    {"model": "VISION", "codename": "VIWA_VISION", "name": "VISION", "source": "google-play"},
+    {"model": "VIWA_V10", "codename": "VIWA_V10", "name": "VIWA_V10", "source": "google-play"},
+    {"model": "VIWA_V20", "codename": "VIWA_V20", "name": "VIWA_V20", "source": "google-play"},
+    {"model": "X2", "codename": "VIWA_X2", "name": "X2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "KAGIS",
+  "devices": [
+    {"model": "KAGIS Android TV", "codename": "tamachi", "name": "Australia", "source": "google-play"},
+    {"model": "KAGIS Android TV", "codename": "yeongdeungpo", "name": "Australia", "source": "google-play"}
+  ]
+}

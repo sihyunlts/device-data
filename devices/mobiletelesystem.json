@@ -1,0 +1,11 @@
+{
+  "brand": "MobileTeleSystem",
+  "devices": [
+    {"model": "MTC_SMART_Surf_4G", "codename": "MTC_SMART_Surf_4G", "name": "MTC SMART Surf 4G", "source": "google-play"},
+    {"model": "SMART_Race2_4G", "codename": "SMART_Race2_4G", "name": "SMART Race2 4G", "source": "google-play"},
+    {"model": "MTC_SMART_Start_2", "codename": "MTC_SMART_Start_2", "name": "SMART Start 2", "source": "google-play"},
+    {"model": "SMART Surf2 4G", "codename": "SMART_Surf2_4G", "name": "Smart Surf2 4G", "source": "google-play"},
+    {"model": "SMART_Turbo_4G", "codename": "SMART_Turbo_4G", "name": "SMART Turbo 4G", "source": "google-play"},
+    {"model": "MTC SMART Sprint 4G", "codename": "SMART_Sprint_4G", "name": "SMART_Sprint_4G", "source": "google-play"}
+  ]
+}

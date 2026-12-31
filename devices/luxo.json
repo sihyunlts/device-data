@@ -1,0 +1,6 @@
+{
+  "brand": "LUXO",
+  "devices": [
+    {"model": "C1", "codename": "C1", "name": "LUXO C1", "source": "google-play"}
+  ]
+}

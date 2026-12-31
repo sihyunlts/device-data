@@ -1,0 +1,7 @@
+{
+  "brand": "VISIO",
+  "devices": [
+    {"model": "VISIO 4K Android TV", "codename": "SW4H", "name": "VISIO 4K Android TV", "source": "google-play"},
+    {"model": "VISIO TV", "codename": "shinagawa", "name": "VISIO TV", "source": "google-play"}
+  ]
+}

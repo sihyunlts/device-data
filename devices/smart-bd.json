@@ -1,0 +1,8 @@
+{
+  "brand": "Smart (BD)",
+  "devices": [
+    {"model": "MQ703G", "codename": "MQ703G", "name": "MQ703G", "source": "google-play"},
+    {"model": "MQ703G_1", "codename": "MQ703G_1", "name": "MQ703G_1", "source": "google-play"},
+    {"model": "SQ811G", "codename": "SQ811G", "name": "SQ811G", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "Prixton",
+  "devices": [
+    {"model": "Expert", "codename": "Expert", "name": "Expert", "source": "google-play"},
+    {"model": "Nova", "codename": "Nova", "name": "Nova", "source": "google-play"},
+    {"model": "T1700Q", "codename": "T1700Q", "name": "T1700Q", "source": "google-play"},
+    {"model": "T1800Q Plus", "codename": "T1800Q_Plus", "name": "T1800Q＿Plus", "source": "google-play"},
+    {"model": "T7014Q_Plus", "codename": "T7014Q_Plus", "name": "T7014Q_Plus", "source": "google-play"},
+    {"model": "T9120", "codename": "T9120", "name": "T9120_EEA", "source": "google-play"}
+  ]
+}

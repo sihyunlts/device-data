@@ -1,0 +1,6 @@
+{
+  "brand": "Geant",
+  "devices": [
+    {"model": "T1", "codename": "GEANT_T1", "name": "GEANT T1", "source": "google-play"}
+  ]
+}

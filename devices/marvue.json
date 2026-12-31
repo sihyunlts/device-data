@@ -1,0 +1,15 @@
+{
+  "brand": "MARVUE",
+  "devices": [
+    {"model": "M8", "codename": "M8", "name": "M8", "source": "google-play"},
+    {"model": "M8_Pro", "codename": "M8_Pro", "name": "M8_Pro", "source": "google-play"},
+    {"model": "M11", "codename": "M11", "name": "M11", "source": "google-play"},
+    {"model": "M12", "codename": "M12", "name": "M12", "source": "google-play"},
+    {"model": "M15", "codename": "M15", "name": "M15", "source": "google-play"},
+    {"model": "M18", "codename": "M18", "name": "M18", "source": "google-play"},
+    {"model": "M81", "codename": "M81", "name": "M81", "source": "google-play"},
+    {"model": "Pad_M10", "codename": "Pad_M10", "name": "Pad_M10", "source": "google-play"},
+    {"model": "Pad_M11", "codename": "Pad_M11", "name": "Pad_M11_EEA", "source": "google-play"},
+    {"model": "Pad_M11_EEA", "codename": "Pad_M11_EEA", "name": "Pad_M11_EEA", "source": "google-play"}
+  ]
+}

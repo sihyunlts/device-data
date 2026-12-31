@@ -1,0 +1,6 @@
+{
+  "brand": "Polar",
+  "devices": [
+    {"model": "Polar M600", "codename": "pike", "name": "M600", "source": "google-play"}
+  ]
+}

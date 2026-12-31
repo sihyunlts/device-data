@@ -1,0 +1,7 @@
+{
+  "brand": "KIWISUMI",
+  "devices": [
+    {"model": "ARMOR 40A", "codename": "ARMOR_40A_RU", "name": "ARMOR_40A_RU", "source": "google-play"},
+    {"model": "ARMOR 40A", "codename": "ARMOR_40A_UM", "name": "ARMOR_40A_UM", "source": "google-play"}
+  ]
+}

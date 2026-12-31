@@ -1,0 +1,7 @@
+{
+  "brand": "Bentley",
+  "devices": [
+    {"model": "BENTLEY ENTERTAINMENT TABLET", "codename": "sdis1", "name": "SDIS1", "source": "google-play"},
+    {"model": "BENTLEY ENTERTAINMENT TABLET", "codename": "sdis1", "name": "Tab", "source": "google-play"}
+  ]
+}

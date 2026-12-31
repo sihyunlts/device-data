@@ -1,0 +1,12 @@
+{
+  "brand": "imiia",
+  "devices": [
+    {"model": "4K PA Smart TV", "codename": "pioneer", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "imiia 4K AI Smart TV", "codename": "gangbyeon", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "i-217D1", "codename": "YUL", "name": "i-217D1", "source": "google-play"},
+    {"model": "imiia 2k stick", "codename": "IAD", "name": "imiia 2k stick", "source": "google-play"},
+    {"model": "imiia 4K Google TV", "codename": "keoneae", "name": "imiia 4K Google TV", "source": "google-play"},
+    {"model": "imiia 4K Google TV-Y", "codename": "keoneae", "name": "imiia 4K Google TV-Y", "source": "google-play"},
+    {"model": "2K PA Smart TV", "codename": "mateo", "name": "Smart TV", "source": "google-play"}
+  ]
+}

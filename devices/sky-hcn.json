@@ -1,0 +1,8 @@
+{
+  "brand": "sky HCN",
+  "devices": [
+    {"model": "KSTB1157", "codename": "K1100UA", "name": "KSTB1157", "source": "google-play"},
+    {"model": "KSTB4200", "codename": "KSTB4200", "name": "KSTB4200", "source": "google-play"},
+    {"model": "IMT-H6300", "codename": "IMT-H6300", "name": "skyhcn Android UHD STB", "source": "google-play"}
+  ]
+}

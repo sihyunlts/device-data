@@ -1,0 +1,12 @@
+{
+  "brand": "SK Broadband",
+  "devices": [
+    {"model": "BHX-S100", "codename": "BHX-S100", "name": "B tv smart", "source": "google-play"},
+    {"model": "BKO-S200", "codename": "BKO-S200", "name": "B tv smart", "source": "google-play"},
+    {"model": "BFX-AT100", "codename": "BFX-AT100", "name": "BFX-AT100", "source": "google-play"},
+    {"model": "BFX-UA300", "codename": "BFX-UA300", "name": "BFX-UA300", "source": "google-play"},
+    {"model": "BKO-AT800", "codename": "BKO-AT800", "name": "BKO-AT800", "source": "google-play"},
+    {"model": "BAS-AT800", "codename": "vip5442", "name": "BTV", "source": "google-play"},
+    {"model": "BFX-UA300", "codename": "BFX-UA300", "name": "SWAN", "source": "google-play"}
+  ]
+}

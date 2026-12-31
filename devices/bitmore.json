@@ -1,0 +1,12 @@
+{
+  "brand": "Bitmore",
+  "devices": [
+    {"model": "Bitmore_Mobitab_8_4G", "codename": "Mobitab_8_4G", "name": "Bitmore_Mobitab_8_4G", "source": "google-play"},
+    {"model": "NID_7010", "codename": "GTAB700", "name": "GTAB700", "source": "google-play"},
+    {"model": "S952", "codename": "GTAB900", "name": "GTAB900", "source": "google-play"},
+    {"model": "Tab770", "codename": "MY7317P", "name": "LUXYA MID704DC Tablet / Bitmore Tab770", "source": "google-play"},
+    {"model": "Mobitab10_S3_32GB", "codename": "Mobitab10_S3_32GB", "name": "Mobitab10_S3_32GB", "source": "google-play"},
+    {"model": "Tab10_Plus_32GB", "codename": "Tab10_Plus_32GB", "name": "Tab10_Plus_32GB", "source": "google-play"},
+    {"model": "Tab870", "codename": "Tab870", "name": "Tab870", "source": "google-play"}
+  ]
+}

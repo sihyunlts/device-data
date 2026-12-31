@@ -1,0 +1,7 @@
+{
+  "brand": "Haoqin",
+  "devices": [
+    {"model": "SpaceTab_H20", "codename": "SpaceTab_H20", "name": "SpaceTab_H20", "source": "google-play"},
+    {"model": "SpaceTab_H20_EEA", "codename": "SpaceTab_H20_EEA", "name": "SpaceTab_H20_EEA", "source": "google-play"}
+  ]
+}

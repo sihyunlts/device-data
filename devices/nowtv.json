@@ -1,0 +1,6 @@
+{
+  "brand": "NowTV",
+  "devices": [
+    {"model": "Now TV Android TV 3103A", "codename": "3103", "name": "3103A", "source": "google-play"}
+  ]
+}

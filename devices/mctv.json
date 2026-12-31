@@ -1,0 +1,6 @@
+{
+  "brand": "MCTV",
+  "devices": [
+    {"model": "MCIFPD", "codename": "rk3588_t", "name": "MCIFPD", "source": "google-play"}
+  ]
+}

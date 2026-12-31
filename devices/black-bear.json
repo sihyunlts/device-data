@@ -1,0 +1,7 @@
+{
+  "brand": "Black Bear",
+  "devices": [
+    {"model": "B6 Master", "codename": "B6_Master", "name": "B6 Master", "source": "google-play"},
+    {"model": "B6 Note X", "codename": "B6_Note_X", "name": "B6_Note_X", "source": "google-play"}
+  ]
+}

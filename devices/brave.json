@@ -1,0 +1,15 @@
+{
+  "brand": "BRAVE",
+  "devices": [
+    {"model": "Brave Ark", "codename": "BraveArk", "name": "BraveArk", "source": "google-play"},
+    {"model": "BT7X1", "codename": "BT7X1", "name": "BT7X1", "source": "google-play"},
+    {"model": "BT8X1", "codename": "BT8X1", "name": "BT8X1", "source": "google-play"},
+    {"model": "BTSL1", "codename": "BTSL1", "name": "BTSL1", "source": "google-play"},
+    {"model": "BTXS1", "codename": "BTXS1", "name": "BTXS1", "source": "google-play"},
+    {"model": "BTXS1_1", "codename": "BTXS1_1", "name": "BTXS1_1", "source": "google-play"},
+    {"model": "EX10SL4", "codename": "EXCEED", "name": "EX10SL4", "source": "google-play"},
+    {"model": "T2lite", "codename": "T2lite", "name": "T2lite", "source": "google-play"},
+    {"model": "T2Max", "codename": "T2Max", "name": "T2Max", "source": "google-play"},
+    {"model": "T2Pro", "codename": "T2Pro", "name": "T2Pro", "source": "google-play"}
+  ]
+}

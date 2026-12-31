@@ -1,0 +1,10 @@
+{
+  "brand": "Edcon",
+  "devices": [
+    {"model": "MotionE11", "codename": "MotionE11", "name": "Motion E1.1", "source": "google-play"},
+    {"model": "Verssed VP1", "codename": "VerssedVP1", "name": "Platiunm vp.1", "source": "google-play"},
+    {"model": "Verssed VP2", "codename": "VerssedVP2", "name": "Platiunm vp.2", "source": "google-play"},
+    {"model": "VERSSED vp3", "codename": "VERSSED_Vp3", "name": "Verssed Platinum VP3.0", "source": "google-play"},
+    {"model": "VERSSED vp2.1", "codename": "VERSSEDvp2-1", "name": "VERSSED platinum vp.2.1", "source": "google-play"}
+  ]
+}

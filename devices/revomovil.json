@@ -1,0 +1,10 @@
+{
+  "brand": "Revomovil",
+  "devices": [
+    {"model": "S6523 RU", "codename": "S6523_RU", "name": "S6523_RU", "source": "google-play"},
+    {"model": "S6525", "codename": "S6525", "name": "S6525", "source": "google-play"},
+    {"model": "S6525 EEA", "codename": "S6525_EEA", "name": "S6525 EEA", "source": "google-play"},
+    {"model": "S6523", "codename": "S6523", "name": "X12", "source": "google-play"},
+    {"model": "S6523 EEA", "codename": "S6523_EEA", "name": "X12", "source": "google-play"}
+  ]
+}

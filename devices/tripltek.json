@@ -1,0 +1,6 @@
+{
+  "brand": "TRIPLTEK",
+  "devices": [
+    {"model": "T mini", "codename": "T_mini", "name": "T mini", "source": "google-play"}
+  ]
+}

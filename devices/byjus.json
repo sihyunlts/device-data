@@ -1,0 +1,16 @@
+{
+  "brand": "BYJUS",
+  "devices": [
+    {"model": "ITM03081", "codename": "BYJUS", "name": "ITM03081", "source": "google-play"},
+    {"model": "LRN10", "codename": "LRN10", "name": "LRN10", "source": "google-play"},
+    {"model": "LRNS10GEW0", "codename": "LRNS10WIFI", "name": "LRNS10GEW0", "source": "google-play"},
+    {"model": "LRNS10GIL0", "codename": "LRNS10GIL0", "name": "LRNS10GIL0", "source": "google-play"},
+    {"model": "LRNS10GNW0", "codename": "LRNS10WIFI", "name": "LRNS10GNW0", "source": "google-play"},
+    {"model": "LRNS10REW0", "codename": "LRNS10WIFI", "name": "LRNS10REW0", "source": "google-play"},
+    {"model": "LRNS10RIL0", "codename": "LRNS10RIL0", "name": "LRNS10RIL0", "source": "google-play"},
+    {"model": "LRNS10RNW0", "codename": "LRNS10WIFI", "name": "LRNS10RNW0", "source": "google-play"},
+    {"model": "LRNS10WEW0", "codename": "LRNS10WIFI", "name": "LRNS10WEW0", "source": "google-play"},
+    {"model": "LRNS10WIL0", "codename": "LRNS10WIL0", "name": "LRNS10WIL0", "source": "google-play"},
+    {"model": "LRNS10WNW0", "codename": "LRNS10WIFI", "name": "LRNS10WNW0", "source": "google-play"}
+  ]
+}

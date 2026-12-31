@@ -1,0 +1,7 @@
+{
+  "brand": "SALT",
+  "devices": [
+    {"model": "SALT A78", "codename": "SALT_A78", "name": "SALT A78", "source": "google-play"},
+    {"model": "TV box 2.0", "codename": "HP4CH-NJJ", "name": "TV box 2.0", "source": "google-play"}
+  ]
+}

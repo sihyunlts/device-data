@@ -1,0 +1,13 @@
+{
+  "brand": "BKAV",
+  "devices": [
+    {"model": "B2017", "codename": "B2017", "name": "B2017", "source": "google-play"},
+    {"model": "Bphone B2017", "codename": "B2017", "name": "B2017", "source": "google-play"},
+    {"model": "Bphone B1111", "codename": "Bphone", "name": "Bphone", "source": "google-play"},
+    {"model": "Bphone B1112", "codename": "Bphone", "name": "Bphone", "source": "google-play"},
+    {"model": "Bphone B1114", "codename": "Bphone", "name": "Bphone", "source": "google-play"},
+    {"model": "Bphone B1115", "codename": "Bphone", "name": "Bphone", "source": "google-play"},
+    {"model": "Bphone B1116", "codename": "Bphone", "name": "Bphone", "source": "google-play"},
+    {"model": "Bphone B86", "codename": "Bphone_B86", "name": "Bphone B86", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "TRUFON",
+  "devices": [
+    {"model": "TRUFON FLEX", "codename": "TRUFON_FLEX", "name": "TRUFON FLEX", "source": "google-play"}
+  ]
+}

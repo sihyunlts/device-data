@@ -1,0 +1,14 @@
+{
+  "brand": "DABLIU",
+  "devices": [
+    {"model": "E1M", "codename": "E1M", "name": "E1M", "source": "google-play"},
+    {"model": "E1N", "codename": "E1N", "name": "E1N", "source": "google-play"},
+    {"model": "E13R", "codename": "E13R_B75G", "name": "E13R", "source": "google-play"},
+    {"model": "E13R", "codename": "E13R_B86G", "name": "E13R", "source": "google-play"},
+    {"model": "E13R", "codename": "E13R_B100G", "name": "E13R", "source": "google-play"},
+    {"model": "E13R", "codename": "rk3588_E13R", "name": "E13R_B65G", "source": "google-play"},
+    {"model": "L1R", "codename": "L1R", "name": "L1R", "source": "google-play"},
+    {"model": "T1B", "codename": "T1B", "name": "T1B", "source": "google-play"},
+    {"model": "T50PV_16R", "codename": "T50PV_16R", "name": "T50PV_16R", "source": "google-play"}
+  ]
+}

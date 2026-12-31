@@ -1,0 +1,8 @@
+{
+  "brand": "LG HelloVision",
+  "devices": [
+    {"model": "K1100UA", "codename": "K1100UA", "name": "K1100UA", "source": "google-play"},
+    {"model": "K1200UA", "codename": "K1200UA", "name": "K1200UA", "source": "google-play"},
+    {"model": "T1100UA", "codename": "uce4027cjh", "name": "T1100UA", "source": "google-play"}
+  ]
+}

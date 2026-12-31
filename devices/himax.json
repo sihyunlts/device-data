@@ -1,0 +1,7 @@
+{
+  "brand": "Himax",
+  "devices": [
+    {"model": "M21", "codename": "M21", "name": "M21", "source": "google-play"},
+    {"model": "M25i", "codename": "M25i", "name": "M25i", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "NOS",
+  "devices": [
+    {"model": "Box 4K", "codename": "DV9161-KPN", "name": "Box 4K", "source": "google-play"},
+    {"model": "BOX v4", "codename": "HY4AA-NOS", "name": "Box V4", "source": "google-play"}
+  ]
+}

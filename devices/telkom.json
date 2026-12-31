@@ -1,0 +1,7 @@
+{
+  "brand": "Telkom",
+  "devices": [
+    {"model": "TVB-100", "codename": "DV8219", "name": "Telkom", "source": "google-play"},
+    {"model": "TVB-100", "codename": "DV8219", "name": "TVB-100", "source": "google-play"}
+  ]
+}

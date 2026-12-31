@@ -1,0 +1,23 @@
+{
+  "brand": "Epson",
+  "devices": [
+    {"model": "Projector", "codename": "sti6200d101", "name": "EF-12/EH-LS300", "source": "google-play"},
+    {"model": "HC43", "codename": "ooty", "name": "EF-30", "source": "google-play"},
+    {"model": "HB72", "codename": "ooty", "name": "EF-61", "source": "google-play"},
+    {"model": "HB73", "codename": "kodaikanal", "name": "EF-62", "source": "google-play"},
+    {"model": "HB79", "codename": "ooty", "name": "EF-71", "source": "google-play"},
+    {"model": "HB76", "codename": "kodaikanal", "name": "EF-72", "source": "google-play"},
+    {"model": "projector", "codename": "sti6290d101", "name": "EH-LS650", "source": "google-play"},
+    {"model": "HB82", "codename": "kasauli", "name": "EH-LS670", "source": "google-play"},
+    {"model": "HA90", "codename": "sti6202d101", "name": "EH-LS800", "source": "google-play"},
+    {"model": "HB83", "codename": "kasauli", "name": "EH-LS970", "source": "google-play"},
+    {"model": "STI6110", "codename": "Bushi", "name": "ELPAP12", "source": "google-play"},
+    {"model": "EMBT4", "codename": "embt4", "name": "embt4", "source": "google-play"},
+    {"model": "EMBT4", "codename": "embt4", "name": "embt4cn", "source": "google-play"},
+    {"model": "EMBT4", "codename": "embt4", "name": "embt4ru", "source": "google-play"},
+    {"model": "EMBT4", "codename": "embt4", "name": "Epson", "source": "google-play"},
+    {"model": "HB35", "codename": "himalaya", "name": "HB35", "source": "google-play"},
+    {"model": "Projector", "codename": "sti6200d101", "name": "Projector", "source": "google-play"},
+    {"model": "STI6110", "codename": "Bushi", "name": "STI6110", "source": "google-play"}
+  ]
+}

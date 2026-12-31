@@ -1,0 +1,6 @@
+{
+  "brand": "Cspire",
+  "devices": [
+    {"model": "Android Tablet FT7", "codename": "FT7_tw", "name": "FT7", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "TalkTalk",
+  "devices": [
+    {"model": "TalkTalk STB", "codename": "uzw4054ttg", "name": "TalkTalk TV", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "brand": "Denver Electronics",
+  "devices": [
+    {"model": "SCQ-50001G", "codename": "SCQ-50001G", "name": "SCQ-50001G", "source": "google-play"},
+    {"model": "SDQ-55034L", "codename": "SDQ-55034L", "name": "SDQ-55034L", "source": "google-play"},
+    {"model": "SDQ-55044L", "codename": "SDQ-55044L", "name": "SDQ-55044L", "source": "google-play"},
+    {"model": "SDQ-57004L", "codename": "SDQ-57004L", "name": "SDQ-57004L", "source": "google-play"},
+    {"model": "SDQ_52001G", "codename": "SDQ_52001G", "name": "SDQ_52001G", "source": "google-play"},
+    {"model": "SDQ_52004L", "codename": "SDQ_52004L", "name": "SDQ_52004L", "source": "google-play"},
+    {"model": "TAQ-70", "codename": "TAQ70", "name": "TAQ70", "source": "google-play"},
+    {"model": "TAQ-10", "codename": "TAQ10", "name": "TAQ-10", "source": "google-play"},
+    {"model": "TAQ-70", "codename": "TAQ70", "name": "TAQ-70", "source": "google-play"},
+    {"model": "TAQ-90", "codename": "TAQ90", "name": "TAQ-90", "source": "google-play"},
+    {"model": "TAQ-102", "codename": "TAQ102", "name": "TAQ-102", "source": "google-play"},
+    {"model": "TAQ_104A", "codename": "TAQ-104A", "name": "TAQ-104A", "source": "google-play"},
+    {"model": "TAQ_703A", "codename": "TAQ-703A", "name": "TAQ-703A", "source": "google-play"},
+    {"model": "TAQ_10G", "codename": "TAQ_10G", "name": "TAQ_10G", "source": "google-play"},
+    {"model": "TAQ_703_eea", "codename": "TAQ_703_eea", "name": "TAQ_703_eea", "source": "google-play"},
+    {"model": "TIQ-10", "codename": "TIQ-10", "name": "TIQ-10", "source": "google-play"},
+    {"model": "TIQ-70", "codename": "TIQ-70", "name": "TIQ-70", "source": "google-play"},
+    {"model": "TIQ-102", "codename": "TIQ102", "name": "TIQ-102", "source": "google-play"},
+    {"model": "TIQ-104", "codename": "TIQ104", "name": "TIQ-104", "source": "google-play"},
+    {"model": "TIQ-1044", "codename": "TIQ-1044", "name": "TIQ-1044", "source": "google-play"},
+    {"model": "TIQ-1049", "codename": "TIQ-1049", "name": "TIQ-1049", "source": "google-play"},
+    {"model": "TIQ-1048", "codename": "TIQ_1048", "name": "TIQ_1048", "source": "google-play"}
+  ]
+}

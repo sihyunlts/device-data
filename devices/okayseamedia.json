@@ -1,0 +1,8 @@
+{
+  "brand": "okayseamedia",
+  "devices": [
+    {"model": "TK706", "codename": "TK706", "name": "TK706", "source": "google-play"},
+    {"model": "TK708", "codename": "TK708", "name": "TK708", "source": "google-play"},
+    {"model": "TK708_EEA", "codename": "TK708_EEA", "name": "TK708_EEA", "source": "google-play"}
+  ]
+}

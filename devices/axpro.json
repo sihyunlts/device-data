@@ -1,0 +1,6 @@
+{
+  "brand": "AXPRO",
+  "devices": [
+    {"model": "AX09", "codename": "AX09", "name": "AX09", "source": "google-play"}
+  ]
+}

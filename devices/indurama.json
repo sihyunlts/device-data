@@ -1,0 +1,21 @@
+{
+  "brand": "Indurama",
+  "devices": [
+    {"model": "CSV2K", "codename": "stanford", "name": "Indurama", "source": "google-play"},
+    {"model": "CSV4K", "codename": "zhongshan", "name": "Indurama", "source": "google-play"},
+    {"model": "INDURAMA GOOGLE TV", "codename": "jagalchi", "name": "INDURAMA", "source": "google-play"},
+    {"model": "INDURAMA GOOGLE TV", "codename": "mountbaker", "name": "Indurama", "source": "google-play"},
+    {"model": "INDURAMA GOOGLE TV 4K", "codename": "elliniko", "name": "Indurama", "source": "google-play"},
+    {"model": "INDURAMA GOOGLE TV 4K", "codename": "hongkong", "name": "Indurama", "source": "google-play"},
+    {"model": "INDURAMA GOOGLE TV 4K", "codename": "lavender", "name": "Indurama", "source": "google-play"},
+    {"model": "INDURAMA SMART TV 2K", "codename": "stanford", "name": "INDURAMA", "source": "google-play"},
+    {"model": "INDURAMA SMART TV 4K", "codename": "zhongshan", "name": "INDURAMA", "source": "google-play"},
+    {"model": "indurama 2K TV", "codename": "shinjuku", "name": "indurama 2K TV", "source": "google-play"},
+    {"model": "Indurama 4K smart TV", "codename": "eleonas", "name": "Indurama 4K smart TV", "source": "google-play"},
+    {"model": "Indurama 4K smart TV", "codename": "sapporo", "name": "Indurama 4K smart TV", "source": "google-play"},
+    {"model": "Indurama 4K smart TV FF", "codename": "eleonas", "name": "Indurama 4K smart TV FF", "source": "google-play"},
+    {"model": "indurama 4K TV", "codename": "SW4H", "name": "indurama 4K TV", "source": "google-play"},
+    {"model": "indurama Smart TV", "codename": "sunnyvale", "name": "indurama Smart TV", "source": "google-play"},
+    {"model": "indurama smart TV", "codename": "SW4H_FF", "name": "indurama smart TV", "source": "google-play"}
+  ]
+}

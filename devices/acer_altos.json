@@ -1,0 +1,7 @@
+{
+  "brand": "ACER_ALTOS",
+  "devices": [
+    {"model": "ALTOS_EZA", "codename": "ALTOS_EZA", "name": "ALTOS_EZA", "source": "google-play"},
+    {"model": "ALTOS_EZAA", "codename": "ALTOS_EZAA", "name": "ALTOS_EZAA", "source": "google-play"}
+  ]
+}

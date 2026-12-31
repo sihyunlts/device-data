@@ -1,0 +1,6 @@
+{
+  "brand": "PT mobile",
+  "devices": [
+    {"model": "P10", "codename": "P10", "name": "P10", "source": "google-play"}
+  ]
+}

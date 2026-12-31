@@ -1,0 +1,7 @@
+{
+  "brand": "Continential",
+  "devices": [
+    {"model": "CE10412", "codename": "CE10412", "name": "CE10412", "source": "google-play"},
+    {"model": "Continental 2K Android TV", "codename": "komagome", "name": "Edison-Continential", "source": "google-play"}
+  ]
+}

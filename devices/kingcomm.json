@@ -1,0 +1,7 @@
+{
+  "brand": "Kingcomm",
+  "devices": [
+    {"model": "Kingcomm C500", "codename": "C500", "name": "C500", "source": "google-play"},
+    {"model": "Kingcomm E550", "codename": "E550", "name": "E550", "source": "google-play"}
+  ]
+}

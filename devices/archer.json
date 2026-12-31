@@ -1,0 +1,7 @@
+{
+  "brand": "Archer",
+  "devices": [
+    {"model": "SmarTouch", "codename": "oversea_v", "name": "AT8600", "source": "google-play"},
+    {"model": "SmarTouch", "codename": "oversea_v", "name": "GB8600G3", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "INStaD",
+  "devices": [
+    {"model": "YP-10", "codename": "YP-10", "name": "YP-10", "source": "google-play"}
+  ]
+}

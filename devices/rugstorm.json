@@ -1,0 +1,7 @@
+{
+  "brand": "RUGSTORM",
+  "devices": [
+    {"model": "UA80", "codename": "UA80", "name": "UA80", "source": "google-play"},
+    {"model": "UA100", "codename": "UA100", "name": "UA100", "source": "google-play"}
+  ]
+}

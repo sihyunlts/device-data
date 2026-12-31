@@ -1,0 +1,9 @@
+{
+  "brand": "Vodacom",
+  "devices": [
+    {"model": "Kicka7", "codename": "H6032_VDC", "name": "Kicka7", "source": "google-play"},
+    {"model": "Neon Ultra 2 TZ", "codename": "Neon_Ultra_2", "name": "Neon_Ultra_2", "source": "google-play"},
+    {"model": "Sechocha Ultra 2", "codename": "Sechocha_Ultra_2", "name": "Sechocha_Ultra_2", "source": "google-play"},
+    {"model": "Smart Kicka 7 Plus", "codename": "Smart_Kicka7_Plus", "name": "Smart_Kicka7_Plus", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "Elong Mobile",
+  "devices": [
+    {"model": "6AT", "codename": "6AT", "name": "6AT", "source": "google-play"},
+    {"model": "6CS", "codename": "6CS", "name": "6CS", "source": "google-play"},
+    {"model": "Y50", "codename": "Y50", "name": "Y50", "source": "google-play"},
+    {"model": "Y50s", "codename": "Y50s", "name": "Y50s", "source": "google-play"}
+  ]
+}

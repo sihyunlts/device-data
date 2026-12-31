@@ -1,0 +1,6 @@
+{
+  "brand": "Astro mobile",
+  "devices": [
+    {"model": "Smart A1 Plus", "codename": "Smart_A1_Plus", "name": "Smart _A1_Plus", "source": "google-play"}
+  ]
+}

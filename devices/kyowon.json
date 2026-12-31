@@ -1,0 +1,6 @@
+{
+  "brand": "Kyowon",
+  "devices": [
+    {"model": "KA-E410W", "codename": "mypad2", "name": "All&G PAD", "source": "google-play"}
+  ]
+}

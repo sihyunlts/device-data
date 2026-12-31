@@ -1,0 +1,6 @@
+{
+  "brand": "Getnord",
+  "devices": [
+    {"model": "LYNX", "codename": "LYNX", "name": "LYNX", "source": "google-play"}
+  ]
+}

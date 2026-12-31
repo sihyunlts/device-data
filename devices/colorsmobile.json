@@ -1,0 +1,19 @@
+{
+  "brand": "ColorsMobile",
+  "devices": [
+    {"model": "P40_Pride_1", "codename": "P40_Pride_1", "name": "P40_Pride_1", "source": "google-play"},
+    {"model": "Colors P45", "codename": "Colors_P45", "name": "P45", "source": "google-play"},
+    {"model": "Colors P50 Plus", "codename": "Colors_P50_Plus", "name": "P50_Plus", "source": "google-play"},
+    {"model": "Colors P65", "codename": "Colors_P65", "name": "P65", "source": "google-play"},
+    {"model": "P77_Pride_1E", "codename": "P77_Pride_1E", "name": "P77_Pride_1E", "source": "google-play"},
+    {"model": "P88_Pride_1X", "codename": "P88_Pride_1X", "name": "P88_Pride_1X", "source": "google-play"},
+    {"model": "P95_Pride_7s", "codename": "P95_Pride_7s", "name": "P95_Pride_7s", "source": "google-play"},
+    {"model": "P90_Pride5X", "codename": "P90_Pride5X", "name": "Pride5X", "source": "google-play"},
+    {"model": "P52_Pride5C", "codename": "P52_Pride5C", "name": "Pride 5C", "source": "google-play"},
+    {"model": "P60", "codename": "P60", "name": "PRIDE 5E", "source": "google-play"},
+    {"model": "Pride_1A", "codename": "Pride_1A", "name": "Pride_1A", "source": "google-play"},
+    {"model": "Colors S1", "codename": "Colors_S1", "name": "S1", "source": "google-play"},
+    {"model": "Colors S9", "codename": "Colors_S9", "name": "S9", "source": "google-play"},
+    {"model": "Colors S11", "codename": "Colors_S11", "name": "S11", "source": "google-play"}
+  ]
+}

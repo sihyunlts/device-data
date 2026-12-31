@@ -1,0 +1,7 @@
+{
+  "brand": "Etuline",
+  "devices": [
+    {"model": "ETL-S4521", "codename": "u939e_2", "name": "ETL-S4521", "source": "google-play"},
+    {"model": "ETL-S5042", "codename": "u970_4", "name": "ETL-S5042", "source": "google-play"}
+  ]
+}

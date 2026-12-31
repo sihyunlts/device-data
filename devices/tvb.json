@@ -1,0 +1,7 @@
+{
+  "brand": "TVB",
+  "devices": [
+    {"model": "A15", "codename": "A151", "name": "A15", "source": "google-play"},
+    {"model": "A20", "codename": "A20", "name": "A20", "source": "google-play"}
+  ]
+}

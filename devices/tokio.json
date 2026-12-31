@@ -1,0 +1,7 @@
+{
+  "brand": "Tokio",
+  "devices": [
+    {"model": "Phablet III", "codename": "Phablet_III", "name": "Phablet_III", "source": "google-play"},
+    {"model": "Tokio_Tablet_8", "codename": "Tokio_Tablet_8", "name": "Tokio_Tablet_8", "source": "google-play"}
+  ]
+}

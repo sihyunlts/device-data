@@ -1,0 +1,6 @@
+{
+  "brand": "AGNO",
+  "devices": [
+    {"model": "TA_G717", "codename": "TAIG717A", "name": "TAIG717A", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Telaeris",
+  "devices": [
+    {"model": "Telaeris-XPID210", "codename": "Telaeris-XPID210", "name": "Telaeris-XPID210", "source": "google-play"},
+    {"model": "XPID210", "codename": "XPID210", "name": "XPID210", "source": "google-play"}
+  ]
+}

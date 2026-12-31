@@ -1,0 +1,8 @@
+{
+  "brand": "Rockcel",
+  "devices": [
+    {"model": "Quartzo UP", "codename": "Quartzo_UP", "name": "Quartzo UP", "source": "google-play"},
+    {"model": "Quartzo_up", "codename": "Quartzo_up", "name": "Quartzo Up", "source": "google-play"},
+    {"model": "Quartzo_4G", "codename": "Quartzo_4G", "name": "Quartzo_4G", "source": "google-play"}
+  ]
+}

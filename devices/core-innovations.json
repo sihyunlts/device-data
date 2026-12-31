@@ -1,0 +1,7 @@
+{
+  "brand": "Core Innovations",
+  "devices": [
+    {"model": "CRTB7001", "codename": "CRTB7001", "name": "CRTB7001", "source": "google-play"},
+    {"model": "CTB1016G", "codename": "CTB1016G", "name": "CTB1016G", "source": "google-play"}
+  ]
+}

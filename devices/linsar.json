@@ -1,0 +1,10 @@
+{
+  "brand": "Linsar",
+  "devices": [
+    {"model": "Linsar 2K Android TV", "codename": "komagome", "name": "Linsar", "source": "google-play"},
+    {"model": "Linsar 4K Android TV", "codename": "bangbae", "name": "Linsar", "source": "google-play"},
+    {"model": "Linsar UK 4K Android TV", "codename": "sadang", "name": "Linsar", "source": "google-play"},
+    {"model": "Linsar Android TV", "codename": "hanyang", "name": "Linsar android TV", "source": "google-play"},
+    {"model": "Linsar 2K Android TV", "codename": "ueno", "name": "Smart TV", "source": "google-play"}
+  ]
+}

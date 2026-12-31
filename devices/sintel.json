@@ -1,0 +1,6 @@
+{
+  "brand": "Sintel",
+  "devices": [
+    {"model": "SINTEL-X1", "codename": "SINTEL_X1", "name": "SINTEL-X1", "source": "google-play"}
+  ]
+}

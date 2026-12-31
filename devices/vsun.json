@@ -1,0 +1,10 @@
+{
+  "brand": "Vsun",
+  "devices": [
+    {"model": "MARS TOUCH", "codename": "MARS_TOUCH", "name": "MARS  Touch", "source": "google-play"},
+    {"model": "MARS NOCAM", "codename": "MARS_NOCAM", "name": "MARS Nocam", "source": "google-play"},
+    {"model": "MARS NOTE", "codename": "MARS_NOTE", "name": "MARS Note", "source": "google-play"},
+    {"model": "MERCURY Tough", "codename": "MERCURY_Tough", "name": "MERCURY Tough", "source": "google-play"},
+    {"model": "SATURN SELFIE", "codename": "SATURN_SELFIE", "name": "SATURN Selfie", "source": "google-play"}
+  ]
+}

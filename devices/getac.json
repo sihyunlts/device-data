@@ -1,0 +1,14 @@
+{
+  "brand": "Getac",
+  "devices": [
+    {"model": "MX50", "codename": "mx50", "name": "MX50", "source": "google-play"},
+    {"model": "mx50", "codename": "mx50", "name": "MX50", "source": "google-play"},
+    {"model": "Getac Z710", "codename": "z710", "name": "Z710", "source": "google-play"},
+    {"model": "ZX10", "codename": "zx10", "name": "ZX10", "source": "google-play"},
+    {"model": "ZX10G2", "codename": "zx10g2", "name": "ZX10G2", "source": "google-play"},
+    {"model": "ZX70", "codename": "zx70", "name": "ZX70", "source": "google-play"},
+    {"model": "zx70", "codename": "zx70", "name": "ZX70", "source": "google-play"},
+    {"model": "ZX70G2", "codename": "zx70g2", "name": "ZX70G2", "source": "google-play"},
+    {"model": "ZX80", "codename": "zx80", "name": "ZX80", "source": "google-play"}
+  ]
+}

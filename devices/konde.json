@@ -1,0 +1,7 @@
+{
+  "brand": "KONDE",
+  "devices": [
+    {"model": "KD2", "codename": "KD2", "name": "KD2", "source": "google-play"},
+    {"model": "KIDS_FIVE", "codename": "KIDS_FIVE", "name": "KIDS_FIVE", "source": "google-play"}
+  ]
+}

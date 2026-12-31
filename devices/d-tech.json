@@ -1,0 +1,14 @@
+{
+  "brand": "D-Tech",
+  "devices": [
+    {"model": "D5-L", "codename": "D5-L", "name": "D5L", "source": "google-play"},
+    {"model": "D5L", "codename": "D5L", "name": "D5L", "source": "google-play"},
+    {"model": "D5S", "codename": "D5S", "name": "D5S", "source": "google-play"},
+    {"model": "DT07", "codename": "DT07", "name": "DT07", "source": "google-play"},
+    {"model": "DT08-TAB4G", "codename": "DT08-TAB4G", "name": "DT08-TAB4G", "source": "google-play"},
+    {"model": "DT10-TAB4G", "codename": "DT10-TAB4G", "name": "DT10-TAB4G", "source": "google-play"},
+    {"model": "DT10-TAB4G-T101", "codename": "DT10-TAB4G-T101", "name": "DT10-TAB4G-T101", "source": "google-play"},
+    {"model": "H70_G", "codename": "H70_G", "name": "H70_G", "source": "google-play"},
+    {"model": "LM-01", "codename": "LM_01", "name": "LM-01", "source": "google-play"}
+  ]
+}

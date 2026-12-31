@@ -1,0 +1,8 @@
+{
+  "brand": "Inves",
+  "devices": [
+    {"model": "INVES SMART TV", "codename": "marina", "name": "Europe", "source": "google-play"},
+    {"model": "INVES FHD Android TV", "codename": "tamachi", "name": "Spain", "source": "google-play"},
+    {"model": "INVES UHD Android TV", "codename": "yeongdeungpo", "name": "Spain", "source": "google-play"}
+  ]
+}

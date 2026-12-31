@@ -1,0 +1,6 @@
+{
+  "brand": "Telenor(HU)",
+  "devices": [
+    {"model": "Hipernet TV Box", "codename": "Hipernet_TV_Box_B866V2", "name": "Hipernet TV Box", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "1&1",
+  "devices": [
+    {"model": "DIW362P 1U1", "codename": "diw362_1u1", "name": "1&1 Puck", "source": "google-play"},
+    {"model": "DIW377 1u1", "codename": "DIW377-1u1", "name": "1&1 TV BOX", "source": "google-play"},
+    {"model": "DIW387 1U1", "codename": "diw387_1u1", "name": "1&1 TV Box", "source": "google-play"},
+    {"model": "AEOP525", "codename": "AEOP525", "name": "AEOP525", "source": "google-play"},
+    {"model": "DIW387 1U1", "codename": "diw387_1u1", "name": "DIW387-1&1", "source": "google-play"}
+  ]
+}

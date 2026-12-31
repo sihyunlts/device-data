@@ -1,0 +1,6 @@
+{
+  "brand": "CTOUCH",
+  "devices": [
+    {"model": "UGE013AM", "codename": "Droid_OPS_Module", "name": "CTOUCH Droid OPS Module", "source": "google-play"}
+  ]
+}

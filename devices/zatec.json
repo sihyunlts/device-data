@@ -1,0 +1,13 @@
+{
+  "brand": "Zatec",
+  "devices": [
+    {"model": "JOY", "codename": "JOY", "name": "JOY", "source": "google-play"},
+    {"model": "JOY_PLUS", "codename": "JOY_PLUS", "name": "JOY_PLUS", "source": "google-play"},
+    {"model": "WIND", "codename": "WIND", "name": "WIND", "source": "google-play"},
+    {"model": "Play", "codename": "ZATEC_Play", "name": "ZATEC_Play", "source": "google-play"},
+    {"model": "ZPAD_1", "codename": "ZPAD_1", "name": "ZPAD_1", "source": "google-play"},
+    {"model": "ZPLAY1_2018", "codename": "Zatec_Zplay", "name": "ZPLAY1_2018", "source": "google-play"},
+    {"model": "Zpower_2018", "codename": "ZATEC_Zpower_2018", "name": "Zpower_2018", "source": "google-play"},
+    {"model": "Zpower_Plus", "codename": "Zpower_Plus", "name": "Zpower_Plus", "source": "google-play"}
+  ]
+}

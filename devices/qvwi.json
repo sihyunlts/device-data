@@ -1,0 +1,7 @@
+{
+  "brand": "QVWI",
+  "devices": [
+    {"model": "4K Google TV Box", "codename": "YDA", "name": "Leap-S3", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"}
+  ]
+}

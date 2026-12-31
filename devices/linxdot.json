@@ -1,0 +1,6 @@
+{
+  "brand": "Linxdot",
+  "devices": [
+    {"model": "HM-1005", "codename": "HM-1005", "name": "HM-1005", "source": "google-play"}
+  ]
+}

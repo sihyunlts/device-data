@@ -1,0 +1,6 @@
+{
+  "brand": "KAISSEN",
+  "devices": [
+    {"model": "KT700M", "codename": "KT700M", "name": "KT700M", "source": "google-play"}
+  ]
+}

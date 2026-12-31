@@ -1,0 +1,7 @@
+{
+  "brand": "Riotouch",
+  "devices": [
+    {"model": "RK88", "codename": "RK88", "name": "RK88", "source": "google-play"},
+    {"model": "RK882", "codename": "RK882", "name": "RK882", "source": "google-play"}
+  ]
+}

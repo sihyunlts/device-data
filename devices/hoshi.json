@@ -1,0 +1,6 @@
+{
+  "brand": "HOSHI",
+  "devices": [
+    {"model": "iPro_BOARD", "codename": "rk3588_t", "name": "iPro_BOARD", "source": "google-play"}
+  ]
+}

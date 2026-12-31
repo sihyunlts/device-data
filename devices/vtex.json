@@ -1,0 +1,9 @@
+{
+  "brand": "VTEX",
+  "devices": [
+    {"model": "MT8768", "codename": "MT8768", "name": "MT8768", "source": "google-play"},
+    {"model": "VK102W", "codename": "VK102W", "name": "VK102W", "source": "google-play"},
+    {"model": "VK802W", "codename": "VK802W", "name": "VK802W", "source": "google-play"},
+    {"model": "VK-A116", "codename": "VK-A116", "name": "VK-A116", "source": "google-play"}
+  ]
+}

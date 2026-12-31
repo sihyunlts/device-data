@@ -1,0 +1,6 @@
+{
+  "brand": "COTGOD",
+  "devices": [
+    {"model": "T50", "codename": "T50_Pro", "name": "T50_Pro", "source": "google-play"}
+  ]
+}

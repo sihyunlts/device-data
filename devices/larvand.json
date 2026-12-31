@@ -1,0 +1,7 @@
+{
+  "brand": "LARVAND",
+  "devices": [
+    {"model": "M863TabH8", "codename": "M863TabH8", "name": "M863TabH8", "source": "google-play"},
+    {"model": "TabH8", "codename": "M863TabH8", "name": "M863TabH8", "source": "google-play"}
+  ]
+}

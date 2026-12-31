@@ -1,0 +1,8 @@
+{
+  "brand": "Wolki",
+  "devices": [
+    {"model": "WS040", "codename": "WS040", "name": "WS040", "source": "google-play"},
+    {"model": "WS041", "codename": "WS041", "name": "WS041", "source": "google-play"},
+    {"model": "WS051", "codename": "WS051", "name": "WS051", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "MyFon",
+  "devices": [
+    {"model": "F3", "codename": "F3", "name": "F3", "source": "google-play"},
+    {"model": "F6", "codename": "F6", "name": "F6", "source": "google-play"},
+    {"model": "S2", "codename": "S2", "name": "S2", "source": "google-play"},
+    {"model": "S5", "codename": "S5", "name": "S5", "source": "google-play"}
+  ]
+}

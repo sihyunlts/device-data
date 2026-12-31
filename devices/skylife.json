@@ -1,0 +1,14 @@
+{
+  "brand": "SkyLife",
+  "devices": [
+    {"model": "KSTB2019", "codename": "KSTB2019", "name": "KSTB2019", "source": "google-play"},
+    {"model": "KSTB6165", "codename": "KSTB6165", "name": "KSTB6165", "source": "google-play"},
+    {"model": "MA5000", "codename": "MA5000", "name": "MA5000", "source": "google-play"},
+    {"model": "MA5100", "codename": "ma5100", "name": "MA5100", "source": "google-play"},
+    {"model": "USI-7000NA", "codename": "DMTS18SS", "name": "Skylife android 2nd TV", "source": "google-play"},
+    {"model": "DMT_1621", "codename": "DMTS17SS", "name": "skylife LTE TV", "source": "google-play"},
+    {"model": "IC1110", "codename": "IC1110", "name": "UHD2", "source": "google-play"},
+    {"model": "UHD_S56AT", "codename": "INTEKS19SS", "name": "UHD_S56AT", "source": "google-play"},
+    {"model": "UHD-S63AT", "codename": "INTEKS22SS", "name": "UHD_S63AT", "source": "google-play"}
+  ]
+}

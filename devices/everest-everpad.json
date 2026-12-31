@@ -1,0 +1,8 @@
+{
+  "brand": "EVEREST-EVERPAD",
+  "devices": [
+    {"model": "DC-1032", "codename": "mid1032_mk", "name": "DC-1032", "source": "google-play"},
+    {"model": "DC-8015", "codename": "mid7015_mk", "name": "DC-8015", "source": "google-play"},
+    {"model": "DC-M700", "codename": "DC-M700", "name": "DC-M700", "source": "google-play"}
+  ]
+}

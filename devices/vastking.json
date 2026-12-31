@@ -1,0 +1,24 @@
+{
+  "brand": "Vastking",
+  "devices": [
+    {"model": "H20", "codename": "H20", "name": "H20", "source": "google-play"},
+    {"model": "KindPad_SA8_EEA", "codename": "KindPad_SA8_EEA", "name": "KindPad_SA8_EEA", "source": "google-play"},
+    {"model": "KingPad_SA8_EEA", "codename": "KindPad_SA8_EEA", "name": "KindPad_SA8_EEA", "source": "google-play"},
+    {"model": "KingPad_K10", "codename": "KingPad_K10", "name": "KingPad_K10", "source": "google-play"},
+    {"model": "KingPad_K10_EEA", "codename": "KingPad_K10_EEA", "name": "KingPad_K10_EEA", "source": "google-play"},
+    {"model": "KingPad_K10Pro", "codename": "KingPad_K10Pro", "name": "KingPad_K10Pro", "source": "google-play"},
+    {"model": "KingPad_K10Pro_EEA", "codename": "KingPad_K10Pro_EEA", "name": "KingPad_K10Pro_EEA", "source": "google-play"},
+    {"model": "KingPad_M10", "codename": "KingPad_M10", "name": "KingPad_M10", "source": "google-play"},
+    {"model": "KingPad_M10_EEA", "codename": "KingPad_M10_EEA", "name": "KingPad_M10_EEA", "source": "google-play"},
+    {"model": "KingPad_SA8", "codename": "KingPad_SA8", "name": "KingPad_SA8", "source": "google-play"},
+    {"model": "KingPad_SA10", "codename": "KingPad_SA10", "name": "KingPad_SA10", "source": "google-play"},
+    {"model": "KingPad_SA10_EEA", "codename": "KingPad_SA10_EEA", "name": "KingPad_SA10_EEA", "source": "google-play"},
+    {"model": "KingPad_Z10", "codename": "KingPad_Z10", "name": "KingPad_Z10", "source": "google-play"},
+    {"model": "KingPad_Z10_EEA", "codename": "KingPad_Z10_EEA", "name": "KingPad_Z10_EEA", "source": "google-play"},
+    {"model": "KingPad_Z10Mini", "codename": "KingPad_Z10Mini", "name": "KingPad_Z10Mini", "source": "google-play"},
+    {"model": "KingPad_Z10Mini", "codename": "KingPad_Z10Mini_EEA", "name": "KingPad_Z10Mini_EEA", "source": "google-play"},
+    {"model": "KingPad_Z10S", "codename": "KingPad_Z10S", "name": "KingPad_Z10S", "source": "google-play"},
+    {"model": "KingPad_Z10S_EEA", "codename": "KingPad_Z10S_EEA", "name": "KingPad_Z10S_EEA", "source": "google-play"},
+    {"model": "VZ-1", "codename": "VZ-1", "name": "VZ-1", "source": "google-play"}
+  ]
+}

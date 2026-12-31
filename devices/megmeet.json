@@ -1,0 +1,7 @@
+{
+  "brand": "Megmeet",
+  "devices": [
+    {"model": "MN_AIO_B", "codename": "MN_AIO_B", "name": "MN_AIO_B", "source": "google-play"},
+    {"model": "MN_AIO_RK3576", "codename": "MN_AIO_RK3576", "name": "MN_AIO_RK3576", "source": "google-play"}
+  ]
+}

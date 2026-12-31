@@ -1,0 +1,13 @@
+{
+  "brand": "TD SYSTEMS",
+  "devices": [
+    {"model": "TD SYSTEMS Android TV", "codename": "martin", "name": "Android TV", "source": "google-play"},
+    {"model": "TD SYSTEMS Android TV", "codename": "redwood", "name": "Android TV", "source": "google-play"},
+    {"model": "TD SYSTEMS Android TV", "codename": "tamachi", "name": "Android TV", "source": "google-play"},
+    {"model": "TD SYSTEMS Android TV", "codename": "yeongdeungpo", "name": "Android TV", "source": "google-play"},
+    {"model": "TD SYSTEMS Android TV", "codename": "guandu", "name": "EUROPE", "source": "google-play"},
+    {"model": "TD SYSTEMS Android TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "TD SYSTEMS Android TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "TD SYSTEMS Android TV", "codename": "osaka", "name": "Smart TV", "source": "google-play"}
+  ]
+}

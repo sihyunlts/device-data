@@ -1,0 +1,16 @@
+{
+  "brand": "FIVAHIVA",
+  "devices": [
+    {"model": "F10A", "codename": "F10A", "name": "F10A", "source": "google-play"},
+    {"model": "F10A", "codename": "F10A", "name": "F10A_A15", "source": "google-play"},
+    {"model": "F-764", "codename": "F-764", "name": "F-764", "source": "google-play"},
+    {"model": "F_764", "codename": "F_764", "name": "F_764", "source": "google-play"},
+    {"model": "FF10A", "codename": "FF10A", "name": "FF10A", "source": "google-play"},
+    {"model": "FF1010", "codename": "FF1010", "name": "FF1010", "source": "google-play"},
+    {"model": "FF-35", "codename": "FF-35", "name": "FF-35", "source": "google-play"},
+    {"model": "FF_35", "codename": "FF_35", "name": "FF_35", "source": "google-play"},
+    {"model": "MM-P30", "codename": "MM-P30", "name": "MM-P30", "source": "google-play"},
+    {"model": "YY_766", "codename": "YY_766", "name": "YY_766", "source": "google-play"},
+    {"model": "YY_766_EEA", "codename": "YY_766_EEA", "name": "YY_766_EEA", "source": "google-play"}
+  ]
+}

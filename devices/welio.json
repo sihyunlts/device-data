@@ -1,0 +1,7 @@
+{
+  "brand": "Welio",
+  "devices": [
+    {"model": "RugPad Pro", "codename": "RugPad_Pro", "name": "RugPad", "source": "google-play"},
+    {"model": "wPad_Aura", "codename": "wPad_Aura", "name": "wPad_Aura", "source": "google-play"}
+  ]
+}

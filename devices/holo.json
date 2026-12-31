@@ -1,0 +1,17 @@
+{
+  "brand": "HOLO",
+  "devices": [
+    {"model": "VE1983", "codename": "VE1983", "name": "USA", "source": "google-play"},
+    {"model": "VE0319", "codename": "VE0319", "name": "VE0319", "source": "google-play"},
+    {"model": "X10", "codename": "X10", "name": "X10", "source": "google-play"},
+    {"model": "X20", "codename": "K12B", "name": "X20", "source": "google-play"},
+    {"model": "X_PLAY_3", "codename": "X_PLAY_3", "name": "X_PLAY_3", "source": "google-play"},
+    {"model": "X_Play_Ultra", "codename": "X_Play_Ultra", "name": "X_Play_Ultra", "source": "google-play"},
+    {"model": "XPLAY3", "codename": "XPLAY3", "name": "XPLAY3", "source": "google-play"},
+    {"model": "A510 4G", "codename": "XULTRA2", "name": "XULTRA2", "source": "google-play"},
+    {"model": "XULTRA2", "codename": "XULTRA2", "name": "XULTRA2", "source": "google-play"},
+    {"model": "XULTRA3", "codename": "XULTRA3", "name": "XULTRA3", "source": "google-play"},
+    {"model": "XULTRAPLUS", "codename": "XULTRAPLUS", "name": "XULTRAPLUS", "source": "google-play"},
+    {"model": "XULTRAPLUS3", "codename": "XULTRAPLUS3", "name": "XULTRAPLUS3", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Maxis",
+  "devices": [
+    {"model": "VFD 610", "codename": "VFD610", "name": "NeXT M2", "source": "google-play"},
+    {"model": "VFD 710", "codename": "VFD710", "name": "NeXT X1", "source": "google-play"}
+  ]
+}

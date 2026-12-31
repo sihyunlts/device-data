@@ -1,0 +1,19 @@
+{
+  "brand": "Continental Edison",
+  "devices": [
+    {"model": "CDI SMART TV", "codename": "cottongreen", "name": "CDI SMART TV", "source": "google-play"},
+    {"model": "CDI SMART TV", "codename": "marina", "name": "CDI SMART TV", "source": "google-play"},
+    {"model": "CDI SMART TV", "codename": "nagata", "name": "CDI SMART TV", "source": "google-play"},
+    {"model": "CE10402", "codename": "CE10402", "name": "CE10402", "source": "google-play"},
+    {"model": "B UHD Android TV", "codename": "yeongdeungpo", "name": "Continental Edison", "source": "google-play"},
+    {"model": "ContinentalEdison 2K Android", "codename": "lasalle", "name": "ContinentalEdison 2K Android", "source": "google-play"},
+    {"model": "ContinentalEdison 2K Android TV", "codename": "lasalle", "name": "ContinentalEdison 2K Android", "source": "google-play"},
+    {"model": "ContinentalEdison 4K Android", "codename": "kenton", "name": "ContinentalEdison 4K Android", "source": "google-play"},
+    {"model": "ContinentalEdison 4K Android TV", "codename": "kenton", "name": "ContinentalEdison 4K Android", "source": "google-play"},
+    {"model": "ContinentalEdison 4K Android TV", "codename": "kenton", "name": "ContinentalEdison 4K Android TV", "source": "google-play"},
+    {"model": "Continental 4K Android TV", "codename": "bangbae", "name": "Continential_Edison", "source": "google-play"},
+    {"model": "Continental Edison Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "Continental Android TV", "codename": "tamachi", "name": "France", "source": "google-play"},
+    {"model": "Continental Edison Android TV", "codename": "guandu", "name": "France", "source": "google-play"}
+  ]
+}

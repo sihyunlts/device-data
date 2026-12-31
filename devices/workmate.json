@@ -1,0 +1,6 @@
+{
+  "brand": "Workmate",
+  "devices": [
+    {"model": "U13", "codename": "U13", "name": "U13", "source": "google-play"}
+  ]
+}

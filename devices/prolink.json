@@ -1,0 +1,6 @@
+{
+  "brand": "Prolink",
+  "devices": [
+    {"model": "NeoSmart5", "codename": "NeoSmart5", "name": "NeoSmart5", "source": "google-play"}
+  ]
+}

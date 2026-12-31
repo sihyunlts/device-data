@@ -1,0 +1,6 @@
+{
+  "brand": "ViMa-Tek",
+  "devices": [
+    {"model": "VM20", "codename": "VM20", "name": "VM20", "source": "google-play"}
+  ]
+}

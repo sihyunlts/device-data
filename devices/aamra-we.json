@@ -1,0 +1,8 @@
+{
+  "brand": "Aamra WE",
+  "devices": [
+    {"model": "WE A10", "codename": "A10", "name": "A10", "source": "google-play"},
+    {"model": "WE A50", "codename": "A50", "name": "A50", "source": "google-play"},
+    {"model": "WE E2", "codename": "E2", "name": "E2", "source": "google-play"}
+  ]
+}

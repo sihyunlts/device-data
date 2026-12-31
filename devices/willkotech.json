@@ -1,0 +1,7 @@
+{
+  "brand": "WILLKOTECH",
+  "devices": [
+    {"model": "Kishi-001", "codename": "Kishi-001", "name": "Kishi-001", "source": "google-play"},
+    {"model": "WK1863L", "codename": "WK1863L", "name": "WK1863L", "source": "google-play"}
+  ]
+}

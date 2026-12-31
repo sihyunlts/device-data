@@ -1,0 +1,8 @@
+{
+  "brand": "GTX(A)",
+  "devices": [
+    {"model": "GTX_JACULUS", "codename": "GTX_JACULUS", "name": "GTX_JACULUS", "source": "google-play"},
+    {"model": "GTX_JACULUS_01", "codename": "GTX_JACULUS_01", "name": "GTX_JACULUS_01", "source": "google-play"},
+    {"model": "Jaculus V2", "codename": "Jaculus_V2", "name": "Jaculus_V2", "source": "google-play"}
+  ]
+}

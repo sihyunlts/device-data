@@ -1,0 +1,20 @@
+{
+  "brand": "JUSYEA",
+  "devices": [
+    {"model": "J3", "codename": "JUSYEA_J3", "name": "J3", "source": "google-play"},
+    {"model": "J3", "codename": "J3_EEA", "name": "J3_EEA", "source": "google-play"},
+    {"model": "J5-EEA", "codename": "J5-EEA", "name": "J5-EEA", "source": "google-play"},
+    {"model": "J5_EEA", "codename": "J5_EEA", "name": "J5_EEA", "source": "google-play"},
+    {"model": "J5_M", "codename": "J5_M", "name": "J5_M", "source": "google-play"},
+    {"model": "J6_EEA", "codename": "J6_EEA", "name": "J6_EEA", "source": "google-play"},
+    {"model": "J6_US", "codename": "J6_US", "name": "J6_US", "source": "google-play"},
+    {"model": "J8", "codename": "J8", "name": "J8", "source": "google-play"},
+    {"model": "J8_EEA", "codename": "J8_EEA", "name": "J8_EEA", "source": "google-play"},
+    {"model": "J8_EEA", "codename": "J8_EEA_T", "name": "J8_EEA_T", "source": "google-play"},
+    {"model": "J8_US", "codename": "J8_T", "name": "J8_T", "source": "google-play"},
+    {"model": "J9_EEA", "codename": "J9_EEA", "name": "J9_EEA", "source": "google-play"},
+    {"model": "J9_US", "codename": "J9_US", "name": "J9_US", "source": "google-play"},
+    {"model": "J10_EEA", "codename": "J10_EEA", "name": "J10_EEA", "source": "google-play"},
+    {"model": "J10_US", "codename": "J10_US", "name": "J10_US", "source": "google-play"}
+  ]
+}

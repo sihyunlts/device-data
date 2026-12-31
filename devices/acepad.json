@@ -1,0 +1,22 @@
+{
+  "brand": "Acepad",
+  "devices": [
+    {"model": "A121", "codename": "A121", "name": "A121", "source": "google-play"},
+    {"model": "A130", "codename": "A130", "name": "A130", "source": "google-play"},
+    {"model": "A130-2023", "codename": "A130-2023", "name": "A130-2023", "source": "google-play"},
+    {"model": "A131", "codename": "A131", "name": "A131", "source": "google-play"},
+    {"model": "A131_14", "codename": "A131_14", "name": "A131_14", "source": "google-play"},
+    {"model": "A140", "codename": "A140", "name": "A140", "source": "google-play"},
+    {"model": "A145", "codename": "A145", "name": "A145", "source": "google-play"},
+    {"model": "A150", "codename": "A150", "name": "A150", "source": "google-play"},
+    {"model": "A150_14", "codename": "A150_14", "name": "A150_14", "source": "google-play"},
+    {"model": "A151", "codename": "A151", "name": "A151", "source": "google-play"},
+    {"model": "A170", "codename": "A170", "name": "A170", "source": "google-play"},
+    {"model": "A171", "codename": "A171_14", "name": "A171_14", "source": "google-play"},
+    {"model": "A171_14", "codename": "A171_14", "name": "A171_14", "source": "google-play"},
+    {"model": "Acepad ABLE", "codename": "Acepad_ABLE_EEA", "name": "Acepad ABLE", "source": "google-play"},
+    {"model": "Acepad HIGH", "codename": "Acepad_HIGH_E202_EEA", "name": "Acepad_HIGH_E202_EEA", "source": "google-play"},
+    {"model": "Acepad HIGH", "codename": "Acepad_HIGH_EEA", "name": "Acepad_HIGH_EEA", "source": "google-play"},
+    {"model": "AX1", "codename": "AX1", "name": "AX1", "source": "google-play"}
+  ]
+}

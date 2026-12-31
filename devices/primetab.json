@@ -1,0 +1,7 @@
+{
+  "brand": "PrimeTab",
+  "devices": [
+    {"model": "PrimeTabP9", "codename": "PrimeTab", "name": "PrimeTabP9", "source": "google-play"},
+    {"model": "PrimeTabP11", "codename": "PrimeTab", "name": "PrimeTabP11", "source": "google-play"}
+  ]
+}

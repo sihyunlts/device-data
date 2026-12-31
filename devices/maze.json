@@ -1,0 +1,13 @@
+{
+  "brand": "MAZE",
+  "devices": [
+    {"model": "Alpha", "codename": "Alpha", "name": "Alpha", "source": "google-play"},
+    {"model": "Alpha_X", "codename": "Alpha_X", "name": "Alpha_X", "source": "google-play"},
+    {"model": "Comet", "codename": "Comet", "name": "Comet", "source": "google-play"},
+    {"model": "SSB558R", "codename": "SSB558R", "name": "SSB558R", "source": "google-play"},
+    {"model": "SSB700T", "codename": "SSB700T", "name": "SSB700T", "source": "google-play"},
+    {"model": "SSB5518R", "codename": "SSB5518R", "name": "SSB5518R", "source": "google-play"},
+    {"model": "SSB-408E", "codename": "SSB-408E", "name": "SSB-408E", "source": "google-play"},
+    {"model": "SSB-508E", "codename": "SSB-508E", "name": "SSB-508E", "source": "google-play"}
+  ]
+}

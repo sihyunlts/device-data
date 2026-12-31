@@ -1,0 +1,8 @@
+{
+  "brand": "Sceptre",
+  "devices": [
+    {"model": "4K Smart TV", "codename": "gangbyeon", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "SCEPTRE AndroidTV", "codename": "barking", "name": "A557CV-UMRBX", "source": "google-play"},
+    {"model": "2K Smart TV", "codename": "kanda", "name": "Smart TV", "source": "google-play"}
+  ]
+}

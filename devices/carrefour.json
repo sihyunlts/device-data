@@ -1,0 +1,15 @@
+{
+  "brand": "Carrefour",
+  "devices": [
+    {"model": "CT726", "codename": "CT726", "name": "CT726", "source": "google-play"},
+    {"model": "CT735_16GB", "codename": "CT735_16GB", "name": "CT735_16GB", "source": "google-play"},
+    {"model": "CT756_16GB", "codename": "CT756_16GB", "name": "CT756_16GB", "source": "google-play"},
+    {"model": "CT820", "codename": "M878LP", "name": "CT820", "source": "google-play"},
+    {"model": "CT826", "codename": "CT826", "name": "CT826", "source": "google-play"},
+    {"model": "CT1000", "codename": "Carrefour", "name": "CT1000", "source": "google-play"},
+    {"model": "CT1020W", "codename": "M1010FP", "name": "CT1020W", "source": "google-play"},
+    {"model": "TVE9603I", "codename": "TVE9603", "name": "CT1050", "source": "google-play"},
+    {"model": "CT1056_32GB", "codename": "CT1056_32GB", "name": "CT1056_32GB", "source": "google-play"},
+    {"model": "CT1085_32GB", "codename": "CT1085_32GB", "name": "CT1085_ 32GB", "source": "google-play"}
+  ]
+}

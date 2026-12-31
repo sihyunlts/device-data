@@ -1,0 +1,7 @@
+{
+  "brand": "neutab",
+  "devices": [
+    {"model": "i7", "codename": "i7", "name": "i7", "source": "google-play"},
+    {"model": "K1S", "codename": "K1S", "name": "K1S", "source": "google-play"}
+  ]
+}

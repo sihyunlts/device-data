@@ -1,0 +1,6 @@
+{
+  "brand": "LUNAR",
+  "devices": [
+    {"model": "Eclipse L1", "codename": "Lunar_Eclipse_L1", "name": "Lunar Eclipse L1", "source": "google-play"}
+  ]
+}

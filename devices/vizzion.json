@@ -1,0 +1,11 @@
+{
+  "brand": "VIZZION",
+  "devices": [
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "VIZZION", "source": "google-play"},
+    {"model": "F VIZZION TV", "codename": "stanford", "name": "VIZZION", "source": "google-play"},
+    {"model": "F VIZZION TV", "codename": "zhongshan", "name": "vizzion", "source": "google-play"},
+    {"model": "VIZZION 4K TV", "codename": "SW4H", "name": "VIZZION 4K TV", "source": "google-play"},
+    {"model": "VIZZION Smart TV", "codename": "sunnyvale", "name": "VIZZION Smart TV", "source": "google-play"},
+    {"model": "VIZZION TV", "codename": "shinjuku", "name": "VIZZION TV", "source": "google-play"}
+  ]
+}

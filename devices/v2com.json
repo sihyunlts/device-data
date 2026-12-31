@@ -1,0 +1,6 @@
+{
+  "brand": "V2COM",
+  "devices": [
+    {"model": "ROCKY T2", "codename": "ROCKY_T2", "name": "T2", "source": "google-play"}
+  ]
+}

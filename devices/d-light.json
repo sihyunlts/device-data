@@ -1,0 +1,10 @@
+{
+  "brand": "d.light",
+  "devices": [
+    {"model": "M100", "codename": "M100", "name": "M100", "source": "google-play"},
+    {"model": "M200", "codename": "M200", "name": "M200", "source": "google-play"},
+    {"model": "M200", "codename": "M200", "name": "M200A", "source": "google-play"},
+    {"model": "M1000", "codename": "M1000", "name": "M1000", "source": "google-play"},
+    {"model": "M1000", "codename": "M1000", "name": "M1000D", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Nexta",
+  "devices": [
+    {"model": "Smart_Study_1", "codename": "Smart_Study_1", "name": "Smart_Study_1", "source": "google-play"},
+    {"model": "Smart_Study_2", "codename": "Smart_Study_2", "name": "Smart_Study_2", "source": "google-play"}
+  ]
+}

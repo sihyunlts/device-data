@@ -1,0 +1,8 @@
+{
+  "brand": "Lexia Mobile",
+  "devices": [
+    {"model": "S1", "codename": "S1", "name": "S1", "source": "google-play"},
+    {"model": "S2", "codename": "S2", "name": "S2", "source": "google-play"},
+    {"model": "S3", "codename": "S3", "name": "S3", "source": "google-play"}
+  ]
+}

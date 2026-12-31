@@ -1,0 +1,7 @@
+{
+  "brand": "Vaxcare",
+  "devices": [
+    {"model": "VAX114", "codename": "VAX114", "name": "VAX114", "source": "google-play"},
+    {"model": "VaxHub2", "codename": "VaxHub2", "name": "VaxHub2", "source": "google-play"}
+  ]
+}

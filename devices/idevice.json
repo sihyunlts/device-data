@@ -1,0 +1,6 @@
+{
+  "brand": "iDevice",
+  "devices": [
+    {"model": "Uzbekistan", "codename": "Uzbekistan", "name": "Uzbekistan", "source": "google-play"}
+  ]
+}

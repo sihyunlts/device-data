@@ -1,0 +1,9 @@
+{
+  "brand": "Jooyon",
+  "devices": [
+    {"model": "J110A", "codename": "J110A", "name": "J110A", "source": "google-play"},
+    {"model": "J210A", "codename": "J210A", "name": "J210A", "source": "google-play"},
+    {"model": "Q27CMA11", "codename": "Q27CMA11", "name": "Q27CMA11", "source": "google-play"},
+    {"model": "AI PONT", "codename": "sindorim", "name": "UHD Android TV", "source": "google-play"}
+  ]
+}

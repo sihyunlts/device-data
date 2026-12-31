@@ -1,0 +1,7 @@
+{
+  "brand": "EGOBOO",
+  "devices": [
+    {"model": "EB101", "codename": "EB101", "name": "EB101", "source": "google-play"},
+    {"model": "EB104", "codename": "EB104", "name": "EB104", "source": "google-play"}
+  ]
+}

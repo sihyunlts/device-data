@@ -1,0 +1,9 @@
+{
+  "brand": "Ordissimo",
+  "devices": [
+    {"model": "Celia", "codename": "Celia", "name": "Celia", "source": "google-play"},
+    {"model": "LeNumero2Mini", "codename": "LeNumero2Mini", "name": "LeNumero2Mini EEA", "source": "google-play"},
+    {"model": "LeNumero2", "codename": "LeNumero2", "name": "Ordissimo LeNumero2", "source": "google-play"},
+    {"model": "PixStarTouch", "codename": "PixStarTouch", "name": "PixStarTouch", "source": "google-play"}
+  ]
+}

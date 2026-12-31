@@ -1,0 +1,6 @@
+{
+  "brand": "CARLINKIT",
+  "devices": [
+    {"model": "TBOX", "codename": "TBOX", "name": "TBOX", "source": "google-play"}
+  ]
+}

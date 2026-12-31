@@ -1,0 +1,11 @@
+{
+  "brand": "IZZI Telecom",
+  "devices": [
+    {"model": "B866V2FI", "codename": "B866V2Fi", "name": "B866V2FI", "source": "google-play"},
+    {"model": "B866V2FIX", "codename": "B866V2FIX", "name": "B866V2FIX", "source": "google-play"},
+    {"model": "HP4633", "codename": "HP46A", "name": "HP46A", "source": "google-play"},
+    {"model": "HP2714", "codename": "HPH65", "name": "HP2714", "source": "google-play"},
+    {"model": "B820C-A15", "codename": "B820C-A15_ZTE", "name": "Mexico", "source": "google-play"},
+    {"model": "SKYWORTH-HY4002", "codename": "HY40A1", "name": "SKYWORTH-HY4002", "source": "google-play"}
+  ]
+}

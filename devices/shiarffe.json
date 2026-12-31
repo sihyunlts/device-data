@@ -1,0 +1,7 @@
+{
+  "brand": "Shiarffe",
+  "devices": [
+    {"model": "X5", "codename": "t7_an400", "name": "Global", "source": "google-play"},
+    {"model": "SKIEDLA65", "codename": "rk3588_t", "name": "Smart_Board", "source": "google-play"}
+  ]
+}

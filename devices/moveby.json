@@ -1,0 +1,6 @@
+{
+  "brand": "Moveby",
+  "devices": [
+    {"model": "LX50", "codename": "LX50", "name": "LINNEX", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "LG_Electronics",
+  "devices": [
+    {"model": "TR3DK", "codename": "TR3DK", "name": "TR3DK", "source": "google-play"},
+    {"model": "TR3DQ-B", "codename": "TR3DQ-B", "name": "TR3DQ-B", "source": "google-play"},
+    {"model": "TR3ER", "codename": "TR3ER", "name": "TR3ER", "source": "google-play"},
+    {"model": "TR3ER-B", "codename": "TR3ER-B", "name": "TR3ER-B", "source": "google-play"},
+    {"model": "TR3PN", "codename": "rk3588_t", "name": "TR3PN", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "AQuasar",
+  "devices": [
+    {"model": "AQCH108", "codename": "AQCH108", "name": "AQCH108", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "RUGLINE",
+  "devices": [
+    {"model": "T14", "codename": "T14", "name": "T14", "source": "google-play"},
+    {"model": "T14", "codename": "T14", "name": "T14_EEA", "source": "google-play"}
+  ]
+}

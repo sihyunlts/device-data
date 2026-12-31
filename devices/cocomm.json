@@ -1,0 +1,10 @@
+{
+  "brand": "COCOMM",
+  "devices": [
+    {"model": "F900B", "codename": "F900BN0101", "name": "COCOMM F900B", "source": "google-play"},
+    {"model": "ENOS", "codename": "ENOS", "name": "ENOS", "source": "google-play"},
+    {"model": "F780", "codename": "F780", "name": "F780", "source": "google-play"},
+    {"model": "F900", "codename": "F900N0101", "name": "F900", "source": "google-play"},
+    {"model": "F910", "codename": "F910B0101", "name": "F910B0101", "source": "google-play"}
+  ]
+}

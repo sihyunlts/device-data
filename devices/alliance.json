@@ -1,0 +1,6 @@
+{
+  "brand": "Alliance",
+  "devices": [
+    {"model": "DTP9731", "codename": "DTP9731", "name": "DTP9731", "source": "google-play"}
+  ]
+}

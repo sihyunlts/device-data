@@ -1,0 +1,7 @@
+{
+  "brand": "Hakaug",
+  "devices": [
+    {"model": "X109", "codename": "X109", "name": "X109", "source": "google-play"},
+    {"model": "X109", "codename": "X109", "name": "X109_EEA", "source": "google-play"}
+  ]
+}

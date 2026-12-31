@@ -1,0 +1,8 @@
+{
+  "brand": "SGINO",
+  "devices": [
+    {"model": "6S", "codename": "6S", "name": "6S", "source": "google-play"},
+    {"model": "CP093", "codename": "CP093", "name": "CP093", "source": "google-play"},
+    {"model": "SGINO6", "codename": "SGINO6", "name": "SGINO6", "source": "google-play"}
+  ]
+}

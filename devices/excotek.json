@@ -1,0 +1,6 @@
+{
+  "brand": "Excotek",
+  "devices": [
+    {"model": "X20", "codename": "X20-T616", "name": "X20-T616", "source": "google-play"}
+  ]
+}

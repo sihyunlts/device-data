@@ -1,0 +1,8 @@
+{
+  "brand": "Oraimo",
+  "devices": [
+    {"model": "oraimo R401S", "codename": "oraimo-R401", "name": "oraimo R401S", "source": "google-play"},
+    {"model": "oraimo R401", "codename": "oraimo-R401", "name": "R401", "source": "google-play"},
+    {"model": "oraimo R402", "codename": "oraimo-R402", "name": "R402", "source": "google-play"}
+  ]
+}

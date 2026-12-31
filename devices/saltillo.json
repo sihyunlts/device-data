@@ -1,0 +1,6 @@
+{
+  "brand": "Saltillo",
+  "devices": [
+    {"model": "CF10", "codename": "CF10", "name": "CF10", "source": "google-play"}
+  ]
+}

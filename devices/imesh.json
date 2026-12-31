@@ -1,0 +1,7 @@
+{
+  "brand": "iMESH",
+  "devices": [
+    {"model": "IM-560", "codename": "IM-560", "name": "IM-560", "source": "google-play"},
+    {"model": "IM-A850T", "codename": "IM-A850T", "name": "IM-A850T", "source": "google-play"}
+  ]
+}

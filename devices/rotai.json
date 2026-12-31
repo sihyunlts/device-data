@@ -1,0 +1,6 @@
+{
+  "brand": "Rotai",
+  "devices": [
+    {"model": "Remoter", "codename": "Rotai_1201_Remoter", "name": "Remoter", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "MLOGIX",
+  "devices": [
+    {"model": "7ML_73G", "codename": "7ML_73G", "name": "7ML_73G", "source": "google-play"},
+    {"model": "8ML_08G", "codename": "8ML_08G", "name": "8ML_08G", "source": "google-play"},
+    {"model": "10ML_012G", "codename": "10ML_012G", "name": "10ML_012G", "source": "google-play"}
+  ]
+}

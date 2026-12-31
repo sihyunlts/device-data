@@ -1,0 +1,6 @@
+{
+  "brand": "MiBoard",
+  "devices": [
+    {"model": "MiBoard_RK3576", "codename": "MiBoard_RK3576", "name": "MiBoard_RK3576", "source": "google-play"}
+  ]
+}

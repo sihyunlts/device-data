@@ -1,0 +1,8 @@
+{
+  "brand": "Bullitt Group",
+  "devices": [
+    {"model": "S60", "codename": "CatS60", "name": "Cat S60", "source": "google-play"},
+    {"model": "S31", "codename": "CatS31", "name": "CatS31", "source": "google-play"},
+    {"model": "S30", "codename": "CatS30", "name": "S30", "source": "google-play"}
+  ]
+}

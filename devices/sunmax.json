@@ -1,0 +1,31 @@
+{
+  "brand": "SUNMAX",
+  "devices": [
+    {"model": "Model_6_Pro_Max_4G", "codename": "Model_6_Pro_Max_4G", "name": "Model 6 Pro Max 4G", "source": "google-play"},
+    {"model": "Model D", "codename": "Model_D", "name": "Model D", "source": "google-play"},
+    {"model": "Model E", "codename": "Model_E", "name": "Model E", "source": "google-play"},
+    {"model": "Model K", "codename": "Model_K", "name": "Model K", "source": "google-play"},
+    {"model": "Model K 4G", "codename": "Model_K_4G", "name": "Model K  4G", "source": "google-play"},
+    {"model": "Model_X_4G_A", "codename": "Model_X_4G_A", "name": "Model X 4G", "source": "google-play"},
+    {"model": "Model 3", "codename": "Model_3", "name": "Model_3", "source": "google-play"},
+    {"model": "Model 6", "codename": "Model_6", "name": "Model_6", "source": "google-play"},
+    {"model": "Model_6_4G", "codename": "Model_6_4G", "name": "Model_6_4G", "source": "google-play"},
+    {"model": "Model 6 Pro", "codename": "Model_6_Pro", "name": "Model_6_Pro", "source": "google-play"},
+    {"model": "Model_6_pro_4G", "codename": "Model_6_pro_4G", "name": "Model_6_Pro_4G", "source": "google-play"},
+    {"model": "Model 6 Pro Max", "codename": "Model_6_Pro_Max", "name": "Model_6_Pro_Max", "source": "google-play"},
+    {"model": "Model E 4G", "codename": "Model_E_4G", "name": "Model_E_4G", "source": "google-play"},
+    {"model": "Model One", "codename": "Model_One", "name": "Model_One", "source": "google-play"},
+    {"model": "Model S", "codename": "Model_S", "name": "Model_S", "source": "google-play"},
+    {"model": "Model S 4G", "codename": "Model_S_4G", "name": "Model_S_4G", "source": "google-play"},
+    {"model": "Model S Ultra 4G", "codename": "Model_S_Ultra_4G", "name": "Model_S_Ultra_4G_AO", "source": "google-play"},
+    {"model": "Model T", "codename": "Model_T", "name": "Model_T", "source": "google-play"},
+    {"model": "Model T1", "codename": "Model_T1", "name": "Model_T1", "source": "google-play"},
+    {"model": "Model T2", "codename": "Model_T2", "name": "Model_T2", "source": "google-play"},
+    {"model": "Model_T_4G", "codename": "Model_T_4G", "name": "Model_T_4G", "source": "google-play"},
+    {"model": "Model X", "codename": "Model_X", "name": "Model_X", "source": "google-play"},
+    {"model": "Model Y", "codename": "Model_Y", "name": "Model_Y", "source": "google-play"},
+    {"model": "SP125D_2", "codename": "SP125D_2", "name": "SP125D_2", "source": "google-play"},
+    {"model": "Sunmax Model Tab 10", "codename": "Sunmax_Model_Tab_10", "name": "Sunmax Model Tab 10", "source": "google-play"},
+    {"model": "Tab_6", "codename": "Tab_6", "name": "Tab_6", "source": "google-play"}
+  ]
+}

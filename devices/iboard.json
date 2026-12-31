@@ -1,0 +1,6 @@
+{
+  "brand": "iBoard",
+  "devices": [
+    {"model": "TE_QS", "codename": "TE_QS", "name": "IFPD", "source": "google-play"}
+  ]
+}

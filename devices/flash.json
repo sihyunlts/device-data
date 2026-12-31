@@ -1,0 +1,8 @@
+{
+  "brand": "Flash",
+  "devices": [
+    {"model": "Ivory", "codename": "Ivory", "name": "Ivory", "source": "google-play"},
+    {"model": "Live", "codename": "Live", "name": "Live", "source": "google-play"},
+    {"model": "PRIME 1", "codename": "PRIME_1", "name": "PRIME_1", "source": "google-play"}
+  ]
+}

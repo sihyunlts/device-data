@@ -1,0 +1,6 @@
+{
+  "brand": "SmartMedia",
+  "devices": [
+    {"model": "SMA16X65M", "codename": "SMA16X65M", "name": "SMA16X65M", "source": "google-play"}
+  ]
+}

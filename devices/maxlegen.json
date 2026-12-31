@@ -1,0 +1,10 @@
+{
+  "brand": "MAXLEGEN",
+  "devices": [
+    {"model": "M621", "codename": "M621", "name": "M621", "source": "google-play"},
+    {"model": "M621-EEA", "codename": "M621-EEA", "name": "M621-EEA", "source": "google-play"},
+    {"model": "M708-EEA", "codename": "M708-EEA", "name": "M708-EEA", "source": "google-play"},
+    {"model": "M890-EEA", "codename": "M890-EEA", "name": "M890-EEA", "source": "google-play"},
+    {"model": "M816-EEA", "codename": "M816-EEA", "name": "Tablet_a", "source": "google-play"}
+  ]
+}

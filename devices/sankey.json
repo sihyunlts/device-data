@@ -1,0 +1,9 @@
+{
+  "brand": "Sankey",
+  "devices": [
+    {"model": "TAB7A3G05", "codename": "TAB7A3G05", "name": "TAB7A3G05", "source": "google-play"},
+    {"model": "TAB7A3G06", "codename": "TAB7A3G06", "name": "TAB7A3G06", "source": "google-play"},
+    {"model": "TAB10A3G02", "codename": "TAB10A3G02", "name": "TAB10A3G02", "source": "google-play"},
+    {"model": "TAB1012FKY", "codename": "TAB1012FKY", "name": "TAB1012FKY", "source": "google-play"}
+  ]
+}

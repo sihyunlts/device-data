@@ -1,0 +1,8 @@
+{
+  "brand": "Diginnos",
+  "devices": [
+    {"model": "DG-A97QT", "codename": "DG_A97QT", "name": "DG-A97QT", "source": "google-play"},
+    {"model": "DG-D07SGP", "codename": "DG-D07SGP", "name": "DG-D07S/GP", "source": "google-play"},
+    {"model": "DG-Q08M", "codename": "DG-Q08M", "name": "DG-Q08M", "source": "google-play"}
+  ]
+}

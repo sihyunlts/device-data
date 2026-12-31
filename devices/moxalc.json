@@ -1,0 +1,7 @@
+{
+  "brand": "Moxalc",
+  "devices": [
+    {"model": "AD116", "codename": "AD116", "name": "AD116_EEA", "source": "google-play"},
+    {"model": "AD116", "codename": "AD116", "name": "AD116_ROW", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "VETOO",
+  "devices": [
+    {"model": "T4GB07", "codename": "T4GB07", "name": "T4GB07", "source": "google-play"},
+    {"model": "T4GB10", "codename": "T4GB10", "name": "T4GB10", "source": "google-play"},
+    {"model": "TWIFIB07", "codename": "TWIFIB07", "name": "TWIFIB07", "source": "google-play"},
+    {"model": "V10", "codename": "V10", "name": "V10", "source": "google-play"}
+  ]
+}

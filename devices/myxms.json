@@ -1,0 +1,6 @@
+{
+  "brand": "MyXMS",
+  "devices": [
+    {"model": "P1010002", "codename": "P1010002", "name": "P1010002", "source": "google-play"}
+  ]
+}

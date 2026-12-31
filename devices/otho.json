@@ -1,0 +1,7 @@
+{
+  "brand": "OTHO",
+  "devices": [
+    {"model": "T1", "codename": "T1", "name": "T1", "source": "google-play"},
+    {"model": "T3", "codename": "T3", "name": "T3", "source": "google-play"}
+  ]
+}

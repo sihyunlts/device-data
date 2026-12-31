@@ -1,0 +1,12 @@
+{
+  "brand": "Andersson",
+  "devices": [
+    {"model": "TBX211", "codename": "TBX211", "name": "tablet", "source": "google-play"},
+    {"model": "TBQ8322", "codename": "TBQ8322", "name": "TBQ8322", "source": "google-play"},
+    {"model": "TBQ10322", "codename": "TBQ10322", "name": "TBQ10322", "source": "google-play"},
+    {"model": "TBQ-7321", "codename": "TBQ-7321", "name": "TBQ-7321", "source": "google-play"},
+    {"model": "TBQ_10321", "codename": "TBQ_10321", "name": "TBQ_10321", "source": "google-play"},
+    {"model": "TBX10", "codename": "TBX10", "name": "TBX10", "source": "google-play"},
+    {"model": "TBX11", "codename": "TBX11", "name": "TBX11", "source": "google-play"}
+  ]
+}

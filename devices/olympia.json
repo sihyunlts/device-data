@@ -1,0 +1,9 @@
+{
+  "brand": "Olympia",
+  "devices": [
+    {"model": "NEO", "codename": "NEO", "name": "NEO", "source": "google-play"},
+    {"model": "NEO_Mini", "codename": "NEO_Mini", "name": "NEO_Mini", "source": "google-play"},
+    {"model": "OLYMPIA Neo_Mini+", "codename": "NEO_Mini_Plus", "name": "Smartphone2", "source": "google-play"},
+    {"model": "TREK", "codename": "TREK", "name": "TREK", "source": "google-play"}
+  ]
+}

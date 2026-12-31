@@ -1,0 +1,6 @@
+{
+  "brand": "eTalk",
+  "devices": [
+    {"model": "KAZ-N20", "codename": "KAZ-N20", "name": "KAZ-N20", "source": "google-play"}
+  ]
+}

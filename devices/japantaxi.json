@@ -1,0 +1,6 @@
+{
+  "brand": "JapanTaxi",
+  "devices": [
+    {"model": "IRIS_ITAB05", "codename": "IRIS_ITAB05", "name": "IRIS ITAB05", "source": "google-play"}
+  ]
+}

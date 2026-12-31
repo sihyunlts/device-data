@@ -1,0 +1,10 @@
+{
+  "brand": "RT Project",
+  "devices": [
+    {"model": "Glam", "codename": "Glam", "name": "Glam", "source": "google-play"},
+    {"model": "popper2", "codename": "popper2", "name": "popper2", "source": "google-play"},
+    {"model": "SHOCK6", "codename": "SHOCK6", "name": "SHOCK6", "source": "google-play"},
+    {"model": "WIDE", "codename": "WIDE", "name": "WIDE", "source": "google-play"},
+    {"model": "Wide", "codename": "Wide", "name": "Wide", "source": "google-play"}
+  ]
+}

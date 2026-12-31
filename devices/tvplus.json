@@ -1,0 +1,9 @@
+{
+  "brand": "TVPLUS",
+  "devices": [
+    {"model": "TV PLUS 4K BOX", "codename": "DV6069Y_TVPLUS", "name": "TV PLUS 4K BOX", "source": "google-play"},
+    {"model": "HP5432", "codename": "HP4CD-TVplus", "name": "TVPLUS", "source": "google-play"},
+    {"model": "TVPLUS BOX", "codename": "HP44H", "name": "TVPLUS BOX", "source": "google-play"},
+    {"model": "ZT5232", "codename": "TC_B866V6N2", "name": "ZT5232", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "brand": "Ciontek",
+  "devices": [
+    {"model": "CM25", "codename": "CM25", "name": "CM25", "source": "google-play"},
+    {"model": "CS20", "codename": "CS20", "name": "CS20", "source": "google-play"},
+    {"model": "CS30", "codename": "CS30", "name": "CS30", "source": "google-play"},
+    {"model": "CS50", "codename": "CS50", "name": "CS50", "source": "google-play"},
+    {"model": "CS50", "codename": "CS50", "name": "CS50_EEA", "source": "google-play"},
+    {"model": "CS50C", "codename": "CS50C", "name": "CS50C", "source": "google-play"},
+    {"model": "CS50S", "codename": "CS50S", "name": "CS50S", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "EARTHTREK",
+  "devices": [
+    {"model": "VC5", "codename": "Byond", "name": "ET_tablet", "source": "google-play"}
+  ]
+}

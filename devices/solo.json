@@ -1,0 +1,7 @@
+{
+  "brand": "SOLO",
+  "devices": [
+    {"model": "Inspire_U5", "codename": "Inspire_U5", "name": "Inspire_U5", "source": "google-play"},
+    {"model": "Inspire_U5_PLUS", "codename": "Inspire_U5_PLUS", "name": "Inspire_U5_PLUS", "source": "google-play"}
+  ]
+}

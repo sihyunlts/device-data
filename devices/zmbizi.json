@@ -1,0 +1,7 @@
+{
+  "brand": "ZMBIZI",
+  "devices": [
+    {"model": "ZMBIZI Z1", "codename": "ZMBIZI_Z1", "name": "ZMBIZI", "source": "google-play"},
+    {"model": "ZMBIZI Z2", "codename": "ZMBIZI_Z2", "name": "ZMBIZI Z2", "source": "google-play"}
+  ]
+}

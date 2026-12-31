@@ -1,0 +1,8 @@
+{
+  "brand": "VIVITEK",
+  "devices": [
+    {"model": "BK3_TH3_series", "codename": "rk3576_u", "name": "BK3_TH3_series", "source": "google-play"},
+    {"model": "EK5_series", "codename": "rk3576_u", "name": "EK5_series", "source": "google-play"},
+    {"model": "EK4", "codename": "rk3588_t", "name": "NovoTouch", "source": "google-play"}
+  ]
+}

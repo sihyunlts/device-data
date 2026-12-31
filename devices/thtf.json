@@ -1,0 +1,8 @@
+{
+  "brand": "THTF",
+  "devices": [
+    {"model": "A21", "codename": "A21", "name": "A21", "source": "google-play"},
+    {"model": "THT TV", "codename": "SEI700THT", "name": "THT TV", "source": "google-play"},
+    {"model": "TR10CD1", "codename": "TR10CD1_3", "name": "TSINGHUA TONGFANG CO., LTD.", "source": "google-play"}
+  ]
+}

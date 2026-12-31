@@ -1,0 +1,8 @@
+{
+  "brand": "NEWORK",
+  "devices": [
+    {"model": "NB_XXE1D_AM_W", "codename": "NewBoard", "name": "Interactive Smart Display", "source": "google-play"},
+    {"model": "NB_65P1D_WW_X", "codename": "Interactive_Smart_Display", "name": "NewBoard", "source": "google-play"},
+    {"model": "NB_XXPXX_XX_X", "codename": "Interactive_Smart_Display", "name": "NewBoard", "source": "google-play"}
+  ]
+}

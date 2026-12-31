@@ -1,0 +1,6 @@
+{
+  "brand": "Toyota",
+  "devices": [
+    {"model": "OTT", "codename": "TSA", "name": "Toyota", "source": "google-play"}
+  ]
+}

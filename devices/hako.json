@@ -1,0 +1,7 @@
+{
+  "brand": "HAKO",
+  "devices": [
+    {"model": "HAKO mini", "codename": "GMP", "name": "HAKO mini", "source": "google-play"},
+    {"model": "HAKO Pro", "codename": "YXU", "name": "HAKO Pro", "source": "google-play"}
+  ]
+}

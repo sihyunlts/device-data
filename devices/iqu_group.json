@@ -1,0 +1,11 @@
+{
+  "brand": "IQU_GROUP",
+  "devices": [
+    {"model": "IQU T8 4G", "codename": "IQU_T8_4G", "name": "IQU_T8_4G", "source": "google-play"},
+    {"model": "IQU T10 4G", "codename": "IQU_T10_4G", "name": "IQU_T10_4G", "source": "google-play"},
+    {"model": "IQU SMARTEasy T8w", "codename": "IQUSMARTEASYT8W", "name": "IQUSMARTEASYT8W", "source": "google-play"},
+    {"model": "IQU SmartEasy T8w", "codename": "IQUSMARTEASYT8W", "name": "IQUSMARTEASYT8W", "source": "google-play"},
+    {"model": "SMARTEasy_Q50", "codename": "SMARTEasy_Q50", "name": "SMARTEasy_Q50", "source": "google-play"},
+    {"model": "SMARTEasy_Q60", "codename": "SMARTEasy_Q60", "name": "SMARTEasy_Q60", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "Lincplus",
+  "devices": [
+    {"model": "M8_EU", "codename": "M8_US", "name": "M8_EU", "source": "google-play"},
+    {"model": "M11_EU", "codename": "M11_US", "name": "M11_EU", "source": "google-play"},
+    {"model": "T3_US", "codename": "T3_US", "name": "T3_US", "source": "google-play"},
+    {"model": "T4", "codename": "T4", "name": "T4", "source": "google-play"},
+    {"model": "T4_EU", "codename": "T4_EU", "name": "T4_EU", "source": "google-play"}
+  ]
+}

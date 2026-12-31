@@ -1,0 +1,17 @@
+{
+  "brand": "LGU+",
+  "devices": [
+    {"model": "TI320-DU", "codename": "smartbox", "name": "TV G", "source": "google-play"},
+    {"model": "ST940I-UP", "codename": "tvg2", "name": "U+ tv UHD", "source": "google-play"},
+    {"model": "LAP250U", "codename": "hg2", "name": "U+ tv woofer", "source": "google-play"},
+    {"model": "LAP255U", "codename": "hg2_iot", "name": "U+ tv woofer 1.5", "source": "google-play"},
+    {"model": "S60UPA", "codename": "woofer2", "name": "U+tv soundbar", "source": "google-play"},
+    {"model": "ute7057lgu", "codename": "ute7057lgu", "name": "U+tv Soundbar Black", "source": "google-play"},
+    {"model": "uiy7057lgu", "codename": "uiy7057lgu", "name": "U+tv Soundbar Black2", "source": "google-play"},
+    {"model": "S60UPI", "codename": "tvg2a", "name": "U+tv UHD2", "source": "google-play"},
+    {"model": "uie4027lgu", "codename": "uie4027lgu", "name": "U+tv UHD3", "source": "google-play"},
+    {"model": "UHD4K", "codename": "UHD4K", "name": "UHD4K", "source": "google-play"},
+    {"model": "uie4057lgu", "codename": "uie4057lgu", "name": "UHD4T", "source": "google-play"},
+    {"model": "WA-U420D", "codename": "WA-U420D", "name": "WA-U420D", "source": "google-play"}
+  ]
+}

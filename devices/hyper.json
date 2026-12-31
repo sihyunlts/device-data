@@ -1,0 +1,6 @@
+{
+  "brand": "Hyper",
+  "devices": [
+    {"model": "Hyper", "codename": "Hyper", "name": "Hyper Board", "source": "google-play"}
+  ]
+}

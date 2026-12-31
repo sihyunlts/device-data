@@ -1,0 +1,6 @@
+{
+  "brand": "AthenaStellar",
+  "devices": [
+    {"model": "MID", "codename": "MAT80211", "name": "MAT80211", "source": "google-play"}
+  ]
+}

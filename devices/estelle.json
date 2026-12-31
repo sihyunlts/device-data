@@ -1,0 +1,7 @@
+{
+  "brand": "Estelle",
+  "devices": [
+    {"model": "EST_001_BLA", "codename": "EST_001_BLA", "name": "EST-001-BLA", "source": "google-play"},
+    {"model": "EST_001_BLK", "codename": "EST_001_BLK", "name": "EST-001-BLA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Unbluable)",
+  "devices": [
+    {"model": "PAPER 7", "codename": "PaperTablet", "name": "T7", "source": "google-play"},
+    {"model": "PAPER 7", "codename": "PaperTablet", "name": "T7E", "source": "google-play"}
+  ]
+}

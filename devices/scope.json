@@ -1,0 +1,12 @@
+{
+  "brand": "Scope",
+  "devices": [
+    {"model": "F503V", "codename": "F5O3V", "name": "F5O3V", "source": "google-play"},
+    {"model": "F503V", "codename": "F503V", "name": "F503V", "source": "google-play"},
+    {"model": "SP1089", "codename": "SP1089", "name": "SP1089", "source": "google-play"},
+    {"model": "SP1089X", "codename": "SP1089X", "name": "SP1089X", "source": "google-play"},
+    {"model": "SP1099A", "codename": "SP1099A", "name": "SP1099A", "source": "google-play"},
+    {"model": "SP1099R", "codename": "SP1099R", "name": "SP1099R", "source": "google-play"},
+    {"model": "SP1099V", "codename": "SP1099V", "name": "SP1099V", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "brand": "IIIF150",
+  "devices": [
+    {"model": "2605", "codename": "2605", "name": "2605", "source": "google-play"},
+    {"model": "A7 Pro", "codename": "A7_Pro", "name": "A7_Pro", "source": "google-play"},
+    {"model": "2707", "codename": "2707", "name": "A8", "source": "google-play"},
+    {"model": "Action 15", "codename": "Action_15", "name": "Action 15", "source": "google-play"},
+    {"model": "Action A5Pro", "codename": "Action_A5Pro", "name": "Action A5Pro", "source": "google-play"},
+    {"model": "Air1", "codename": "Air1", "name": "Air1", "source": "google-play"},
+    {"model": "Air1 Pro", "codename": "Air1_Pro", "name": "Air1 Pro", "source": "google-play"},
+    {"model": "Air1 Ultra", "codename": "Air1_Ultra", "name": "Air1 Ultra", "source": "google-play"},
+    {"model": "Air1 Ultra Pro", "codename": "Air1_Ultra_Pro", "name": "Air1 Ultra+", "source": "google-play"},
+    {"model": "Air2 Pro", "codename": "Air2_Pro", "name": "Air2_Pro_EEA", "source": "google-play"},
+    {"model": "Air3", "codename": "Air3", "name": "Air3_EEA", "source": "google-play"},
+    {"model": "Air3S", "codename": "Air3S", "name": "Air3S", "source": "google-play"},
+    {"model": "B1", "codename": "B1", "name": "B1", "source": "google-play"},
+    {"model": "B1 Pro", "codename": "B1_Pro", "name": "B1 Pro", "source": "google-play"},
+    {"model": "B2", "codename": "B2", "name": "B2", "source": "google-play"},
+    {"model": "B2 Pro", "codename": "B2_Pro", "name": "B2 Pro", "source": "google-play"},
+    {"model": "B2 Ultra", "codename": "B2_Ultra", "name": "B2 Ultra", "source": "google-play"},
+    {"model": "B2 Ultra 2026", "codename": "B2_Ultra", "name": "B2 Ultra", "source": "google-play"},
+    {"model": "B3", "codename": "B3", "name": "B3_EEA", "source": "google-play"},
+    {"model": "B3C", "codename": "B3C", "name": "B3C", "source": "google-play"},
+    {"model": "Raptor", "codename": "Raptor", "name": "Raptor LTD", "source": "google-play"}
+  ]
+}

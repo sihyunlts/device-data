@@ -1,0 +1,8 @@
+{
+  "brand": "denver",
+  "devices": [
+    {"model": "TIO-80", "codename": "TIO_80", "name": "TIO_80", "source": "google-play"},
+    {"model": "TIO_10525_EEA", "codename": "TIO_10525_EEA", "name": "TIO_10525_EEA", "source": "google-play"},
+    {"model": "TIO_80115KBUP_EEA", "codename": "TIO_80115KBUP_EEA", "name": "TIO_80115KBUP_EEA", "source": "google-play"}
+  ]
+}

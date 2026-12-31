@@ -1,0 +1,6 @@
+{
+  "brand": "SOSMART",
+  "devices": [
+    {"model": "SOSMART_T5", "codename": "SOSMART_T5", "name": "T5", "source": "google-play"}
+  ]
+}

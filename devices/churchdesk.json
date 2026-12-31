@@ -1,0 +1,6 @@
+{
+  "brand": "ChurchDesk",
+  "devices": [
+    {"model": "ChurchDeskP1", "codename": "ChurchDeskP1", "name": "ChurchDeskP1", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Gonna",
+  "devices": [
+    {"model": "Zebra", "codename": "Zebra", "name": "Zebra", "source": "google-play"}
+  ]
+}

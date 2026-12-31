@@ -1,0 +1,6 @@
+{
+  "brand": "Niotek",
+  "devices": [
+    {"model": "AxxNE", "codename": "rk3588_t", "name": "AxxNE", "source": "google-play"}
+  ]
+}

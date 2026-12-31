@@ -1,0 +1,9 @@
+{
+  "brand": "Wink",
+  "devices": [
+    {"model": "Wink_City_S", "codename": "Wink_City_S", "name": "City S", "source": "google-play"},
+    {"model": "Wink Glory SE", "codename": "Wink_Glory_SE", "name": "Glory_SE", "source": "google-play"},
+    {"model": "Wink_Share_SE", "codename": "Wink_Share_SE", "name": "Share SE", "source": "google-play"},
+    {"model": "Wink World SE", "codename": "Wink_World_SE", "name": "World SE", "source": "google-play"}
+  ]
+}

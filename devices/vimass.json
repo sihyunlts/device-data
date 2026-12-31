@@ -1,0 +1,6 @@
+{
+  "brand": "ViMASS",
+  "devices": [
+    {"model": "VPhone 22", "codename": "VPhone_22", "name": "VPhone_22", "source": "google-play"}
+  ]
+}

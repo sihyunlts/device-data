@@ -1,0 +1,8 @@
+{
+  "brand": "POSSAFE",
+  "devices": [
+    {"model": "OrderGo5", "codename": "OrderGo5", "name": "OrderGo5_EEA", "source": "google-play"},
+    {"model": "OrderGo7", "codename": "OrderGo7", "name": "OrderGo7", "source": "google-play"},
+    {"model": "OrderGo 6", "codename": "OrderGo_6", "name": "OrderGo_6_TR", "source": "google-play"}
+  ]
+}

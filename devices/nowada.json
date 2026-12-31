@@ -1,0 +1,6 @@
+{
+  "brand": "NOWADA",
+  "devices": [
+    {"model": "NWD_G5", "codename": "G5", "name": "NWD_G5", "source": "google-play"}
+  ]
+}

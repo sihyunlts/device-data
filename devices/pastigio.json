@@ -1,0 +1,7 @@
+{
+  "brand": "Pastigio",
+  "devices": [
+    {"model": "P15", "codename": "M10T2_P15", "name": "P15", "source": "google-play"},
+    {"model": "SMY-17-M07R6", "codename": "SMY-17-M07R6", "name": "SMY_17_M07R6_EEA", "source": "google-play"}
+  ]
+}

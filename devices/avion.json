@@ -1,0 +1,8 @@
+{
+  "brand": "Avion",
+  "devices": [
+    {"model": "Avion A10", "codename": "Avion_A10", "name": "Avion A10", "source": "google-play"},
+    {"model": "Avion A10 Pro", "codename": "Avion_A10_Pro", "name": "Avion A10 Pro", "source": "google-play"},
+    {"model": "M2", "codename": "Avion_M2", "name": "m2", "source": "google-play"}
+  ]
+}

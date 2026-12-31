@@ -1,0 +1,12 @@
+{
+  "brand": "UAUU",
+  "devices": [
+    {"model": "M10", "codename": "M10", "name": "M10", "source": "google-play"},
+    {"model": "T30", "codename": "T30", "name": "T30", "source": "google-play"},
+    {"model": "T30", "codename": "T30_2023", "name": "T30 2023", "source": "google-play"},
+    {"model": "T30Pro", "codename": "T30Pro", "name": "T30Pro", "source": "google-play"},
+    {"model": "T60", "codename": "T60", "name": "T60", "source": "google-play"},
+    {"model": "T90_NEW", "codename": "T90_NEW", "name": "T90_NEW", "source": "google-play"},
+    {"model": "U10", "codename": "U10", "name": "U10_RU", "source": "google-play"}
+  ]
+}

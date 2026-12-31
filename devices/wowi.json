@@ -1,0 +1,14 @@
+{
+  "brand": "Wowi",
+  "devices": [
+    {"model": "S8e", "codename": "S8e", "name": "S8e", "source": "google-play"},
+    {"model": "SQ733", "codename": "SQ733", "name": "SQ733", "source": "google-play"},
+    {"model": "SQ753", "codename": "SQ753", "name": "SQ753", "source": "google-play"},
+    {"model": "SQ758", "codename": "SQ758", "name": "SQ758", "source": "google-play"},
+    {"model": "SQ776", "codename": "SQ776", "name": "SQ776", "source": "google-play"},
+    {"model": "SQ788", "codename": "SQ788", "name": "SQ788", "source": "google-play"},
+    {"model": "SQ788", "codename": "SQ788_1", "name": "SQ788_1", "source": "google-play"},
+    {"model": "SQ788Extreme", "codename": "SQ788Extreme", "name": "SQ788Extreme", "source": "google-play"},
+    {"model": "Tab_X5", "codename": "Tab_X5", "name": "Tab_X5", "source": "google-play"}
+  ]
+}

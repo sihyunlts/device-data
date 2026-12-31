@@ -1,0 +1,15 @@
+{
+  "brand": "Partner",
+  "devices": [
+    {"model": "A5-2-R", "codename": "A5_2_R", "name": "A5_2_R", "source": "google-play"},
+    {"model": "S70PCI", "codename": "Batman", "name": "Batman", "source": "google-play"},
+    {"model": "CLEO_SERIES", "codename": "CLEO_SERIES", "name": "CLEO_SERIES", "source": "google-play"},
+    {"model": "E15 Pro", "codename": "E15_Pro", "name": "E15 Pro", "source": "google-play"},
+    {"model": "OT-310", "codename": "OT-310", "name": "OT-310", "source": "google-play"},
+    {"model": "PA-115", "codename": "PA-115", "name": "PA-115", "source": "google-play"},
+    {"model": "Partner Evolution", "codename": "Partner_Evolution", "name": "Partner_Evolution", "source": "google-play"},
+    {"model": "PartnerTV BOX", "codename": "SEI800PNTV", "name": "PartnerTV BOX", "source": "google-play"},
+    {"model": "PartnerTV-Box", "codename": "uzw4054ptn", "name": "PartnerTV-Box", "source": "google-play"},
+    {"model": "S70PCI", "codename": "Batman", "name": "S70PCI", "source": "google-play"}
+  ]
+}

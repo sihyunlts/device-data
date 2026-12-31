@@ -1,0 +1,6 @@
+{
+  "brand": "JTYPAD",
+  "devices": [
+    {"model": "KT14Pro", "codename": "KT14Pro", "name": "KT14Pro-EEA", "source": "google-play"}
+  ]
+}

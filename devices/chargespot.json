@@ -1,0 +1,6 @@
+{
+  "brand": "Chargespot",
+  "devices": [
+    {"model": "CSAP04011", "codename": "Stackable_Unit", "name": "Stackable_Unit", "source": "google-play"}
+  ]
+}

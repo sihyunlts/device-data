@@ -1,0 +1,7 @@
+{
+  "brand": "Hercls",
+  "devices": [
+    {"model": "A15", "codename": "A15", "name": "HERCLS A15", "source": "google-play"},
+    {"model": "L925", "codename": "L925", "name": "HERCLS L925", "source": "google-play"}
+  ]
+}

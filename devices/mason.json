@@ -1,0 +1,9 @@
+{
+  "brand": "Mason",
+  "devices": [
+    {"model": "MDM250", "codename": "MDM250A", "name": "MDM250A", "source": "google-play"},
+    {"model": "MDM350", "codename": "MDM350A", "name": "MDM350A", "source": "google-play"},
+    {"model": "MDQ300", "codename": "MDQ300A", "name": "MDQ300", "source": "google-play"},
+    {"model": "MGQ300", "codename": "MGQ300A", "name": "MGQ300", "source": "google-play"}
+  ]
+}

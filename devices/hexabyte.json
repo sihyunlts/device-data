@@ -1,0 +1,6 @@
+{
+  "brand": "HexaByte",
+  "devices": [
+    {"model": "HB_X7", "codename": "HB_X7", "name": "HB_X7", "source": "google-play"}
+  ]
+}

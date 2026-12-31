@@ -1,0 +1,13 @@
+{
+  "brand": "Vocal",
+  "devices": [
+    {"model": "VOCAL V0", "codename": "v0", "name": "v0", "source": "google-play"},
+    {"model": "VOCAL V0Core", "codename": "V0Core", "name": "V0Core", "source": "google-play"},
+    {"model": "VOCAL V01", "codename": "V01", "name": "V01", "source": "google-play"},
+    {"model": "VOCAL V1", "codename": "v1", "name": "v1", "source": "google-play"},
+    {"model": "VOCAL V11", "codename": "V11", "name": "V11", "source": "google-play"},
+    {"model": "VOCAL V0CoreN", "codename": "V0CoreN", "name": "Vocal V0 Core", "source": "google-play"},
+    {"model": "Vocal V1 Core", "codename": "V1_Core", "name": "Vocal V1 Core", "source": "google-play"},
+    {"model": "Vocal V2 Pro", "codename": "V2_Pro", "name": "Vocal V2 Pro", "source": "google-play"}
+  ]
+}

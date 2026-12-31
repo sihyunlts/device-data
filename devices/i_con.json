@@ -1,0 +1,6 @@
+{
+  "brand": "i_con",
+  "devices": [
+    {"model": "V1", "codename": "V1", "name": "V1", "source": "google-play"}
+  ]
+}

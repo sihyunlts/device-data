@@ -1,0 +1,11 @@
+{
+  "brand": "EVO FUSE 4K",
+  "devices": [
+    {"model": "FUSE 4K", "codename": "SEI700L", "name": "EVO FUSE 4K", "source": "google-play"},
+    {"model": "FUSE4K-Armstrong", "codename": "SEI700TV", "name": "EVOFUSE4K-AS", "source": "google-play"},
+    {"model": "FUSE4K-Bluestream", "codename": "SEI700TV", "name": "EVOFUSE4K-BS", "source": "google-play"},
+    {"model": "FUSE-MOBI", "codename": "SEI700MOBI", "name": "EVOFUSE4K-BUCKEYE", "source": "google-play"},
+    {"model": "FUSE-MOBI", "codename": "SEI700MOBI", "name": "EVOFUSE4K-MOBI", "source": "google-play"},
+    {"model": "FUSE-MOBI", "codename": "SEI700MOBI", "name": "EVOFUSE4K-SHENTEL", "source": "google-play"}
+  ]
+}

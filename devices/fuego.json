@@ -1,0 +1,10 @@
+{
+  "brand": "FUEGO",
+  "devices": [
+    {"model": "FUEGO Smart TV", "codename": "sepolia", "name": "Europe", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "FUEGO", "source": "google-play"},
+    {"model": "FUEGO 2K SMART TV", "codename": "nagata", "name": "FUEGO 2K SMART TV", "source": "google-play"},
+    {"model": "FUEGO 4K SMART TV", "codename": "marina", "name": "FUEGO 4K SMART TV", "source": "google-play"},
+    {"model": "FUEGO Smart TV", "codename": "dongnae", "name": "FUEGO Smart TV", "source": "google-play"}
+  ]
+}

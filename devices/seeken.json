@@ -1,0 +1,8 @@
+{
+  "brand": "Seeken",
+  "devices": [
+    {"model": "SG2", "codename": "SG2", "name": "SG2", "source": "google-play"},
+    {"model": "SG3", "codename": "Seeken_SG3", "name": "SG3", "source": "google-play"},
+    {"model": "ST-107", "codename": "ST-107", "name": "ST-107", "source": "google-play"}
+  ]
+}

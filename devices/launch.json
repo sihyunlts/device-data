@@ -1,0 +1,11 @@
+{
+  "brand": "LAUNCH",
+  "devices": [
+    {"model": "AI_System_EN_P13_03", "codename": "Diagnostic_Device", "name": "Diagnostic_Device", "source": "google-play"},
+    {"model": "AI_System_EN_P10_04_EU", "codename": "Diagnostic_PDV5", "name": "Diagnostic_PDV5", "source": "google-play"},
+    {"model": "AI_System_EN_PO10_06", "codename": "Diagnostic_PRO3SV6", "name": "Diagnostic_PRO3SV6", "source": "google-play"},
+    {"model": "AI_System_EN_P13_02", "codename": "Diagnostic_Tablet", "name": "Diagnostic_Tablet", "source": "google-play"},
+    {"model": "AI_System_EN_P10_04", "codename": "Diagnostic_Tool", "name": "Diagnostic_Tool", "source": "google-play"},
+    {"model": "AI System EN P133-01", "codename": "X-431PADVII", "name": "X-431 PAD VII", "source": "google-play"}
+  ]
+}

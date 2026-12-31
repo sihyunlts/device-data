@@ -1,0 +1,9 @@
+{
+  "brand": "VNPT Technology",
+  "devices": [
+    {"model": "VNPT SmartBox 3", "codename": "vnptt_smb_3", "name": "VNPT SmartBox", "source": "google-play"},
+    {"model": "VNPT SmartBox 2x", "codename": "vnptt_smb_v2x", "name": "VNPT SmartBox 2x", "source": "google-play"},
+    {"model": "VNTTab2", "codename": "VNTTab2", "name": "VNPTTechnology", "source": "google-play"},
+    {"model": "VNT_Tab8", "codename": "VNT_Tab8", "name": "VNT_Tab8", "source": "google-play"}
+  ]
+}

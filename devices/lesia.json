@@ -1,0 +1,28 @@
+{
+  "brand": "Lesia",
+  "devices": [
+    {"model": "BRIGHT 3", "codename": "BRIGHT_3", "name": "BRIGHT_3", "source": "google-play"},
+    {"model": "BRIGHT 6", "codename": "BRIGHT_6", "name": "BRIGHT_6", "source": "google-play"},
+    {"model": "BRIGHT_9", "codename": "BRIGHT_9", "name": "BRIGHT_9", "source": "google-play"},
+    {"model": "BRIGHT_18", "codename": "BRIGHT_18", "name": "BRIGHT_18", "source": "google-play"},
+    {"model": "BRIGHT 20", "codename": "BRIGHT_20", "name": "BRIGHT_20", "source": "google-play"},
+    {"model": "BRIGHT_20C", "codename": "BRIGHT_20C", "name": "BRIGHT_20C", "source": "google-play"},
+    {"model": "C2", "codename": "C2", "name": "C2", "source": "google-play"},
+    {"model": "C5", "codename": "C5", "name": "C5", "source": "google-play"},
+    {"model": "FUTURE 10", "codename": "FUTURE_10", "name": "FUTURE 10", "source": "google-play"},
+    {"model": "FUTURE_10C", "codename": "FUTURE_10C", "name": "FUTURE_10C", "source": "google-play"},
+    {"model": "FUTURE_18_PRO", "codename": "FUTURE_18_PRO", "name": "FUTURE_18_PRO", "source": "google-play"},
+    {"model": "HOT_30", "codename": "HOT_30", "name": "HOT_30", "source": "google-play"},
+    {"model": "K2", "codename": "K2", "name": "K2", "source": "google-play"},
+    {"model": "K2", "codename": "K2s", "name": "K2s", "source": "google-play"},
+    {"model": "K5", "codename": "K5", "name": "K5", "source": "google-play"},
+    {"model": "K6", "codename": "K6", "name": "K6", "source": "google-play"},
+    {"model": "K7", "codename": "K7", "name": "K7", "source": "google-play"},
+    {"model": "NEO_9", "codename": "NEO_9", "name": "NEO_9", "source": "google-play"},
+    {"model": "P40", "codename": "P40", "name": "P40", "source": "google-play"},
+    {"model": "Pad 12", "codename": "Pad_12", "name": "Pad 12", "source": "google-play"},
+    {"model": "PAD_10_Pro", "codename": "PAD_10_Pro", "name": "PAD_10_Pro", "source": "google-play"},
+    {"model": "Pad_11", "codename": "Pad_11", "name": "Pad_11", "source": "google-play"},
+    {"model": "SMART_7", "codename": "SMART_7", "name": "SMART_7", "source": "google-play"}
+  ]
+}

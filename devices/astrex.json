@@ -1,0 +1,9 @@
+{
+  "brand": "ASTREX",
+  "devices": [
+    {"model": "VegaPro", "codename": "VegaPro", "name": "VegaPro", "source": "google-play"},
+    {"model": "Victory", "codename": "Victory", "name": "Victory", "source": "google-play"},
+    {"model": "VictoryII", "codename": "VictoryII", "name": "VictoryII", "source": "google-play"},
+    {"model": "VictoryPro", "codename": "VictoryPro", "name": "VictoryPro", "source": "google-play"}
+  ]
+}

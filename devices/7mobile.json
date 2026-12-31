@@ -1,0 +1,10 @@
+{
+  "brand": "7mobile",
+  "devices": [
+    {"model": "DRENA", "codename": "DRENA", "name": "DRENA", "source": "google-play"},
+    {"model": "KAMBA", "codename": "KAMBA", "name": "KAMBA", "source": "google-play"},
+    {"model": "Kamba_2", "codename": "7mobile_Kamba_2", "name": "Kamba 2", "source": "google-play"},
+    {"model": "SWEGUE", "codename": "SWEGUE", "name": "SWEGUE", "source": "google-play"},
+    {"model": "Swegue 2", "codename": "Swegue_2", "name": "Swegue 2", "source": "google-play"}
+  ]
+}

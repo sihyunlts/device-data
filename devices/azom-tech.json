@@ -1,0 +1,7 @@
+{
+  "brand": "AZOM TECH",
+  "devices": [
+    {"model": "Desert2", "codename": "Desert2", "name": "Desert2", "source": "google-play"},
+    {"model": "AZOM River 1", "codename": "River1", "name": "River1", "source": "google-play"}
+  ]
+}

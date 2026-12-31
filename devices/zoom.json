@@ -1,0 +1,11 @@
+{
+  "brand": "Zoom",
+  "devices": [
+    {"model": "LitePro", "codename": "LitePro", "name": "LitePro", "source": "google-play"},
+    {"model": "SOCIAL", "codename": "SOCIAL", "name": "Social", "source": "google-play"},
+    {"model": "ULTRA", "codename": "ULTRA", "name": "ULTRA", "source": "google-play"},
+    {"model": "Star9_3G-Gen2", "codename": "ULTRA_Plus", "name": "ULTRA_Plus", "source": "google-play"},
+    {"model": "ULTRA", "codename": "ULTRA_Plus", "name": "ULTRA_Plus", "source": "google-play"},
+    {"model": "Z101G", "codename": "Z101G", "name": "Z101G", "source": "google-play"}
+  ]
+}

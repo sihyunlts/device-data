@@ -1,0 +1,7 @@
+{
+  "brand": "TAGITAL",
+  "devices": [
+    {"model": "K88", "codename": "K88", "name": "K88", "source": "google-play"},
+    {"model": "T7K_PLUS", "codename": "T7K-PLUS", "name": "T7K_PLUS", "source": "google-play"}
+  ]
+}

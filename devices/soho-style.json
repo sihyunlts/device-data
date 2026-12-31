@@ -1,0 +1,18 @@
+{
+  "brand": "SOHO STYLE",
+  "devices": [
+    {"model": "S65", "codename": "S65", "name": "S65", "source": "google-play"},
+    {"model": "S1582C", "codename": "S1582C", "name": "S1582C", "source": "google-play"},
+    {"model": "S1586K", "codename": "S1586K", "name": "S1586K", "source": "google-play"},
+    {"model": "S1587K", "codename": "S1587K", "name": "S1587K", "source": "google-play"},
+    {"model": "S6561", "codename": "S6561", "name": "S6561", "source": "google-play"},
+    {"model": "SS650G", "codename": "SS650G", "name": "SS650G", "source": "google-play"},
+    {"model": "SS5214G", "codename": "SS5214G", "name": "SS5214G", "source": "google-play"},
+    {"model": "SS5314G", "codename": "SS5314G", "name": "SS5314G", "source": "google-play"},
+    {"model": "SS5414G", "codename": "SS5414G", "name": "SS5414G", "source": "google-play"},
+    {"model": "SS5424G", "codename": "SS5424G", "name": "SS5424G", "source": "google-play"},
+    {"model": "SS5514G", "codename": "SS5514G", "name": "SS5514G", "source": "google-play"},
+    {"model": "SS5524G", "codename": "SS5524G", "name": "SS5524G", "source": "google-play"},
+    {"model": "SS5539G", "codename": "SS5539G", "name": "SS5539G", "source": "google-play"}
+  ]
+}

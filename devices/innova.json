@@ -1,0 +1,12 @@
+{
+  "brand": "INNOVA",
+  "devices": [
+    {"model": "INNOVA 4K SMART TV", "codename": "elliniko", "name": "INNOVA", "source": "google-play"},
+    {"model": "INNOVA GOOGLE TV", "codename": "jagalchi", "name": "INNOVA", "source": "google-play"},
+    {"model": "INNOVA GOOGLE TV 4K", "codename": "elliniko", "name": "INNOVA", "source": "google-play"},
+    {"model": "INNOVA 2K Android TV", "codename": "lasalle", "name": "INNOVA 2K Android TV", "source": "google-play"},
+    {"model": "INNOVA 2K Google TV", "codename": "capitolhill", "name": "INNOVA 2K Google TV", "source": "google-play"},
+    {"model": "INNOVA 4K Android TV", "codename": "kenton", "name": "INNOVA 4K Android TV", "source": "google-play"},
+    {"model": "INNOVA 4K Google TV", "codename": "keoneae", "name": "INNOVA 4K Google TV", "source": "google-play"}
+  ]
+}

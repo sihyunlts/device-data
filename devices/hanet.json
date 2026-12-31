@@ -1,0 +1,6 @@
+{
+  "brand": "HANET",
+  "devices": [
+    {"model": "T432", "codename": "SmartEdu", "name": "T432", "source": "google-play"}
+  ]
+}

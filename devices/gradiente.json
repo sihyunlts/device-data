@@ -1,0 +1,8 @@
+{
+  "brand": "Gradiente",
+  "devices": [
+    {"model": "GTB_106", "codename": "GTB_106", "name": "GTB_106", "source": "google-play"},
+    {"model": "iphone C600", "codename": "bravo", "name": "iphone C600", "source": "google-play"},
+    {"model": "iphone C600", "codename": "GBC_bravo", "name": "iphone C600", "source": "google-play"}
+  ]
+}

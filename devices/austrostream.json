@@ -1,0 +1,6 @@
+{
+  "brand": "Austrostream",
+  "devices": [
+    {"model": "TV Box", "codename": "SEID00ORS", "name": "TV Box", "source": "google-play"}
+  ]
+}

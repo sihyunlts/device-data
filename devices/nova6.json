@@ -1,0 +1,6 @@
+{
+  "brand": "nova6",
+  "devices": [
+    {"model": "EmkoBoard", "codename": "Nova_6", "name": "Nova_6", "source": "google-play"}
+  ]
+}

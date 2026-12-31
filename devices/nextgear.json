@@ -1,0 +1,6 @@
+{
+  "brand": "Nextgear",
+  "devices": [
+    {"model": "Nextgear n1", "codename": "Nextgear_n1", "name": "Nextgear n1", "source": "google-play"}
+  ]
+}

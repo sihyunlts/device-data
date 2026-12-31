@@ -1,0 +1,6 @@
+{
+  "brand": "NETTV",
+  "devices": [
+    {"model": "NETTV", "codename": "SEI500NTV", "name": "NETTV", "source": "google-play"}
+  ]
+}

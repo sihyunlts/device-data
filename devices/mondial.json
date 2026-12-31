@@ -1,0 +1,10 @@
+{
+  "brand": "Mondial",
+  "devices": [
+    {"model": "MONDIAL 4K TV", "codename": "SW4H", "name": "MONDIAL 4K TV", "source": "google-play"},
+    {"model": "MONDIAL Smart TV", "codename": "sunnyvale", "name": "MONDIAL Smart TV", "source": "google-play"},
+    {"model": "MONDIAL TV", "codename": "shinjuku", "name": "MONDIAL TV", "source": "google-play"},
+    {"model": "TB_MONDIAL", "codename": "TB_MONDIAL", "name": "TB-MONDIAL", "source": "google-play"},
+    {"model": "TB_MONDIAL_KID", "codename": "TB_MONDIAL_KID", "name": "TB_MONDIAL_KID", "source": "google-play"}
+  ]
+}

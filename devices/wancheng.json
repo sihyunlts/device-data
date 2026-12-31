@@ -1,0 +1,6 @@
+{
+  "brand": "wancheng",
+  "devices": [
+    {"model": "WC-F11", "codename": "WC-F11", "name": "WC-F11", "source": "google-play"}
+  ]
+}

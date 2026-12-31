@@ -1,0 +1,6 @@
+{
+  "brand": "Kindermann",
+  "devices": [
+    {"model": "Kindermann_TD-12xx", "codename": "Kindermann_TD-12xx", "name": "KindermannTD-12xx", "source": "google-play"}
+  ]
+}

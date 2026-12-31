@@ -1,0 +1,16 @@
+{
+  "brand": "KEYENCE",
+  "devices": [
+    {"model": "BTA500", "codename": "BTA500", "name": "BT-A500GA", "source": "google-play"},
+    {"model": "BT-A600", "codename": "BT-A600", "name": "BT-A600", "source": "google-play"},
+    {"model": "BT-A600M", "codename": "BT-A600", "name": "BT-A600M", "source": "google-play"},
+    {"model": "BT-A800", "codename": "BT-A800", "name": "BT-A800", "source": "google-play"},
+    {"model": "BT-A800M", "codename": "BT-A800", "name": "BT-A800M", "source": "google-play"},
+    {"model": "BT-A2000", "codename": "BT-A2000", "name": "BT-A2000", "source": "google-play"},
+    {"model": "BT-A2000M", "codename": "BT-A2000", "name": "BT-A2000M", "source": "google-play"},
+    {"model": "BTA700", "codename": "BTA700", "name": "BTA700", "source": "google-play"},
+    {"model": "DX-A400", "codename": "DX-A400", "name": "DX-A400", "source": "google-play"},
+    {"model": "DX-A600", "codename": "DX-A600", "name": "DX-A600", "source": "google-play"},
+    {"model": "DXA800", "codename": "DXA800", "name": "DXA800", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "TOUCHSMART",
+  "devices": [
+    {"model": "Quicktab", "codename": "Quicktab", "name": "QUICKTAB", "source": "google-play"}
+  ]
+}

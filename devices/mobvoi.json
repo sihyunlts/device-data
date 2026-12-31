@@ -1,0 +1,25 @@
+{
+  "brand": "Mobvoi",
+  "devices": [
+    {"model": "TicWatch Pro 5", "codename": "dace", "name": "TicWatch Atlas;TicWatch Pro 5;TicWatch Pro 5 Enduro", "source": "google-play"},
+    {"model": "TicWatch C2", "codename": "skipjack", "name": "TicWatch C2", "source": "google-play"},
+    {"model": "TicWatch C2+", "codename": "skipjack", "name": "TicWatch C2", "source": "google-play"},
+    {"model": "TicWatch E2", "codename": "tunny", "name": "TicWatch E2/S2", "source": "google-play"},
+    {"model": "TicWatch S2", "codename": "tunny", "name": "TicWatch E2/S2", "source": "google-play"},
+    {"model": "TicWatch E3", "codename": "ricefish", "name": "TicWatch E3", "source": "google-play"},
+    {"model": "TicWatch Pro", "codename": "catfish", "name": "TicWatch Pro", "source": "google-play"},
+    {"model": "TicWatch Pro", "codename": "catfish_ext", "name": "TicWatch Pro", "source": "google-play"},
+    {"model": "TicWatch Pro S", "codename": "catfish_ext", "name": "TicWatch Pro", "source": "google-play"},
+    {"model": "TicWatch Pro 3", "codename": "rover", "name": "TicWatch Pro 3", "source": "google-play"},
+    {"model": "TicWatch Pro X", "codename": "rover", "name": "TicWatch Pro 3", "source": "google-play"},
+    {"model": "TicWatch Pro 3", "codename": "rover", "name": "TicWatch Pro 3 Cellular/LTE; TicWatch Pro 3 Ultra", "source": "google-play"},
+    {"model": "TicWatch Pro 3 Ultra", "codename": "rover", "name": "TicWatch Pro 3 Cellular/LTE; TicWatch Pro 3 Ultra", "source": "google-play"},
+    {"model": "TicWatch Pro 3 GPS", "codename": "rubyfish", "name": "TicWatch Pro 3 GPS; TicWatch Pro 3 Ultra GPS", "source": "google-play"},
+    {"model": "TicWatch Pro 3 Ultra GPS", "codename": "rubyfish", "name": "TicWatch Pro 3 GPS; TicWatch Pro 3 Ultra GPS", "source": "google-play"},
+    {"model": "TicWatch Pro 3U", "codename": "rubyfish", "name": "TicWatch Pro 3 GPS; TicWatch Pro 3 Ultra GPS", "source": "google-play"},
+    {"model": "TicWatch Pro 4G", "codename": "catshark", "name": "TicWatch Pro 4G", "source": "google-play"},
+    {"model": "TicWatch Pro 4G", "codename": "catshark", "name": "Ticwatch Pro 4G", "source": "google-play"},
+    {"model": "Ticwatch E", "codename": "mooneye", "name": "Ticwatch S Smartwatch; Ticwatch E Smartwatch", "source": "google-play"},
+    {"model": "Ticwatch S", "codename": "mooneye", "name": "Ticwatch S Smartwatch; Ticwatch E Smartwatch", "source": "google-play"}
+  ]
+}

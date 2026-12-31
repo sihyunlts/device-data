@@ -1,0 +1,9 @@
+{
+  "brand": "NEXGO",
+  "devices": [
+    {"model": "EF930", "codename": "EF930", "name": "EF930", "source": "google-play"},
+    {"model": "P300", "codename": "P300", "name": "P300", "source": "google-play"},
+    {"model": "P300__mini", "codename": "P300_mini", "name": "P300", "source": "google-play"},
+    {"model": "P300__Pro", "codename": "P300_Pro", "name": "P300", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "brand": "Meitu",
+  "devices": [
+    {"model": "Meitu M4", "codename": "M4", "name": "M4", "source": "google-play"},
+    {"model": "MP1503", "codename": "M6", "name": "M6", "source": "google-play"},
+    {"model": "MP1709", "codename": "MayaS", "name": "M8s", "source": "google-play"},
+    {"model": "MP1603", "codename": "Maya", "name": "Maya", "source": "google-play"},
+    {"model": "MP1701", "codename": "VictoriaS", "name": "Meitu T8s", "source": "google-play"},
+    {"model": "MP1605", "codename": "Vivian", "name": "Meitu V6", "source": "google-play"},
+    {"model": "MI CC 9 Meitu Edition", "codename": "vela", "name": "MI CC 9 Meitu Edition", "source": "google-play"},
+    {"model": "Vela", "codename": "vela", "name": "MI CC 9 Meitu Edition", "source": "google-play"},
+    {"model": "MP1710", "codename": "Melody", "name": "T9", "source": "google-play"},
+    {"model": "MP1718", "codename": "Tiffany", "name": "T9", "source": "google-play"},
+    {"model": "MP1718", "codename": "Tiffany", "name": "Tiffany", "source": "google-play"},
+    {"model": "Meitu V4", "codename": "V4", "name": "V4", "source": "google-play"},
+    {"model": "Meitu V4s", "codename": "V4s", "name": "V4s", "source": "google-play"},
+    {"model": "MP1602", "codename": "Victoria", "name": "Victoria", "source": "google-play"}
+  ]
+}

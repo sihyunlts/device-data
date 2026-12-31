@@ -1,0 +1,7 @@
+{
+  "brand": "Contex",
+  "devices": [
+    {"model": "AiPlus2K", "codename": "tamachi", "name": "Egypt", "source": "google-play"},
+    {"model": "AiPlus4K", "codename": "yeongdeungpo", "name": "Egypt", "source": "google-play"}
+  ]
+}

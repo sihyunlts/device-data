@@ -1,0 +1,10 @@
+{
+  "brand": "Entel",
+  "devices": [
+    {"model": "DECO ENTEL", "codename": "DIW585", "name": "DECO ENTEL", "source": "google-play"},
+    {"model": "DECO ENTEL DIW586", "codename": "DV8957X-KCE", "name": "DECO ENTEL DIW586", "source": "google-play"},
+    {"model": "DECO ENTEL VSB3930", "codename": "m393vsb_entel", "name": "DECO ENTEL VSB3930", "source": "google-play"},
+    {"model": "OWN-I62S", "codename": "OWN-I62S", "name": "OWN I62S", "source": "google-play"},
+    {"model": "S3015", "codename": "S3015", "name": "S3015", "source": "google-play"}
+  ]
+}

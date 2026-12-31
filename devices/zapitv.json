@@ -1,0 +1,8 @@
+{
+  "brand": "ZapiTV",
+  "devices": [
+    {"model": "Zapi2020", "codename": "SEI500PTV", "name": "Zapi2020", "source": "google-play"},
+    {"model": "ZAPI2022", "codename": "SEI800ZAPI", "name": "ZAPI2022", "source": "google-play"},
+    {"model": "ZAPI2023", "codename": "SEI700ZAPI", "name": "ZAPI2023", "source": "google-play"}
+  ]
+}

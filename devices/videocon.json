@@ -1,0 +1,10 @@
+{
+  "brand": "videocon",
+  "devices": [
+    {"model": "V503630", "codename": "V503630", "name": "Delite 11", "source": "google-play"},
+    {"model": "V505024", "codename": "V505024", "name": "Krypton 22+", "source": "google-play"},
+    {"model": "V505820", "codename": "V505820", "name": "Metal Pro 1", "source": "google-play"},
+    {"model": "V505920", "codename": "V505920", "name": "Metal Pro 2", "source": "google-play"},
+    {"model": "V406018", "codename": "V406018", "name": "Starr 100", "source": "google-play"}
+  ]
+}

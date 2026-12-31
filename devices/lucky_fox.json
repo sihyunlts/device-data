@@ -1,0 +1,6 @@
+{
+  "brand": "Lucky_Fox",
+  "devices": [
+    {"model": "QT26", "codename": "QT26", "name": "QT26", "source": "google-play"}
+  ]
+}

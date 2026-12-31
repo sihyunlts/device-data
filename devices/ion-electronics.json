@@ -1,0 +1,8 @@
+{
+  "brand": "ION ELECTRONICS",
+  "devices": [
+    {"model": "Gravity", "codename": "Gravity", "name": "Gravity", "source": "google-play"},
+    {"model": "Kids", "codename": "Kids", "name": "Kids", "source": "google-play"},
+    {"model": "Orbit", "codename": "Orbit", "name": "Orbit", "source": "google-play"}
+  ]
+}

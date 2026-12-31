@@ -1,0 +1,6 @@
+{
+  "brand": "MTR (MY)",
+  "devices": [
+    {"model": "MT9", "codename": "MT9", "name": "MT9", "source": "google-play"}
+  ]
+}

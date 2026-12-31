@@ -1,0 +1,6 @@
+{
+  "brand": "unioncore",
+  "devices": [
+    {"model": "X8", "codename": "Handheld_printer", "name": "Handheld_printer_EEA", "source": "google-play"}
+  ]
+}

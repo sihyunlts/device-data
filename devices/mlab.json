@@ -1,0 +1,31 @@
+{
+  "brand": "MLAB",
+  "devices": [
+    {"model": "8990", "codename": "8990", "name": "8990", "source": "google-play"},
+    {"model": "9095", "codename": "9095", "name": "9095", "source": "google-play"},
+    {"model": "9096", "codename": "9096", "name": "9096", "source": "google-play"},
+    {"model": "9098", "codename": "9098", "name": "9098", "source": "google-play"},
+    {"model": "9342", "codename": "9342", "name": "9342", "source": "google-play"},
+    {"model": "9343", "codename": "9343", "name": "9343", "source": "google-play"},
+    {"model": "9344", "codename": "9344", "name": "9344", "source": "google-play"},
+    {"model": "9593", "codename": "9593", "name": "9593", "source": "google-play"},
+    {"model": "MB4", "codename": "MB4", "name": "MB4", "source": "google-play"},
+    {"model": "MB4 WIFI", "codename": "MB4_WIFI", "name": "MB4 WIFI", "source": "google-play"},
+    {"model": "MB4_3G", "codename": "MB4_3G", "name": "MB4_3G", "source": "google-play"},
+    {"model": "MB4_3G_PLUS_SE", "codename": "MB4_3G_PLUS_SE", "name": "MB4_3G_PLUS_SE", "source": "google-play"},
+    {"model": "MB5 WIFI", "codename": "MB5_WIFI", "name": "MB5 WIFI", "source": "google-play"},
+    {"model": "MB8715", "codename": "MB8715", "name": "MB8715", "source": "google-play"},
+    {"model": "MB8717", "codename": "MB8717", "name": "MB8717", "source": "google-play"},
+    {"model": "MB8866", "codename": "MB8866", "name": "MB8866", "source": "google-play"},
+    {"model": "MB8992", "codename": "MB8992", "name": "MB8992", "source": "google-play"},
+    {"model": "MLAB 9785 STUDIO COVER PRO 10", "codename": "MLAB9785", "name": "MLAB9785", "source": "google-play"},
+    {"model": "MLAB 9786 STUDIO SUITE PRO 12", "codename": "MLAB9786", "name": "MLAB9786", "source": "google-play"},
+    {"model": "MLAB_GLOWY7", "codename": "MLAB_GLOWY7", "name": "MLAB_GLOWY7", "source": "google-play"},
+    {"model": "MLAB_GLOWY8", "codename": "MLAB_GLOWY8", "name": "MLAB_GLOWY8", "source": "google-play"},
+    {"model": "MLAB_KIDS_PLUS", "codename": "MLAB_KIDS_PLUS", "name": "MLAB_KIDS_PLUS", "source": "google-play"},
+    {"model": "MLAB_TABLET_KID", "codename": "MLAB_TABLET_KID", "name": "MLAB_TABLET_KID", "source": "google-play"},
+    {"model": "MLAB_9339", "codename": "Studio_Phone_10", "name": "Studio_Phone_10", "source": "google-play"},
+    {"model": "MLAB_9617", "codename": "Studio_Sleeve_Pro_10", "name": "Studio_Sleeve_Pro_10", "source": "google-play"},
+    {"model": "MLAB_9618", "codename": "Studio_Suite_Pro_12", "name": "Studio_Suite_Pro_12", "source": "google-play"}
+  ]
+}

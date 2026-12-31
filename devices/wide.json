@@ -1,0 +1,6 @@
+{
+  "brand": "WIDE",
+  "devices": [
+    {"model": "WD_PL", "codename": "WD_PL", "name": "WD_PL", "source": "google-play"}
+  ]
+}

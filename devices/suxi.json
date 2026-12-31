@@ -1,0 +1,9 @@
+{
+  "brand": "SUXI",
+  "devices": [
+    {"model": "SUXI I11", "codename": "SUXI_I11", "name": "SUXI_I11", "source": "google-play"},
+    {"model": "SUXI S700", "codename": "SUXI_S700", "name": "SUXI_S700", "source": "google-play"},
+    {"model": "T700", "codename": "T700", "name": "T700", "source": "google-play"},
+    {"model": "T900", "codename": "T900", "name": "T900", "source": "google-play"}
+  ]
+}

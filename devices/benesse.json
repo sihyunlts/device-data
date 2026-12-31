@@ -1,0 +1,10 @@
+{
+  "brand": "Benesse",
+  "devices": [
+    {"model": "50S904", "codename": "50S904", "name": "50S904", "source": "google-play"},
+    {"model": "TAB-A03-BR", "codename": "TAB-A03-BR", "name": "TAB-A03-BR", "source": "google-play"},
+    {"model": "TAB-A03-BS", "codename": "TAB-A03-BS", "name": "TAB-A03-BS", "source": "google-play"},
+    {"model": "TAB-A05-BD", "codename": "TAB-A05-BD", "name": "TAB-A05-BD", "source": "google-play"},
+    {"model": "TAB-BEG-01", "codename": "beg01", "name": "TAB-BEG-01", "source": "google-play"}
+  ]
+}

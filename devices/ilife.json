@@ -1,0 +1,14 @@
+{
+  "brand": "iLife",
+  "devices": [
+    {"model": "KIDS_TAB_7", "codename": "KIDS_TAB_7", "name": "I-LIFE", "source": "google-play"},
+    {"model": "ITELL K4700", "codename": "ITELL_K4700", "name": "ITELL K4700", "source": "google-play"},
+    {"model": "ITELL_K3102N", "codename": "ITELL_K3102N", "name": "ITELL_K3102N", "source": "google-play"},
+    {"model": "ITELL_K3500N", "codename": "ITELL_K3500N", "name": "ITELL_K3500N", "source": "google-play"},
+    {"model": "ITELL_K3800Q", "codename": "ITELL_K3800Q", "name": "ITELL_K3800Q", "source": "google-play"},
+    {"model": "KIDS-TAB-4", "codename": "KIDS-TAB-4", "name": "KIDS-TAB-4", "source": "google-play"},
+    {"model": "KIDS-TAB-5", "codename": "KIDS-TAB-5", "name": "KIDS-TAB-5", "source": "google-play"},
+    {"model": "KIDS_TAB_6", "codename": "KIDS_TAB_6", "name": "KIDS_TAB_6", "source": "google-play"},
+    {"model": "MISA", "codename": "MISA", "name": "MISA", "source": "google-play"}
+  ]
+}

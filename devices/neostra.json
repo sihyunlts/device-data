@@ -1,0 +1,9 @@
+{
+  "brand": "Neostra",
+  "devices": [
+    {"model": "Neostra-R7", "codename": "Neostra-R7", "name": "Neostra-R7", "source": "google-play"},
+    {"model": "Neostra-R10", "codename": "Neostra-R10", "name": "Neostra-R10", "source": "google-play"},
+    {"model": "Neostra-R10C", "codename": "Neostra-R10C", "name": "Neostra-R10C", "source": "google-play"},
+    {"model": "ViewPad-Kids-7A", "codename": "ViewPad-Kids-7A", "name": "ViewPad 7A", "source": "google-play"}
+  ]
+}

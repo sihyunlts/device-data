@@ -1,0 +1,7 @@
+{
+  "brand": "Smartek",
+  "devices": [
+    {"model": "MR_POTATO_HEAD", "codename": "MR_POTATO_HEAD", "name": "MR_POTATO_HEAD", "source": "google-play"},
+    {"model": "PLAY_DOH", "codename": "PLAY_DOH", "name": "PLAY_DOH", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "Lazer",
+  "devices": [
+    {"model": "MD1005", "codename": "MD1005", "name": "MD1005 Tablet", "source": "google-play"},
+    {"model": "S952", "codename": "MID9526CM", "name": "MID9526CM", "source": "google-play"},
+    {"model": "MW6617", "codename": "MW6617", "name": "MW6617", "source": "google-play"},
+    {"model": "MW-7615P", "codename": "MW-7615P", "name": "MW-7615P", "source": "google-play"},
+    {"model": "MY1306P", "codename": "MY1306P", "name": "MY1306P", "source": "google-play"},
+    {"model": "X4508", "codename": "X4508", "name": "X4508", "source": "google-play"}
+  ]
+}

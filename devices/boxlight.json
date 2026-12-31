@@ -1,0 +1,8 @@
+{
+  "brand": "BOXLIGHT",
+  "devices": [
+    {"model": "Interactive_Intelligent_Panel", "codename": "rk3576_u", "name": "ProColor_P5", "source": "google-play"},
+    {"model": "Interactive_Intelligent_Panel", "codename": "ProColor_P5UC_Plus", "name": "ProColor_P5UC_Plus", "source": "google-play"},
+    {"model": "PC_MODULE", "codename": "oversea_v", "name": "ProColor_PcMod_i5_14_1", "source": "google-play"}
+  ]
+}

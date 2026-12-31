@@ -1,0 +1,6 @@
+{
+  "brand": "OPEN",
+  "devices": [
+    {"model": "OPEN_PRO", "codename": "OPEN_PRO", "name": "OPEN_PRO", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "METZ",
+  "devices": [
+    {"model": "86SG1", "codename": "86SG1", "name": "86SG1", "source": "google-play"},
+    {"model": "V6M", "codename": "V6M", "name": "V6M", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "brand": "Profilo",
+  "devices": [
+    {"model": "PROFILO Smart TV", "codename": "dongnae", "name": "PROFILO Smart TV", "source": "google-play"},
+    {"model": "Profilo Smart TV", "codename": "marina", "name": "Profilo Smart TV", "source": "google-play"},
+    {"model": "2K PA Smart TV", "codename": "mateo", "name": "Smart TV", "source": "google-play"},
+    {"model": "Profilo 2K Android TV", "codename": "martin", "name": "Turkey", "source": "google-play"},
+    {"model": "Profilo 2K Android TV", "codename": "tamachi", "name": "Turkey", "source": "google-play"},
+    {"model": "Profilo 4K Android TV", "codename": "guandu", "name": "Turkey", "source": "google-play"},
+    {"model": "Profilo 4K Android TV", "codename": "yeongdeungpo", "name": "Turkey", "source": "google-play"},
+    {"model": "Profilo Smart TV", "codename": "nagata", "name": "Turkey", "source": "google-play"},
+    {"model": "PROFILO Smart TV", "codename": "sepolia", "name": "Turkey", "source": "google-play"}
+  ]
+}

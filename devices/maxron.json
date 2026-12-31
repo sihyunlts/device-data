@@ -1,0 +1,8 @@
+{
+  "brand": "MAXRON",
+  "devices": [
+    {"model": "MXCORE", "codename": "MXCORE", "name": "MXCORE", "source": "google-play"},
+    {"model": "MXPAD", "codename": "MXPAD", "name": "MXPAD", "source": "google-play"},
+    {"model": "MXULTRA", "codename": "MXULTRA", "name": "MXULTRA", "source": "google-play"}
+  ]
+}

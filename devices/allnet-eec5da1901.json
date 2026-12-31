@@ -1,0 +1,6 @@
+{
+  "brand": "ALLNET",
+  "devices": [
+    {"model": "PrimeTwo", "codename": "PrimeTwo", "name": "PrimeTwo", "source": "google-play"}
+  ]
+}

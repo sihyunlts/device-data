@@ -1,0 +1,6 @@
+{
+  "brand": "QUICK",
+  "devices": [
+    {"model": "U55", "codename": "U55", "name": "U55", "source": "google-play"}
+  ]
+}

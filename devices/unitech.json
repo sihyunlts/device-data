@@ -1,0 +1,28 @@
+{
+  "brand": "Unitech",
+  "devices": [
+    {"model": "EA320", "codename": "EA320", "name": "EA320", "source": "google-play"},
+    {"model": "EA500Plus", "codename": "EA500Plus", "name": "EA500Plus", "source": "google-play"},
+    {"model": "EA510", "codename": "EA510", "name": "EA510", "source": "google-play"},
+    {"model": "EA520", "codename": "EA520", "name": "EA520", "source": "google-play"},
+    {"model": "EA520_US", "codename": "EA520_US", "name": "EA520_US", "source": "google-play"},
+    {"model": "EA530", "codename": "EA530", "name": "EA530", "source": "google-play"},
+    {"model": "EA630", "codename": "EA630", "name": "EA630", "source": "google-play"},
+    {"model": "EA630_Plus", "codename": "EA630_Plus", "name": "EA630_Plus", "source": "google-play"},
+    {"model": "EA630Plus", "codename": "EA630Plus", "name": "EA630Plus", "source": "google-play"},
+    {"model": "EA660", "codename": "EA660", "name": "EA660", "source": "google-play"},
+    {"model": "HT330", "codename": "HT330", "name": "HT330", "source": "google-play"},
+    {"model": "HT730", "codename": "HT730", "name": "HT730", "source": "google-play"},
+    {"model": "HT730P", "codename": "HT730P", "name": "HT730P", "source": "google-play"},
+    {"model": "PA760", "codename": "PA760", "name": "PA760", "source": "google-play"},
+    {"model": "PA760", "codename": "PA760", "name": "PA760_EE", "source": "google-play"},
+    {"model": "PA760", "codename": "PA760", "name": "PA760_FP", "source": "google-play"},
+    {"model": "PA768", "codename": "PA768", "name": "PA768", "source": "google-play"},
+    {"model": "PA768", "codename": "PA768", "name": "PA768e", "source": "google-play"},
+    {"model": "RT112", "codename": "RT112", "name": "RT112", "source": "google-play"},
+    {"model": "TB85", "codename": "TB85", "name": "TB85", "source": "google-play"},
+    {"model": "TB85Plus", "codename": "TB85Plus", "name": "TB85Plus", "source": "google-play"},
+    {"model": "WD200", "codename": "wd200", "name": "WD200", "source": "google-play"},
+    {"model": "WD200P", "codename": "WD200P", "name": "WD200 Plus", "source": "google-play"}
+  ]
+}

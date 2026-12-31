@@ -1,0 +1,6 @@
+{
+  "brand": "Galapad",
+  "devices": [
+    {"model": "GALAPAD_S6", "codename": "GALAPAD_S6", "name": "Galapad S6", "source": "google-play"}
+  ]
+}

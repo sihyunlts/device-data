@@ -1,0 +1,6 @@
+{
+  "brand": "TTfone",
+  "devices": [
+    {"model": "TTfone TT20", "codename": "TTfone_TT20", "name": "TT20_eea", "source": "google-play"}
+  ]
+}

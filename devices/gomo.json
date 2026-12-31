@@ -1,0 +1,9 @@
+{
+  "brand": "GoMo",
+  "devices": [
+    {"model": "S6516L", "codename": "S6516LA", "name": "GoMo N22", "source": "google-play"},
+    {"model": "S6518L", "codename": "S6518LA", "name": "GoMo N22", "source": "google-play"},
+    {"model": "S5506L", "codename": "S5506LA", "name": "N11", "source": "google-play"},
+    {"model": "S6712L", "codename": "S6712LA", "name": "S6712L", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "brand": "SAIET",
+  "devices": [
+    {"model": "STS502", "codename": "STS502", "name": "STS502", "source": "google-play"},
+    {"model": "STS550", "codename": "STS550", "name": "STS550", "source": "google-play"},
+    {"model": "STS570", "codename": "STS570", "name": "STS570", "source": "google-play"},
+    {"model": "STS571", "codename": "STS571", "name": "STS571", "source": "google-play"},
+    {"model": "STS600", "codename": "STS600", "name": "STS600", "source": "google-play"},
+    {"model": "STS601", "codename": "STS601", "name": "STS601", "source": "google-play"},
+    {"model": "STS602", "codename": "STS602", "name": "STS602", "source": "google-play"},
+    {"model": "STS650", "codename": "STS650", "name": "STS650", "source": "google-play"}
+  ]
+}

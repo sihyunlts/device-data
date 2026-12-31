@@ -1,0 +1,7 @@
+{
+  "brand": "CenturyLink",
+  "devices": [
+    {"model": "CTLPlayer", "codename": "ctl_iptv_mrvl", "name": "PureTV", "source": "google-play"},
+    {"model": "S60CLI", "codename": "ctl_iptv_mrvl", "name": "PureTV", "source": "google-play"}
+  ]
+}

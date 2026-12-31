@@ -1,0 +1,17 @@
+{
+  "brand": "Vu Televisions",
+  "devices": [
+    {"model": "VU SMART TV", "codename": "songshan", "name": "43GloLED", "source": "google-play"},
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "43UA", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "50CA", "source": "google-play"},
+    {"model": "VU TV FFM", "codename": "songshan", "name": "50CLED/55CLED/65CLED", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Android TV", "source": "google-play"},
+    {"model": "Smart 2K ATV4", "codename": "hamamatsucho", "name": "fushan_vu", "source": "google-play"},
+    {"model": "VU TV", "codename": "huangshan", "name": "huangshan_emV", "source": "google-play"},
+    {"model": "VU TV FFM", "codename": "wuyishan", "name": "ULED", "source": "google-play"},
+    {"model": "VU 4K", "codename": "lushan", "name": "VU 4K", "source": "google-play"},
+    {"model": "VU 4K Google TV", "codename": "keoneae", "name": "VU 4K Google TV", "source": "google-play"},
+    {"model": "VU TV FFM", "codename": "hengshan", "name": "VU SMART TV", "source": "google-play"},
+    {"model": "HiSmartTV A4", "codename": "xiaoyushan", "name": "xiaoyushan-vu", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "OFD(Display)",
+  "devices": [
+    {"model": "D01", "codename": "D01", "name": "D01", "source": "google-play"},
+    {"model": "HSD01", "codename": "HSD01", "name": "HSD01", "source": "google-play"},
+    {"model": "HSD-215", "codename": "HSD-215", "name": "HSD-215", "source": "google-play"},
+    {"model": "HSD-M03", "codename": "M03", "name": "HSD-M03", "source": "google-play"},
+    {"model": "HSD-M03F", "codename": "M03F", "name": "HSD-M03F", "source": "google-play"}
+  ]
+}

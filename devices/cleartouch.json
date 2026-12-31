@@ -1,0 +1,9 @@
+{
+  "brand": "ClearTouch",
+  "devices": [
+    {"model": "60XX_Nova", "codename": "oversea_v", "name": "CTI_60XXNova_UH50", "source": "google-play"},
+    {"model": "CTI_NEXT_TDED_S10", "codename": "rk3588_t", "name": "CTI_NEXT_TDED_S10", "source": "google-play"},
+    {"model": "CTI_NEXT_TDED_S10", "codename": "rk3588_t", "name": "NEXT_TDED", "source": "google-play"},
+    {"model": "six_zero_XXAplus", "codename": "rk3588_t", "name": "six_zero_XXAplus", "source": "google-play"}
+  ]
+}

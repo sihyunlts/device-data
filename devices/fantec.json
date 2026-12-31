@@ -1,0 +1,7 @@
+{
+  "brand": "Fantec",
+  "devices": [
+    {"model": "M200H", "codename": "M200H", "name": "FANTEC M200H", "source": "google-play"},
+    {"model": "FAN-M300H", "codename": "M300H", "name": "FANTEC M300H", "source": "google-play"}
+  ]
+}

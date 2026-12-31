@@ -1,0 +1,16 @@
+{
+  "brand": "Leeco",
+  "devices": [
+    {"model": "Le X820", "codename": "le_x2", "name": "Le Max2", "source": "google-play"},
+    {"model": "Le X821", "codename": "le_x2", "name": "Le Max2", "source": "google-play"},
+    {"model": "Le X829", "codename": "le_x2_na", "name": "Le Max2", "source": "google-play"},
+    {"model": "LEX725", "codename": "le_zl1", "name": "Le Pro3", "source": "google-play"},
+    {"model": "LEX727", "codename": "le_zl1", "name": "Le Pro3", "source": "google-play"},
+    {"model": "Le X520", "codename": "le_s2", "name": "Le s2", "source": "google-play"},
+    {"model": "Le X522", "codename": "le_s2_na", "name": "Le S3", "source": "google-play"},
+    {"model": "LEX725", "codename": "le_zl1", "name": "LeoPro3", "source": "google-play"},
+    {"model": "LEX725", "codename": "le_zl1", "name": "LePro3", "source": "google-play"},
+    {"model": "LEX727", "codename": "le_zl1", "name": "LePro3", "source": "google-play"},
+    {"model": "X4-55", "codename": "DemeterUHD", "name": "X Serials(X43 Pro, X55, X65)", "source": "google-play"}
+  ]
+}

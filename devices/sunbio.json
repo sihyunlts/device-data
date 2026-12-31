@@ -1,0 +1,6 @@
+{
+  "brand": "Sunbio",
+  "devices": [
+    {"model": "SB-TM700", "codename": "SB-TM700", "name": "SB-TM700", "source": "google-play"}
+  ]
+}

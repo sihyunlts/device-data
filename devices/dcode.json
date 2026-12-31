@@ -1,0 +1,21 @@
+{
+  "brand": "Dcode",
+  "devices": [
+    {"model": "Cygnal Evo 2", "codename": "DS_CL_Evo2", "name": "Cygnal Evo 2", "source": "google-play"},
+    {"model": "DS-CR1", "codename": "Dcode_Cypher", "name": "Cypher", "source": "google-play"},
+    {"model": "DS-CL4", "codename": "DS_CL4", "name": "DS-CL4", "source": "google-play"},
+    {"model": "DS-X1", "codename": "DS-X1", "name": "DS-X1", "source": "google-play"},
+    {"model": "DS-BD1", "codename": "DS_BD1", "name": "DS_BD1", "source": "google-play"},
+    {"model": "DS-BD2", "codename": "DS_BD2", "name": "DS_BD2", "source": "google-play"},
+    {"model": "DS-BD4 Pro", "codename": "DS_BD4_Pro", "name": "DS_BD4_Pro", "source": "google-play"},
+    {"model": "DS-CL1", "codename": "DS_CL1", "name": "DS_CL1", "source": "google-play"},
+    {"model": "DS-CL2 Lite", "codename": "DS_CL2_Lite", "name": "DS_CL2_Lite", "source": "google-play"},
+    {"model": "DS-CL2 Pro", "codename": "DS_CL2_Pro", "name": "DS_CL2_Pro", "source": "google-play"},
+    {"model": "DS-CL4 Lite", "codename": "DS_CL4_Lite", "name": "DS_CL4_Lite", "source": "google-play"},
+    {"model": "DS-CL4 Lite", "codename": "DS_CL4_Lite", "name": "DS_CL4_Lite_C", "source": "google-play"},
+    {"model": "DS-CL4 Pro", "codename": "DS_CL4_Pro", "name": "DS_CL4_Pro", "source": "google-play"},
+    {"model": "Cygnal Evo", "codename": "DS_CL_Evo", "name": "DS_CL_Evo", "source": "google-play"},
+    {"model": "Cygnal Prime", "codename": "DS_CL_Prime", "name": "DS_CL_Prime", "source": "google-play"},
+    {"model": "Cygnal X", "codename": "DS_CL_X", "name": "DS_CL_X", "source": "google-play"}
+  ]
+}

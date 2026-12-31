@@ -1,0 +1,20 @@
+{
+  "brand": "DAMASCO",
+  "devices": [
+    {"model": "4K SMART TV", "codename": "dawu", "name": "DAMASCO", "source": "google-play"},
+    {"model": "SERIE_M_300", "codename": "SERIE_M_300", "name": "DAMASCO MOBILE SERIE M-300 VISION", "source": "google-play"},
+    {"model": "MC200", "codename": "MC200", "name": "MC200", "source": "google-play"},
+    {"model": "MC300", "codename": "MC300", "name": "MC300", "source": "google-play"},
+    {"model": "MC400", "codename": "MC400", "name": "MC400", "source": "google-play"},
+    {"model": "SERIE_M_100", "codename": "SERIE_M_100", "name": "SERIE_M_100", "source": "google-play"},
+    {"model": "SERIE_M_200", "codename": "SERIE_M_200", "name": "SERIE_M_200", "source": "google-play"},
+    {"model": "T8620-6", "codename": "T8620-6", "name": "T8620-6", "source": "google-play"},
+    {"model": "TAB-T101-4", "codename": "TAB-T101-4", "name": "TAB-T101-4", "source": "google-play"},
+    {"model": "TAB-T104-6", "codename": "TAB-T104-6", "name": "TAB-T104-6", "source": "google-play"},
+    {"model": "TAB-T126-8", "codename": "TAB-T126-8", "name": "TAB-T126-8", "source": "google-play"},
+    {"model": "TAB-T537-10", "codename": "TAB-T537-10", "name": "TAB-T537-10", "source": "google-play"},
+    {"model": "TAB-T863-3", "codename": "TAB-T863-3", "name": "TAB-T863-3", "source": "google-play"},
+    {"model": "TAB-TK101-4", "codename": "tk101_4", "name": "tk101_4", "source": "google-play"},
+    {"model": "TK831-3", "codename": "TK831-3", "name": "TK831-3", "source": "google-play"}
+  ]
+}

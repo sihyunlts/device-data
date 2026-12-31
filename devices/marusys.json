@@ -1,0 +1,6 @@
+{
+  "brand": "MARUSYS",
+  "devices": [
+    {"model": "MAU9000D", "codename": "mau9000d", "name": "MAU9000D", "source": "google-play"}
+  ]
+}

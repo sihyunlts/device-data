@@ -1,0 +1,6 @@
+{
+  "brand": "SmartSchool",
+  "devices": [
+    {"model": "H-Series", "codename": "Interactive_Flat_Panel", "name": "Interactive_Flat_Panel", "source": "google-play"}
+  ]
+}

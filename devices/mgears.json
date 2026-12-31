@@ -1,0 +1,7 @@
+{
+  "brand": "Mgears",
+  "devices": [
+    {"model": "Mstick4", "codename": "Mstick4-EEA", "name": "Mstick4", "source": "google-play"},
+    {"model": "Mstick4-EEA", "codename": "Mstick4-EEA", "name": "Mstick4-EEA", "source": "google-play"}
+  ]
+}

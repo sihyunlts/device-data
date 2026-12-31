@@ -1,0 +1,8 @@
+{
+  "brand": "Nexall",
+  "devices": [
+    {"model": "N90", "codename": "N90", "name": "N90_EEA", "source": "google-play"},
+    {"model": "N90", "codename": "N90", "name": "N90_NEU", "source": "google-play"},
+    {"model": "N90", "codename": "N90", "name": "N90_US", "source": "google-play"}
+  ]
+}

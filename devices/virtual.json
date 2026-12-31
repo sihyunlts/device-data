@@ -1,0 +1,7 @@
+{
+  "brand": "Virtual",
+  "devices": [
+    {"model": "Interactive Flat Panel", "codename": "Interactive-Flat-Panel", "name": "Interactive-Flat-Panel", "source": "google-play"},
+    {"model": "Interactive-Flat-Panel", "codename": "Interactive-Touch-Screen", "name": "Interactive-Touch-Screen", "source": "google-play"}
+  ]
+}

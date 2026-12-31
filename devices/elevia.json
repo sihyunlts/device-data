@@ -1,0 +1,6 @@
+{
+  "brand": "ELEVIA",
+  "devices": [
+    {"model": "EL-E110", "codename": "EL-E110", "name": "Elevia E1", "source": "google-play"}
+  ]
+}

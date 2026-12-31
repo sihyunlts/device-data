@@ -1,0 +1,6 @@
+{
+  "brand": "WEONEX",
+  "devices": [
+    {"model": "WX_IFPD01", "codename": "WX_IFPD01", "name": "Interactive Flat Panel", "source": "google-play"}
+  ]
+}

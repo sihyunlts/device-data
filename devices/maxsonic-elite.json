@@ -1,0 +1,7 @@
+{
+  "brand": "Maxsonic Elite",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "stanford", "name": "Maxsonic_elite", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "Maxsonic_elite", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "DIDIK",
+  "devices": [
+    {"model": "DT24Plus", "codename": "DT24Plus", "name": "DT24Plus", "source": "google-play"}
+  ]
+}

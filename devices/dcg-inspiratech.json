@@ -1,0 +1,6 @@
+{
+  "brand": "DCG-INSPIRATECH",
+  "devices": [
+    {"model": "DCG-N10", "codename": "DCG-N10", "name": "DCG-N10", "source": "google-play"}
+  ]
+}

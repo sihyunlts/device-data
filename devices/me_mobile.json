@@ -1,0 +1,6 @@
+{
+  "brand": "Me_Mobile",
+  "devices": [
+    {"model": "Grace 9", "codename": "Grace_9", "name": "Grace 9", "source": "google-play"}
+  ]
+}

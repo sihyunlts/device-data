@@ -1,0 +1,11 @@
+{
+  "brand": "geaneePro",
+  "devices": [
+    {"model": "JT08-X1", "codename": "JT08-X1", "name": "JT08-X1", "source": "google-play"},
+    {"model": "JT10-X", "codename": "JT10-X", "name": "JT10-X", "source": "google-play"},
+    {"model": "JT10-X1", "codename": "JT10-X1", "name": "JT10-X1", "source": "google-play"},
+    {"model": "JT10LTE-X1", "codename": "JT10LTE-X1", "name": "JT10LTE-X1", "source": "google-play"},
+    {"model": "JT10LTE-X1S", "codename": "JT10LTE-X1S", "name": "JT10LTE-X1S", "source": "google-play"},
+    {"model": "JT07-X", "codename": "JT07-X", "name": "JT70-X", "source": "google-play"}
+  ]
+}

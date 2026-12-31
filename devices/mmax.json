@@ -1,0 +1,6 @@
+{
+  "brand": "mMax",
+  "devices": [
+    {"model": "M55", "codename": "M55", "name": "mMax M55", "source": "google-play"}
+  ]
+}

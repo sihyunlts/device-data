@@ -1,0 +1,16 @@
+{
+  "brand": "Prestige",
+  "devices": [
+    {"model": "Prestige 7G", "codename": "Prestige-7G", "name": "7G", "source": "google-play"},
+    {"model": "Elite7Q", "codename": "Elite7Q", "name": "ELITE7Q", "source": "google-play"},
+    {"model": "ELITE8Q", "codename": "ELITE8Q", "name": "ELITE8Q", "source": "google-play"},
+    {"model": "Elite8QS", "codename": "Elite8QS", "name": "ELITE8QS", "source": "google-play"},
+    {"model": "ELITE9Q", "codename": "ELITE9Q", "name": "ELITE9Q", "source": "google-play"},
+    {"model": "Elite10Q", "codename": "Elite10Q", "name": "ELITE10Q", "source": "google-play"},
+    {"model": "PMT5778_4G", "codename": "CF80A5L", "name": "PMT5778_4G", "source": "google-play"},
+    {"model": "PRO7DS", "codename": "PRO7DS", "name": "PRO7DS", "source": "google-play"},
+    {"model": "PRO8D", "codename": "PRO8D", "name": "PRO8D", "source": "google-play"},
+    {"model": "PRO9D", "codename": "PRO9D", "name": "PRO9D", "source": "google-play"},
+    {"model": "PRO10D", "codename": "PRO10D", "name": "PRO10D", "source": "google-play"}
+  ]
+}

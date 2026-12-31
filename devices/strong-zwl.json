@@ -1,0 +1,7 @@
+{
+  "brand": "Strong-ZWL",
+  "devices": [
+    {"model": "SKWHP40A-ZWL", "codename": "HP40A1", "name": "SKWHP40A-ZWL", "source": "google-play"},
+    {"model": "SKWHP44H-ZWL", "codename": "HP44H", "name": "SKWHP44H-ZWL", "source": "google-play"}
+  ]
+}

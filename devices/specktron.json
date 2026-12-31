@@ -1,0 +1,10 @@
+{
+  "brand": "Specktron",
+  "devices": [
+    {"model": "CDX", "codename": "CDX", "name": "CDX", "source": "google-play"},
+    {"model": "UDX_ProLite_series", "codename": "UDX_S2_series", "name": "UDX_ProLite_series", "source": "google-play"},
+    {"model": "UDX_S2_Pro2_series", "codename": "UDX_S2_Pro2", "name": "UDX_S2_Pro2", "source": "google-play"},
+    {"model": "UDX_Pro_series", "codename": "UDX_Pro_series", "name": "UDX_series", "source": "google-play"},
+    {"model": "UDX_series", "codename": "UDX_series", "name": "UDX_Series", "source": "google-play"}
+  ]
+}

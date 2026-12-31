@@ -1,0 +1,7 @@
+{
+  "brand": "Echolink",
+  "devices": [
+    {"model": "Echolink TV", "codename": "shinagawa", "name": "Echolink TV", "source": "google-play"},
+    {"model": "ENOVA STICK", "codename": "IAD", "name": "ENOVA STICK", "source": "google-play"}
+  ]
+}

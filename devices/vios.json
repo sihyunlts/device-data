@@ -1,0 +1,11 @@
+{
+  "brand": "VIOS",
+  "devices": [
+    {"model": "VI65PB1401NA", "codename": "65PB1", "name": "65PB1", "source": "google-play"},
+    {"model": "VI65PB1401NA", "codename": "65PB1", "name": "65PB1_2", "source": "google-play"},
+    {"model": "C9", "codename": "C9", "name": "C9", "source": "google-play"},
+    {"model": "65PA1", "codename": "VI65PA1402NA", "name": "VIOS_series", "source": "google-play"},
+    {"model": "VTAB7", "codename": "VTAB7", "name": "VTAB7", "source": "google-play"},
+    {"model": "VTABX", "codename": "VTABX", "name": "VTABX", "source": "google-play"}
+  ]
+}

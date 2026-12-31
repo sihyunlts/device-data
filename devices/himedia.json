@@ -1,0 +1,7 @@
+{
+  "brand": "HiMedia",
+  "devices": [
+    {"model": "RES102", "codename": "Station", "name": "RES102", "source": "google-play"},
+    {"model": "S500", "codename": "HiBox", "name": "S500", "source": "google-play"}
+  ]
+}

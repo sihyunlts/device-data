@@ -1,0 +1,7 @@
+{
+  "brand": "FancyDay",
+  "devices": [
+    {"model": "C10", "codename": "C10", "name": "C10", "source": "google-play"},
+    {"model": "C10", "codename": "C10", "name": "C10US", "source": "google-play"}
+  ]
+}

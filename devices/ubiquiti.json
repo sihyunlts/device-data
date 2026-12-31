@@ -1,0 +1,11 @@
+{
+  "brand": "Ubiquiti",
+  "devices": [
+    {"model": "USS", "codename": "grizzlies_telefi4wm", "name": "USS", "source": "google-play"},
+    {"model": "UVP", "codename": "capri_ubq_telefi5", "name": "UVP", "source": "google-play"},
+    {"model": "UVP Executive", "codename": "capri_ubq_telefi7", "name": "UVP Executive", "source": "google-play"},
+    {"model": "UVP Pro", "codename": "capri_ubq_telefi5p", "name": "UVP Pro", "source": "google-play"},
+    {"model": "UVP-X", "codename": "grizzlies_telefi4x", "name": "UVP-X", "source": "google-play"},
+    {"model": "UVP-X", "codename": "grizzlies_telefi4xp", "name": "UVP-X", "source": "google-play"}
+  ]
+}

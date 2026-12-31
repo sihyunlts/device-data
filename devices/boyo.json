@@ -1,0 +1,6 @@
+{
+  "brand": "BOYO",
+  "devices": [
+    {"model": "BOYO-MP", "codename": "BYMP", "name": "BYMP", "source": "google-play"}
+  ]
+}

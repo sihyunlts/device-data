@@ -1,0 +1,6 @@
+{
+  "brand": "LoopDL",
+  "devices": [
+    {"model": "LoopPhone", "codename": "LoopPhone", "name": "LoopPhone_EEA", "source": "google-play"}
+  ]
+}

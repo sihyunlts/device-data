@@ -1,0 +1,8 @@
+{
+  "brand": "Rosso",
+  "devices": [
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "ROSSO", "source": "google-play"},
+    {"model": "40D", "codename": "stanford", "name": "Rosso", "source": "google-play"},
+    {"model": "SMART TV", "codename": "jagalchi", "name": "ROSSO", "source": "google-play"}
+  ]
+}

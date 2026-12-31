@@ -1,0 +1,8 @@
+{
+  "brand": "Vise",
+  "devices": [
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "32VRCHG5SP", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"}
+  ]
+}

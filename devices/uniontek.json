@@ -1,0 +1,10 @@
+{
+  "brand": "UnionTek",
+  "devices": [
+    {"model": "S65", "codename": "S65", "name": "S65", "source": "google-play"},
+    {"model": "S65", "codename": "S652", "name": "S65", "source": "google-play"},
+    {"model": "S65L", "codename": "S65L", "name": "S65L", "source": "google-play"},
+    {"model": "S65L", "codename": "S651", "name": "S65L", "source": "google-play"},
+    {"model": "T80", "codename": "T800", "name": "T80", "source": "google-play"}
+  ]
+}

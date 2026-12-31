@@ -1,0 +1,11 @@
+{
+  "brand": "GreenLion",
+  "devices": [
+    {"model": "G-8 PRO", "codename": "G-8_PRO", "name": "G-8_PRO", "source": "google-play"},
+    {"model": "G-10 PRO", "codename": "G-10_PRO", "name": "G-10_PRO", "source": "google-play"},
+    {"model": "G-10 ULTRA", "codename": "G-10_ULTRA", "name": "G-10_ULTRA", "source": "google-play"},
+    {"model": "G-20ULTRA", "codename": "G-20ULTRA", "name": "G-20ULTRA", "source": "google-play"},
+    {"model": "G-30_ULTRA", "codename": "G-30_ULTRA", "name": "G-30_ULTRA", "source": "google-play"},
+    {"model": "Max Tab22", "codename": "G-30_ULTRA", "name": "G-30_ULTRA", "source": "google-play"}
+  ]
+}

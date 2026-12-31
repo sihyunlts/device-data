@@ -1,0 +1,8 @@
+{
+  "brand": "AKUVOX",
+  "devices": [
+    {"model": "Bela_1", "codename": "Bela_1", "name": "Bela_1", "source": "google-play"},
+    {"model": "S567", "codename": "S567", "name": "S567", "source": "google-play"},
+    {"model": "X937", "codename": "X937", "name": "X937", "source": "google-play"}
+  ]
+}

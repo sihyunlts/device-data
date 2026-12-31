@@ -1,0 +1,9 @@
+{
+  "brand": "PHYWE",
+  "devices": [
+    {"model": "12998-99", "codename": "12998-99", "name": "12998-99CobraSMARTlink", "source": "google-play"},
+    {"model": "12998-99", "codename": "12998-99", "name": "12998-99ECobraSMARTlink", "source": "google-play"},
+    {"model": "SMARTlink", "codename": "SMARTlink", "name": "SMARTlink", "source": "google-play"},
+    {"model": "SMARTlink_EEA", "codename": "SMARTlink_EEA", "name": "SMARTlink_EEA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "brand": "VIKUSHA",
+  "devices": [
+    {"model": "V-E5", "codename": "V-E5", "name": "V-E5", "source": "google-play"},
+    {"model": "V-N5", "codename": "V-N5", "name": "V-N5", "source": "google-play"},
+    {"model": "V-Z40", "codename": "V-Z40", "name": "V-Z40", "source": "google-play"},
+    {"model": "V-Z40Pro", "codename": "V-Z40Pro", "name": "V-Z40Pro", "source": "google-play"},
+    {"model": "V-Z70", "codename": "V-Z70", "name": "V-Z70", "source": "google-play"},
+    {"model": "V-Z70Plus", "codename": "V-Z70", "name": "V-Z70", "source": "google-play"},
+    {"model": "V-Z80Plus", "codename": "V-Z80Plus", "name": "V-Z80Plus", "source": "google-play"},
+    {"model": "Pad12pro", "codename": "V_M1", "name": "V_M1", "source": "google-play"},
+    {"model": "V_M1", "codename": "V_M1", "name": "V_M1", "source": "google-play"},
+    {"model": "VZ-30", "codename": "VZ-30", "name": "VZ-30", "source": "google-play"},
+    {"model": "P32 Pro", "codename": "VZ-30Pro", "name": "VZ-30Pro", "source": "google-play"},
+    {"model": "VZ-30", "codename": "VZ-30Pro", "name": "VZ-30Pro", "source": "google-play"},
+    {"model": "VZ-30Pro", "codename": "VZ-30Pro", "name": "VZ-30Pro", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Bigme",
+  "devices": [
+    {"model": "HiBreak", "codename": "Smartphone", "name": "HiBreak", "source": "google-play"},
+    {"model": "HiBreak", "codename": "Smartphone", "name": "HiBreak_EEA", "source": "google-play"},
+    {"model": "HiBreak", "codename": "Smartphone", "name": "HiBreak_RU", "source": "google-play"}
+  ]
+}

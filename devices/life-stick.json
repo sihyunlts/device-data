@@ -1,0 +1,6 @@
+{
+  "brand": "Life Stick",
+  "devices": [
+    {"model": "LifeStick", "codename": "ts201", "name": "LifeStick", "source": "google-play"}
+  ]
+}

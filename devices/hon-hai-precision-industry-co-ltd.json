@@ -1,0 +1,9 @@
+{
+  "brand": "Hon Hai Precision Industry Co., Ltd.",
+  "devices": [
+    {"model": "PocketBook A7", "codename": "EP5A_wifi", "name": "", "source": "google-play"},
+    {"model": "PocketBook A10", "codename": "EP10_wifi", "name": "", "source": "google-play"},
+    {"model": "LIFETAB_S9714", "codename": "S9714", "name": "Germany", "source": "google-play"},
+    {"model": "NABIXD-NV10C", "codename": "XD", "name": "nabi_XD", "source": "google-play"}
+  ]
+}

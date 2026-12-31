@@ -1,0 +1,7 @@
+{
+  "brand": "Hi-online",
+  "devices": [
+    {"model": "Boost Ultra", "codename": "Boost_Ultra", "name": "Boost Ultra", "source": "google-play"},
+    {"model": "HMR5450", "codename": "HMR5450", "name": "HMR5450", "source": "google-play"}
+  ]
+}

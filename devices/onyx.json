@@ -1,0 +1,9 @@
+{
+  "brand": "ONYX",
+  "devices": [
+    {"model": "Model A", "codename": "Model_A", "name": "AKA Model A", "source": "google-play"},
+    {"model": "BOOX", "codename": "BOOX", "name": "BOOX", "source": "google-play"},
+    {"model": "OnyxBoox II", "codename": "OnyxBooxII", "name": "OnyxBooxII", "source": "google-play"},
+    {"model": "QuartzT10-3", "codename": "QuartzT10-3", "name": "QuartzT10-3", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "JCB_Phone",
+  "devices": [
+    {"model": "Tough_Tablet_T10", "codename": "Tough_Tablet_T10", "name": "Tough_Tablet_T10", "source": "google-play"},
+    {"model": "Toughphone E10", "codename": "ToughPhone_E10", "name": "ToughPhone_E10_EEA", "source": "google-play"},
+    {"model": "Toughphone E50", "codename": "Toughphone_E50", "name": "Toughphone_E50_EEA", "source": "google-play"}
+  ]
+}

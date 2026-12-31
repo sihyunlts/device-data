@@ -1,0 +1,6 @@
+{
+  "brand": "CredenceID",
+  "devices": [
+    {"model": "CE1-CID-16-4G-011", "codename": "CredenceECO", "name": "CredenceECO", "source": "google-play"}
+  ]
+}

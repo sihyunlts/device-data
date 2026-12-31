@@ -1,0 +1,21 @@
+{
+  "brand": "LP (TN)",
+  "devices": [
+    {"model": "Lisa Pro", "codename": "Lisa_Pro", "name": "Lisa Pro", "source": "google-play"},
+    {"model": "LP Legend", "codename": "LP_Legend", "name": "LP Legend", "source": "google-play"},
+    {"model": "LP N60", "codename": "LP_N60", "name": "LP_N60", "source": "google-play"},
+    {"model": "LP_Pro1", "codename": "LP_Pro1", "name": "LP_Pro1", "source": "google-play"},
+    {"model": "LP_T70", "codename": "LP_T70", "name": "LP_T70", "source": "google-play"},
+    {"model": "LP_T70_Lite", "codename": "LP_T70_Lite", "name": "LP_T70_Lite", "source": "google-play"},
+    {"model": "N-50", "codename": "LP_N_50", "name": "N-50", "source": "google-play"},
+    {"model": "N-57", "codename": "LP_N_57", "name": "N-57", "source": "google-play"},
+    {"model": "N-57", "codename": "N-57", "name": "N-57", "source": "google-play"},
+    {"model": "N-57", "codename": "N-57-Plus", "name": "N-57+", "source": "google-play"},
+    {"model": "N-60", "codename": "N60", "name": "N-60", "source": "google-play"},
+    {"model": "N-60", "codename": "N-60", "name": "N-60", "source": "google-play"},
+    {"model": "LP_T100", "codename": "T100", "name": "T100", "source": "google-play"},
+    {"model": "T100", "codename": "T100", "name": "T100", "source": "google-play"},
+    {"model": "Vyper PRO", "codename": "Vyper_PRO", "name": "VYPER PRO", "source": "google-play"},
+    {"model": "W55", "codename": "W55", "name": "W55", "source": "google-play"}
+  ]
+}

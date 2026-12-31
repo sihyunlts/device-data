@@ -1,0 +1,17 @@
+{
+  "brand": "DUODUOGO",
+  "devices": [
+    {"model": "10 Plus", "codename": "10_Plus", "name": "10 Plus", "source": "google-play"},
+    {"model": "S7_EEA", "codename": "S7_EEA", "name": "S7_EEA", "source": "google-play"},
+    {"model": "S8", "codename": "S8", "name": "S8", "source": "google-play"},
+    {"model": "S10", "codename": "S10", "name": "S10", "source": "google-play"},
+    {"model": "S10_EEA", "codename": "S10_EEA", "name": "S10_EEA", "source": "google-play"},
+    {"model": "S30", "codename": "S30", "name": "S30", "source": "google-play"},
+    {"model": "Tab_A7", "codename": "Tab_A7", "name": "Tab_A7", "source": "google-play"},
+    {"model": "TAB_A7_US", "codename": "TAB_A7_US", "name": "TAB_A7_US", "source": "google-play"},
+    {"model": "TAB_S2", "codename": "TAB_S2", "name": "TAB_S2", "source": "google-play"},
+    {"model": "TAB_S2_EEA", "codename": "TAB_S2_EEA", "name": "TAB_S2_EEA", "source": "google-play"},
+    {"model": "Tablet-P8_A", "codename": "Tablet-P8_A", "name": "Tablet-P8_A", "source": "google-play"},
+    {"model": "Tablet-P8_EEA", "codename": "Tablet-P8_EEA", "name": "Tablet-P8_EEA", "source": "google-play"}
+  ]
+}

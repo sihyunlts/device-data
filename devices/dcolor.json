@@ -1,0 +1,7 @@
+{
+  "brand": "Dcolor",
+  "devices": [
+    {"model": "Dcolor GD2", "codename": "YHT", "name": "Dcolor", "source": "google-play"},
+    {"model": "GD1 4K", "codename": "YUL", "name": "GD1 4K", "source": "google-play"}
+  ]
+}

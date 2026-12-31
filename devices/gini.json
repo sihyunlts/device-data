@@ -1,0 +1,18 @@
+{
+  "brand": "Gini",
+  "devices": [
+    {"model": "e6", "codename": "e6", "name": "e6_plus", "source": "google-play"},
+    {"model": "e6_plus", "codename": "e6_plus", "name": "e6_plus", "source": "google-play"},
+    {"model": "Gini n9", "codename": "Gini_n9", "name": "Gini n9", "source": "google-play"},
+    {"model": "s5Pro", "codename": "Gini_s5Pro", "name": "Gini s5Pro", "source": "google-play"},
+    {"model": "Gini w7", "codename": "Gini_w7", "name": "Gini w7", "source": "google-play"},
+    {"model": "GINI_Tab_V8", "codename": "GINI_Tab_V8", "name": "GINI_Tab_V8", "source": "google-play"},
+    {"model": "N6", "codename": "N6", "name": "N6", "source": "google-play"},
+    {"model": "n7", "codename": "n7", "name": "n7", "source": "google-play"},
+    {"model": "Gini n8", "codename": "Gini_n8", "name": "n8", "source": "google-play"},
+    {"model": "s4", "codename": "s4", "name": "s4", "source": "google-play"},
+    {"model": "s4_pro", "codename": "s4_pro", "name": "s4_pro", "source": "google-play"},
+    {"model": "w5", "codename": "w5", "name": "w5", "source": "google-play"},
+    {"model": "w6", "codename": "w6", "name": "w6", "source": "google-play"}
+  ]
+}

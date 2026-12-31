@@ -1,0 +1,9 @@
+{
+  "brand": "VOLFEN",
+  "devices": [
+    {"model": "Nexo-TAB-7", "codename": "Nexo-TAB-7", "name": "Nexo TAB 7", "source": "google-play"},
+    {"model": "NEXO TAB 10A", "codename": "NEXO_TAB_10A", "name": "NEXO TAB 10A", "source": "google-play"},
+    {"model": "NEXO TAB 70", "codename": "NEXO-TAB-70", "name": "NEXO-TAB-70", "source": "google-play"},
+    {"model": "NEXO_TAB_10", "codename": "NEXO_TAB_10", "name": "NEXO_TAB_10", "source": "google-play"}
+  ]
+}

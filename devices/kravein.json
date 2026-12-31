@@ -1,0 +1,6 @@
+{
+  "brand": "KRAVEiN",
+  "devices": [
+    {"model": "KR-T01", "codename": "KR-T01", "name": "KR_T01", "source": "google-play"}
+  ]
+}

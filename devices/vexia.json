@@ -1,0 +1,8 @@
+{
+  "brand": "Vexia",
+  "devices": [
+    {"model": "NicatabletV3", "codename": "NicatabletV3", "name": "NicatabletV3", "source": "google-play"},
+    {"model": "Vexia FCS E2 CLM", "codename": "Vexia_FCS_E2_CLM", "name": "Vexia FCS E2 CLM", "source": "google-play"},
+    {"model": "Vexia_TRES_10", "codename": "Vexia_TRES_10", "name": "Vexia_TRES_10", "source": "google-play"}
+  ]
+}

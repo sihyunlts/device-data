@@ -1,0 +1,7 @@
+{
+  "brand": "TG&Co.",
+  "devices": [
+    {"model": "TG-L800S", "codename": "PHX", "name": "TG-L800S", "source": "google-play"},
+    {"model": "TG-L900S", "codename": "JGR", "name": "TG-L900S", "source": "google-play"}
+  ]
+}

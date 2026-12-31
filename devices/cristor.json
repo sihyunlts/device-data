@@ -1,0 +1,9 @@
+{
+  "brand": "Cristor",
+  "devices": [
+    {"model": "Glory Z1", "codename": "Glory_Z1", "name": "Glory_Z1", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"},
+    {"model": "Trendy 1", "codename": "Trendy_1", "name": "Trendy_1", "source": "google-play"},
+    {"model": "Trendy 2", "codename": "Trendy_2", "name": "Trendy_2", "source": "google-play"}
+  ]
+}

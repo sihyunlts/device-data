@@ -1,0 +1,20 @@
+{
+  "brand": "Telpo",
+  "devices": [
+    {"model": "C1", "codename": "C1", "name": "C1", "source": "google-play"},
+    {"model": "C9", "codename": "C9", "name": "C9", "source": "google-play"},
+    {"model": "C9D", "codename": "C9D", "name": "C9D", "source": "google-play"},
+    {"model": "C9H", "codename": "C9H", "name": "C9H", "source": "google-play"},
+    {"model": "L5", "codename": "L5", "name": "L5", "source": "google-play"},
+    {"model": "M1s", "codename": "M1s", "name": "M1", "source": "google-play"},
+    {"model": "M1K", "codename": "M1K", "name": "M1K", "source": "google-play"},
+    {"model": "Mobile POS", "codename": "M1T", "name": "M1T", "source": "google-play"},
+    {"model": "M8 for arm64", "codename": "M8", "name": "M8", "source": "google-play"},
+    {"model": "M10 for arm64", "codename": "M10", "name": "M10", "source": "google-play"},
+    {"model": "Pos terminal", "codename": "M10B", "name": "M10B", "source": "google-play"},
+    {"model": "MX", "codename": "MX", "name": "MX", "source": "google-play"},
+    {"model": "P9_arm64", "codename": "P9", "name": "P9", "source": "google-play"},
+    {"model": "TPS360C", "codename": "TPS360C", "name": "TPS360C", "source": "google-play"},
+    {"model": "UX", "codename": "UX", "name": "UX", "source": "google-play"}
+  ]
+}

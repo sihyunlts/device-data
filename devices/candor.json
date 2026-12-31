@@ -1,0 +1,6 @@
+{
+  "brand": "Candor",
+  "devices": [
+    {"model": "PHS-601", "codename": "phs601", "name": "PHS-601", "source": "google-play"}
+  ]
+}

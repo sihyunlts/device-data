@@ -1,0 +1,11 @@
+{
+  "brand": "Soniq",
+  "devices": [
+    {"model": "4K PA Smart TV", "codename": "pioneer", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "PT0719A", "codename": "PT0719A", "name": "PT0719A", "source": "google-play"},
+    {"model": "PT1019A", "codename": "PT1019A", "name": "PT1019A", "source": "google-play"},
+    {"model": "2K AI Smart TV", "codename": "osaki", "name": "Smart TV", "source": "google-play"},
+    {"model": "2K PA Smart TV", "codename": "mateo", "name": "Smart TV", "source": "google-play"},
+    {"model": "SONIQ Android TV", "codename": "hanyang", "name": "Soniq android TV", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "ONDA TLC",
+  "devices": [
+    {"model": "T7_PRO", "codename": "T7_PRO", "name": "T7 Pro", "source": "google-play"},
+    {"model": "T9S", "codename": "T9S", "name": "T9 S", "source": "google-play"}
+  ]
+}

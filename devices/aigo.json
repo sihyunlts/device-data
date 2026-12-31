@@ -1,0 +1,12 @@
+{
+  "brand": "aigo",
+  "devices": [
+    {"model": "A16", "codename": "A16", "name": "A16", "source": "google-play"},
+    {"model": "A16pro", "codename": "A16pro", "name": "A16pro", "source": "google-play"},
+    {"model": "A18", "codename": "A18", "name": "A18", "source": "google-play"},
+    {"model": "A19", "codename": "A19", "name": "A19", "source": "google-play"},
+    {"model": "AIGO_Pad_13Pro", "codename": "AIGO_Pad_13Pro", "name": "AIGO_Pad_13Pro", "source": "google-play"},
+    {"model": "AIGO_Pad_HY800", "codename": "AIGO_Pad_HY800", "name": "AIGO_Pad_HY800_US", "source": "google-play"},
+    {"model": "AIGO_Pad_Y800", "codename": "AIGO_Pad_Y800", "name": "AIGO_Pad_Y800", "source": "google-play"}
+  ]
+}

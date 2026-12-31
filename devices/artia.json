@@ -1,0 +1,11 @@
+{
+  "brand": "Artia",
+  "devices": [
+    {"model": "SP545C", "codename": "SP545C", "name": "Artia SP545C", "source": "google-play"},
+    {"model": "SP545C", "codename": "SP545C", "name": "SP545C_1", "source": "google-play"},
+    {"model": "SP545C", "codename": "SP545C", "name": "SP545CV", "source": "google-play"},
+    {"model": "SP626W", "codename": "SP626W", "name": "SP626W", "source": "google-play"},
+    {"model": "SP676L", "codename": "SP676L", "name": "SP676L", "source": "google-play"},
+    {"model": "SP676W", "codename": "SP676W", "name": "SP676W", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "brand": "Easymer",
+  "devices": [
+    {"model": "K6m", "codename": "K6m", "name": "K6m", "source": "google-play"},
+    {"model": "K6m", "codename": "K6m", "name": "K6m_EEA", "source": "google-play"},
+    {"model": "K6Pro", "codename": "K6Pro", "name": "K6Pro", "source": "google-play"},
+    {"model": "K6Pro", "codename": "K6Pro", "name": "K6Pro_EEA", "source": "google-play"},
+    {"model": "X6", "codename": "X6", "name": "X6", "source": "google-play"},
+    {"model": "X6", "codename": "X6", "name": "X6_EEA", "source": "google-play"},
+    {"model": "X6Pro", "codename": "X6Pro", "name": "X6Pro", "source": "google-play"},
+    {"model": "X6Pro", "codename": "X6Pro", "name": "X6Pro_EEA", "source": "google-play"},
+    {"model": "X6T", "codename": "X6T", "name": "X6T_E", "source": "google-play"},
+    {"model": "X6T", "codename": "X6T", "name": "X6T_G", "source": "google-play"},
+    {"model": "X6T", "codename": "X6T", "name": "X6T_US", "source": "google-play"},
+    {"model": "X6TPro", "codename": "X6TPro", "name": "X6TPro_E", "source": "google-play"},
+    {"model": "X6TPro", "codename": "X6TPro", "name": "X6TPro_G", "source": "google-play"},
+    {"model": "X6TPro", "codename": "X6TPro", "name": "X6TPro_US", "source": "google-play"}
+  ]
+}

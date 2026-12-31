@@ -1,0 +1,7 @@
+{
+  "brand": "Qisur",
+  "devices": [
+    {"model": "R106", "codename": "R106", "name": "R106", "source": "google-play"},
+    {"model": "X72", "codename": "X72", "name": "X72", "source": "google-play"}
+  ]
+}

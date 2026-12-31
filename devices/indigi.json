@@ -1,0 +1,6 @@
+{
+  "brand": "indigi",
+  "devices": [
+    {"model": "G4i", "codename": "G4i", "name": "G4i", "source": "google-play"}
+  ]
+}

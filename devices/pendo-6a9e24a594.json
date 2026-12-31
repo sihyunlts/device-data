@@ -1,0 +1,7 @@
+{
+  "brand": "Pendo",
+  "devices": [
+    {"model": "PNDP70M7BLK", "codename": "PNDP70M7BLK", "name": "Pendo", "source": "google-play"},
+    {"model": "PNDP70M10BLK", "codename": "PNDP70M10BLK", "name": "PNDP70M10BLK", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "brand": "Diamond",
+  "devices": [
+    {"model": "A1046DRI", "codename": "A1046DRI", "name": "A1046DRI", "source": "google-play"},
+    {"model": "DIB100", "codename": "DIB100", "name": "DIB100", "source": "google-play"},
+    {"model": "DIM100", "codename": "DIM100", "name": "DIM100", "source": "google-play"},
+    {"model": "Luxuary-X", "codename": "Luxuary-X", "name": "Luxuary-X", "source": "google-play"},
+    {"model": "MC32020", "codename": "MC32020", "name": "MC32020", "source": "google-play"},
+    {"model": "MC32020B", "codename": "MC32020B", "name": "MC32020B", "source": "google-play"},
+    {"model": "PSPCL30A0", "codename": "PSPCL30A0", "name": "PSPCL30A0", "source": "google-play"}
+  ]
+}

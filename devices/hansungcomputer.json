@@ -1,0 +1,8 @@
+{
+  "brand": "HANSUNGCOMPUTER",
+  "devices": [
+    {"model": "HSG_Series", "codename": "rk3588_t", "name": "HSC-IFPD", "source": "google-play"},
+    {"model": "HSN_Series", "codename": "rk3588_t", "name": "HSC-IFPD", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Mundo",
+  "devices": [
+    {"model": "MundoGoTV", "codename": "S3001", "name": "Chile", "source": "google-play"}
+  ]
+}

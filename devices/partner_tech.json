@@ -1,0 +1,6 @@
+{
+  "brand": "Partner_Tech",
+  "devices": [
+    {"model": "Sofia5", "codename": "Sofia5", "name": "Sofia5", "source": "google-play"}
+  ]
+}

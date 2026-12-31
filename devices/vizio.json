@@ -1,0 +1,9 @@
+{
+  "brand": "Vizio",
+  "devices": [
+    {"model": "VAP430", "codename": "VAP430", "name": "StreamPlayer", "source": "google-play"},
+    {"model": "VTAB1008", "codename": "VTAB1008", "name": "VTAB1008", "source": "google-play"},
+    {"model": "XR6M10", "codename": "XR6M10", "name": "XR6M10", "source": "google-play"},
+    {"model": "XR6P10", "codename": "XR6P10", "name": "XR6P10", "source": "google-play"}
+  ]
+}

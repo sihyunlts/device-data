@@ -1,0 +1,7 @@
+{
+  "brand": "BAMtelecoms",
+  "devices": [
+    {"model": "N3", "codename": "N3", "name": "N3", "source": "google-play"},
+    {"model": "T3", "codename": "T3", "name": "T3", "source": "google-play"}
+  ]
+}

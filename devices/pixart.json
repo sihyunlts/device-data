@@ -1,0 +1,7 @@
+{
+  "brand": "PIXART",
+  "devices": [
+    {"model": "Pixart_P20", "codename": "Pixart_P20", "name": "Pixart_P20", "source": "google-play"},
+    {"model": "SZ10M68", "codename": "SZ10M68", "name": "SZ10M68", "source": "google-play"}
+  ]
+}

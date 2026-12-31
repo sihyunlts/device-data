@@ -1,0 +1,6 @@
+{
+  "brand": "Daelim_System",
+  "devices": [
+    {"model": "ULTRA_DS11386", "codename": "Daelim_System_RK3588", "name": "Daelim System_IFPD", "source": "google-play"}
+  ]
+}

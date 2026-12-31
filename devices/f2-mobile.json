@@ -1,0 +1,14 @@
+{
+  "brand": "F2 Mobile",
+  "devices": [
+    {"model": "C8Finger", "codename": "C8Finger", "name": "C8Finger", "source": "google-play"},
+    {"model": "F80s_plus", "codename": "F80s_plus", "name": "F2 F80s_plus", "source": "google-play"},
+    {"model": "LT5216", "codename": "LT5216", "name": "F2_LT5216", "source": "google-play"},
+    {"model": "I8_PRO", "codename": "I8_PRO", "name": "I8_PRO", "source": "google-play"},
+    {"model": "i8_ROKR", "codename": "i8_ROKR", "name": "i8_ROKR", "source": "google-play"},
+    {"model": "LT16", "codename": "LT16", "name": "LT16", "source": "google-play"},
+    {"model": "LT18", "codename": "LT18", "name": "LT18", "source": "google-play"},
+    {"model": "Z8PLUS", "codename": "Z8PLUS", "name": "Z8PLUS", "source": "google-play"},
+    {"model": "Z8POCKET", "codename": "Z8POCKET", "name": "Z8POCKET", "source": "google-play"}
+  ]
+}

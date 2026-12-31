@@ -1,0 +1,8 @@
+{
+  "brand": "VIVIVIEW",
+  "devices": [
+    {"model": "V5Pro", "codename": "V5Pro", "name": "V5Pro", "source": "google-play"},
+    {"model": "V8", "codename": "V8", "name": "V8", "source": "google-play"},
+    {"model": "V10", "codename": "V10", "name": "V10", "source": "google-play"}
+  ]
+}

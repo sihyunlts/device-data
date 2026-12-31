@@ -1,0 +1,7 @@
+{
+  "brand": "SELECLINE",
+  "devices": [
+    {"model": "NID_7010", "codename": "MID7526CM", "name": "MID7526CM", "source": "google-play"},
+    {"model": "S952", "codename": "MID_9526CM", "name": "MID_9526CM", "source": "google-play"}
+  ]
+}

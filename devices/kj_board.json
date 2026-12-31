@@ -1,0 +1,6 @@
+{
+  "brand": "KJ_Board",
+  "devices": [
+    {"model": "KJG_Series", "codename": "KJG_IR13", "name": "KJG IR13", "source": "google-play"}
+  ]
+}

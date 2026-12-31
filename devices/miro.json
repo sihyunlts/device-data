@@ -1,0 +1,14 @@
+{
+  "brand": "MIRO",
+  "devices": [
+    {"model": "MIRO A1", "codename": "A1", "name": "A1", "source": "google-play"},
+    {"model": "Miro A67", "codename": "Miro_A67", "name": "Miro A67", "source": "google-play"},
+    {"model": "Miro A67S", "codename": "Miro_A67S", "name": "Miro A67S", "source": "google-play"},
+    {"model": "MIRO C1", "codename": "C1", "name": "MIRO C1", "source": "google-play"},
+    {"model": "Miro C67", "codename": "Miro_C67", "name": "Miro C67", "source": "google-play"},
+    {"model": "Miro C67S", "codename": "Miro_C67S", "name": "Miro C67S", "source": "google-play"},
+    {"model": "Miro C69M Pro", "codename": "Miro_C69M_Pro", "name": "Miro C69M Pro", "source": "google-play"},
+    {"model": "Miro S67", "codename": "Miro_S67", "name": "Miro S67", "source": "google-play"},
+    {"model": "Miro S69 Pro", "codename": "S69_Pro", "name": "Miro S69 Pro", "source": "google-play"}
+  ]
+}

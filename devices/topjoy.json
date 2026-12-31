@@ -1,0 +1,7 @@
+{
+  "brand": "TOPJOY",
+  "devices": [
+    {"model": "PNC450", "codename": "PNC450", "name": "PNC450", "source": "google-play"},
+    {"model": "SC0802", "codename": "SC0802", "name": "SC0802", "source": "google-play"}
+  ]
+}

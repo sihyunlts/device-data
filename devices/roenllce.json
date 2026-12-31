@@ -1,0 +1,7 @@
+{
+  "brand": "Roenllce",
+  "devices": [
+    {"model": "L10", "codename": "L10-T12", "name": "L10-T12", "source": "google-play"},
+    {"model": "L10", "codename": "L10-T12-EEA", "name": "L10-T12-EEA", "source": "google-play"}
+  ]
+}

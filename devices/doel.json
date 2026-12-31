@@ -1,0 +1,6 @@
+{
+  "brand": "DOEL",
+  "devices": [
+    {"model": "TT 7.0", "codename": "TT_7_0", "name": "TT 7.0", "source": "google-play"}
+  ]
+}

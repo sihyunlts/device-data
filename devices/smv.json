@@ -1,0 +1,6 @@
+{
+  "brand": "SMV",
+  "devices": [
+    {"model": "SMV_3588", "codename": "SMV_3588", "name": "SMV_3588", "source": "google-play"}
+  ]
+}

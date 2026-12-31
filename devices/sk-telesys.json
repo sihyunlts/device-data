@@ -1,0 +1,23 @@
+{
+  "brand": "SK Telesys",
+  "devices": [
+    {"model": "SK-S100", "codename": "qsd8250_s1", "name": "", "source": "google-play"},
+    {"model": "SK-S150", "codename": "msm8255_k5", "name": "", "source": "google-play"},
+    {"model": "SK-S170", "codename": "K4", "name": "", "source": "google-play"},
+    {"model": "AN200", "codename": "AN200", "name": "AN200", "source": "google-play"},
+    {"model": "EG668", "codename": "EG668BE", "name": "EG68BE", "source": "google-play"},
+    {"model": "EG978", "codename": "EG978TW", "name": "EG978TW", "source": "google-play"},
+    {"model": "EG980", "codename": "eg980tw", "name": "EG980", "source": "google-play"},
+    {"model": "Fly", "codename": "htt77_ics2", "name": "Fly", "source": "google-play"},
+    {"model": "Ice-Phone Forever", "codename": "z262_wvga_mge", "name": "Ice-Phone Forever", "source": "google-play"},
+    {"model": "icube-830", "codename": "icube-830", "name": "icube-830", "source": "google-play"},
+    {"model": "ITP-E410W", "codename": "willow", "name": "ITP-E410W", "source": "google-play"},
+    {"model": "ITP-R208W", "codename": "rk30sdk", "name": "ITP-R208W", "source": "google-play"},
+    {"model": "S201", "codename": "K2401", "name": "K2401", "source": "google-play"},
+    {"model": "S150", "codename": "msm8255_k5", "name": "S150", "source": "google-play"},
+    {"model": "Clear", "codename": "T720", "name": "T720", "source": "google-play"},
+    {"model": "UTA200", "codename": "htt75_nand_6628_ics", "name": "UTA200", "source": "google-play"},
+    {"model": "WA966", "codename": "u966e_2", "name": "WA966", "source": "google-play"},
+    {"model": "WA978", "codename": "u978e_1", "name": "WA978", "source": "google-play"}
+  ]
+}

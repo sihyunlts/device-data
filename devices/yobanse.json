@@ -1,0 +1,9 @@
+{
+  "brand": "YOBANSE",
+  "devices": [
+    {"model": "T88", "codename": "T88", "name": "T88", "source": "google-play"},
+    {"model": "Y101", "codename": "Y101", "name": "Y101", "source": "google-play"},
+    {"model": "Z-T10", "codename": "Z-T10", "name": "Z-T10", "source": "google-play"},
+    {"model": "Z-TAB10", "codename": "Z-TAB10", "name": "Z-TAB10", "source": "google-play"}
+  ]
+}

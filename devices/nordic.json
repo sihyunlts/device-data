@@ -1,0 +1,7 @@
+{
+  "brand": "Nordic",
+  "devices": [
+    {"model": "Funpad-10", "codename": "Funpad-10", "name": "Funpad-10", "source": "google-play"},
+    {"model": "Funpad_10_W", "codename": "Funpad_10_W", "name": "Funpad_10_W", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "STARSAT",
+  "devices": [
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "StarSat 2K TV", "codename": "dongnae", "name": "StarSat 2K TV", "source": "google-play"},
+    {"model": "StarSat 4K TV", "codename": "sepolia", "name": "United Arab Emirates", "source": "google-play"}
+  ]
+}

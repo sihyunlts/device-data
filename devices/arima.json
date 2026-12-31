@@ -1,0 +1,6 @@
+{
+  "brand": "Arima",
+  "devices": [
+    {"model": "A100", "codename": "A100", "name": "A100", "source": "google-play"}
+  ]
+}

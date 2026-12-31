@@ -1,0 +1,6 @@
+{
+  "brand": "HANASIS",
+  "devices": [
+    {"model": "BLAZE", "codename": "BLAZE", "name": "BLAZE", "source": "google-play"}
+  ]
+}

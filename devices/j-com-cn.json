@@ -1,0 +1,6 @@
+{
+  "brand": "J-COM (cn)",
+  "devices": [
+    {"model": "SC40", "codename": "SC40", "name": "SC40", "source": "google-play"}
+  ]
+}

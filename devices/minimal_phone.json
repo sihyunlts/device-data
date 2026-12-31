@@ -1,0 +1,6 @@
+{
+  "brand": "Minimal_Phone",
+  "devices": [
+    {"model": "MP01", "codename": "MP01", "name": "MP01", "source": "google-play"}
+  ]
+}

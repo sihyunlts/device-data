@@ -1,0 +1,16 @@
+{
+  "brand": "Huion",
+  "devices": [
+    {"model": "X50", "codename": "Huion_Note_E", "name": "Huion_Note_E_EEA", "source": "google-play"},
+    {"model": "X50", "codename": "Huion_Note_E", "name": "Huion_Note_E_ROW", "source": "google-play"},
+    {"model": "X50", "codename": "Huion_Note_E", "name": "Huion_Note_E_US", "source": "google-play"},
+    {"model": "KP1202", "codename": "Kamvas_Pad_12", "name": "Kamvas Pad 12", "source": "google-play"},
+    {"model": "AT13", "codename": "KamvasSlate10", "name": "KamvasSlate10", "source": "google-play"},
+    {"model": "KamvasSlate10", "codename": "KamvasSlate10", "name": "KamvasSlate10", "source": "google-play"},
+    {"model": "KamvasSlate10_EEA", "codename": "KamvasSlate10_EEA", "name": "KamvasSlate10_EEA", "source": "google-play"},
+    {"model": "Kamvas Slate 11", "codename": "KT1101", "name": "KT1101", "source": "google-play"},
+    {"model": "Kamvas Slate 11", "codename": "KT1101", "name": "KT1101_EEA", "source": "google-play"},
+    {"model": "Kamvas Slate 13", "codename": "KT1201", "name": "KT1201", "source": "google-play"},
+    {"model": "Kamvas Slate 13", "codename": "KT1201", "name": "KT1201_EEA", "source": "google-play"}
+  ]
+}

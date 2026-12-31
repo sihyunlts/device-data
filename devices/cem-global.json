@@ -1,0 +1,8 @@
+{
+  "brand": "CEM Global",
+  "devices": [
+    {"model": "CE10412-26", "codename": "CE10412-26", "name": "Continental", "source": "google-play"},
+    {"model": "CE10402-16", "codename": "CE10402-16", "name": "Continential", "source": "google-play"},
+    {"model": "HS29779-18", "codename": "HS29779-18", "name": "HS29779-18", "source": "google-play"}
+  ]
+}

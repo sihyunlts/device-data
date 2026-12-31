@@ -1,0 +1,6 @@
+{
+  "brand": "LTC(LR)",
+  "devices": [
+    {"model": "LTC1066", "codename": "LTC1066", "name": "LTC1066", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "XForge",
+  "devices": [
+    {"model": "XForge 01", "codename": "XForge01", "name": "XForge 01", "source": "google-play"}
+  ]
+}

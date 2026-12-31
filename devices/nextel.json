@@ -1,0 +1,8 @@
+{
+  "brand": "Nextel",
+  "devices": [
+    {"model": "Nextel V.35", "codename": "up11_vsn_h1_single", "name": "V.35", "source": "google-play"},
+    {"model": "NII Nextel", "codename": "H26-VSN", "name": "V.45", "source": "google-play"},
+    {"model": "V.45", "codename": "H26-VSN", "name": "V.45", "source": "google-play"}
+  ]
+}

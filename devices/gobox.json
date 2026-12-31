@@ -1,0 +1,6 @@
+{
+  "brand": "Gobox",
+  "devices": [
+    {"model": "T2", "codename": "T2", "name": "T2", "source": "google-play"}
+  ]
+}

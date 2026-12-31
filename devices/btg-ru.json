@@ -1,0 +1,6 @@
+{
+  "brand": "BTG(RU)",
+  "devices": [
+    {"model": "BTG Phone X1", "codename": "BTG_X1", "name": "BTG-PH-001", "source": "google-play"}
+  ]
+}

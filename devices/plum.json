@@ -1,0 +1,13 @@
+{
+  "brand": "Plum",
+  "devices": [
+    {"model": "Z621", "codename": "Z621", "name": "Phantom3", "source": "google-play"},
+    {"model": "Z518", "codename": "Z518", "name": "Z518", "source": "google-play"},
+    {"model": "Z519", "codename": "Z519", "name": "Z519", "source": "google-play"},
+    {"model": "Z555", "codename": "Z555", "name": "Z555", "source": "google-play"},
+    {"model": "Z570", "codename": "Z570", "name": "Z570", "source": "google-play"},
+    {"model": "Z621", "codename": "Z621", "name": "Z621", "source": "google-play"},
+    {"model": "PLUM Z711", "codename": "Z711", "name": "Z711", "source": "google-play"},
+    {"model": "PLUM Z712", "codename": "Z712", "name": "Z712", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "brand": "BOTECH",
+  "devices": [
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "jagalchi", "name": "BOTECH", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "BOTECH", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "BOTECH", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "BOTECH", "source": "google-play"},
+    {"model": "WZONE", "codename": "HND", "name": "WZONE", "source": "google-play"}
+  ]
+}

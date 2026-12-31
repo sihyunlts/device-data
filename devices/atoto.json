@@ -1,0 +1,6 @@
+{
+  "brand": "ATOTO",
+  "devices": [
+    {"model": "X10", "codename": "Multifunctional_Tablet", "name": "X10", "source": "google-play"}
+  ]
+}

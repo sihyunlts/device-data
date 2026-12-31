@@ -1,0 +1,6 @@
+{
+  "brand": "Surtab",
+  "devices": [
+    {"model": "SURTAB_74G", "codename": "SURTAB_74G", "name": "SURTAB", "source": "google-play"}
+  ]
+}

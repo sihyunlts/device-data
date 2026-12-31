@@ -1,0 +1,32 @@
+{
+  "brand": "HUIHUANG",
+  "devices": [
+    {"model": "C90", "codename": "C90", "name": "C90", "source": "google-play"},
+    {"model": "C90", "codename": "C90", "name": "C90_EEA", "source": "google-play"},
+    {"model": "C90", "codename": "C90", "name": "C90_US", "source": "google-play"},
+    {"model": "C3017", "codename": "C3017", "name": "C3017_EEA", "source": "google-play"},
+    {"model": "C3017", "codename": "C3017", "name": "C3017_ROW", "source": "google-play"},
+    {"model": "C3017", "codename": "C3017", "name": "C3017_US", "source": "google-play"},
+    {"model": "E10_A", "codename": "E10_A", "name": "E10_A", "source": "google-play"},
+    {"model": "E10_A", "codename": "E10_A", "name": "E10_A_EEA", "source": "google-play"},
+    {"model": "E10_A", "codename": "E10_A", "name": "E10_A_US", "source": "google-play"},
+    {"model": "M10", "codename": "M10", "name": "M10_EU", "source": "google-play"},
+    {"model": "M10", "codename": "M10", "name": "M10_ROW", "source": "google-play"},
+    {"model": "M11", "codename": "M11", "name": "M11", "source": "google-play"},
+    {"model": "M11", "codename": "M11", "name": "M11_EEA", "source": "google-play"},
+    {"model": "M11", "codename": "M11", "name": "M11_US", "source": "google-play"},
+    {"model": "S90Pro", "codename": "S90Pro", "name": "S90Pro_EEA", "source": "google-play"},
+    {"model": "S90Pro", "codename": "S90Pro", "name": "S90Pro_ROW", "source": "google-play"},
+    {"model": "S90Pro", "codename": "S90Pro", "name": "S90Pro_US", "source": "google-play"},
+    {"model": "T3L2", "codename": "T3L2", "name": "T3L2", "source": "google-play"},
+    {"model": "T3L2", "codename": "T3L2", "name": "T3L2_EEA", "source": "google-play"},
+    {"model": "TabT10", "codename": "TabT10", "name": "TabT10", "source": "google-play"},
+    {"model": "TabT10", "codename": "TabT10", "name": "TabT10_EEA", "source": "google-play"},
+    {"model": "TabT10", "codename": "TabT10", "name": "TabT10_US", "source": "google-play"},
+    {"model": "X10S", "codename": "X10S", "name": "X10S", "source": "google-play"},
+    {"model": "X11", "codename": "X10S", "name": "X10S", "source": "google-play"},
+    {"model": "X11", "codename": "X11", "name": "X11_US", "source": "google-play"},
+    {"model": "XC70_US", "codename": "XC70_US", "name": "XC70_US", "source": "google-play"},
+    {"model": "XC90_US", "codename": "XC90_US", "name": "XC90_US", "source": "google-play"}
+  ]
+}

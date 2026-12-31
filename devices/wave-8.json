@@ -1,0 +1,10 @@
+{
+  "brand": "Wave 8",
+  "devices": [
+    {"model": "WV10Q", "codename": "Wave_8_10", "name": "Wave_8_10", "source": "google-play"},
+    {"model": "WAVETEC-S025", "codename": "WAVETEC-S025", "name": "WAVETEC-S025", "source": "google-play"},
+    {"model": "WV7P", "codename": "Wave_8_7", "name": "WV7P", "source": "google-play"},
+    {"model": "WV8O", "codename": "WV8O", "name": "WV8O", "source": "google-play"},
+    {"model": "WV8TV", "codename": "WV8TV", "name": "WV8TV", "source": "google-play"}
+  ]
+}

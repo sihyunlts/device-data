@@ -1,0 +1,16 @@
+{
+  "brand": "BNCF",
+  "devices": [
+    {"model": "BPad", "codename": "BPad", "name": "BPad", "source": "google-play"},
+    {"model": "BPad X1", "codename": "BPad_X1", "name": "BPad X1", "source": "google-play"},
+    {"model": "BPad_", "codename": "BPad_", "name": "BPad_", "source": "google-play"},
+    {"model": "BPad_10_4G", "codename": "BPad_10_4G", "name": "BPad_10_4G", "source": "google-play"},
+    {"model": "BPad_10_SE", "codename": "BPad_10_SE", "name": "BPad_10_SE", "source": "google-play"},
+    {"model": "BPad 13", "codename": "BPad_13", "name": "BPad_13", "source": "google-play"},
+    {"model": "BPad_GT", "codename": "BPad_GT", "name": "BPad_GT", "source": "google-play"},
+    {"model": "BPad_Mini_Ultra", "codename": "BPad_Mini_Ultra", "name": "BPad_Mini_Ultra", "source": "google-play"},
+    {"model": "BPad T1", "codename": "BPad_T1", "name": "BPad_T1", "source": "google-play"},
+    {"model": "BPad T11", "codename": "BPad_T11", "name": "BPad_T11", "source": "google-play"},
+    {"model": "CinePad_13", "codename": "CinePad_13", "name": "CinePad_13", "source": "google-play"}
+  ]
+}

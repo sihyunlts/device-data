@@ -1,0 +1,6 @@
+{
+  "brand": "RDP(in)",
+  "devices": [
+    {"model": "TP802", "codename": "TP802", "name": "TP802", "source": "google-play"}
+  ]
+}

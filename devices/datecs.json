@@ -1,0 +1,7 @@
+{
+  "brand": "Datecs",
+  "devices": [
+    {"model": "BlueCash-05", "codename": "BlueCash-05", "name": "BlueCash-05", "source": "google-play"},
+    {"model": "BlueCash_05S", "codename": "BlueCash_05S", "name": "BlueCash_05S", "source": "google-play"}
+  ]
+}

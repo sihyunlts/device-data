@@ -1,0 +1,6 @@
+{
+  "brand": "AYN",
+  "devices": [
+    {"model": "Odin3", "codename": "Odin3", "name": "Odin3", "source": "google-play"}
+  ]
+}

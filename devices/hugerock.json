@@ -1,0 +1,12 @@
+{
+  "brand": "HUGEROCK",
+  "devices": [
+    {"model": "E101", "codename": "E101", "name": "E101_EEA", "source": "google-play"},
+    {"model": "H8", "codename": "H8", "name": "H8", "source": "google-play"},
+    {"model": "H81", "codename": "H81-M50", "name": "H81", "source": "google-play"},
+    {"model": "H-Smart", "codename": "H61-5G-M60", "name": "H-Smart-H61", "source": "google-play"},
+    {"model": "T-Smart", "codename": "H81-4G-M45", "name": "T-Smart", "source": "google-play"},
+    {"model": "T-Smart", "codename": "H72-5G-M60", "name": "T-Smart-H72", "source": "google-play"},
+    {"model": "T-Smart", "codename": "H72-4G-M50", "name": "T-Smart-H72-4G", "source": "google-play"}
+  ]
+}

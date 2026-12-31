@@ -1,0 +1,8 @@
+{
+  "brand": "FCC Movil",
+  "devices": [
+    {"model": "GK738_3G", "codename": "GK738_3G", "name": "GK738_3G", "source": "google-play"},
+    {"model": "GK788", "codename": "GK788", "name": "GK788", "source": "google-play"},
+    {"model": "GK879", "codename": "GK879", "name": "GK879", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "brand": "ASTECH",
+  "devices": [
+    {"model": "Astech NEO", "codename": "Astech_NEO", "name": "Astech NEO", "source": "google-play"},
+    {"model": "Astech S7", "codename": "Astech_S7", "name": "Astech S7", "source": "google-play"},
+    {"model": "Astech S7 pro", "codename": "Astech_S7_pro", "name": "Astech S7 pro", "source": "google-play"},
+    {"model": "Astech IRIS", "codename": "Astech_IRIS", "name": "Astech_IRIS", "source": "google-play"},
+    {"model": "ASTECH_IRIS_60", "codename": "ASTECH_IRIS_60", "name": "ASTECH_IRIS_60", "source": "google-play"},
+    {"model": "Astech S8", "codename": "Astech_S8", "name": "Astech_S8", "source": "google-play"},
+    {"model": "Astech S9", "codename": "Astech_S9", "name": "Astech_S9", "source": "google-play"},
+    {"model": "ASTECH_S21", "codename": "ASTECH_S21", "name": "ASTECH_S21", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R3G", "codename": "R3_GTV", "name": "R3_GTV", "source": "google-play"},
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"},
+    {"model": "R10G", "codename": "R10G", "name": "R10G", "source": "google-play"},
+    {"model": "ASTECH FHD Android TV", "codename": "tamachi", "name": "Senegal", "source": "google-play"},
+    {"model": "ASTECH UHD Android TV", "codename": "yeongdeungpo", "name": "Senegal", "source": "google-play"},
+    {"model": "ASTECH Google TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "ASTECH Google TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"}
+  ]
+}

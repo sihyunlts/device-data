@@ -1,0 +1,8 @@
+{
+  "brand": "vatenick",
+  "devices": [
+    {"model": "M03", "codename": "M03", "name": "M03", "source": "google-play"},
+    {"model": "v7", "codename": "v7", "name": "v7", "source": "google-play"},
+    {"model": "v7-EEA", "codename": "v7-EEA", "name": "v7-EEA", "source": "google-play"}
+  ]
+}

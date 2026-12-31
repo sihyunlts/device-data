@@ -1,0 +1,7 @@
+{
+  "brand": "JLC ELECTRONICS",
+  "devices": [
+    {"model": "JLC 4K GOOGLE TV", "codename": "sepolia", "name": "Colombia", "source": "google-play"},
+    {"model": "JLC 2K GOOGLE TV", "codename": "dongnae", "name": "JLC 2K GOOGLE TV", "source": "google-play"}
+  ]
+}

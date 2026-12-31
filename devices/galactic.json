@@ -1,0 +1,7 @@
+{
+  "brand": "Galactic",
+  "devices": [
+    {"model": "ETAB_M7043G", "codename": "ETAB_M7043G", "name": "ETAB_M7043G", "source": "google-play"},
+    {"model": "Galactic_Astro", "codename": "Galactic_Astro", "name": "Galactic_Astro", "source": "google-play"}
+  ]
+}

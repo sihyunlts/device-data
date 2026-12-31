@@ -1,0 +1,6 @@
+{
+  "brand": "NETOGY",
+  "devices": [
+    {"model": "NOVA", "codename": "YXU", "name": "NOVA", "source": "google-play"}
+  ]
+}

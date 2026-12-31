@@ -1,0 +1,10 @@
+{
+  "brand": "Geecoo",
+  "devices": [
+    {"model": "G1", "codename": "G1", "name": "G1", "source": "google-play"},
+    {"model": "G1_3g", "codename": "G1_3g", "name": "G1_3g", "source": "google-play"},
+    {"model": "G2", "codename": "G2", "name": "G2", "source": "google-play"},
+    {"model": "G3", "codename": "G3", "name": "G3", "source": "google-play"},
+    {"model": "G4", "codename": "G4", "name": "G4", "source": "google-play"}
+  ]
+}

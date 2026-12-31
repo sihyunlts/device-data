@@ -1,0 +1,15 @@
+{
+  "brand": "Everis",
+  "devices": [
+    {"model": "E0109", "codename": "E0109", "name": "E0109", "source": "google-play"},
+    {"model": "E0111", "codename": "E0111", "name": "E0111", "source": "google-play"},
+    {"model": "E0112", "codename": "E0112", "name": "E0112", "source": "google-play"},
+    {"model": "E0113", "codename": "E0113", "name": "E0113", "source": "google-play"},
+    {"model": "E0114", "codename": "E0114", "name": "E0114", "source": "google-play"},
+    {"model": "E0115", "codename": "E0115", "name": "E0115", "source": "google-play"},
+    {"model": "E0116", "codename": "E0116", "name": "E0116", "source": "google-play"},
+    {"model": "E0117", "codename": "E0117", "name": "E0117", "source": "google-play"},
+    {"model": "E0118", "codename": "E0118", "name": "E0118", "source": "google-play"},
+    {"model": "E0120", "codename": "E0120", "name": "E0120", "source": "google-play"}
+  ]
+}

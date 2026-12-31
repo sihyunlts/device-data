@@ -1,0 +1,7 @@
+{
+  "brand": "Pitney Bowes",
+  "devices": [
+    {"model": "CSD-ELINK2", "codename": "ELINK2", "name": "Pitney Bowes C-Series", "source": "google-play"},
+    {"model": "CSD-TXT2", "codename": "TitanX2", "name": "SendPro C Series", "source": "google-play"}
+  ]
+}

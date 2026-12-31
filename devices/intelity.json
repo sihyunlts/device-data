@@ -1,0 +1,6 @@
+{
+  "brand": "INTELITY",
+  "devices": [
+    {"model": "IN101", "codename": "IN101", "name": "IN101", "source": "google-play"}
+  ]
+}

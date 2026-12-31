@@ -1,0 +1,7 @@
+{
+  "brand": "Konchris",
+  "devices": [
+    {"model": "Konchris 2K Android TV", "codename": "lasalle", "name": "Konchris 2K Android", "source": "google-play"},
+    {"model": "Konchris 4K Android TV", "codename": "kenton", "name": "Konchris 4K Android TV", "source": "google-play"}
+  ]
+}

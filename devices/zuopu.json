@@ -1,0 +1,12 @@
+{
+  "brand": "ZUOPU",
+  "devices": [
+    {"model": "JH101", "codename": "JH101", "name": "JH101", "source": "google-play"},
+    {"model": "JH103", "codename": "JH103", "name": "JH103", "source": "google-play"},
+    {"model": "JH105", "codename": "JH105", "name": "JH105", "source": "google-play"},
+    {"model": "ZER A10", "codename": "JH105", "name": "JH105", "source": "google-play"},
+    {"model": "JH786", "codename": "JH786", "name": "JH786", "source": "google-play"},
+    {"model": "JH863", "codename": "JH863", "name": "JH863", "source": "google-play"},
+    {"model": "M2a103", "codename": "M2a103", "name": "M2a103", "source": "google-play"}
+  ]
+}

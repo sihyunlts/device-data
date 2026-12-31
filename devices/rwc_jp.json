@@ -1,0 +1,6 @@
+{
+  "brand": "RWC_JP",
+  "devices": [
+    {"model": "HNPD01", "codename": "HNPD01", "name": "HNPD01", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Power Green",
+  "devices": [
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "POWER GREEN", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "POWER_GREEN", "source": "google-play"}
+  ]
+}

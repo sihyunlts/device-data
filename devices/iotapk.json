@@ -1,0 +1,9 @@
+{
+  "brand": "iotapk",
+  "devices": [
+    {"model": "BLK-L09", "codename": "BLK-L09", "name": "BLK-L09", "source": "google-play"},
+    {"model": "BLK-L09", "codename": "BLK-L09", "name": "HONOR CHOICE T10", "source": "google-play"},
+    {"model": "GAS-L09", "codename": "GAS-L09", "name": "HONOR CHOICE T20", "source": "google-play"},
+    {"model": "BLK-L03", "codename": "BLK-L03", "name": "T10", "source": "google-play"}
+  ]
+}

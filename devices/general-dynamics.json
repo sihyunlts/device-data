@@ -1,0 +1,7 @@
+{
+  "brand": "General Dynamics",
+  "devices": [
+    {"model": "GD Tough Mobile", "codename": "granite", "name": "GD Tough Mobile", "source": "google-play"},
+    {"model": "GD Tough Mobile", "codename": "granite", "name": "GD Tough mobile", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Togocel",
+  "devices": [
+    {"model": "S63", "codename": "S63", "name": "S63", "source": "google-play"},
+    {"model": "Togocel EGO plus", "codename": "Togocel_EGO_plus", "name": "Togocel EGO plus", "source": "google-play"},
+    {"model": "Togocel_F1_Max_4G", "codename": "Togocel_F1_Max_4G", "name": "Togocel_F1_Max_4G", "source": "google-play"}
+  ]
+}

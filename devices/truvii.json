@@ -1,0 +1,9 @@
+{
+  "brand": "truvii",
+  "devices": [
+    {"model": "Truvii2KAndroidTV", "codename": "bruno", "name": "Truvii", "source": "google-play"},
+    {"model": "Truvii4KAndroidTV", "codename": "shilin", "name": "Truvii", "source": "google-play"},
+    {"model": "Truvii 2K Android TV", "codename": "sugamo", "name": "Truvii", "source": "google-play"},
+    {"model": "Truvii 4K Android TV", "codename": "seocho", "name": "Truvii", "source": "google-play"}
+  ]
+}

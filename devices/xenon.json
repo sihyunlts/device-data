@@ -1,0 +1,9 @@
+{
+  "brand": "XENON",
+  "devices": [
+    {"model": "XENON ANDROID TV", "codename": "marina", "name": "PHILIPPINES", "source": "google-play"},
+    {"model": "XENON TV G4K", "codename": "sepolia", "name": "Philippines", "source": "google-play"},
+    {"model": "XENON  TV  G2K", "codename": "dongnae", "name": "XENON  TV  G2K", "source": "google-play"},
+    {"model": "XENON ANDROID TV", "codename": "nagata", "name": "XENON ANDROID TV", "source": "google-play"}
+  ]
+}

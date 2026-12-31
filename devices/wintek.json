@@ -1,0 +1,6 @@
+{
+  "brand": "WINTEK",
+  "devices": [
+    {"model": "W405", "codename": "W405", "name": "W405", "source": "google-play"}
+  ]
+}

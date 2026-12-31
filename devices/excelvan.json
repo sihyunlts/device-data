@@ -1,0 +1,7 @@
+{
+  "brand": "Excelvan",
+  "devices": [
+    {"model": "M07R7_EEA", "codename": "SMY_M07R7", "name": "SMY-M07R7", "source": "google-play"},
+    {"model": "M07R7", "codename": "SMY_M07R7", "name": "SMY_M07R7", "source": "google-play"}
+  ]
+}

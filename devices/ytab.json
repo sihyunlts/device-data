@@ -1,0 +1,6 @@
+{
+  "brand": "Ytab",
+  "devices": [
+    {"model": "Pad 2", "codename": "Pad2", "name": "Pad2", "source": "google-play"}
+  ]
+}

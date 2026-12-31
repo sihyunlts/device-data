@@ -1,0 +1,9 @@
+{
+  "brand": "LVILLE",
+  "devices": [
+    {"model": "TP1005", "codename": "TP1005", "name": "TP1005", "source": "google-play"},
+    {"model": "TP1005", "codename": "TP1005_EEA", "name": "TP1005_EEA", "source": "google-play"},
+    {"model": "TPC1013", "codename": "TPC1013", "name": "TPC1013", "source": "google-play"},
+    {"model": "TPC1013_EEA", "codename": "TPC1013_EEA", "name": "TPC1013_EEA", "source": "google-play"}
+  ]
+}

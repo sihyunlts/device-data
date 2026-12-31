@@ -1,0 +1,6 @@
+{
+  "brand": "Marshall",
+  "devices": [
+    {"model": "London", "codename": "KB-1501", "name": "London", "source": "google-play"}
+  ]
+}

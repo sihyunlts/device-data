@@ -1,0 +1,7 @@
+{
+  "brand": "CMCC",
+  "devices": [
+    {"model": "M811", "codename": "m811", "name": "M811", "source": "google-play"},
+    {"model": "M811", "codename": "m811hk", "name": "M811", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Volkano",
+  "devices": [
+    {"model": "VK_5400_BK", "codename": "VK_5400_BK", "name": "Cosmic", "source": "google-play"},
+    {"model": "VK74012BLV2", "codename": "VK74012BLV2", "name": "VK74012BLV2", "source": "google-play"},
+    {"model": "VK_740_12", "codename": "VK_740_12", "name": "VK_740_12", "source": "google-play"}
+  ]
+}

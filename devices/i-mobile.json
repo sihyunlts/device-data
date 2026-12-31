@@ -1,0 +1,15 @@
+{
+  "brand": "i-Mobile",
+  "devices": [
+    {"model": "A956", "codename": "A956", "name": "A956", "source": "google-play"},
+    {"model": "A958", "codename": "A958", "name": "A958", "source": "google-play"},
+    {"model": "HP-01A", "codename": "HP-01A", "name": "HP-01A", "source": "google-play"},
+    {"model": "i-mobile M1703", "codename": "M1703", "name": "i-note WiFi 1.1", "source": "google-play"},
+    {"model": "i-STYLE 713", "codename": "i-STYLE_713", "name": "i-STYLE 713", "source": "google-play"},
+    {"model": "i-mobile i-STYLE 812 4G", "codename": "i_style_812_4G", "name": "i-STYLE 812 4G", "source": "google-play"},
+    {"model": "iM319", "codename": "iM319", "name": "iM319", "source": "google-play"},
+    {"model": "i-mobile IQ II", "codename": "imobileiq2_sprout", "name": "IQ II", "source": "google-play"},
+    {"model": "IQX KEN", "codename": "IQX_KEN", "name": "IQX KEN", "source": "google-play"},
+    {"model": "i-mobile Y1", "codename": "Y1", "name": "Y1", "source": "google-play"}
+  ]
+}

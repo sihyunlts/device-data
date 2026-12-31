@@ -1,0 +1,7 @@
+{
+  "brand": "OKING",
+  "devices": [
+    {"model": "OK17ProMax4G", "codename": "OK17ProMax4G", "name": "OK17ProMax4G", "source": "google-play"},
+    {"model": "OK17ProMax4G", "codename": "OK17ProMax4G", "name": "OKS26Ultra-4G", "source": "google-play"}
+  ]
+}

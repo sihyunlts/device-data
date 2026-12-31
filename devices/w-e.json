@@ -1,0 +1,7 @@
+{
+  "brand": "W.e.",
+  "devices": [
+    {"model": "WETAB700DG", "codename": "WETAB700DG", "name": "WETAB700DG", "source": "google-play"},
+    {"model": "WeTab1004B", "codename": "WeTab1004B", "name": "WeTab1004B", "source": "google-play"}
+  ]
+}

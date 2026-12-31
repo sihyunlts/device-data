@@ -1,0 +1,10 @@
+{
+  "brand": "Bluedot",
+  "devices": [
+    {"model": "BNT-700K", "codename": "BNT-700K", "name": "BNT-700K", "source": "google-play"},
+    {"model": "BNT-801W", "codename": "BNT_801W", "name": "BNT-801W", "source": "google-play"},
+    {"model": "BNT-802", "codename": "BNT-802", "name": "BNT-802", "source": "google-play"},
+    {"model": "BNT-1013", "codename": "BNT-1013", "name": "BNT-1013", "source": "google-play"},
+    {"model": "BNT-1012", "codename": "BNT_1012W", "name": "BNT_1012W", "source": "google-play"}
+  ]
+}

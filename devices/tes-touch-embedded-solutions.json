@@ -1,0 +1,8 @@
+{
+  "brand": "TES (Touch Embedded Solutions)",
+  "devices": [
+    {"model": "igs-series", "codename": "igs-series", "name": "igs-series", "source": "google-play"},
+    {"model": "igs-series-gen2", "codename": "igs-series-gen2", "name": "igs-series-gen2", "source": "google-play"},
+    {"model": "TBX_200", "codename": "TBX_200", "name": "TBX_200", "source": "google-play"}
+  ]
+}

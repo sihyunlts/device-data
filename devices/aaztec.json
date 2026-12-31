@@ -1,0 +1,6 @@
+{
+  "brand": "Aaztec",
+  "devices": [
+    {"model": "Aaztec-IFP-Series", "codename": "mensa_an64", "name": "THAZ-65/75/86/98/110 PD", "source": "google-play"}
+  ]
+}

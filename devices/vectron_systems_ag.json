@@ -1,0 +1,6 @@
+{
+  "brand": "Vectron_Systems_AG",
+  "devices": [
+    {"model": "Vectron_K8", "codename": "Vectron_K8", "name": "Vectron_K8", "source": "google-play"}
+  ]
+}

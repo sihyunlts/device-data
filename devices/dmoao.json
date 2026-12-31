@@ -1,0 +1,31 @@
+{
+  "brand": "DMOAO",
+  "devices": [
+    {"model": "D2_EEA", "codename": "D2_EEA", "name": "D2_EEA", "source": "google-play"},
+    {"model": "D2_US", "codename": "D2_US", "name": "D2_US", "source": "google-play"},
+    {"model": "D3_C", "codename": "D3_C", "name": "D3_C", "source": "google-play"},
+    {"model": "D3_E", "codename": "D3_E", "name": "D3_E", "source": "google-play"},
+    {"model": "D3_EEA", "codename": "D3_EEA", "name": "D3_EEA", "source": "google-play"},
+    {"model": "D3_EU", "codename": "D3_EU", "name": "D3_EU", "source": "google-play"},
+    {"model": "D3_U", "codename": "D3_U", "name": "D3_U", "source": "google-play"},
+    {"model": "D3_US", "codename": "D3_US", "name": "D3_US", "source": "google-play"},
+    {"model": "D3_V_EEA", "codename": "D3_V_EEA", "name": "D3_V_EEA", "source": "google-play"},
+    {"model": "D3_V_US", "codename": "D3_V_US", "name": "D3_V_US", "source": "google-play"},
+    {"model": "D5-EEA", "codename": "D5-EEA", "name": "D5-EEA", "source": "google-play"},
+    {"model": "D5-EU", "codename": "D5-EU", "name": "D5-EU", "source": "google-play"},
+    {"model": "D5-T-EEA", "codename": "D5-T-EEA", "name": "D5-T-EEA", "source": "google-play"},
+    {"model": "Z19", "codename": "D5-T-EEA", "name": "D5-T-EEA", "source": "google-play"},
+    {"model": "D5-T-US", "codename": "D5-T-US", "name": "D5-T-US", "source": "google-play"},
+    {"model": "D5-US", "codename": "D5-US", "name": "D5-US", "source": "google-play"},
+    {"model": "D5_EEA", "codename": "D5_EEA", "name": "D5_EEA", "source": "google-play"},
+    {"model": "D5_US", "codename": "D5_US", "name": "D5_US", "source": "google-play"},
+    {"model": "D6_EEA", "codename": "D6_EEA", "name": "D6_EEA", "source": "google-play"},
+    {"model": "D6_US", "codename": "D6_US", "name": "D6_US", "source": "google-play"},
+    {"model": "D7_EEA", "codename": "D7_EEA", "name": "D7_EEA", "source": "google-play"},
+    {"model": "D7_U", "codename": "D7_U", "name": "D7_U", "source": "google-play"},
+    {"model": "D7_US", "codename": "D7_US", "name": "D7_US", "source": "google-play"},
+    {"model": "D11_EEA", "codename": "D11_EEA", "name": "D11_EEA", "source": "google-play"},
+    {"model": "DMOAO_D2_EEA", "codename": "DMOAO_D2_EEA", "name": "DMOAO_D2_EEA", "source": "google-play"},
+    {"model": "DMOAO_D2_US", "codename": "DMOAO_D2_US", "name": "DMOAO_D2_US", "source": "google-play"}
+  ]
+}

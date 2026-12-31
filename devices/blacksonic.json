@@ -1,0 +1,10 @@
+{
+  "brand": "Blacksonic",
+  "devices": [
+    {"model": "BS7", "codename": "BS7", "name": "BS7", "source": "google-play"},
+    {"model": "BS7-3G", "codename": "BS7-3G", "name": "BS7-3G", "source": "google-play"},
+    {"model": "BS7-BUTTERFLY", "codename": "BS7-BUTTERFLY", "name": "BS7-BUTTERFLY", "source": "google-play"},
+    {"model": "BS7-KIDS", "codename": "BS7-KIDS", "name": "BS7-KIDS", "source": "google-play"},
+    {"model": "BS9", "codename": "BS9", "name": "BS9", "source": "google-play"}
+  ]
+}

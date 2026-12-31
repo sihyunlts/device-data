@@ -1,0 +1,7 @@
+{
+  "brand": "I-Scream",
+  "devices": [
+    {"model": "ET1012T", "codename": "ET1012T", "name": "E1012T", "source": "google-play"},
+    {"model": "HL106", "codename": "HL106", "name": "i-Screamedu", "source": "google-play"}
+  ]
+}

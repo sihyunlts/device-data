@@ -1,0 +1,6 @@
+{
+  "brand": "Maxpac",
+  "devices": [
+    {"model": "Parrot_3G", "codename": "Parrot_3G", "name": "Parrot_3G", "source": "google-play"}
+  ]
+}

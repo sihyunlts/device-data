@@ -1,0 +1,9 @@
+{
+  "brand": "Realix",
+  "devices": [
+    {"model": "RxIS02", "codename": "RxIS02", "name": "RxIS02", "source": "google-play"},
+    {"model": "RxIS201", "codename": "RxIS201", "name": "RxIS201", "source": "google-play"},
+    {"model": "RxIS202", "codename": "RxIS202", "name": "RxIS202", "source": "google-play"},
+    {"model": "RxIS203", "codename": "RxIS203", "name": "RxIS203", "source": "google-play"}
+  ]
+}

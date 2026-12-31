@@ -1,0 +1,7 @@
+{
+  "brand": "Time2",
+  "devices": [
+    {"model": "TP860B", "codename": "TP860P", "name": "TIME2", "source": "google-play"},
+    {"model": "TP1060J", "codename": "TP1060J", "name": "TIME2", "source": "google-play"}
+  ]
+}

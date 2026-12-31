@@ -1,0 +1,16 @@
+{
+  "brand": "Easerush",
+  "devices": [
+    {"model": "P12", "codename": "P7C-E", "name": "P7C-E", "source": "google-play"},
+    {"model": "P12 Pro", "codename": "P7S-E", "name": "P7S-E", "source": "google-play"},
+    {"model": "P13 Pro", "codename": "P8-E", "name": "P8-E", "source": "google-play"},
+    {"model": "P12 Plus", "codename": "P9T-E", "name": "P9T-E", "source": "google-play"},
+    {"model": "P12 Power", "codename": "P9T-E", "name": "P9T-E", "source": "google-play"},
+    {"model": "P10 Pro", "codename": "T5-E", "name": "P10 Pro", "source": "google-play"},
+    {"model": "P11", "codename": "T2-E", "name": "P11", "source": "google-play"},
+    {"model": "P11 Pro", "codename": "T4-E", "name": "P11 Pro", "source": "google-play"},
+    {"model": "P13", "codename": "P8C-E", "name": "P13", "source": "google-play"},
+    {"model": "P10 Kid", "codename": "RK5Kid-E", "name": "RK5Kid-E", "source": "google-play"},
+    {"model": "P10", "codename": "RK5S-E", "name": "RK5S-E", "source": "google-play"}
+  ]
+}

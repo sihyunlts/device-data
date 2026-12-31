@@ -1,0 +1,25 @@
+{
+  "brand": "Telefunken",
+  "devices": [
+    {"model": "TE1", "codename": "TE1", "name": "Enjoy TE1", "source": "google-play"},
+    {"model": "TEL-73GIQA", "codename": "TEL-73GIQA", "name": "TEL-73GIQA", "source": "google-play"},
+    {"model": "TEL-73GIQA11", "codename": "TEL-73GIQA11", "name": "TEL-73GIQA11", "source": "google-play"},
+    {"model": "TEL-74GIQA", "codename": "TEL-74GIQA", "name": "TEL-74GIQA", "source": "google-play"},
+    {"model": "TEL-1013GIQA", "codename": "TEL-1013GIQA", "name": "TEL-1013GIQA", "source": "google-play"},
+    {"model": "TEL-1014GIQ", "codename": "TEL-1014GIQ", "name": "TEL-1014GIQ", "source": "google-play"},
+    {"model": "TEL-1014GIQA", "codename": "TEL-1014GIQA", "name": "TEL-1014GIQA", "source": "google-play"},
+    {"model": "Telefunken 2K SmartTV", "codename": "alameda", "name": "Telefunken 2K SmartTV", "source": "google-play"},
+    {"model": "TELEFUNKEN 2K TV", "codename": "beomil", "name": "TELEFUNKEN 2K TV", "source": "google-play"},
+    {"model": "TELEFUNKEN 4K TV", "codename": "eleonas", "name": "TELEFUNKEN 4K TV", "source": "google-play"},
+    {"model": "TELEFUNKEN 4K TV", "codename": "katehaki", "name": "TELEFUNKEN 4K TV", "source": "google-play"},
+    {"model": "Telefunken 4K TV", "codename": "sapporo", "name": "Telefunken 4K TV", "source": "google-play"},
+    {"model": "TELEFUNKEN 4K TV FF", "codename": "eleonas", "name": "TELEFUNKEN 4K TV FF", "source": "google-play"},
+    {"model": "TELEFUNKEN SMART TV", "codename": "SW4H", "name": "TELEFUNKEN SMART TV", "source": "google-play"},
+    {"model": "TelefunkenTV", "codename": "shibuya", "name": "TelefunkenTV", "source": "google-play"},
+    {"model": "TF5X", "codename": "TF5X", "name": "TF5X", "source": "google-play"},
+    {"model": "TF6", "codename": "TF6", "name": "TF6", "source": "google-play"},
+    {"model": "TF501_EC", "codename": "TF501_EC", "name": "TF501_EC", "source": "google-play"},
+    {"model": "TF600", "codename": "TF600", "name": "TF600", "source": "google-play"},
+    {"model": "VP73_Telefunken", "codename": "Telefunken", "name": "VP73_Telefunken", "source": "google-play"}
+  ]
+}

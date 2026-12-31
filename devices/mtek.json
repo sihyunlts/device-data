@@ -1,0 +1,11 @@
+{
+  "brand": "Mtek",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "MTEK", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "MTEK", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "MTEK", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "MTEK", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "lavender", "name": "MTEK", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "MTEK", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "brand": "Schok",
+  "devices": [
+    {"model": "freedom turbo", "codename": "SFT5216", "name": "freedom turbo", "source": "google-play"},
+    {"model": "freedom turbo XL", "codename": "freedom_turbo_XL", "name": "freedom turbo XL", "source": "google-play"},
+    {"model": "FreedomTurboXL", "codename": "SFT57216", "name": "FreedomTurboXL", "source": "google-play"},
+    {"model": "SM7216", "codename": "SM7216", "name": "mini_SM7216", "source": "google-play"},
+    {"model": "SM7216H", "codename": "SM7216H", "name": "SCHOK", "source": "google-play"},
+    {"model": "Schok Volt SV55U", "codename": "SV55U216", "name": "Schok Volt SV55U", "source": "google-play"},
+    {"model": "Schok Volt SV69S", "codename": "SV69S", "name": "Schok Volt SV69S", "source": "google-play"},
+    {"model": "Schok Volt SV10Q", "codename": "SV10Q", "name": "SV10Q", "source": "google-play"},
+    {"model": "Schok Volt SV67Q", "codename": "SV67Q", "name": "SV67Q", "source": "google-play"},
+    {"model": "Schok Volt SV55", "codename": "SV55216", "name": "SV55216", "source": "google-play"},
+    {"model": "Schok Volt SV55", "codename": "SV55216", "name": "SV55216A", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "KAKTIN",
+  "devices": [
+    {"model": "D08", "codename": "D08", "name": "D08", "source": "google-play"},
+    {"model": "D9", "codename": "D9", "name": "D9", "source": "google-play"},
+    {"model": "SM1", "codename": "SM1", "name": "SM1", "source": "google-play"}
+  ]
+}

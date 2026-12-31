@@ -1,0 +1,16 @@
+{
+  "brand": "beafon",
+  "devices": [
+    {"model": "Class_C250", "codename": "Class_C250", "name": "Class_C250", "source": "google-play"},
+    {"model": "M5", "codename": "M5", "name": "M5", "source": "google-play"},
+    {"model": "M6", "codename": "M6", "name": "M6", "source": "google-play"},
+    {"model": "M6s", "codename": "M6s", "name": "M6s", "source": "google-play"},
+    {"model": "M7", "codename": "M7", "name": "M7", "source": "google-play"},
+    {"model": "M7 Lite", "codename": "M7_Lite", "name": "M7 Lite", "source": "google-play"},
+    {"model": "M8", "codename": "beafon_M8", "name": "M8", "source": "google-play"},
+    {"model": "MX1", "codename": "MX1", "name": "MX1", "source": "google-play"},
+    {"model": "TL20", "codename": "TL20", "name": "TL20", "source": "google-play"},
+    {"model": "TW10", "codename": "TW10_EEA", "name": "TW10", "source": "google-play"},
+    {"model": "TW20", "codename": "TW20_EEA", "name": "TW20_EEA", "source": "google-play"}
+  ]
+}

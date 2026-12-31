@@ -1,0 +1,7 @@
+{
+  "brand": "Pulsaris",
+  "devices": [
+    {"model": "Fresh", "codename": "Fresh", "name": "Fresh", "source": "google-play"},
+    {"model": "Pluma", "codename": "Pluma", "name": "Pluma", "source": "google-play"}
+  ]
+}

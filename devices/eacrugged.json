@@ -1,0 +1,9 @@
+{
+  "brand": "EACRUGGED",
+  "devices": [
+    {"model": "EP500", "codename": "EP500", "name": "EP500", "source": "google-play"},
+    {"model": "RG80", "codename": "RG80", "name": "RG80", "source": "google-play"},
+    {"model": "Serenity-B8", "codename": "Serenity-B8", "name": "Serenity-B8", "source": "google-play"},
+    {"model": "Wolf10R", "codename": "Wolf10R", "name": "Wolf10R", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "brand": "EcoStar",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "ECOSTAR", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "ECOSTAR", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "khardi", "name": "ECOSTAR", "source": "google-play"},
+    {"model": "40D", "codename": "stanford", "name": "ECOSTAR", "source": "google-play"},
+    {"model": "43F", "codename": "zhongshan", "name": "ECOSTAR", "source": "google-play"},
+    {"model": "ECOSTAR SMART TV", "codename": "SW4H", "name": "ECOSTAR SMART TV", "source": "google-play"},
+    {"model": "EcostarTV", "codename": "shibuya", "name": "EcostarTV", "source": "google-play"}
+  ]
+}

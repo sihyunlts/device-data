@@ -1,0 +1,8 @@
+{
+  "brand": "SSA-Digital",
+  "devices": [
+    {"model": "MID736-737", "codename": "MID736-737", "name": "MID736-737", "source": "google-play"},
+    {"model": "MID-1015T", "codename": "MID-1015T", "name": "MID-1015T", "source": "google-play"},
+    {"model": "MID-1016T", "codename": "MID-1016T", "name": "MID-1016T", "source": "google-play"}
+  ]
+}

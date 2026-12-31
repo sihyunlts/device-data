@@ -1,0 +1,27 @@
+{
+  "brand": "URAO",
+  "devices": [
+    {"model": "A10Max", "codename": "A10Max", "name": "A10Max", "source": "google-play"},
+    {"model": "A10Max", "codename": "A10Max", "name": "A10Max_EEA", "source": "google-play"},
+    {"model": "C109", "codename": "C109", "name": "C109-2", "source": "google-play"},
+    {"model": "C109", "codename": "C109", "name": "C109-2_EEA", "source": "google-play"},
+    {"model": "C109", "codename": "C109", "name": "C109-3", "source": "google-play"},
+    {"model": "G140L", "codename": "G140L", "name": "G140L", "source": "google-play"},
+    {"model": "G140L", "codename": "G140L", "name": "G140L_EEA", "source": "google-play"},
+    {"model": "G142L", "codename": "G142L", "name": "G142L_EEA", "source": "google-play"},
+    {"model": "G143A", "codename": "G143A", "name": "G143A", "source": "google-play"},
+    {"model": "G143A", "codename": "G143A", "name": "G143A_EEA", "source": "google-play"},
+    {"model": "G143L", "codename": "G143L", "name": "G143L", "source": "google-play"},
+    {"model": "G143L", "codename": "G143L", "name": "G143L_EEA", "source": "google-play"},
+    {"model": "X107", "codename": "X107", "name": "X107", "source": "google-play"},
+    {"model": "X107", "codename": "X107", "name": "X107_EEA", "source": "google-play"},
+    {"model": "X108", "codename": "X108", "name": "X108", "source": "google-play"},
+    {"model": "X108", "codename": "X108", "name": "X108_EEA", "source": "google-play"},
+    {"model": "X108K", "codename": "X108K", "name": "X108K_EEA", "source": "google-play"},
+    {"model": "X108K", "codename": "X108K", "name": "X108K_G", "source": "google-play"},
+    {"model": "X108K", "codename": "X108K", "name": "X108K_US", "source": "google-play"},
+    {"model": "X109K", "codename": "X109K", "name": "X109K_EEA", "source": "google-play"},
+    {"model": "X109K", "codename": "X109K", "name": "X109K_G", "source": "google-play"},
+    {"model": "X109K", "codename": "X109K", "name": "X109K_US", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "brand": "NASCO",
+  "devices": [
+    {"model": "NASCO_Allure_Plus", "codename": "NASCO_Allure_Plus", "name": "Allure_Plus", "source": "google-play"},
+    {"model": "CANDY2", "codename": "CANDY2", "name": "CANDY2", "source": "google-play"},
+    {"model": "Hero", "codename": "NAS-510", "name": "Hero", "source": "google-play"},
+    {"model": "Magic", "codename": "Magic", "name": "Magic", "source": "google-play"},
+    {"model": "Magic-s", "codename": "NAS-503", "name": "Magic-s", "source": "google-play"},
+    {"model": "MARS7", "codename": "MARS7", "name": "MARS7", "source": "google-play"},
+    {"model": "Power Plus", "codename": "Power_Plus", "name": "Power Plus", "source": "google-play"},
+    {"model": "Power Plus Pro", "codename": "PowerPlusPro", "name": "Power Plus Pro", "source": "google-play"},
+    {"model": "SNAP", "codename": "SNAP", "name": "SNAP", "source": "google-play"},
+    {"model": "SNAP_PRO", "codename": "SNAP_PRO", "name": "SNAP PRO", "source": "google-play"},
+    {"model": "TANGO10", "codename": "TANGO10", "name": "TANGO10", "source": "google-play"},
+    {"model": "Warrior", "codename": "NAS-400", "name": "Warrior", "source": "google-play"}
+  ]
+}

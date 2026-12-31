@@ -1,0 +1,9 @@
+{
+  "brand": "Sprint",
+  "devices": [
+    {"model": "AQT82", "codename": "NKSA_AQT82", "name": "AQT82", "source": "google-play"},
+    {"model": "AQT100", "codename": "NKJ_AQT100", "name": "AQT100", "source": "google-play"},
+    {"model": "2PYB2", "codename": "htc_acawhl", "name": "HTC Bolt", "source": "google-play"},
+    {"model": "AQT80", "codename": "NKS_AQT80", "name": "Slate 8 Tablet", "source": "google-play"}
+  ]
+}

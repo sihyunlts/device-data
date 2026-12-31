@@ -1,0 +1,7 @@
+{
+  "brand": "STboard",
+  "devices": [
+    {"model": "HJ_M2", "codename": "HJ_M2", "name": "HJ_M2", "source": "google-play"},
+    {"model": "HJ_TD", "codename": "HJ_TD", "name": "HJ_TD", "source": "google-play"}
+  ]
+}

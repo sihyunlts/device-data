@@ -1,0 +1,6 @@
+{
+  "brand": "Yokis",
+  "devices": [
+    {"model": "WS107", "codename": "WS107", "name": "WS107_eea", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "brand": "Wintouch",
+  "devices": [
+    {"model": "A20", "codename": "A20", "name": "A20", "source": "google-play"},
+    {"model": "A20K", "codename": "A20", "name": "A20", "source": "google-play"},
+    {"model": "A50", "codename": "A50", "name": "A50", "source": "google-play"},
+    {"model": "A60", "codename": "A60_EEA", "name": "A60_EEA", "source": "google-play"},
+    {"model": "A80", "codename": "A80", "name": "A80", "source": "google-play"},
+    {"model": "A80PRO", "codename": "A80PRO", "name": "A80PRO", "source": "google-play"},
+    {"model": "K19", "codename": "K19", "name": "K19", "source": "google-play"},
+    {"model": "K72P", "codename": "K72P", "name": "K72P", "source": "google-play"},
+    {"model": "K705A", "codename": "K705A", "name": "K705A", "source": "google-play"},
+    {"model": "K705A_EEA", "codename": "K705A_EEA", "name": "K705A_EEA", "source": "google-play"},
+    {"model": "Q705", "codename": "Q705", "name": "Q705", "source": "google-play"},
+    {"model": "K702", "codename": "WINTOUCH_K702", "name": "WINTOUCH_K702", "source": "google-play"}
+  ]
+}

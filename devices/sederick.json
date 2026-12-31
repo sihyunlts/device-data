@@ -1,0 +1,6 @@
+{
+  "brand": "Sederick",
+  "devices": [
+    {"model": "KT101", "codename": "KT101", "name": "KT101", "source": "google-play"}
+  ]
+}

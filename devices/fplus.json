@@ -1,0 +1,10 @@
+{
+  "brand": "fplus",
+  "devices": [
+    {"model": "H166", "codename": "H166", "name": "H166", "source": "google-play"},
+    {"model": "LifeTabPlus", "codename": "lifetabplus", "name": "Life Tab Plus", "source": "google-play"},
+    {"model": "P670", "codename": "P670", "name": "P670", "source": "google-play"},
+    {"model": "SA70", "codename": "SA70", "name": "SA70", "source": "google-play"},
+    {"model": "SP65_66440", "codename": "SP65_66440", "name": "SP65_66440", "source": "google-play"}
+  ]
+}

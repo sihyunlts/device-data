@@ -1,0 +1,17 @@
+{
+  "brand": "Daiwa",
+  "devices": [
+    {"model": "2K DATV", "codename": "capitolhill", "name": "2K DATV", "source": "google-play"},
+    {"model": "Daiwa 2K Google TV", "codename": "capitolhill", "name": "2K DATV", "source": "google-play"},
+    {"model": "4K DATV", "codename": "keoneae", "name": "4K DATV", "source": "google-play"},
+    {"model": "Daiwa 4K Google TV", "codename": "keoneae", "name": "4K DATV", "source": "google-play"},
+    {"model": "4K DATV-Z", "codename": "keoneae", "name": "4K DATV-Z", "source": "google-play"},
+    {"model": "Daiwa 4K Google TV-Z", "codename": "keoneae", "name": "4K DATV-Z", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "DAIWA", "source": "google-play"},
+    {"model": "4K DVB SMART TV", "codename": "hongkong", "name": "DAIWA", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "DAIWA", "source": "google-play"},
+    {"model": "DAIWA 2K SMART TV", "codename": "mountbaker", "name": "DAIWA", "source": "google-play"},
+    {"model": "DAIWA SMART TV", "codename": "elliniko", "name": "DAIWA", "source": "google-play"},
+    {"model": "DAIWA SMART TV", "codename": "jagalchi", "name": "DAIWA", "source": "google-play"}
+  ]
+}

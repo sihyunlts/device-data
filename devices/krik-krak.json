@@ -1,0 +1,6 @@
+{
+  "brand": "Krik Krak",
+  "devices": [
+    {"model": "Freedom", "codename": "Freedom", "name": "Freedom", "source": "google-play"}
+  ]
+}

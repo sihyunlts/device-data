@@ -1,0 +1,7 @@
+{
+  "brand": "Hatch",
+  "devices": [
+    {"model": "Hatch_101S", "codename": "101S", "name": "101S", "source": "google-play"},
+    {"model": "Hatch_103S", "codename": "Hatch_103S", "name": "Hatch_103S", "source": "google-play"}
+  ]
+}

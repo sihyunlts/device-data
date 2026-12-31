@@ -1,0 +1,7 @@
+{
+  "brand": "NAXA",
+  "devices": [
+    {"model": "NID-7011", "codename": "NID-7011", "name": "NID-7011", "source": "google-play"},
+    {"model": "NID_7010", "codename": "NID_7010", "name": "NID_7010", "source": "google-play"}
+  ]
+}

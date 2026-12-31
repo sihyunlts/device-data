@@ -1,0 +1,16 @@
+{
+  "brand": "NobleSkiodo",
+  "devices": [
+    {"model": "2K NSTV", "codename": "umeda", "name": "2K NSTV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "32VRCHG5SP", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "43UDVRCHG7H", "source": "google-play"},
+    {"model": "Noble Skiodo TV", "codename": "beomil", "name": "Noble Skiodo TV", "source": "google-play"},
+    {"model": "Noble Skiodo TV", "codename": "eleonas", "name": "Noble Skiodo TV", "source": "google-play"},
+    {"model": "Noble Skiodo TV FF", "codename": "eleonas", "name": "Noble Skiodo TV FF", "source": "google-play"},
+    {"model": "NS 2K SmartTV", "codename": "sunnyvale", "name": "NS 2K SmartTV", "source": "google-play"},
+    {"model": "NSTV", "codename": "SW6H", "name": "NSTV", "source": "google-play"},
+    {"model": "NSTV FF", "codename": "SW6H", "name": "NSTV FF", "source": "google-play"},
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"}
+  ]
+}

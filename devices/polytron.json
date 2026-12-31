@@ -1,0 +1,26 @@
+{
+  "brand": "Polytron",
+  "devices": [
+    {"model": "POLYTRON2K", "codename": "hayward", "name": "2K", "source": "google-play"},
+    {"model": "4K PA Smart TV", "codename": "pioneer", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "P500", "codename": "P500", "name": "P500", "source": "google-play"},
+    {"model": "P551S", "codename": "P551S", "name": "P551S", "source": "google-play"},
+    {"model": "PDB-F2", "codename": "PDB_F2", "name": "PDB-F2", "source": "google-play"},
+    {"model": "POLYTRON4K", "codename": "songshan", "name": "PLD43UG5959/PLD43BUG5959/PLD50UG5959/PLD50BUG5959/PLD55UG5959/", "source": "google-play"},
+    {"model": "POLYTRON2K", "codename": "hirano", "name": "POLYTRON2K", "source": "google-play"},
+    {"model": "POLYTRON4K", "codename": "lushan", "name": "POLYTRON4K", "source": "google-play"},
+    {"model": "2K AI Smart TV", "codename": "osaki", "name": "Polytron 2K AI Smart TV", "source": "google-play"},
+    {"model": "POLYTRON_P552", "codename": "POLYTRON_P552", "name": "POLYTRON P552", "source": "google-play"},
+    {"model": "POLYTRON R250A", "codename": "POLYTRON_R250A", "name": "POLYTRON R250A", "source": "google-play"},
+    {"model": "POLYTRON R2509", "codename": "POLYTRON_R2509", "name": "POLYTRON R2509", "source": "google-play"},
+    {"model": "POLYTRON R2509SE", "codename": "POLYTRON_R2509SE", "name": "POLYTRON R2509SE", "source": "google-play"},
+    {"model": "POLYTRON_T553", "codename": "POLYTRON_T553", "name": "POLYTRON_T553", "source": "google-play"},
+    {"model": "A552", "codename": "POLYTRON_A552", "name": "PRIME A8", "source": "google-play"},
+    {"model": "R255B", "codename": "POLYTRON_R255B", "name": "PRIME T8", "source": "google-play"},
+    {"model": "POLYTRON 2K", "codename": "R3GS", "name": "R3GS", "source": "google-play"},
+    {"model": "POLYTRON4K", "codename": "R10G", "name": "R10G", "source": "google-play"},
+    {"model": "2K PA Smart TV", "codename": "mateo", "name": "Smart TV", "source": "google-play"},
+    {"model": "T7001", "codename": "T7001", "name": "T7001", "source": "google-play"},
+    {"model": "T8001", "codename": "T8001", "name": "T8001", "source": "google-play"}
+  ]
+}

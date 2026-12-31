@@ -1,0 +1,6 @@
+{
+  "brand": "Huangmi",
+  "devices": [
+    {"model": "F8", "codename": "F8", "name": "F8", "source": "google-play"}
+  ]
+}

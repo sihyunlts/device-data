@@ -1,0 +1,12 @@
+{
+  "brand": "Veon",
+  "devices": [
+    {"model": "VEON 2K Android TV", "codename": "bruno", "name": "VEON", "source": "google-play"},
+    {"model": "VEON 4K Android TV", "codename": "bangbae", "name": "VEON", "source": "google-play"},
+    {"model": "VEON 4K Android TV", "codename": "shilin", "name": "VEON", "source": "google-play"},
+    {"model": "VEON 4K UHDTV", "codename": "maniatika", "name": "VEON", "source": "google-play"},
+    {"model": "VEON 4K Smart TV", "codename": "SW6H", "name": "VEON 4K Smart TV", "source": "google-play"},
+    {"model": "VEON UHD TV G0325", "codename": "eleonas", "name": "VEON UHD TV G0325", "source": "google-play"},
+    {"model": "VEON UHD TV G0325N", "codename": "eleonas", "name": "VEON UHD TV G0325N", "source": "google-play"}
+  ]
+}

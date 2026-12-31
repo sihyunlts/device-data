@@ -1,0 +1,24 @@
+{
+  "brand": "JREN",
+  "devices": [
+    {"model": "J7", "codename": "J7", "name": "J7", "source": "google-play"},
+    {"model": "J10", "codename": "J10", "name": "J10", "source": "google-play"},
+    {"model": "J10PLUS", "codename": "J10PLUS", "name": "J10PLUS", "source": "google-play"},
+    {"model": "J10PRO", "codename": "J10PRO", "name": "J10PRO", "source": "google-play"},
+    {"model": "J11", "codename": "J11", "name": "J11", "source": "google-play"},
+    {"model": "J11A", "codename": "J11A", "name": "J11A", "source": "google-play"},
+    {"model": "J11B", "codename": "J11B", "name": "J11B", "source": "google-play"},
+    {"model": "J11PLUS", "codename": "J11PLUS", "name": "J11PLUS", "source": "google-play"},
+    {"model": "J12-1", "codename": "J12-1", "name": "J12-1", "source": "google-play"},
+    {"model": "J12NEW", "codename": "J12NEW", "name": "J12NEW", "source": "google-play"},
+    {"model": "JR-101", "codename": "JR-101", "name": "JR-101", "source": "google-play"},
+    {"model": "JR-802", "codename": "JR-802", "name": "JR-802", "source": "google-play"},
+    {"model": "JR-J8", "codename": "JR-J8", "name": "JR-J8", "source": "google-play"},
+    {"model": "JR-J10A", "codename": "JR-J10A", "name": "JR-J10A", "source": "google-play"},
+    {"model": "JR-J10B", "codename": "JR-J10B", "name": "JR-J10B", "source": "google-play"},
+    {"model": "JR-J10C", "codename": "JR-J10C", "name": "JR-J10C", "source": "google-play"},
+    {"model": "JR-J71", "codename": "JR-J71", "name": "JR-J71", "source": "google-play"},
+    {"model": "JR_J7", "codename": "JR_J7", "name": "JR_J7", "source": "google-play"},
+    {"model": "JR_J1063", "codename": "JR_J1063", "name": "JR_J1063", "source": "google-play"}
+  ]
+}

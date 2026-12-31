@@ -1,0 +1,8 @@
+{
+  "brand": "AVACOM",
+  "devices": [
+    {"model": "AVT015", "codename": "AVT015", "name": "AVT015", "source": "google-play"},
+    {"model": "AVT016", "codename": "AVT016", "name": "AVT016", "source": "google-play"},
+    {"model": "Tablet_HQ_T616S", "codename": "AVT016", "name": "AVT016", "source": "google-play"}
+  ]
+}

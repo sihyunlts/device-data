@@ -1,0 +1,13 @@
+{
+  "brand": "JP Sacouto",
+  "devices": [
+    {"model": "Flag Mill v2", "codename": "MG101A2T_BT", "name": "Flag Mill v2", "source": "google-play"},
+    {"model": "Flag Mill v2", "codename": "MG101A2T_BT_A50", "name": "Flag Mill v2", "source": "google-play"},
+    {"model": "Flag Mill v2", "codename": "MG101A2T_BT_W32", "name": "Flag Mill v2", "source": "google-play"},
+    {"model": "Mini Mill v2", "codename": "MG070A2T_BT", "name": "Mini Mill v2", "source": "google-play"},
+    {"model": "MOVE_S201", "codename": "move_S201_2_32_Z8350", "name": "MOVE_S201", "source": "google-play"},
+    {"model": "mymaga CLASS Plus 2", "codename": "MG101A4T", "name": "mymaga CLASS Plus 2", "source": "google-play"},
+    {"model": "CASEBOOK_3", "codename": "TF10EA2_Medical_2", "name": "TF10EA2", "source": "google-play"},
+    {"model": "Verdite Hill", "codename": "JP_MOVE_S101", "name": "Verdite Hill", "source": "google-play"}
+  ]
+}

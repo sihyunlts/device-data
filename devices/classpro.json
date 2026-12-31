@@ -1,0 +1,10 @@
+{
+  "brand": "Classpro",
+  "devices": [
+    {"model": "AI PONT", "codename": "samseong", "name": "CGS55UHD", "source": "google-play"},
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "EGS42FHD", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "G7N", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"}
+  ]
+}

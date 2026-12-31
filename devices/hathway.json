@@ -1,0 +1,7 @@
+{
+  "brand": "Hathway",
+  "devices": [
+    {"model": "DVB-ATV100", "codename": "SEI111H", "name": "DVB-ATV100", "source": "google-play"},
+    {"model": "OTH-100", "codename": "SEI103", "name": "OTH-100", "source": "google-play"}
+  ]
+}

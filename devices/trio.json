@@ -1,0 +1,13 @@
+{
+  "brand": "Trio",
+  "devices": [
+    {"model": "TRIO-7.85", "codename": "astar-y3", "name": "7.85", "source": "google-play"},
+    {"model": "Trio 7.85 vQ", "codename": "Trio-785-vQ", "name": "7.85 vQ", "source": "google-play"},
+    {"model": "Trio AXS 3G", "codename": "Trio_AXS_3G", "name": "AXS 3G", "source": "google-play"},
+    {"model": "Trio MINI", "codename": "Trio-MINI", "name": "MINI", "source": "google-play"},
+    {"model": "MST711", "codename": "nuclear-MST711", "name": "MST711", "source": "google-play"},
+    {"model": "Trio-Stealth-G4-7", "codename": "Trio-Stealth-G4-7", "name": "Stealth G4 7", "source": "google-play"},
+    {"model": "Trio-Stealth-G4-7.85", "codename": "Trio-Stealth-G4-785", "name": "Stealth-G4-7.85", "source": "google-play"},
+    {"model": "Trio-Stealth G4 10.1", "codename": "Trio-Stealth-G4-101", "name": "Stealth-G4-101", "source": "google-play"}
+  ]
+}

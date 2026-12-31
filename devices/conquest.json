@@ -1,0 +1,19 @@
+{
+  "brand": "Conquest",
+  "devices": [
+    {"model": "S12Pro", "codename": "S12Pro", "name": "CONQUEST S12Pro", "source": "google-play"},
+    {"model": "conquest-EX101", "codename": "conquest-EX101", "name": "conquest-EX101", "source": "google-play"},
+    {"model": "F5", "codename": "F5", "name": "Conquest-F5", "source": "google-play"},
+    {"model": "F5", "codename": "F5", "name": "conquest-F5", "source": "google-play"},
+    {"model": "conquest-S20", "codename": "conquest-S20", "name": "conquest-S20", "source": "google-play"},
+    {"model": "conquest-S20", "codename": "conquest-S20", "name": "conquest-S20_RU", "source": "google-play"},
+    {"model": "CONQUEST-S23", "codename": "CONQUEST-S23", "name": "CONQUEST-S23", "source": "google-play"},
+    {"model": "conquest_S16", "codename": "conquest_S16", "name": "conquest_S16", "source": "google-play"},
+    {"model": "conquest_S16", "codename": "conquest_S16", "name": "conquest_S16_RU", "source": "google-play"},
+    {"model": "conquest_S20", "codename": "conquest_S20", "name": "conquest_S20_EEA", "source": "google-play"},
+    {"model": "S11", "codename": "conquest-S11", "name": "S11", "source": "google-play"},
+    {"model": "CONQUEST S21", "codename": "S21", "name": "S21", "source": "google-play"},
+    {"model": "CONQUEST S21", "codename": "S21", "name": "S21_EEA", "source": "google-play"},
+    {"model": "CONQUEST S21", "codename": "S21", "name": "S21_RU", "source": "google-play"}
+  ]
+}

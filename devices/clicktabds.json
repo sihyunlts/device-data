@@ -1,0 +1,6 @@
+{
+  "brand": "Clicktabds",
+  "devices": [
+    {"model": "F19", "codename": "F19", "name": "F19", "source": "google-play"}
+  ]
+}

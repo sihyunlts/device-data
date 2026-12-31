@@ -1,0 +1,33 @@
+{
+  "brand": "Clementoni",
+  "devices": [
+    {"model": "CLEMPAD10_2023", "codename": "CLEMPAD10_2023", "name": "CLEMPAD10_2023", "source": "google-play"},
+    {"model": "Clempad2_special", "codename": "Clempad2_special", "name": "Clempad 4.4 Basic Special", "source": "google-play"},
+    {"model": "Clempad2_plus", "codename": "Clempad2_plus", "name": "Clempad 4.4 Plus", "source": "google-play"},
+    {"model": "Clempad2_XL", "codename": "Clempad2_XL", "name": "Clempad 4.4 XL", "source": "google-play"},
+    {"model": "Clempad_HR_XL", "codename": "Clempad_HR_XL", "name": "Clempad 5.0 XL", "source": "google-play"},
+    {"model": "Clempad_6", "codename": "Clempad_6", "name": "Clempad 6.0", "source": "google-play"},
+    {"model": "Clempad_6_XL", "codename": "Clempad_6_XL", "name": "Clempad 6.0 XL", "source": "google-play"},
+    {"model": "Clempad_8", "codename": "Clempad_8", "name": "Clempad 8", "source": "google-play"},
+    {"model": "CLEMPADCALL", "codename": "CLEMPADCALL", "name": "Clempad Call", "source": "google-play"},
+    {"model": "Clempad_HR", "codename": "Clempad_HR", "name": "Clempad HR", "source": "google-play"},
+    {"model": "Clempad_HR_Plus", "codename": "Clempad_HR_Plus", "name": "Clempad HR Plus", "source": "google-play"},
+    {"model": "Clempad_6_S", "codename": "Clempad_6_S", "name": "Clempad_6_S", "source": "google-play"},
+    {"model": "Clempad_7_S", "codename": "Clempad_7_S", "name": "Clempad_7_S", "source": "google-play"},
+    {"model": "CLEMPAD_2019", "codename": "Clempad_9", "name": "Clempad_9", "source": "google-play"},
+    {"model": "CLEMPAD_2018", "codename": "CLEMPAD_2018", "name": "CLEMPAD_2018", "source": "google-play"},
+    {"model": "ClemPhone", "codename": "ClemPhone", "name": "Clemphone", "source": "google-play"},
+    {"model": "ClemPhone_7", "codename": "ClemPhone_7", "name": "Clemphone 7.0", "source": "google-play"},
+    {"model": "MFC_8", "codename": "MFC_8", "name": "MFC_8", "source": "google-play"},
+    {"model": "MFC_2018", "codename": "MFC_2018", "name": "MFC_2018", "source": "google-play"},
+    {"model": "MFC7_2019", "codename": "MFClempad_9", "name": "MFClempad_9", "source": "google-play"},
+    {"model": "MFC8_2019", "codename": "MFClempadP_9", "name": "MFClempadP_9", "source": "google-play"},
+    {"model": "MFC2_Special", "codename": "MFC2_Special", "name": "My first Clempad 4.4 Basic Special", "source": "google-play"},
+    {"model": "MFC2_Plus", "codename": "MFC2_Plus", "name": "My first Clempad 4.4 Plus", "source": "google-play"},
+    {"model": "MFC_6", "codename": "MFC_6", "name": "My First Clempad 6.0", "source": "google-play"},
+    {"model": "MFC_7", "codename": "MFC_7", "name": "My First Clempad 7", "source": "google-play"},
+    {"model": "MFC_HR", "codename": "MFC_HR", "name": "My First Clempad HR", "source": "google-play"},
+    {"model": "MFC_HR_Plus", "codename": "MFC_HR_Plus", "name": "My First Clempad HR Plus", "source": "google-play"},
+    {"model": "Neo_Clempad_2021", "codename": "Neo_Clempad_2021", "name": "Neo_Clempad_2021", "source": "google-play"}
+  ]
+}

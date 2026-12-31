@@ -1,0 +1,6 @@
+{
+  "brand": "Drkumo",
+  "devices": [
+    {"model": "XL100", "codename": "XL100", "name": "KumoPal", "source": "google-play"}
+  ]
+}

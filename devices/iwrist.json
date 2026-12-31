@@ -1,0 +1,8 @@
+{
+  "brand": "IWRIST",
+  "devices": [
+    {"model": "IWRIST_M7", "codename": "IWRIST_M7", "name": "IWRIST_M7", "source": "google-play"},
+    {"model": "IWRIST_M8", "codename": "IWRIST_M8", "name": "IWRIST_M8", "source": "google-play"},
+    {"model": "IWRIST_M11", "codename": "IWRIST_M11", "name": "IWRIST_M11", "source": "google-play"}
+  ]
+}

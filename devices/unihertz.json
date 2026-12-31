@@ -1,0 +1,23 @@
+{
+  "brand": "Unihertz",
+  "devices": [
+    {"model": "A82", "codename": "A82", "name": "AG-A82", "source": "google-play"},
+    {"model": "Atom", "codename": "Atom", "name": "Atom", "source": "google-play"},
+    {"model": "Atom_L", "codename": "Atom_L", "name": "Atom_L", "source": "google-play"},
+    {"model": "Atom_XL", "codename": "Atom_XL", "name": "Atom_XL", "source": "google-play"},
+    {"model": "Jelly2", "codename": "Jelly2", "name": "Jelly2", "source": "google-play"},
+    {"model": "Jelly2_JP", "codename": "Jelly2_JP", "name": "Jelly2_JP", "source": "google-play"},
+    {"model": "Jelly 2E", "codename": "Jelly_2E", "name": "Jelly 2E", "source": "google-play"},
+    {"model": "Jelly Max", "codename": "Jelly_Max", "name": "Jelly Max", "source": "google-play"},
+    {"model": "Jelly Star", "codename": "Jelly_Star", "name": "Jelly Star", "source": "google-play"},
+    {"model": "Luna", "codename": "Luna", "name": "Luna", "source": "google-play"},
+    {"model": "TANK 01", "codename": "TANK_01", "name": "TANK 01", "source": "google-play"},
+    {"model": "Ticktock", "codename": "Ticktock", "name": "Ticktock", "source": "google-play"},
+    {"model": "UNIA62_S01", "codename": "UNIA62", "name": "TickTock-E", "source": "google-play"},
+    {"model": "TickTock-S", "codename": "TickTock-S", "name": "TickTock-S", "source": "google-play"},
+    {"model": "Titan", "codename": "Titan", "name": "Titan", "source": "google-play"},
+    {"model": "Titan 2", "codename": "Titan_2", "name": "Titan 2", "source": "google-play"},
+    {"model": "Titan pocket", "codename": "Titan_pocket", "name": "Titan pocket", "source": "google-play"},
+    {"model": "Titan Slim", "codename": "Titan_Slim", "name": "Titan Slim", "source": "google-play"}
+  ]
+}

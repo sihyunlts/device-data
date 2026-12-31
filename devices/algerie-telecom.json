@@ -1,0 +1,6 @@
+{
+  "brand": "Algerie Telecom",
+  "devices": [
+    {"model": "TwinBox 4k", "codename": "SEI700DA", "name": "TwinBox 4k", "source": "google-play"}
+  ]
+}

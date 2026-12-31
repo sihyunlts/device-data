@@ -1,0 +1,6 @@
+{
+  "brand": "Channel Master",
+  "devices": [
+    {"model": "CM-7600", "codename": "dwt765cha", "name": "Stream+", "source": "google-play"}
+  ]
+}

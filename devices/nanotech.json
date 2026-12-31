@@ -1,0 +1,6 @@
+{
+  "brand": "NanoTech",
+  "devices": [
+    {"model": "Nuvola NP-1", "codename": "nuvola", "name": "Nuvola NP-1", "source": "google-play"}
+  ]
+}

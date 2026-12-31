@@ -1,0 +1,14 @@
+{
+  "brand": "UnoPhone",
+  "devices": [
+    {"model": "NewPad 10", "codename": "NewPad_10", "name": "NewPad 10", "source": "google-play"},
+    {"model": "Premier5", "codename": "Premier5", "name": "Premier5", "source": "google-play"},
+    {"model": "Premier5Max", "codename": "Premier5Max", "name": "Premier5Max", "source": "google-play"},
+    {"model": "Premier8", "codename": "Premier8", "name": "Premier8", "source": "google-play"},
+    {"model": "Premier Pro", "codename": "Premier_Pro_B", "name": "Premier_Pro_B", "source": "google-play"},
+    {"model": "Premier Pro", "codename": "Premier_ProA", "name": "Premier_ProA", "source": "google-play"},
+    {"model": "Prime6", "codename": "Prime6_US", "name": "Prime6_US", "source": "google-play"},
+    {"model": "Premier55", "codename": "Premier55", "name": "UNO_Premier55", "source": "google-play"},
+    {"model": "Prime6", "codename": "UNO_Prime6", "name": "UNO_Prime6", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "Rogue mobile Inc",
+  "devices": [
+    {"model": "R55S", "codename": "R55S", "name": "R55S", "source": "google-play"},
+    {"model": "R67S", "codename": "R67S", "name": "R67S", "source": "google-play"},
+    {"model": "R67S", "codename": "R67SA", "name": "R67SA", "source": "google-play"},
+    {"model": "R67T", "codename": "R67T", "name": "R67T", "source": "google-play"},
+    {"model": "R67X", "codename": "R67X", "name": "R67X", "source": "google-play"}
+  ]
+}

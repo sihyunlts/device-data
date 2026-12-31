@@ -1,0 +1,6 @@
+{
+  "brand": "Runbo",
+  "devices": [
+    {"model": "F1Plus", "codename": "F1Plus", "name": "F1Plus", "source": "google-play"}
+  ]
+}

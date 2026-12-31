@@ -1,0 +1,9 @@
+{
+  "brand": "Samsonix",
+  "devices": [
+    {"model": "A125", "codename": "A1250", "name": "A1250", "source": "google-play"},
+    {"model": "A1250", "codename": "A1250", "name": "A1250", "source": "google-play"},
+    {"model": "P34 Ultra", "codename": "W12", "name": "W12", "source": "google-play"},
+    {"model": "W12", "codename": "W12", "name": "W12", "source": "google-play"}
+  ]
+}

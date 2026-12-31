@@ -1,0 +1,6 @@
+{
+  "brand": "ONENZ",
+  "devices": [
+    {"model": "Smart V26", "codename": "Smart_V26", "name": "Smart V26", "source": "google-play"}
+  ]
+}

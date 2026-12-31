@@ -1,0 +1,6 @@
+{
+  "brand": "Entabeni",
+  "devices": [
+    {"model": "Entabeni_Tablet", "codename": "Entabeni_Tablet", "name": "Entabeni_Tablet", "source": "google-play"}
+  ]
+}

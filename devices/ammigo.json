@@ -1,0 +1,7 @@
+{
+  "brand": "Ammigo",
+  "devices": [
+    {"model": "Ammp8", "codename": "Ammp8", "name": "Ammp8", "source": "google-play"},
+    {"model": "Ni4", "codename": "Ni4", "name": "Ni4", "source": "google-play"}
+  ]
+}

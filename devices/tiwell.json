@@ -1,0 +1,12 @@
+{
+  "brand": "Tiwell",
+  "devices": [
+    {"model": "AP-115G", "codename": "AP-115G", "name": "AP-115G", "source": "google-play"},
+    {"model": "AP-727G", "codename": "AP-727G", "name": "AP-727G", "source": "google-play"},
+    {"model": "AS_501", "codename": "AS_501", "name": "AS-501", "source": "google-play"},
+    {"model": "AS-502", "codename": "t662_dh4_tiwell", "name": "AS-502", "source": "google-play"},
+    {"model": "AS-503", "codename": "t662_gq_tiwell", "name": "AS-503", "source": "google-play"},
+    {"model": "AS_401L", "codename": "AS_401L", "name": "AS_401L", "source": "google-play"},
+    {"model": "AS_601L", "codename": "AS_601L", "name": "AS_601L", "source": "google-play"}
+  ]
+}

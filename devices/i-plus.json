@@ -1,0 +1,7 @@
+{
+  "brand": "i-PLUS",
+  "devices": [
+    {"model": "Nu65", "codename": "Nu65", "name": "Nu65", "source": "google-play"},
+    {"model": "Nu70", "codename": "Nu70", "name": "Nu70", "source": "google-play"}
+  ]
+}

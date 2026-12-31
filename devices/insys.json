@@ -1,0 +1,17 @@
+{
+  "brand": "INSYS",
+  "devices": [
+    {"model": "AF9-AT701_EEA", "codename": "AF9-AT701_EEA", "name": "AF9- AT701_ EEA", "source": "google-play"},
+    {"model": "GW2-L1049", "codename": "GW2-L1049", "name": "GW2-L1049", "source": "google-play"},
+    {"model": "HK9-4010", "codename": "HK9-4010", "name": "HK9-4010_EEA", "source": "google-play"},
+    {"model": "HK9-K5023", "codename": "HK9-K5023", "name": "HK9-K5023", "source": "google-play"},
+    {"model": "HN2-M16P", "codename": "HN2-M16P", "name": "HN2-M16P", "source": "google-play"},
+    {"model": "HN2-M16Q", "codename": "HN2-M16Q", "name": "HN2-M16Q", "source": "google-play"},
+    {"model": "HN2-M87P", "codename": "HN2-M87P", "name": "HN2-M87P", "source": "google-play"},
+    {"model": "IH8-S559", "codename": "IH8-S559", "name": "IH8-S559", "source": "google-play"},
+    {"model": "IH9-L614", "codename": "IH9-L614", "name": "IH9-L614", "source": "google-play"},
+    {"model": "KP1_S10", "codename": "KP1_S10", "name": "KP1_S10", "source": "google-play"},
+    {"model": "KT9-70RA", "codename": "KT9-70RA", "name": "KT9-70RA", "source": "google-play"},
+    {"model": "WH2-9832", "codename": "WH2-9832", "name": "WH2-9832", "source": "google-play"}
+  ]
+}

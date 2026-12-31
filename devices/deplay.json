@@ -1,0 +1,15 @@
+{
+  "brand": "DEPLAY",
+  "devices": [
+    {"model": "BS101_EEA", "codename": "BS101_EEA", "name": "BS101_EEA", "source": "google-play"},
+    {"model": "BS703_EEA", "codename": "BS703_EEA", "name": "BS703_EEA", "source": "google-play"},
+    {"model": "BS801", "codename": "BS801_EEA", "name": "BS801", "source": "google-play"},
+    {"model": "E101GCM", "codename": "E101GCM", "name": "E101GCM", "source": "google-play"},
+    {"model": "E108GCM", "codename": "E108GCM", "name": "E108GCM", "source": "google-play"},
+    {"model": "LITE4_EEA", "codename": "LITE4_EEA", "name": "LITE4_EEA", "source": "google-play"},
+    {"model": "PRO4", "codename": "PRO4", "name": "PRO4", "source": "google-play"},
+    {"model": "PRO5_P", "codename": "PRO5_P", "name": "PRO5_P", "source": "google-play"},
+    {"model": "DEPLAY_SMART5PLUS", "codename": "SMART5PLUS_B", "name": "SMART5PLUS_B", "source": "google-play"},
+    {"model": "DEPLAY_SMART5PLUS", "codename": "SMART5PLUS_P", "name": "SMART5PLUS_P", "source": "google-play"}
+  ]
+}

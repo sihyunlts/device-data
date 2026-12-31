@@ -1,0 +1,10 @@
+{
+  "brand": "Topwise",
+  "devices": [
+    {"model": "SK210", "codename": "SK210", "name": "SK210", "source": "google-play"},
+    {"model": "SK210S", "codename": "SK210S", "name": "SK210S", "source": "google-play"},
+    {"model": "SK315", "codename": "SK315", "name": "SK315", "source": "google-play"},
+    {"model": "SK321S", "codename": "SK321S", "name": "SK321S", "source": "google-play"},
+    {"model": "SK-315", "codename": "SK-315", "name": "SK-315", "source": "google-play"}
+  ]
+}

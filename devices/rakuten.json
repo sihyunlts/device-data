@@ -1,0 +1,9 @@
+{
+  "brand": "Rakuten",
+  "devices": [
+    {"model": "C330", "codename": "C330", "name": "C330", "source": "google-play"},
+    {"model": "3917JR", "codename": "gaea", "name": "Rakuten BIG s", "source": "google-play"},
+    {"model": "P710", "codename": "P710", "name": "Rakuten Hand", "source": "google-play"},
+    {"model": "P780", "codename": "P780", "name": "Rakuten Hand5G", "source": "google-play"}
+  ]
+}

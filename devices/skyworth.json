@@ -1,0 +1,29 @@
+{
+  "brand": "Skyworth",
+  "devices": [
+    {"model": "SWTV", "codename": "shibuya", "name": "APAC 2K TV", "source": "google-play"},
+    {"model": "globe", "codename": "globe_ap", "name": "Asia", "source": "google-play"},
+    {"model": "open_fhd", "codename": "open_fhd_ap", "name": "Asia", "source": "google-play"},
+    {"model": "open_uhd", "codename": "open_uhd_ap", "name": "Asia", "source": "google-play"},
+    {"model": "SWTV", "codename": "SW3_ATV", "name": "Euro", "source": "google-play"},
+    {"model": "globe", "codename": "globe_eu", "name": "Europe", "source": "google-play"},
+    {"model": "open_uhd", "codename": "open_uhd_hk", "name": "Hong Kong", "source": "google-play"},
+    {"model": "UHD Google TV Stick", "codename": "KHH", "name": "HPR3B", "source": "google-play"},
+    {"model": "TV Stick", "codename": "BOS", "name": "Leap-L1", "source": "google-play"},
+    {"model": "LEAP-S1", "codename": "LAS", "name": "LEAP-S1", "source": "google-play"},
+    {"model": "4K Google TV Stick", "codename": "YYT", "name": "Leap-S2", "source": "google-play"},
+    {"model": "4K Google TV Box", "codename": "YDA", "name": "Leap-S3", "source": "google-play"},
+    {"model": "UHD Google TV STB", "codename": "RMQ", "name": "LEAP-S3pro", "source": "google-play"},
+    {"model": "4K Android TV Box", "codename": "YYC", "name": "Leap-S4", "source": "google-play"},
+    {"model": "METZ 2K TV", "codename": "shinagawa", "name": "METZ 2K TV", "source": "google-play"},
+    {"model": "2K TV", "codename": "shimbashi", "name": "North America", "source": "google-play"},
+    {"model": "globe", "codename": "globe_na", "name": "North America", "source": "google-play"},
+    {"model": "NT-01", "codename": "HP40A", "name": "NT-01", "source": "google-play"},
+    {"model": "HPA02", "codename": "grape", "name": "Skyworth", "source": "google-play"},
+    {"model": "open_fhd", "codename": "open_fhd_sa", "name": "South Africa", "source": "google-play"},
+    {"model": "globe", "codename": "globe_sa", "name": "South America", "source": "google-play"},
+    {"model": "SA 2K TV", "codename": "shinjuku", "name": "South America", "source": "google-play"},
+    {"model": "UrTV1", "codename": "HY44J", "name": "UrTV1", "source": "google-play"},
+    {"model": "VGK02", "codename": "HP46D", "name": "VGK02", "source": "google-play"}
+  ]
+}

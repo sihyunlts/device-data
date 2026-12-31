@@ -1,0 +1,27 @@
+{
+  "brand": "Datalogic",
+  "devices": [
+    {"model": "MEMOR 10", "codename": "dl35", "name": "Datalogic MEMOR 10", "source": "google-play"},
+    {"model": "Falcon X60", "codename": "vega_plus_pdt", "name": "Falcon X60", "source": "google-play"},
+    {"model": "Falcon X65", "codename": "vega_plus_pdt", "name": "Falcon X65", "source": "google-play"},
+    {"model": "Joya Smart", "codename": "soho", "name": "Joya Smart/Smart+", "source": "google-play"},
+    {"model": "Joya Touch 22", "codename": "jta11", "name": "Joya Touch 22", "source": "google-play"},
+    {"model": "Joya Touch 22", "codename": "jta11f", "name": "Joya Touch 22", "source": "google-play"},
+    {"model": "Memor 1", "codename": "M1_AOSP", "name": "MEMOR 1", "source": "google-play"},
+    {"model": "Memor 1", "codename": "M1_HANDHELD", "name": "MEMOR 1", "source": "google-play"},
+    {"model": "Memor 1", "codename": "M1_PISTOL", "name": "MEMOR 1", "source": "google-play"},
+    {"model": "Memor 11", "codename": "m11", "name": "MEMOR 11", "source": "google-play"},
+    {"model": "Memor 12", "codename": "tomcat_pda", "name": "Memor 12", "source": "google-play"},
+    {"model": "Memor 17", "codename": "tomcat_pda", "name": "Memor 17", "source": "google-play"},
+    {"model": "Memor 20", "codename": "Q10", "name": "Memor 20", "source": "google-play"},
+    {"model": "Memor 20", "codename": "Q10A", "name": "Memor 20", "source": "google-play"},
+    {"model": "Memor 30/30X", "codename": "nebula_pda", "name": "Memor 30/30X", "source": "google-play"},
+    {"model": "Memor 35/35X", "codename": "nebula_pda", "name": "Memor 35/35X", "source": "google-play"},
+    {"model": "Memor K", "codename": "memor_k", "name": "Memor K", "source": "google-play"},
+    {"model": "Memor K2", "codename": "mk2", "name": "Memor K20", "source": "google-play"},
+    {"model": "Memor K2", "codename": "mk2", "name": "Memor K25", "source": "google-play"},
+    {"model": "Skorpio X5", "codename": "sx5", "name": "Skorpio X5", "source": "google-play"},
+    {"model": "Skorpio X40", "codename": "vega_pdt", "name": "Skorpio X40", "source": "google-play"},
+    {"model": "Skorpio X45", "codename": "vega_pdt", "name": "Skorpio X45", "source": "google-play"}
+  ]
+}

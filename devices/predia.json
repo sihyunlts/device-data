@@ -1,0 +1,6 @@
+{
+  "brand": "predia",
+  "devices": [
+    {"model": "general_en_bytello_edla", "codename": "rk3588_t", "name": "Odin Groep", "source": "google-play"}
+  ]
+}

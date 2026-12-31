@@ -1,0 +1,22 @@
+{
+  "brand": "Spectralink",
+  "devices": [
+    {"model": "8744", "codename": "thor_6dq", "name": "8744", "source": "google-play"},
+    {"model": "8741", "codename": "thor_6dq", "name": "PIVOT 8741/8753", "source": "google-play"},
+    {"model": "8742", "codename": "thor_6dq", "name": "PIVOT 8741/8753", "source": "google-play"},
+    {"model": "8753", "codename": "thor_6dq", "name": "PIVOT 8741/8753", "source": "google-play"},
+    {"model": "8741", "codename": "thor_6dq", "name": "PIVOT 8742", "source": "google-play"},
+    {"model": "8742", "codename": "thor_6dq", "name": "PIVOT 8742", "source": "google-play"},
+    {"model": "Versity 9540", "codename": "Versity", "name": "Versity", "source": "google-play"},
+    {"model": "Versity 9553", "codename": "Versity", "name": "Versity", "source": "google-play"},
+    {"model": "Versity 9640", "codename": "Versity", "name": "Versity", "source": "google-play"},
+    {"model": "Versity 9653", "codename": "Versity", "name": "Versity", "source": "google-play"},
+    {"model": "VC9253", "codename": "VC92", "name": "Versity 92-Series", "source": "google-play"},
+    {"model": "Versity 9540", "codename": "Versity", "name": "Versity 9540", "source": "google-play"},
+    {"model": "Versity 9553", "codename": "Versity", "name": "Versity 9553", "source": "google-play"},
+    {"model": "Versity 9640", "codename": "Versity", "name": "Versity 9640", "source": "google-play"},
+    {"model": "Versity 9653", "codename": "Versity", "name": "Versity 9653", "source": "google-play"},
+    {"model": "Versity 9740", "codename": "Versity", "name": "Versity 9740", "source": "google-play"},
+    {"model": "Versity 9753", "codename": "Versity", "name": "Versity 9753", "source": "google-play"}
+  ]
+}

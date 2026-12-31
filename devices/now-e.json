@@ -1,0 +1,6 @@
+{
+  "brand": "Now E",
+  "devices": [
+    {"model": "hk101", "codename": "hk101", "name": "Now E", "source": "google-play"}
+  ]
+}

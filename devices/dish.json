@@ -1,0 +1,21 @@
+{
+  "brand": "Dish",
+  "devices": [
+    {"model": "AirTV Player", "codename": "uiw4010ech", "name": "AirTV Player", "source": "google-play"},
+    {"model": "Celero3 5G", "codename": "U653DS", "name": "Celero3 5G", "source": "google-play"},
+    {"model": "Celero3 5G+", "codename": "U695DS", "name": "Celero3 5G+", "source": "google-play"},
+    {"model": "SN339D", "codename": "SN339D", "name": "Celero5G SC", "source": "google-play"},
+    {"model": "WTCELERO5G", "codename": "Jupiter", "name": "Celero 5G", "source": "google-play"},
+    {"model": "Celero5G", "codename": "DSH98123", "name": "Celero 5G 2.0", "source": "google-play"},
+    {"model": "SL104D", "codename": "SL104D", "name": "CSSL104DBL16", "source": "google-play"},
+    {"model": "EU001", "codename": "EU001", "name": "EU001", "source": "google-play"},
+    {"model": "SH960C-DS", "codename": "dish_cable_bcm", "name": "EVOLVE", "source": "google-play"},
+    {"model": "EVOLVE 2", "codename": "m377_dish", "name": "EVOLVE 2", "source": "google-play"},
+    {"model": "Hopper Plus", "codename": "SNAP2", "name": "Hopper Plus", "source": "google-play"},
+    {"model": "Joey 4", "codename": "ATVMJ4", "name": "Joey 4", "source": "google-play"},
+    {"model": "SL201D", "codename": "SL201D", "name": "SL201D", "source": "google-play"},
+    {"model": "SN339D-SMT", "codename": "SN339D-SMT", "name": "Summit 5G", "source": "google-play"},
+    {"model": "SV10", "codename": "HiCast", "name": "SV10", "source": "google-play"},
+    {"model": "Wireless Joey 4", "codename": "ATVWJ4", "name": "Wireless Joey 4", "source": "google-play"}
+  ]
+}

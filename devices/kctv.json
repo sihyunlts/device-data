@@ -1,0 +1,7 @@
+{
+  "brand": "KCTV",
+  "devices": [
+    {"model": "GX-JJ680CM", "codename": "jj680cm", "name": "CJ680CM", "source": "google-play"},
+    {"model": "MAU9001D", "codename": "mau9000d", "name": "MAU9001D", "source": "google-play"}
+  ]
+}

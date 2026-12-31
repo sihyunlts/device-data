@@ -1,0 +1,9 @@
+{
+  "brand": "CROWN MUSTANG",
+  "devices": [
+    {"model": "Crown Mustang 2K Android TV", "codename": "martin", "name": "Argentina", "source": "google-play"},
+    {"model": "Crown Mustang 4K Android TV", "codename": "patrick", "name": "Argentina", "source": "google-play"},
+    {"model": "Crown Mustang 4K TV", "codename": "sepolia", "name": "ARGENTINA", "source": "google-play"},
+    {"model": "Crown Mustang 2K TV", "codename": "dongnae", "name": "Crown Mustang 2K TV", "source": "google-play"}
+  ]
+}

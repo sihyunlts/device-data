@@ -1,0 +1,15 @@
+{
+  "brand": "Trident",
+  "devices": [
+    {"model": "A23 Max", "codename": "A23_Max", "name": "A23 Max", "source": "google-play"},
+    {"model": "A23 Max", "codename": "A23_Max", "name": "A23_Max", "source": "google-play"},
+    {"model": "A24", "codename": "A24", "name": "A24", "source": "google-play"},
+    {"model": "A25", "codename": "A25", "name": "A25", "source": "google-play"},
+    {"model": "A43", "codename": "A43", "name": "A43", "source": "google-play"},
+    {"model": "A53 PRO", "codename": "A53_PRO", "name": "A53 PRO", "source": "google-play"},
+    {"model": "A54", "codename": "A54", "name": "A54", "source": "google-play"},
+    {"model": "A55", "codename": "A55", "name": "A55", "source": "google-play"},
+    {"model": "A60", "codename": "A60", "name": "A60", "source": "google-play"},
+    {"model": "Trident A75 Pro Max", "codename": "A75", "name": "A75 Pro Max", "source": "google-play"}
+  ]
+}

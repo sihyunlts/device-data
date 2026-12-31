@@ -1,0 +1,8 @@
+{
+  "brand": "TEConnect",
+  "devices": [
+    {"model": "CHALK_2series", "codename": "CHALK_2series", "name": "CHALK_2series", "source": "google-play"},
+    {"model": "CA-ET", "codename": "rk3588_t", "name": "TEC_Board", "source": "google-play"},
+    {"model": "CG_series", "codename": "rk3576", "name": "TEConnect_IFPD", "source": "google-play"}
+  ]
+}

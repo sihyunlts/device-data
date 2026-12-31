@@ -1,0 +1,6 @@
+{
+  "brand": "VK DIGITAL",
+  "devices": [
+    {"model": "VKONEBOX", "codename": "SEI740VK", "name": "VKONBOX", "source": "google-play"}
+  ]
+}

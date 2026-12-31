@@ -1,0 +1,7 @@
+{
+  "brand": "AHA(A)",
+  "devices": [
+    {"model": "Hybrid_8700", "codename": "AHA_ULTRA_RK3576", "name": "AHA_IFPD", "source": "google-play"},
+    {"model": "Hybrid_8600", "codename": "AHA_ULTRA_RK3588", "name": "IFPD", "source": "google-play"}
+  ]
+}

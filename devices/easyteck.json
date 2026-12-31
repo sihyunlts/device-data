@@ -1,0 +1,7 @@
+{
+  "brand": "EASYTECK",
+  "devices": [
+    {"model": "EK10", "codename": "EK10", "name": "EK10", "source": "google-play"},
+    {"model": "EK12", "codename": "EK12", "name": "EK12", "source": "google-play"}
+  ]
+}

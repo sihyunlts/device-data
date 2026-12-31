@@ -1,0 +1,9 @@
+{
+  "brand": "Goldentec",
+  "devices": [
+    {"model": "GT_METAL_TAB10", "codename": "GT_METAL_TAB10", "name": "GT_METAL_TAB10", "source": "google-play"},
+    {"model": "GT_Tab", "codename": "GT_Tab", "name": "GT_Tab", "source": "google-play"},
+    {"model": "GT_TAB7", "codename": "GT_TAB7", "name": "GT_TAB7", "source": "google-play"},
+    {"model": "GT_TAB10", "codename": "GT_TAB10", "name": "GT_TAB10", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "brand": "teXet",
+  "devices": [
+    {"model": "TM-5571", "codename": "tm5571", "name": "Texet TM-5571", "source": "google-play"},
+    {"model": "TM-5581", "codename": "tm5581", "name": "Texet TM-5581", "source": "google-play"},
+    {"model": "TM-5584", "codename": "TM-5584", "name": "Texet TM-5584", "source": "google-play"},
+    {"model": "TM-4510", "codename": "TM-4510", "name": "TM-4510", "source": "google-play"},
+    {"model": "TM-5071", "codename": "TM_5071", "name": "TM-5071", "source": "google-play"},
+    {"model": "TM-5073", "codename": "TM-5073", "name": "TM-5073", "source": "google-play"},
+    {"model": "TM-5075", "codename": "TM-5075", "name": "TM-5075", "source": "google-play"},
+    {"model": "TM-5076", "codename": "TM-5076", "name": "TM-5076", "source": "google-play"},
+    {"model": "TM-5077", "codename": "TM-5077", "name": "TM-5077", "source": "google-play"},
+    {"model": "Texet TM-5081", "codename": "TM-5081", "name": "TM-5081", "source": "google-play"},
+    {"model": "TM-5082", "codename": "TM-5082", "name": "TM-5082", "source": "google-play"},
+    {"model": "TM-5083", "codename": "TM-5083", "name": "TM-5083", "source": "google-play"},
+    {"model": "TM-5084", "codename": "TM-5084", "name": "TM-5084", "source": "google-play"},
+    {"model": "TM-5201", "codename": "TM-5201", "name": "TM-5201", "source": "google-play"},
+    {"model": "TM-5583", "codename": "TM-5583", "name": "TM-5583", "source": "google-play"},
+    {"model": "TM-5702", "codename": "TM-5702", "name": "TM-5702", "source": "google-play"},
+    {"model": "TM-5703", "codename": "TM-5703", "name": "TM-5703", "source": "google-play"}
+  ]
+}

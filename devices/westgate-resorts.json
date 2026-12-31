@@ -1,0 +1,8 @@
+{
+  "brand": "Westgate Resorts",
+  "devices": [
+    {"model": "T802", "codename": "T802", "name": "T802", "source": "google-play"},
+    {"model": "T803", "codename": "T803", "name": "T803", "source": "google-play"},
+    {"model": "T805", "codename": "T805", "name": "T805", "source": "google-play"}
+  ]
+}

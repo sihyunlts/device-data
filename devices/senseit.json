@@ -1,0 +1,13 @@
+{
+  "brand": "Senseit",
+  "devices": [
+    {"model": "SENSEIT_A109", "codename": "SENSEIT_A109", "name": "A109", "source": "google-play"},
+    {"model": "C205", "codename": "C205", "name": "C205", "source": "google-play"},
+    {"model": "SENSEIT L301", "codename": "SENSEIT-L301", "name": "L301", "source": "google-play"},
+    {"model": "SENSEIT N151", "codename": "SENSEIT_N151", "name": "Senseit N151", "source": "google-play"},
+    {"model": "SENSEIT T250", "codename": "SENSEIT_T250", "name": "SENSEIT T250", "source": "google-play"},
+    {"model": "SENSEIT W289", "codename": "SENSEIT_W289", "name": "SENSEIT W289", "source": "google-play"},
+    {"model": "SENSEIT A247", "codename": "SENSEIT_A247", "name": "SENSEIT_A247", "source": "google-play"},
+    {"model": "Senseit_J2", "codename": "Senseit", "name": "Senseit_J2", "source": "google-play"}
+  ]
+}

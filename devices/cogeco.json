@@ -1,0 +1,6 @@
+{
+  "brand": "Cogeco",
+  "devices": [
+    {"model": "EPICO 4K", "codename": "m393gena_c", "name": "EPICO 4K", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "iDeaUSA",
+  "devices": [
+    {"model": "CT7", "codename": "CT7", "name": "CT7", "source": "google-play"},
+    {"model": "CT10", "codename": "CT10", "name": "CT10", "source": "google-play"}
+  ]
+}

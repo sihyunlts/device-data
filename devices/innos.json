@@ -1,0 +1,13 @@
+{
+  "brand": "innos",
+  "devices": [
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "Innos2KAndroidTV", "codename": "bruno", "name": "innos", "source": "google-play"},
+    {"model": "Innos4KAndroidTV", "codename": "shilin", "name": "Innos", "source": "google-play"},
+    {"model": "innos 2K Google TV", "codename": "capitolhill", "name": "innos 2K Google TV", "source": "google-play"},
+    {"model": "innos 2K Google TV-A", "codename": "capitolhill", "name": "innos 2K Google TV-A", "source": "google-play"},
+    {"model": "innos 4K Google TV", "codename": "keoneae", "name": "innos 4K Google TV", "source": "google-play"},
+    {"model": "innos 4K Google TV-A", "codename": "keoneae", "name": "innos 4K Google TV-A", "source": "google-play"},
+    {"model": "innos Google TV", "codename": "bandra", "name": "innos Google TV", "source": "google-play"}
+  ]
+}

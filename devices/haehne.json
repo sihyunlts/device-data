@@ -1,0 +1,7 @@
+{
+  "brand": "Haehne",
+  "devices": [
+    {"model": "HAEHNE", "codename": "A863K_EEA", "name": "A863K_EEA", "source": "google-play"},
+    {"model": "M7", "codename": "HAEHNE_M7", "name": "HAEHNE_M7", "source": "google-play"}
+  ]
+}

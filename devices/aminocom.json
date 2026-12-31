@@ -1,0 +1,17 @@
+{
+  "brand": "Aminocom",
+  "devices": [
+    {"model": "Amigo7", "codename": "Amigo", "name": "Amigo", "source": "google-play"},
+    {"model": "Amigo7x", "codename": "Amigo7x", "name": "Amigo7x", "source": "google-play"},
+    {"model": "Amino SBCTV", "codename": "Amigo7x3SBC", "name": "Amigo7x3SBC", "source": "google-play"},
+    {"model": "Amigo7xcCN", "codename": "Amigo7xcCN", "name": "Amigo7xcCN", "source": "google-play"},
+    {"model": "Amigo7xESP", "codename": "Amigo7xESP", "name": "Amigo7xESP", "source": "google-play"},
+    {"model": "GO Android TV Box", "codename": "Amigo7xGM", "name": "Amigo7xGM", "source": "google-play"},
+    {"model": "Amigo7xSCB", "codename": "Amigo7xSCB", "name": "Amigo7xSCB", "source": "google-play"},
+    {"model": "Amino SBCTV", "codename": "Amigo7x3SBC", "name": "Amino SBCTV", "source": "google-play"},
+    {"model": "IPA-1104HDH-01", "codename": "eSTREAM4K_4x4", "name": "eSTREAM4K", "source": "google-play"},
+    {"model": "Kamai7", "codename": "Kamai7", "name": "Kamai7", "source": "google-play"},
+    {"model": "Kamai7B", "codename": "Kamai7B", "name": "Kamai7B", "source": "google-play"},
+    {"model": "Kamai7B", "codename": "Kamai7B", "name": "Kamai 7B", "source": "google-play"}
+  ]
+}

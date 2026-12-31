@@ -1,0 +1,11 @@
+{
+  "brand": "TECO",
+  "devices": [
+    {"model": "AI PONT", "codename": "longshan", "name": "Android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "K5T", "source": "google-play"},
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "TL55U12TRE", "source": "google-play"}
+  ]
+}

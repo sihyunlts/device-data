@@ -1,0 +1,9 @@
+{
+  "brand": "Xitrix",
+  "devices": [
+    {"model": "TravelPad A10", "codename": "TravelPad_A10", "name": "TravelPad A10", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "XITRIX", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "XITRIX", "source": "google-play"},
+    {"model": "SMART TV", "codename": "stanford", "name": "XITRIX", "source": "google-play"}
+  ]
+}

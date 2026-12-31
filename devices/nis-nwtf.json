@@ -1,0 +1,7 @@
+{
+  "brand": "NIS(NWTF)",
+  "devices": [
+    {"model": "Hi10_XPro", "codename": "Hi10_XPro_ROW", "name": "Hi10_XPro_ROW", "source": "google-play"},
+    {"model": "TK-P617", "codename": "TK-P617", "name": "TK-P617", "source": "google-play"}
+  ]
+}

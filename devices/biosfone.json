@@ -1,0 +1,6 @@
+{
+  "brand": "BIOSfone",
+  "devices": [
+    {"model": "T11", "codename": "T11", "name": "T11", "source": "google-play"}
+  ]
+}

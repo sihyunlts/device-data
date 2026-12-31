@@ -1,0 +1,7 @@
+{
+  "brand": "Voo",
+  "devices": [
+    {"model": "DV8220", "codename": "DV8220", "name": "DV8220", "source": "google-play"},
+    {"model": "VOO Box", "codename": "SEI700TMM", "name": "VOO Box", "source": "google-play"}
+  ]
+}

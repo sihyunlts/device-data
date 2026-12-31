@@ -1,0 +1,12 @@
+{
+  "brand": "BioRugged",
+  "devices": [
+    {"model": "BIOWOLF8F30", "codename": "BIOWOLF8F30", "name": "BIOWOLF8F30", "source": "google-play"},
+    {"model": "BioWolf_8RS", "codename": "BioWolf_8RS", "name": "BioWolf_8RS", "source": "google-play"},
+    {"model": "BioWolf_C", "codename": "BioWolf_C", "name": "BioWolf_C", "source": "google-play"},
+    {"model": "BW10RS", "codename": "BW10RS_EEA", "name": "BW10RS_EEA", "source": "google-play"},
+    {"model": "Ruggbo AA", "codename": "Ruggbo_AA", "name": "Ruggbo_AA", "source": "google-play"},
+    {"model": "RuggboLite", "codename": "RuggboLite", "name": "RuggboLite", "source": "google-play"},
+    {"model": "T4000", "codename": "T4000", "name": "T4000", "source": "google-play"}
+  ]
+}

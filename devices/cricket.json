@@ -1,0 +1,25 @@
+{
+  "brand": "Cricket",
+  "devices": [
+    {"model": "U380AC", "codename": "U380AC", "name": "Cricket Debut S2™", "source": "google-play"},
+    {"model": "SN512C", "codename": "SN512C", "name": "Cricket Icon® Pro - 2026", "source": "google-play"},
+    {"model": "SL219C", "codename": "SL219C", "name": "Cricket Icon™6", "source": "google-play"},
+    {"model": "SN509C", "codename": "SN509C", "name": "Cricket Outlast™ 5G", "source": "google-play"},
+    {"model": "EC211001", "codename": "EC211001", "name": "Cricket® Dream 5G", "source": "google-play"},
+    {"model": "EC211002", "codename": "EC211002", "name": "Cricket® Icon 3", "source": "google-play"},
+    {"model": "WTCKT01", "codename": "WTCKT01", "name": "Cricket® Icon 4", "source": "google-play"},
+    {"model": "V350C", "codename": "v350c", "name": "Cricket® Influence", "source": "google-play"},
+    {"model": "EC211004", "codename": "EC211004", "name": "Cricket® Innovate 5G", "source": "google-play"},
+    {"model": "U6080AC", "codename": "U6080AC", "name": "Cricket® Magic 5G", "source": "google-play"},
+    {"model": "EC1002", "codename": "ZON", "name": "Cricket® Ovation 2", "source": "google-play"},
+    {"model": "EC211003", "codename": "EC211003", "name": "Cricket® Splendor", "source": "google-play"},
+    {"model": "SL100EA", "codename": "SL100EA", "name": "DEMK4115", "source": "google-play"},
+    {"model": "SL101AE", "codename": "SL101AE", "name": "DEMK4119", "source": "google-play"},
+    {"model": "SL100EA", "codename": "SL100EA", "name": "DEMK4120", "source": "google-play"},
+    {"model": "SN304AE", "codename": "SN304AE", "name": "SN304AE", "source": "google-play"},
+    {"model": "SN333C", "codename": "SN333C", "name": "SN333C", "source": "google-play"},
+    {"model": "U304AC", "codename": "U304AC", "name": "U304AC", "source": "google-play"},
+    {"model": "U325AC", "codename": "U325AC", "name": "U325AC", "source": "google-play"},
+    {"model": "U705AC", "codename": "U705AC", "name": "U705AC", "source": "google-play"}
+  ]
+}

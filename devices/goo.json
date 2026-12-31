@@ -1,0 +1,6 @@
+{
+  "brand": "Goo",
+  "devices": [
+    {"model": "View Prime", "codename": "v12dn", "name": "g08", "source": "google-play"}
+  ]
+}

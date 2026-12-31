@@ -1,0 +1,6 @@
+{
+  "brand": "Cybernetyx",
+  "devices": [
+    {"model": "EyeRIS_Canvas_Series", "codename": "Canvas_E", "name": "EyeRIS_Canvas_Series", "source": "google-play"}
+  ]
+}

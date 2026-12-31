@@ -1,0 +1,6 @@
+{
+  "brand": "Bluefin",
+  "devices": [
+    {"model": "BP76A16", "codename": "BP76A16", "name": "BP76A16", "source": "google-play"}
+  ]
+}

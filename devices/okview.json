@@ -1,0 +1,9 @@
+{
+  "brand": "OKView",
+  "devices": [
+    {"model": "IFP", "codename": "mensa_an64", "name": "IFP", "source": "google-play"},
+    {"model": "IFP", "codename": "rk3588_t", "name": "IFP", "source": "google-play"},
+    {"model": "IFP", "codename": "rk3588_t", "name": "IFP86A1", "source": "google-play"},
+    {"model": "IWB-3576", "codename": "rk3576", "name": "IWB-3576", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "China Network System (CNS)",
+  "devices": [
+    {"model": "STB-9642C1", "codename": "BCM72604", "name": "STB-9642C1", "source": "google-play"}
+  ]
+}

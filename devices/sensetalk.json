@@ -1,0 +1,6 @@
+{
+  "brand": "SENSETALK",
+  "devices": [
+    {"model": "ACM-T01K", "codename": "ACM-T01K", "name": "ACM-T01K", "source": "google-play"}
+  ]
+}

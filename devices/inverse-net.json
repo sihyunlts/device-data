@@ -1,0 +1,8 @@
+{
+  "brand": "Inverse Net",
+  "devices": [
+    {"model": "EP172BZ", "codename": "EP172BZ", "name": "EP172BZ", "source": "google-play"},
+    {"model": "EP172PR", "codename": "EP172PR", "name": "EP172PR", "source": "google-play"},
+    {"model": "LT101", "codename": "LT101", "name": "LT101", "source": "google-play"}
+  ]
+}

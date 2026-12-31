@@ -1,0 +1,9 @@
+{
+  "brand": "Alcor",
+  "devices": [
+    {"model": "Access_Q784C", "codename": "Access_Q784C", "name": "Alcor", "source": "google-play"},
+    {"model": "Zest_Q108I", "codename": "Zest_Q108I", "name": "Alcor", "source": "google-play"},
+    {"model": "Zest_Q708I", "codename": "Zest_Q708I", "name": "Alcor", "source": "google-play"},
+    {"model": "Comet_O118LR", "codename": "Comet_O118LR", "name": "Comet_O118LR", "source": "google-play"}
+  ]
+}

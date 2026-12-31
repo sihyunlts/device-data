@@ -1,0 +1,6 @@
+{
+  "brand": "ECHOSONIC",
+  "devices": [
+    {"model": "EchosonicTV", "codename": "shinagawa", "name": "EchosonicTV", "source": "google-play"}
+  ]
+}

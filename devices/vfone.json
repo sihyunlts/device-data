@@ -1,0 +1,6 @@
+{
+  "brand": "VFONE",
+  "devices": [
+    {"model": "Mix", "codename": "Mix", "name": "Mix", "source": "google-play"}
+  ]
+}

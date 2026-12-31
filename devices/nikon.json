@@ -1,0 +1,7 @@
+{
+  "brand": "Nikon",
+  "devices": [
+    {"model": "COOLPIX S800c", "codename": "S800c", "name": "COOLPIX", "source": "google-play"},
+    {"model": "COOLPIX S810c", "codename": "s810c", "name": "COOLPIX S810c", "source": "google-play"}
+  ]
+}

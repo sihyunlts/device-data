@@ -1,0 +1,6 @@
+{
+  "brand": "TEROS",
+  "devices": [
+    {"model": "TE_8614W", "codename": "TE_8614W", "name": "TE8614W", "source": "google-play"}
+  ]
+}

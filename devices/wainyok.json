@@ -1,0 +1,9 @@
+{
+  "brand": "Wainyok",
+  "devices": [
+    {"model": "K8", "codename": "K8", "name": "K8", "source": "google-play"},
+    {"model": "P10S", "codename": "P10S", "name": "P10S_EEA", "source": "google-play"},
+    {"model": "P10U", "codename": "P10U", "name": "P10U", "source": "google-play"},
+    {"model": "P10X", "codename": "P10X", "name": "P10X", "source": "google-play"}
+  ]
+}

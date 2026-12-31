@@ -1,0 +1,11 @@
+{
+  "brand": "Umix",
+  "devices": [
+    {"model": "UMIX LITE L", "codename": "UMIX_LITE_L", "name": "Lite L", "source": "google-play"},
+    {"model": "UMIX LITE M", "codename": "UMIX_LITE_M", "name": "Lite M", "source": "google-play"},
+    {"model": "UMIX LITE XL", "codename": "UMIX_LITE_XL", "name": "Lite XL", "source": "google-play"},
+    {"model": "SP151", "codename": "SP151", "name": "SP151", "source": "google-play"},
+    {"model": "V1", "codename": "V1", "name": "V1", "source": "google-play"},
+    {"model": "UMIX VINCI M", "codename": "UMIX_VINCI_M", "name": "Vinci M", "source": "google-play"}
+  ]
+}

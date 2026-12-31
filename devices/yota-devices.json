@@ -1,0 +1,7 @@
+{
+  "brand": "Yota Devices",
+  "devices": [
+    {"model": "C9660", "codename": "yotaphone", "name": "C9660", "source": "google-play"},
+    {"model": "YD201", "codename": "yotaphone2", "name": "YotaPhone2", "source": "google-play"}
+  ]
+}

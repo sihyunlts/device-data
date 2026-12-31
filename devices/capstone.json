@@ -1,0 +1,6 @@
+{
+  "brand": "Capstone",
+  "devices": [
+    {"model": "CAP-001M", "codename": "CAP-001M", "name": "CAP-001M", "source": "google-play"}
+  ]
+}

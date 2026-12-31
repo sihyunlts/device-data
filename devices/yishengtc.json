@@ -1,0 +1,9 @@
+{
+  "brand": "YISHENGTC",
+  "devices": [
+    {"model": "EMEETING_3576", "codename": "EMEETING_3576", "name": "EMEETING_3576", "source": "google-play"},
+    {"model": "EMEETING_3588", "codename": "EMEETING_3588", "name": "EMEETING_3588", "source": "google-play"},
+    {"model": "EMEETING_EDU_V3", "codename": "EMEETING_EDU_V3", "name": "EMEETING_EDU_V3", "source": "google-play"},
+    {"model": "OPS_3576", "codename": "OPS_3576", "name": "OPS_3576", "source": "google-play"}
+  ]
+}

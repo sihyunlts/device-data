@@ -1,0 +1,12 @@
+{
+  "brand": "Trecfone",
+  "devices": [
+    {"model": "17_Pro_Max", "codename": "17_Pro_Max", "name": "17 Pro Max", "source": "google-play"},
+    {"model": "T15", "codename": "T15", "name": "T15", "source": "google-play"},
+    {"model": "T20", "codename": "T20", "name": "T20", "source": "google-play"},
+    {"model": "S26", "codename": "S26", "name": "TRECFONE S26", "source": "google-play"},
+    {"model": "16 Pro Max", "codename": "16_Pro_Max", "name": "Trecfone_16 Pro Max", "source": "google-play"},
+    {"model": "V30", "codename": "V30", "name": "V30", "source": "google-play"},
+    {"model": "V35", "codename": "V35", "name": "V35", "source": "google-play"}
+  ]
+}

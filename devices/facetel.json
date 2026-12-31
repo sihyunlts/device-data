@@ -1,0 +1,24 @@
+{
+  "brand": "FACETEL",
+  "devices": [
+    {"model": "A12", "codename": "A12", "name": "A12", "source": "google-play"},
+    {"model": "Q3-EEA", "codename": "Q3-EEA", "name": "Q3-EEA", "source": "google-play"},
+    {"model": "Q3_pro", "codename": "Q3_pro", "name": "Q3-pro", "source": "google-play"},
+    {"model": "Q3_EEA", "codename": "Q3_EEA", "name": "Q3_EEA", "source": "google-play"},
+    {"model": "Q3pro", "codename": "Q3pro", "name": "Q3pro", "source": "google-play"},
+    {"model": "Q3pro_eea", "codename": "Q3pro_eea", "name": "Q3pro_eea", "source": "google-play"},
+    {"model": "3W_EEA", "codename": "Q5_EEA", "name": "Q5_EEA", "source": "google-play"},
+    {"model": "3W_US", "codename": "Q5_US", "name": "Q5_US", "source": "google-play"},
+    {"model": "Q6_US", "codename": "Q6_US", "name": "Q6_US", "source": "google-play"},
+    {"model": "Q7_EEA", "codename": "Q7_EEA", "name": "Q7_EEA", "source": "google-play"},
+    {"model": "Q7_US", "codename": "Q7_US", "name": "Q7_US", "source": "google-play"},
+    {"model": "Q10-EEA", "codename": "Q10-EEA", "name": "Q10-EEA", "source": "google-play"},
+    {"model": "Q10-Pro", "codename": "Q10-Pro", "name": "Q10-Pro", "source": "google-play"},
+    {"model": "Q10-US", "codename": "Q10-US", "name": "Q10-US", "source": "google-play"},
+    {"model": "Q10_EEA", "codename": "Q10_EEA", "name": "Q10_EEA", "source": "google-play"},
+    {"model": "Q10_T_EEA", "codename": "Q10_T_EEA", "name": "Q10_T_EEA", "source": "google-play"},
+    {"model": "Q10_T_US", "codename": "Q10_T_US", "name": "Q10_T_US", "source": "google-play"},
+    {"model": "3W_EEA", "codename": "W3_T_EEA", "name": "W3_T_EEA", "source": "google-play"},
+    {"model": "3W_US", "codename": "W3_T_US", "name": "W3_T_US", "source": "google-play"}
+  ]
+}

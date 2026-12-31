@@ -1,0 +1,8 @@
+{
+  "brand": "StarHub",
+  "devices": [
+    {"model": "KM_SH368AT", "codename": "KM_SH368AT", "name": "Android TV Set-Top Box", "source": "google-play"},
+    {"model": "NVSH800H1", "codename": "NVSH800H1", "name": "StarHub TV+ Box (Innopia)", "source": "google-play"},
+    {"model": "SCSH900AT", "codename": "m393vsb_starhub", "name": "StarHub TV+ Pro", "source": "google-play"}
+  ]
+}

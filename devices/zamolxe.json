@@ -1,0 +1,7 @@
+{
+  "brand": "ZAMOLXE",
+  "devices": [
+    {"model": "ZXT-10FL323G-PRO", "codename": "ZXT-10FL323G-PRO", "name": "ZXT-10FL323G-PRO", "source": "google-play"},
+    {"model": "ZXT-10HL323S", "codename": "ZXT-10HL323S", "name": "ZXT-10HL323S", "source": "google-play"}
+  ]
+}

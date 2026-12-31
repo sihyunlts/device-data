@@ -1,0 +1,16 @@
+{
+  "brand": "Nabi",
+  "devices": [
+    {"model": "NABI2-NV7A", "codename": "mt799", "name": "2 Tablet", "source": "google-play"},
+    {"model": "SNB02-NV7A", "codename": "nabi2S", "name": "2S Tablet", "source": "google-play"},
+    {"model": "NBTY07SMKG", "codename": "NBTY07SMKG", "name": "American Girl Tablet", "source": "google-play"},
+    {"model": "NBTY07SMKG", "codename": "NBTY07SMKG", "name": "Barbie Tablet", "source": "google-play"},
+    {"model": "DMTAB-NV20A", "codename": "DMTAB-NV20A", "name": "Big Tab HD™ 20\"", "source": "google-play"},
+    {"model": "DMTAB-NV24A", "codename": "DMTAB-NV24A", "name": "Big Tab HD™ 24\"", "source": "google-play"},
+    {"model": "DMTAB-IN08A", "codename": "DMTAB", "name": "DreamTab HD8 Tablet", "source": "google-play"},
+    {"model": "DMTAB-NV08B", "codename": "t8400n", "name": "DreamTab HD8 Tablet", "source": "google-play"},
+    {"model": "NBFP07PMKG", "codename": "NBFP07PMKG", "name": "Fisher Price Learning Tablet", "source": "google-play"},
+    {"model": "NBTY07SMKG", "codename": "NBTY07SMKG", "name": "Hot Wheels Tablet", "source": "google-play"},
+    {"model": "NBTY07SMKG", "codename": "NBTY07SMKG", "name": "TOY 7", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "brand": "Korea Telecom",
+  "devices": [
+    {"model": "KG2100", "codename": "KG2100", "name": "KG2100", "source": "google-play"},
+    {"model": "KG3100", "codename": "KG3100", "name": "KG3100", "source": "google-play"},
+    {"model": "KG4100", "codename": "KG4100", "name": "KG4100", "source": "google-play"},
+    {"model": "KI1101", "codename": "KI1101", "name": "KI1101", "source": "google-play"},
+    {"model": "KSTB6188", "codename": "KSTB6188", "name": "KSTB6188", "source": "google-play"},
+    {"model": "KSTB8000", "codename": "KSTB8000", "name": "KSTB8000", "source": "google-play"},
+    {"model": "MA4000", "codename": "MA4000", "name": "MA4000", "source": "google-play"},
+    {"model": "MA4100", "codename": "MA4100", "name": "MA4100", "source": "google-play"},
+    {"model": "MA8000", "codename": "ma8000", "name": "MA8000", "source": "google-play"},
+    {"model": "MAR4510C", "codename": "MAR4510C", "name": "MAR4510C", "source": "google-play"},
+    {"model": "MAU4800D", "codename": "mau4800d", "name": "MAU4800D", "source": "google-play"}
+  ]
+}

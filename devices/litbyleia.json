@@ -1,0 +1,7 @@
+{
+  "brand": "LitByLeia",
+  "devices": [
+    {"model": "LPD-10W", "codename": "LPD-10W", "name": "LUME", "source": "google-play"},
+    {"model": "LPD-11W", "codename": "LPD-11W", "name": "LUME", "source": "google-play"}
+  ]
+}

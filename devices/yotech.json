@@ -1,0 +1,6 @@
+{
+  "brand": "YOTECH",
+  "devices": [
+    {"model": "YOTECH_YP", "codename": "RK3576", "name": "YOTECH_YP", "source": "google-play"}
+  ]
+}

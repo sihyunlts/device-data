@@ -1,0 +1,6 @@
+{
+  "brand": "QFX USA",
+  "devices": [
+    {"model": "TLW-100", "codename": "PhonePad", "name": "TLW-100", "source": "google-play"}
+  ]
+}

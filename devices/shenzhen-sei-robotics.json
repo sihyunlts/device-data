@@ -1,0 +1,15 @@
+{
+  "brand": "Shenzhen SEI Robotics",
+  "devices": [
+    {"model": "4K Dongle Research", "codename": "SEID00DYT", "name": "4K Dongle", "source": "google-play"},
+    {"model": "ADT-2", "codename": "adt2", "name": "ADT-2", "source": "google-play"},
+    {"model": "planck", "codename": "planck", "name": "AMLogic Ref", "source": "google-play"},
+    {"model": "BOX GTD TV 4K", "codename": "SEI700GTD", "name": "BOX GTD TV 4K", "source": "google-play"},
+    {"model": "CNTV Plus Smart Box", "codename": "SEI900BUQC", "name": "CNTV Plus Smart Box", "source": "google-play"},
+    {"model": "MH700", "codename": "MH700", "name": "MH700", "source": "google-play"},
+    {"model": "mvshub Stick", "codename": "SEI300DM", "name": "mvshub Stick", "source": "google-play"},
+    {"model": "primetime TV", "codename": "SEID00PTTV", "name": "primetime TV", "source": "google-play"},
+    {"model": "ANDROID TV MEDIA BOX", "codename": "SEI103", "name": "SEI103V", "source": "google-play"},
+    {"model": "Sensa Box 4K", "codename": "SEI700PTS", "name": "Sensa Box 4K", "source": "google-play"}
+  ]
+}

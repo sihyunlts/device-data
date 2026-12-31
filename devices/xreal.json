@@ -1,0 +1,7 @@
+{
+  "brand": "XREAL",
+  "devices": [
+    {"model": "Android XR Puck", "codename": "axrpuck", "name": "Aura", "source": "google-play"},
+    {"model": "X4000", "codename": "X4000", "name": "Beam Pro", "source": "google-play"}
+  ]
+}

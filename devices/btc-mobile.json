@@ -1,0 +1,8 @@
+{
+  "brand": "BTC Mobile",
+  "devices": [
+    {"model": "S8", "codename": "S8", "name": "S8", "source": "google-play"},
+    {"model": "S5548", "codename": "S5548", "name": "S5548", "source": "google-play"},
+    {"model": "Touch", "codename": "Touch", "name": "Touch", "source": "google-play"}
+  ]
+}

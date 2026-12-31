@@ -1,0 +1,7 @@
+{
+  "brand": "Monster",
+  "devices": [
+    {"model": "M10", "codename": "M10", "name": "M10", "source": "google-play"},
+    {"model": "MONSTER4KAndroidTV", "codename": "shilin", "name": "MONSTER", "source": "google-play"}
+  ]
+}

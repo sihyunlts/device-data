@@ -1,0 +1,6 @@
+{
+  "brand": "CZUR",
+  "devices": [
+    {"model": "StarryHub_Core_50", "codename": "StarryHub", "name": "StarryHub Core 50", "source": "google-play"}
+  ]
+}

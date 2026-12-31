@@ -1,0 +1,6 @@
+{
+  "brand": "NESO",
+  "devices": [
+    {"model": "N810 i7", "codename": "N810_i7_1", "name": "N810 i7", "source": "google-play"}
+  ]
+}

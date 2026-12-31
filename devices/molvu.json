@@ -1,0 +1,8 @@
+{
+  "brand": "Molvu",
+  "devices": [
+    {"model": "M10PRO", "codename": "M10PRO", "name": "M10PRO", "source": "google-play"},
+    {"model": "V7S", "codename": "V7S", "name": "V7S", "source": "google-play"},
+    {"model": "V8S", "codename": "V8S", "name": "V8S", "source": "google-play"}
+  ]
+}

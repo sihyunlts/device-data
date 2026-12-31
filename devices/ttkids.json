@@ -1,0 +1,9 @@
+{
+  "brand": "TTKIDS",
+  "devices": [
+    {"model": "K06", "codename": "K06", "name": "K06", "source": "google-play"},
+    {"model": "K06", "codename": "K06", "name": "K06_EEA", "source": "google-play"},
+    {"model": "K106", "codename": "K106", "name": "K106", "source": "google-play"},
+    {"model": "K106", "codename": "K106", "name": "K106_EEA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "brand": "OKAPI",
+  "devices": [
+    {"model": "Okapi10", "codename": "Okapi10", "name": "Okapi10", "source": "google-play"},
+    {"model": "Okapi10 Pro", "codename": "Okapi10_Pro", "name": "Okapi10_Pro", "source": "google-play"},
+    {"model": "Okapi10 Pro Max", "codename": "Okapi10_Pro_Max", "name": "Okapi10_Pro_Max", "source": "google-play"},
+    {"model": "Okapi10_S", "codename": "Okapi10_S", "name": "Okapi10_S", "source": "google-play"},
+    {"model": "Okapi10 Sec", "codename": "Okapi10_Sec", "name": "Okapi10_Sec", "source": "google-play"},
+    {"model": "Okapi10_Simple", "codename": "Okapi10_Simple", "name": "Okapi10_Simple", "source": "google-play"},
+    {"model": "Okapi16 Rombo Ultra", "codename": "Okapi16_Rombo_Ultra", "name": "Okapi16 Rombo Ultra", "source": "google-play"},
+    {"model": "Okapi Rambo", "codename": "Okapi_Rambo", "name": "Okapi Rambo", "source": "google-play"},
+    {"model": "Okapi stone", "codename": "Okapi_stone", "name": "Okapi stone", "source": "google-play"},
+    {"model": "Okapi_Tab6", "codename": "Okapi_Tab6", "name": "Okapi_Tab6", "source": "google-play"},
+    {"model": "Okapi_Tab8", "codename": "Okapi_Tab8", "name": "Okapi_Tab8", "source": "google-play"},
+    {"model": "Okapi_Tab_18_Pro", "codename": "Okapi_Tab_18_Pro", "name": "Okapi_Tab_18_Pro", "source": "google-play"},
+    {"model": "Tab10", "codename": "Tab10", "name": "Tab10", "source": "google-play"}
+  ]
+}

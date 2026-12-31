@@ -1,0 +1,8 @@
+{
+  "brand": "Envizen Digital",
+  "devices": [
+    {"model": "V100MD", "codename": "V100MD", "name": "V100MD", "source": "google-play"},
+    {"model": "V917G", "codename": "GK-MID9022", "name": "V917G", "source": "google-play"},
+    {"model": "VMD1029", "codename": "VMD1029", "name": "VMD1029", "source": "google-play"}
+  ]
+}

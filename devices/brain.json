@@ -1,0 +1,6 @@
+{
+  "brand": "Brain",
+  "devices": [
+    {"model": "BGX5", "codename": "NaturalAIPhone", "name": "Natural AI Phone", "source": "google-play"}
+  ]
+}

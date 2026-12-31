@@ -1,0 +1,8 @@
+{
+  "brand": "Beyond",
+  "devices": [
+    {"model": "MAX4", "codename": "MAX4", "name": "MAX4", "source": "google-play"},
+    {"model": "SURVE", "codename": "SURVE", "name": "SURVE", "source": "google-play"},
+    {"model": "WIN", "codename": "WIN", "name": "WIN", "source": "google-play"}
+  ]
+}

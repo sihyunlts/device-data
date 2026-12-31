@@ -1,0 +1,13 @@
+{
+  "brand": "Dyon",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "jagalchi", "name": "DYON", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "Dyon", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "DYON", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "DYON", "source": "google-play"},
+    {"model": "Dyon 2K Android TV", "codename": "komagome", "name": "Dyon", "source": "google-play"},
+    {"model": "Dyon 4K Android TV", "codename": "bangbae", "name": "Dyon", "source": "google-play"},
+    {"model": "DYON 2K Google TV", "codename": "capitolhill", "name": "DYON 2K Google TV", "source": "google-play"},
+    {"model": "DYON 4K Google TV", "codename": "keoneae", "name": "DYON 4K Google TV", "source": "google-play"}
+  ]
+}

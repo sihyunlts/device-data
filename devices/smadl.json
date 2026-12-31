@@ -1,0 +1,12 @@
+{
+  "brand": "Smadl",
+  "devices": [
+    {"model": "SMADL Abay5+", "codename": "SMADL_Abay5_Plus", "name": "Abay5_Plus", "source": "google-play"},
+    {"model": "Matri8", "codename": "Matri8", "name": "Matri8", "source": "google-play"},
+    {"model": "Safari", "codename": "Safari", "name": "Safari", "source": "google-play"},
+    {"model": "Safari 2", "codename": "Safari_2", "name": "Safari_2", "source": "google-play"},
+    {"model": "Safari_2plus", "codename": "Safari_2plus", "name": "Safari_ 2plus", "source": "google-play"},
+    {"model": "Matri2", "codename": "Matri2", "name": "SMADL", "source": "google-play"},
+    {"model": "SMADL R35", "codename": "SMADL_R35_FW", "name": "SMADL_R35", "source": "google-play"}
+  ]
+}

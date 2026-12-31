@@ -1,0 +1,6 @@
+{
+  "brand": "Bang & Olufsen",
+  "devices": [
+    {"model": "QM153E", "codename": "bno_MT5593Uplus_EU", "name": "BeoVision", "source": "google-play"}
+  ]
+}

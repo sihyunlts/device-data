@@ -1,0 +1,6 @@
+{
+  "brand": "Evoca",
+  "devices": [
+    {"model": "Pilot", "codename": "f511", "name": "EvocaTV", "source": "google-play"}
+  ]
+}

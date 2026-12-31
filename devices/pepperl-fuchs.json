@@ -1,0 +1,10 @@
+{
+  "brand": "Pepperl+Fuchs",
+  "devices": [
+    {"model": "oona1W15", "codename": "oona1W15", "name": "oona1W15", "source": "google-play"},
+    {"model": "oona2W22", "codename": "oona2W22", "name": "oona22", "source": "google-play"},
+    {"model": "Smart-Ex03", "codename": "Smart-Ex03", "name": "Smart-Ex 03", "source": "google-play"},
+    {"model": "Smart-Ex203", "codename": "Smart-Ex203", "name": "Smart-Ex 203", "source": "google-play"},
+    {"model": "Tab-IND 10 AND", "codename": "Tab-IND10AND", "name": "Tab-IND 10 AND", "source": "google-play"}
+  ]
+}

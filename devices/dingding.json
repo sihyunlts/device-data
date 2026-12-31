@@ -1,0 +1,9 @@
+{
+  "brand": "Dingding",
+  "devices": [
+    {"model": "X10", "codename": "X10", "name": "X10", "source": "google-play"},
+    {"model": "X11", "codename": "X11", "name": "X11", "source": "google-play"},
+    {"model": "X11S", "codename": "X11S", "name": "X11S", "source": "google-play"},
+    {"model": "X12", "codename": "X12", "name": "X12", "source": "google-play"}
+  ]
+}

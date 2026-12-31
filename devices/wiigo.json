@@ -1,0 +1,6 @@
+{
+  "brand": "WIIGO",
+  "devices": [
+    {"model": "WG-7650", "codename": "WG-7650", "name": "WG-7650", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "BARTEC",
+  "devices": [
+    {"model": "SC9EX1", "codename": "SC9EX1", "name": "BARTEC SC9EX1 Smartscanner", "source": "google-play"},
+    {"model": "SP9EX1", "codename": "SP9EX1", "name": "BARTEC SP9EX1 Smartphone", "source": "google-play"},
+    {"model": "Pixavi Phone", "codename": "PixaviPhone", "name": "Pixavi Phone", "source": "google-play"},
+    {"model": "Pixavi Thermal", "codename": "PixaviThermal", "name": "Pixavi Thermal", "source": "google-play"}
+  ]
+}

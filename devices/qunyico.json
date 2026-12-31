@@ -1,0 +1,13 @@
+{
+  "brand": "qunyiCO",
+  "devices": [
+    {"model": "Y7", "codename": "Y7", "name": "Y7", "source": "google-play"},
+    {"model": "Y7", "codename": "Y7_0", "name": "Y7", "source": "google-play"},
+    {"model": "Y7", "codename": "Y7_0_EEA", "name": "Y7", "source": "google-play"},
+    {"model": "Y7", "codename": "Y7_EEA", "name": "Y7_EEA", "source": "google-play"},
+    {"model": "Y10", "codename": "Y10", "name": "Y10", "source": "google-play"},
+    {"model": "Y10", "codename": "Y10_1", "name": "Y10_1", "source": "google-play"},
+    {"model": "Y10", "codename": "Y10_1_EEA", "name": "Y10_1_EEA", "source": "google-play"},
+    {"model": "Y10", "codename": "Y10_EEA", "name": "Y10_EEA", "source": "google-play"}
+  ]
+}

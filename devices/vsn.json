@@ -1,0 +1,6 @@
+{
+  "brand": "VSN",
+  "devices": [
+    {"model": "V.35", "codename": "up11_h1_vsn", "name": "V.35", "source": "google-play"}
+  ]
+}

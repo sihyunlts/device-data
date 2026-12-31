@@ -1,0 +1,6 @@
+{
+  "brand": "Nextlife",
+  "devices": [
+    {"model": "T8metal", "codename": "T8metal", "name": "T8metal", "source": "google-play"}
+  ]
+}

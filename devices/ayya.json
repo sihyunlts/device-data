@@ -1,0 +1,7 @@
+{
+  "brand": "AYYA",
+  "devices": [
+    {"model": "Ayat101", "codename": "Ayat101", "name": "Ayat101", "source": "google-play"},
+    {"model": "AYYA T1", "codename": "T1", "name": "T1", "source": "google-play"}
+  ]
+}

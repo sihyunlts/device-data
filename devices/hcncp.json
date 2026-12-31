@@ -1,0 +1,9 @@
+{
+  "brand": "HCNCP",
+  "devices": [
+    {"model": "HA10", "codename": "HA10", "name": "HA10", "source": "google-play"},
+    {"model": "HA10Kids", "codename": "HA10Kids", "name": "HA10Kids", "source": "google-play"},
+    {"model": "HT10Pro", "codename": "HT10Pro", "name": "HT10Pro", "source": "google-play"},
+    {"model": "MID1109A-SC", "codename": "HT11", "name": "HT11", "source": "google-play"}
+  ]
+}

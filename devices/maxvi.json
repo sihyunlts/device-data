@@ -1,0 +1,7 @@
+{
+  "brand": "Maxvi",
+  "devices": [
+    {"model": "Maxvi_MS401", "codename": "Maxvi_MS401", "name": "Maxvi_MS401", "source": "google-play"},
+    {"model": "MS502_Orion", "codename": "MS502_Orion", "name": "MS502_Orion", "source": "google-play"}
+  ]
+}

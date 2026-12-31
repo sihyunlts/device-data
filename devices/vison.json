@@ -1,0 +1,6 @@
+{
+  "brand": "Vison",
+  "devices": [
+    {"model": "VS1688", "codename": "VS1688", "name": "VS1688_EEA", "source": "google-play"}
+  ]
+}

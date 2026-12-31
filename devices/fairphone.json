@@ -1,0 +1,11 @@
+{
+  "brand": "Fairphone",
+  "devices": [
+    {"model": "FP3", "codename": "FP3", "name": "Fairphone3", "source": "google-play"},
+    {"model": "FP4", "codename": "FP4", "name": "Fairphone4", "source": "google-play"},
+    {"model": "FP5", "codename": "FP5", "name": "Fairphone 5 5G", "source": "google-play"},
+    {"model": "FP2", "codename": "FP2", "name": "FP2", "source": "google-play"},
+    {"model": "Fairphone 6", "codename": "FP6", "name": "The Fairphone (Gen. 6)", "source": "google-play"},
+    {"model": "Fairphone 6", "codename": "FP6", "name": "The Fairphone (Gen. 6+)", "source": "google-play"}
+  ]
+}

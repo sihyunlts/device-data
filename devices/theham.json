@@ -1,0 +1,13 @@
+{
+  "brand": "THEHAM",
+  "devices": [
+    {"model": "AI PONT NA", "codename": "longshan", "name": "Android TV", "source": "google-play"},
+    {"model": "SmartTV 4K FFM", "codename": "huangshan", "name": "huangshan_theham", "source": "google-play"},
+    {"model": "AI PONT NA", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "Smart FHD TV", "codename": "stanford", "name": "THEHAM", "source": "google-play"},
+    {"model": "Smart UHD TV", "codename": "hongkong", "name": "THEHAM", "source": "google-play"},
+    {"model": "Smart UHD TV", "codename": "zhongshan", "name": "THEHAM", "source": "google-play"},
+    {"model": "AI PONT", "codename": "sindorim", "name": "UHD Android TV", "source": "google-play"},
+    {"model": "R6G", "codename": "vileparle", "name": "vileparle", "source": "google-play"}
+  ]
+}

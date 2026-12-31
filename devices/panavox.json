@@ -1,0 +1,11 @@
+{
+  "brand": "Panavox",
+  "devices": [
+    {"model": "SmartTV 4K", "codename": "songshan", "name": "50 google tv/58 google tv/65 google tv/75 google tv", "source": "google-play"},
+    {"model": "Panavox Android TV", "codename": "hamamatsucho", "name": "fushan_panavox", "source": "google-play"},
+    {"model": "Panavox Android TV", "codename": "lushan", "name": "Panavox Android TV", "source": "google-play"},
+    {"model": "PANAVOX Google TV", "codename": "dongnae", "name": "PANAVOX Google TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart tv", "source": "google-play"},
+    {"model": "Panavox Android TV", "codename": "xiaoyushan", "name": "xiaoyushan_panavox", "source": "google-play"}
+  ]
+}

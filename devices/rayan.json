@@ -1,0 +1,6 @@
+{
+  "brand": "Rayan",
+  "devices": [
+    {"model": "AMA_A703", "codename": "AMAA703", "name": "AM_TAB_7_03", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "Keian",
+  "devices": [
+    {"model": "KI-R7", "codename": "KI-R7", "name": "KI-R7", "source": "google-play"},
+    {"model": "KI-R10", "codename": "KI-R10", "name": "KI-R10", "source": "google-play"},
+    {"model": "KI-R10S", "codename": "KI-R10S", "name": "KI-R10S", "source": "google-play"},
+    {"model": "KI-Z101E", "codename": "KI-Z101E", "name": "KI-Z101E", "source": "google-play"}
+  ]
+}

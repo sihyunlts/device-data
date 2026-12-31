@@ -1,0 +1,6 @@
+{
+  "brand": "ECONET",
+  "devices": [
+    {"model": "Prime Pro 5G", "codename": "Prime_Pro_5G", "name": "Prime Pro 5G", "source": "google-play"}
+  ]
+}

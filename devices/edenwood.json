@@ -1,0 +1,8 @@
+{
+  "brand": "EDENWOOD",
+  "devices": [
+    {"model": "EDENWOOD 2K Android TV", "codename": "komagome", "name": "EDENWOOD", "source": "google-play"},
+    {"model": "EDENWOOD 4K Android TV", "codename": "bangbae", "name": "EDENWOOD", "source": "google-play"},
+    {"model": "EDENWOOD 4K Android TV", "codename": "kenton", "name": "EDENWOOD 4K Android TV", "source": "google-play"}
+  ]
+}

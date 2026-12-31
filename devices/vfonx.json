@@ -1,0 +1,6 @@
+{
+  "brand": "VfonX",
+  "devices": [
+    {"model": "GP8", "codename": "GP8", "name": "GP8", "source": "google-play"}
+  ]
+}

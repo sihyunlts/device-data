@@ -1,0 +1,7 @@
+{
+  "brand": "BlackZone",
+  "devices": [
+    {"model": "BlackZone Apex 5G", "codename": "Apex_5G", "name": "BlackZone Apex 5G", "source": "google-play"},
+    {"model": "Blackzone PRO", "codename": "Blackzone_PRO", "name": "Blackzone PRO", "source": "google-play"}
+  ]
+}

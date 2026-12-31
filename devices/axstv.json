@@ -1,0 +1,7 @@
+{
+  "brand": "AXSTV",
+  "devices": [
+    {"model": "AXSTV130", "codename": "SEI130PTS", "name": "AXSTV130", "source": "google-play"},
+    {"model": "AXSTV530", "codename": "SEI530PTS", "name": "AXSTV530", "source": "google-play"}
+  ]
+}

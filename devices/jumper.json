@@ -1,0 +1,14 @@
+{
+  "brand": "Jumper",
+  "devices": [
+    {"model": "EZpad M10", "codename": "EZpad_M10", "name": "EZpad_M10_EEA", "source": "google-play"},
+    {"model": "EZpad M10 HD", "codename": "EZpad_M10_HD", "name": "EZpad_M10_HD", "source": "google-play"},
+    {"model": "EZpad M10S", "codename": "EZpad_M10S", "name": "EZpad_M10S", "source": "google-play"},
+    {"model": "EZpad M10S", "codename": "EZpad_M10S_ROW", "name": "EZpad_M10S_ROW", "source": "google-play"},
+    {"model": "EZpad_M11", "codename": "EZpad_M11", "name": "EZpad_M11", "source": "google-play"},
+    {"model": "TDV0808", "codename": "EZpad_M11", "name": "EZpad_M11", "source": "google-play"},
+    {"model": "EZpad M11 Pro", "codename": "EZpad_M11_Pro", "name": "EZpad_M11_Pro", "source": "google-play"},
+    {"model": "Z1", "codename": "Z1", "name": "Z1", "source": "google-play"},
+    {"model": "Z3", "codename": "Z3_EEA", "name": "Z3_EEA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Code",
+  "devices": [
+    {"model": "CR4900", "codename": "cr4900", "name": "CR4900", "source": "google-play"}
+  ]
+}

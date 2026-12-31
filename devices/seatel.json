@@ -1,0 +1,9 @@
+{
+  "brand": "Seatel",
+  "devices": [
+    {"model": "L4", "codename": "L4", "name": "L4", "source": "google-play"},
+    {"model": "Seatel T8", "codename": "seatel_T8", "name": "T8", "source": "google-play"},
+    {"model": "Seatel V8A", "codename": "Seatel_V8A", "name": "V8A", "source": "google-play"},
+    {"model": "Seatel V8E", "codename": "Seatel_V8E", "name": "V8E", "source": "google-play"}
+  ]
+}

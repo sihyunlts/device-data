@@ -1,0 +1,14 @@
+{
+  "brand": "Xolo",
+  "devices": [
+    {"model": "era1X", "codename": "era1X", "name": "era1X", "source": "google-play"},
+    {"model": "Era 3", "codename": "Era_3", "name": "Era3", "source": "google-play"},
+    {"model": "Era5X", "codename": "Era5X", "name": "Era5X", "source": "google-play"},
+    {"model": "Era 2X", "codename": "XE2X", "name": "Era 2X 2GB", "source": "google-play"},
+    {"model": "Era 2X 3GB", "codename": "XE2X3GB", "name": "Era 2X 3GB", "source": "google-play"},
+    {"model": "Era_4X", "codename": "Era_4X", "name": "Era_4X", "source": "google-play"},
+    {"model": "Era_4X_2GB", "codename": "Era_4X_2GB", "name": "Era_4X_2GB", "source": "google-play"},
+    {"model": "Era 2V", "codename": "Era_2V", "name": "XOLO ERA 2V", "source": "google-play"},
+    {"model": "era3x", "codename": "Era_3X", "name": "XOLO ERA 3X", "source": "google-play"}
+  ]
+}

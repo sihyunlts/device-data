@@ -1,0 +1,6 @@
+{
+  "brand": "Laxton",
+  "devices": [
+    {"model": "Chameleon_8_A13", "codename": "Laxton_Chameleon_8_A13", "name": "Chameleon_8", "source": "google-play"}
+  ]
+}

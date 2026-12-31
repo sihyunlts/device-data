@@ -1,0 +1,6 @@
+{
+  "brand": "BLOVEDREAM",
+  "devices": [
+    {"model": "PDA", "codename": "PDA", "name": "PDA", "source": "google-play"}
+  ]
+}

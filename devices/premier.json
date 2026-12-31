@@ -1,0 +1,22 @@
+{
+  "brand": "Premier",
+  "devices": [
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "Android TV", "source": "google-play"},
+    {"model": "MAXI 20", "codename": "MAXI_20", "name": "MAXI 20", "source": "google-play"},
+    {"model": "Premier P50", "codename": "Premier_P50", "name": "Premier_P50", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "PRM750USV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"},
+    {"model": "TAB-7001-16G", "codename": "TAB-7001-16G", "name": "TAB-7001-16G", "source": "google-play"},
+    {"model": "TAB-7293-16G", "codename": "TAB-7293-16G", "name": "TAB-7293-16G", "source": "google-play"},
+    {"model": "TAB-7304-16G3GS", "codename": "TAB-7304-16G3GS", "name": "TAB-7304-16G3GS", "source": "google-play"},
+    {"model": "TAB-7383-16G3GS", "codename": "TAB-7383-16G3GS", "name": "TAB-7383-16G3GS", "source": "google-play"},
+    {"model": "TAB-7522-16G3G", "codename": "TAB-7522-16G3G", "name": "TAB-7522-16G3G", "source": "google-play"},
+    {"model": "TAB-7769-32G4GS", "codename": "TAB-7769-32G4GS", "name": "TAB-7769-32G4GS", "source": "google-play"},
+    {"model": "IT_701A", "codename": "TAB-7887-32G3GB", "name": "TAB-7887-32G3GB", "source": "google-play"},
+    {"model": "TAB-7887-32G3GB", "codename": "TAB-7887-32G3GB", "name": "TAB-7887-32G3GB", "source": "google-play"},
+    {"model": "TAB-7888-32G3GB", "codename": "TAB-7888-32G3GB", "name": "TAB-7888-32G3GB", "source": "google-play"},
+    {"model": "TAB-9440-128G4G", "codename": "TAB-9440-128G4G", "name": "TAB-9440-128G4G", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "VSAP",
+  "devices": [
+    {"model": "VTGR-1001", "codename": "VTGR-1001", "name": "VTGR-1001", "source": "google-play"}
+  ]
+}

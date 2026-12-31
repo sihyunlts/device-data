@@ -1,0 +1,8 @@
+{
+  "brand": "XRZDual2",
+  "devices": [
+    {"model": "XRZDual2", "codename": "XRZDual2_A16", "name": "XRZDual2_A16_EEA", "source": "google-play"},
+    {"model": "XRZDual2", "codename": "XRZDual2_A16", "name": "XRZDual2_A16_NEU", "source": "google-play"},
+    {"model": "XRZDual2", "codename": "XRZDual2_A16", "name": "XRZDual2_A16_US", "source": "google-play"}
+  ]
+}

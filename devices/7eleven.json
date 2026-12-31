@@ -1,0 +1,6 @@
+{
+  "brand": "7Eleven",
+  "devices": [
+    {"model": "IN265", "codename": "IN265", "name": "IN265", "source": "google-play"}
+  ]
+}

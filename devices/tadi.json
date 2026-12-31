@@ -1,0 +1,6 @@
+{
+  "brand": "TADI",
+  "devices": [
+    {"model": "TADI_TOUCH_1", "codename": "TADI_TOUCH_1", "name": "TADI_TOUCH_1_SERIES", "source": "google-play"}
+  ]
+}

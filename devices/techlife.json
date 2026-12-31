@@ -1,0 +1,20 @@
+{
+  "brand": "TECHLIFE",
+  "devices": [
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"},
+    {"model": "TLPADM04", "codename": "TLPADM04", "name": "TechLife  TLPADM04", "source": "google-play"},
+    {"model": "TLPADPRO1", "codename": "TLPADPRO1", "name": "TechLife Pad Pro 12\"", "source": "google-play"},
+    {"model": "TLPAD001", "codename": "TLPAD001", "name": "TLPAD001", "source": "google-play"},
+    {"model": "TLPAD002", "codename": "TLPAD002", "name": "TLPAD002", "source": "google-play"},
+    {"model": "TLPADL03", "codename": "TLPADL03", "name": "TLPADL03", "source": "google-play"},
+    {"model": "TLPADL04", "codename": "TLPADL04", "name": "TLPADL04", "source": "google-play"},
+    {"model": "TLPADNEO", "codename": "TLPADNEO", "name": "TLPADNEO_a", "source": "google-play"},
+    {"model": "TLPADP04", "codename": "TLPADP04", "name": "TLPADP04", "source": "google-play"},
+    {"model": "TLPADP05", "codename": "TLPADP05", "name": "TLPADP05", "source": "google-play"},
+    {"model": "TLPADPLUS", "codename": "TLPADPLUS", "name": "TLPADPLUS", "source": "google-play"},
+    {"model": "TLPADX01", "codename": "TLPADX01", "name": "TLPADX01", "source": "google-play"},
+    {"model": "TLPNSE01", "codename": "TLPNSE01", "name": "TLPNSE01", "source": "google-play"}
+  ]
+}

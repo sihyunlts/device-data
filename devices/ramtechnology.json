@@ -1,0 +1,7 @@
+{
+  "brand": "RAMTECHNOLOGY",
+  "devices": [
+    {"model": "RM-705", "codename": "RM-705", "name": "RM-705", "source": "google-play"},
+    {"model": "STAR", "codename": "STAR", "name": "Star", "source": "google-play"}
+  ]
+}

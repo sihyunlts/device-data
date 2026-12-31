@@ -1,0 +1,6 @@
+{
+  "brand": "Astro Queo",
+  "devices": [
+    {"model": "A712", "codename": "A712", "name": "A712", "source": "google-play"}
+  ]
+}

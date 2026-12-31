@@ -1,0 +1,14 @@
+{
+  "brand": "SMART_KASSEL",
+  "devices": [
+    {"model": "SK3402", "codename": "SK3402", "name": "ARGENTINA", "source": "google-play"},
+    {"model": "SK3403", "codename": "SK3403", "name": "SK3403", "source": "google-play"},
+    {"model": "SK3404", "codename": "SK3404", "name": "SK3404", "source": "google-play"},
+    {"model": "SK3405", "codename": "SK3405", "name": "SK3405", "source": "google-play"},
+    {"model": "SK3501", "codename": "SK3501", "name": "SK3501", "source": "google-play"},
+    {"model": "SK5501", "codename": "SK5501", "name": "SK5501", "source": "google-play"},
+    {"model": "SK5502", "codename": "SK5502", "name": "SK5502", "source": "google-play"},
+    {"model": "SK-5503AR", "codename": "SK-5503AR", "name": "SK-5503AR", "source": "google-play"},
+    {"model": "SK-5503ARX", "codename": "SK-5503ARX", "name": "SK-5503ARX", "source": "google-play"}
+  ]
+}

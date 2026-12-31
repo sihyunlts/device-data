@@ -1,0 +1,6 @@
+{
+  "brand": "NAUTA",
+  "devices": [
+    {"model": "NET_X3", "codename": "NET_X3", "name": "NET_X3", "source": "google-play"}
+  ]
+}

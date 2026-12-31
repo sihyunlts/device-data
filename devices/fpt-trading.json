@@ -1,0 +1,13 @@
+{
+  "brand": "FPT Trading",
+  "devices": [
+    {"model": "A15", "codename": "A15_01", "name": "A15", "source": "google-play"},
+    {"model": "FPT S68 4G", "codename": "FPT_S68_4G", "name": "FPT S68 4G", "source": "google-play"},
+    {"model": "FPT X3", "codename": "FPT_X3", "name": "FPT X3", "source": "google-play"},
+    {"model": "FPT_X9", "codename": "X9", "name": "FPT X9", "source": "google-play"},
+    {"model": "FPT_X10", "codename": "X10", "name": "FPT X10", "source": "google-play"},
+    {"model": "FPT_X15", "codename": "FPT_X15", "name": "FPT_X15", "source": "google-play"},
+    {"model": "FPT X50", "codename": "FPT_X50", "name": "FPT_X50", "source": "google-play"},
+    {"model": "FPT X50", "codename": "FPT_X50", "name": "X50", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "BASICS",
+  "devices": [
+    {"model": "BT1025SS", "codename": "BT1025SS", "name": "BT1025SS", "source": "google-play"},
+    {"model": "BT1026FW", "codename": "BT1026FW", "name": "BT1026FW", "source": "google-play"},
+    {"model": "BT1124FW", "codename": "BT1124FW", "name": "BT1124FW", "source": "google-play"},
+    {"model": "BT1226SS", "codename": "BT1226SS", "name": "BT1226SS", "source": "google-play"}
+  ]
+}

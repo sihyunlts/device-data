@@ -1,0 +1,7 @@
+{
+  "brand": "Shenzhen Jiuzhou",
+  "devices": [
+    {"model": "DTP9503", "codename": "DTP9503", "name": "DTP9503", "source": "google-play"},
+    {"model": "DTP9710", "codename": "DTP9710", "name": "DTP9710", "source": "google-play"}
+  ]
+}

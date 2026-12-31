@@ -1,0 +1,6 @@
+{
+  "brand": "Weber",
+  "devices": [
+    {"model": "S10PLUS", "codename": "S10PLUS", "name": "S10PLUS", "source": "google-play"}
+  ]
+}

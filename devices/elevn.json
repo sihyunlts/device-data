@@ -1,0 +1,6 @@
+{
+  "brand": "elevn",
+  "devices": [
+    {"model": "elevn_eTab", "codename": "elevn_eTab", "name": "elevn_eTab", "source": "google-play"}
+  ]
+}

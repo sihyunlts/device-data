@@ -1,0 +1,6 @@
+{
+  "brand": "Gryphon",
+  "devices": [
+    {"model": "Veil", "codename": "granite", "name": "Veil", "source": "google-play"}
+  ]
+}

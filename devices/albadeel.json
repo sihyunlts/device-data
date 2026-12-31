@@ -1,0 +1,11 @@
+{
+  "brand": "ALBADEEL",
+  "devices": [
+    {"model": "AIP_X92", "codename": "AIP_X92", "name": "AIP_X92", "source": "google-play"},
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "B725U", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "B725050U", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"},
+    {"model": "Albadeel Google TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"}
+  ]
+}

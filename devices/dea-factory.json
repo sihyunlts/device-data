@@ -1,0 +1,6 @@
+{
+  "brand": "DEA Factory",
+  "devices": [
+    {"model": "KTAB", "codename": "KTAB", "name": "KTAB", "source": "google-play"}
+  ]
+}

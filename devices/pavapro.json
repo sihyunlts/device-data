@@ -1,0 +1,7 @@
+{
+  "brand": "Pavapro",
+  "devices": [
+    {"model": "Pavapro7bk", "codename": "Pavapro7bk", "name": "PavaPro7bk", "source": "google-play"},
+    {"model": "Pavapro10bk", "codename": "Pavapro10bk", "name": "Pavapro10", "source": "google-play"}
+  ]
+}

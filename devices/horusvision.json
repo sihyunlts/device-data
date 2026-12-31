@@ -1,0 +1,7 @@
+{
+  "brand": "HorusVision",
+  "devices": [
+    {"model": "FieldHub1_0", "codename": "FieldHub1_0", "name": "FieldHub1_0_EEA", "source": "google-play"},
+    {"model": "FieldHub1_0", "codename": "FieldHub1_0", "name": "FieldHub1_0_ROW", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "ASTON",
+  "devices": [
+    {"model": "Hyper_Max_Power", "codename": "Hyper_Max_Power", "name": "Hyper_Max_Power", "source": "google-play"},
+    {"model": "IDEA", "codename": "IDEA", "name": "IDEA", "source": "google-play"},
+    {"model": "NEO", "codename": "NEO", "name": "NEO", "source": "google-play"}
+  ]
+}

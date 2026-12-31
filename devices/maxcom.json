@@ -1,0 +1,23 @@
+{
+  "brand": "Maxcom",
+  "devices": [
+    {"model": "MS453", "codename": "MS453", "name": "MS453", "source": "google-play"},
+    {"model": "MS457", "codename": "MS457", "name": "MS457", "source": "google-play"},
+    {"model": "MS457Orange", "codename": "MS457Orange", "name": "MS457Orange", "source": "google-play"},
+    {"model": "MS457PLUS", "codename": "MS457PLUS", "name": "MS457PLUS", "source": "google-play"},
+    {"model": "MS459", "codename": "MS459", "name": "MS459", "source": "google-play"},
+    {"model": "MS507_STRONG", "codename": "MS507_STRONG", "name": "MS507_STRONG", "source": "google-play"},
+    {"model": "MS514", "codename": "MS514", "name": "MS514", "source": "google-play"},
+    {"model": "MS515", "codename": "MS515", "name": "MS515", "source": "google-play"},
+    {"model": "MS553", "codename": "MS553", "name": "MS553", "source": "google-play"},
+    {"model": "MS554", "codename": "Maxcom_MS554", "name": "MS554_eea", "source": "google-play"},
+    {"model": "MS571", "codename": "MS571", "name": "MS571", "source": "google-play"},
+    {"model": "MS571", "codename": "MS571_plus", "name": "MS571", "source": "google-play"},
+    {"model": "MS572", "codename": "MS572", "name": "MS572", "source": "google-play"},
+    {"model": "MS601", "codename": "MS601", "name": "MS601", "source": "google-play"},
+    {"model": "MS651", "codename": "MS651", "name": "MS651", "source": "google-play"},
+    {"model": "MS652", "codename": "Maxcom_MS652", "name": "MS652", "source": "google-play"},
+    {"model": "MS653", "codename": "MS653", "name": "MS653", "source": "google-play"},
+    {"model": "RS-401", "codename": "RS_401", "name": "RS-401", "source": "google-play"}
+  ]
+}

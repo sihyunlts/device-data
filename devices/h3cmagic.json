@@ -1,0 +1,9 @@
+{
+  "brand": "H3Cmagic",
+  "devices": [
+    {"model": "M8781", "codename": "M8781", "name": "M8781", "source": "google-play"},
+    {"model": "M8781A", "codename": "M8781A", "name": "M8781A", "source": "google-play"},
+    {"model": "M8781A", "codename": "M8781A", "name": "M8781A_EU", "source": "google-play"},
+    {"model": "M8781A", "codename": "M8781A", "name": "M8781A_TK", "source": "google-play"}
+  ]
+}

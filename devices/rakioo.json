@@ -1,0 +1,6 @@
+{
+  "brand": "Rakioo",
+  "devices": [
+    {"model": "X5", "codename": "X5", "name": "X5", "source": "google-play"}
+  ]
+}

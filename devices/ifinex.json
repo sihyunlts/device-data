@@ -1,0 +1,6 @@
+{
+  "brand": "Ifinex",
+  "devices": [
+    {"model": "S26 Ultra Max", "codename": "S26_Ultra_Max", "name": "S26_Ultra_Max", "source": "google-play"}
+  ]
+}

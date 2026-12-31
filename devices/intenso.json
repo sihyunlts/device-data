@@ -1,0 +1,7 @@
+{
+  "brand": "Intenso",
+  "devices": [
+    {"model": "Tab734", "codename": "Tab734", "name": "Tab734", "source": "google-play"},
+    {"model": "Tab814S", "codename": "Tab814S", "name": "Tab814S", "source": "google-play"}
+  ]
+}

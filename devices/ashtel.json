@@ -1,0 +1,8 @@
+{
+  "brand": "Ashtel",
+  "devices": [
+    {"model": "RAVOZ Z5 Lite", "codename": "RAVOZ_Z5_Lite", "name": "RAVOZ Z5 Lite", "source": "google-play"},
+    {"model": "RAVOZ R7", "codename": "RAVOZ_R7", "name": "RAVOZ Z7", "source": "google-play"},
+    {"model": "RAVOZ Z5", "codename": "RAVOZ_Z5", "name": "RAVOZ_Z5", "source": "google-play"}
+  ]
+}

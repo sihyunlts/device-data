@@ -1,0 +1,7 @@
+{
+  "brand": "e10 ETPad",
+  "devices": [
+    {"model": "ETPad", "codename": "ETPad", "name": "ETPad", "source": "google-play"},
+    {"model": "ETPad_SE", "codename": "ETPad_SE", "name": "ETPad_SE", "source": "google-play"}
+  ]
+}

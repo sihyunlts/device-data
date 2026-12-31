@@ -1,0 +1,18 @@
+{
+  "brand": "TUFEN",
+  "devices": [
+    {"model": "Q86V", "codename": "Q86V_EEA", "name": "Q86V", "source": "google-play"},
+    {"model": "Q88A", "codename": "Q88A_EEA", "name": "Q88A_EEA", "source": "google-play"},
+    {"model": "Q88C", "codename": "Q88C", "name": "Q88C", "source": "google-play"},
+    {"model": "Q88D_FUFEN_EEA", "codename": "Q88D_FUFEN_EEA", "name": "Q88D_FUFEN_EEA", "source": "google-play"},
+    {"model": "Q718", "codename": "Q718", "name": "Q718", "source": "google-play"},
+    {"model": "Q718A", "codename": "TUFEN_Q718A", "name": "Q718A_EEA", "source": "google-play"},
+    {"model": "Q718B", "codename": "Q718B_EEA", "name": "Q718B_EEA", "source": "google-play"},
+    {"model": "Q718B_EEA", "codename": "Q718B_EEA", "name": "Q718B_EEA", "source": "google-play"},
+    {"model": "Q738", "codename": "Q738", "name": "Q738", "source": "google-play"},
+    {"model": "Q801", "codename": "Q801", "name": "Q801", "source": "google-play"},
+    {"model": "TUFEN_10", "codename": "TUFEN_10", "name": "TUFEN_10", "source": "google-play"},
+    {"model": "TUFEN_701_EEA", "codename": "TUFEN_701_EEA", "name": "TUFEN_701_EEA", "source": "google-play"},
+    {"model": "TUFEN_804", "codename": "TUFEN_804", "name": "TUFEN_804", "source": "google-play"}
+  ]
+}

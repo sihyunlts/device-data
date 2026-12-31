@@ -1,0 +1,9 @@
+{
+  "brand": "Kuori",
+  "devices": [
+    {"model": "KH660", "codename": "Nupiton", "name": "KH660", "source": "google-play"},
+    {"model": "KH3566", "codename": "Kivi", "name": "KH3566", "source": "google-play"},
+    {"model": "KH3588S", "codename": "Graniitti", "name": "KH3588S", "source": "google-play"},
+    {"model": "KH3588S_NFC", "codename": "Graniitti", "name": "KH3588S_NFC", "source": "google-play"}
+  ]
+}

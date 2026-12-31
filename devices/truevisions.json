@@ -1,0 +1,11 @@
+{
+  "brand": "truevisions",
+  "devices": [
+    {"model": "HCH03", "codename": "TrueHCH03", "name": "HCH03", "source": "google-play"},
+    {"model": "N9106H-B", "codename": "HB_N9106H_B_truevisions", "name": "N9106H-B", "source": "google-play"},
+    {"model": "N9106H-C", "codename": "HB_N9106H_C_truevisions", "name": "N9106H-C", "source": "google-play"},
+    {"model": "SKWAMX3", "codename": "HP42F", "name": "SKWAMX3", "source": "google-play"},
+    {"model": "SKWAMX5M", "codename": "HP4CE-Truevisions", "name": "SKWAMX5M", "source": "google-play"},
+    {"model": "STI6030_TRUE_TV_A01", "codename": "TV_A01", "name": "STI6030_TRUE_TV_A01", "source": "google-play"}
+  ]
+}

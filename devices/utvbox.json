@@ -1,0 +1,6 @@
+{
+  "brand": "UTVbox",
+  "devices": [
+    {"model": "MGV2002_HK", "codename": "MGV2002_HK", "name": "MGV2002_HK", "source": "google-play"}
+  ]
+}

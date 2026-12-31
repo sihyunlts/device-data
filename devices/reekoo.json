@@ -1,0 +1,8 @@
+{
+  "brand": "Reekoo",
+  "devices": [
+    {"model": "AllCall_60", "codename": "AllCall_60", "name": "AllCall_60", "source": "google-play"},
+    {"model": "HERO_70", "codename": "HERO_70", "name": "HERO_70", "source": "google-play"},
+    {"model": "Reekoo_17_PRO_MAX", "codename": "Reekoo_17_PRO_MAX", "name": "Reekoo 17 PRO MAX", "source": "google-play"}
+  ]
+}

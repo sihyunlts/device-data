@@ -1,0 +1,7 @@
+{
+  "brand": "Odys",
+  "devices": [
+    {"model": "UNO_X8", "codename": "UNO_X8", "name": "UNO X8", "source": "google-play"},
+    {"model": "UNO X10", "codename": "UNO_X10", "name": "UNO X10", "source": "google-play"}
+  ]
+}

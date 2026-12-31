@@ -1,0 +1,7 @@
+{
+  "brand": "Telas",
+  "devices": [
+    {"model": "RKG107", "codename": "RKG107", "name": "RKG107", "source": "google-play"},
+    {"model": "RKG107_EEA", "codename": "RKG107_EEA", "name": "RKG107_EEA", "source": "google-play"}
+  ]
+}

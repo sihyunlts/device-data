@@ -1,0 +1,7 @@
+{
+  "brand": "WXUNJA",
+  "devices": [
+    {"model": "E10", "codename": "E10", "name": "E10_EEA", "source": "google-play"},
+    {"model": "E10", "codename": "E10", "name": "E10_ROW", "source": "google-play"}
+  ]
+}

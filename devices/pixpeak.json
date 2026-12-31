@@ -1,0 +1,13 @@
+{
+  "brand": "PIXPEAK",
+  "devices": [
+    {"model": "L60-EEA", "codename": "L60-EEA", "name": "L60-EEA", "source": "google-play"},
+    {"model": "M186-EEA", "codename": "M186-EEA", "name": "M186-EEA", "source": "google-play"},
+    {"model": "M258-EEA", "codename": "M258-EEA", "name": "M258-EEA", "source": "google-play"},
+    {"model": "M832-EEA", "codename": "M832-EEA", "name": "M832-EEA", "source": "google-play"},
+    {"model": "P107-EEA", "codename": "P107-EEA", "name": "P107-EEA", "source": "google-play"},
+    {"model": "P7-EEA", "codename": "Tablet", "name": "Tablet", "source": "google-play"},
+    {"model": "U921", "codename": "U921", "name": "U921", "source": "google-play"},
+    {"model": "U921-EEA", "codename": "U921-EEA", "name": "U921-EEA", "source": "google-play"}
+  ]
+}

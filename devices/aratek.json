@@ -1,0 +1,14 @@
+{
+  "brand": "ARATEK",
+  "devices": [
+    {"model": "BM5500", "codename": "BM5500", "name": "BM5500", "source": "google-play"},
+    {"model": "BM5500S", "codename": "BM5500S", "name": "BM5500S", "source": "google-play"},
+    {"model": "Marshall-5", "codename": "Marshall-5", "name": "Marshall-5", "source": "google-play"},
+    {"model": "Marshall-5S", "codename": "Marshall-5A", "name": "Marshall-5S", "source": "google-play"},
+    {"model": "Marshall-5S", "codename": "Marshall-5S", "name": "Marshall-5S", "source": "google-play"},
+    {"model": "Marshall-8", "codename": "Marshall-8", "name": "Marshall-8", "source": "google-play"},
+    {"model": "Marshall-8", "codename": "Marshall-8-Plus", "name": "Marshall-8", "source": "google-play"},
+    {"model": "Marshall-8R", "codename": "Marshall-8R", "name": "Marshall-8R", "source": "google-play"},
+    {"model": "TruFace", "codename": "TruFace", "name": "TruFace", "source": "google-play"}
+  ]
+}

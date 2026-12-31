@@ -1,0 +1,12 @@
+{
+  "brand": "Covia",
+  "devices": [
+    {"model": "CP-G3", "codename": "CP-G3", "name": "CP-G3", "source": "google-play"},
+    {"model": "CP-J55a", "codename": "x5090_rh_j9_covia", "name": "CP-J55a", "source": "google-play"},
+    {"model": "CP-J55aW", "codename": "CP_J55aW", "name": "CP-J55aW", "source": "google-play"},
+    {"model": "CP-K19", "codename": "CP-K19", "name": "CP-K19", "source": "google-play"},
+    {"model": "CP-L45s", "codename": "CP-L45s", "name": "CP-L45s", "source": "google-play"},
+    {"model": "CP-W5s", "codename": "CP-W5s", "name": "CP-W5s", "source": "google-play"},
+    {"model": "g06", "codename": "g06", "name": "g06+", "source": "google-play"}
+  ]
+}

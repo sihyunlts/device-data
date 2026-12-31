@@ -1,0 +1,7 @@
+{
+  "brand": "Arrow",
+  "devices": [
+    {"model": "M916H", "codename": "M916H", "name": "M916H", "source": "google-play"},
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "RO-43LCS", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "brand": "SHINON",
+  "devices": [
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "SH32G7S", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "SH55G7K", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"},
+    {"model": "SHINON Google TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "SHINON Google TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"}
+  ]
+}

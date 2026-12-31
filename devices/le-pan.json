@@ -1,0 +1,8 @@
+{
+  "brand": "Le Pan",
+  "devices": [
+    {"model": "Le Pan TC802A", "codename": "UY8", "name": "TC802A", "source": "google-play"},
+    {"model": "Le Pan TC1010", "codename": "FG6A-LP", "name": "TC1010", "source": "google-play"},
+    {"model": "Le Pan TC1020", "codename": "FG6Q", "name": "TC1020", "source": "google-play"}
+  ]
+}

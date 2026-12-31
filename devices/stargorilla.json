@@ -1,0 +1,12 @@
+{
+  "brand": "Stargorilla",
+  "devices": [
+    {"model": "Blade10 Power", "codename": "F1G-S", "name": "Blade10 Power", "source": "google-play"},
+    {"model": "Blade10 Pro Energy", "codename": "F1C-S_GO", "name": "Blade10 Pro Energy", "source": "google-play"},
+    {"model": "Blade10 Ultra Energy", "codename": "F1CT-S", "name": "Blade10 Ultra Energy", "source": "google-play"},
+    {"model": "Blade20 Plus", "codename": "F1GT-S", "name": "Blade20 Plus", "source": "google-play"},
+    {"model": "Blade20 X", "codename": "F1GC-S", "name": "Blade20 X", "source": "google-play"},
+    {"model": "Fire 3", "codename": "M21SC-S", "name": "Fire 3", "source": "google-play"},
+    {"model": "Fire 3 Pro", "codename": "M21SE-S", "name": "Fire 3 Pro", "source": "google-play"}
+  ]
+}

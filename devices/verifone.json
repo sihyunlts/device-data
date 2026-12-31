@@ -1,0 +1,12 @@
+{
+  "brand": "verifone",
+  "devices": [
+    {"model": "IX90_CQA1103", "codename": "IX90_CQA1103", "name": "IX90_CQA1103", "source": "google-play"},
+    {"model": "IX90_CQA1103_EEA", "codename": "IX90_CQA1103_EEA", "name": "IX90_CQA1103_EEA", "source": "google-play"},
+    {"model": "VS102-P", "codename": "vs102p", "name": "Softpos portable", "source": "google-play"},
+    {"model": "VS102-M", "codename": "vs102m", "name": "Verifone Victa SoftPOS Mobile", "source": "google-play"},
+    {"model": "VG100", "codename": "VG100", "name": "VG1", "source": "google-play"},
+    {"model": "VG102", "codename": "VG102", "name": "vg102", "source": "google-play"},
+    {"model": "VG102", "codename": "VG102", "name": "vg102_us", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "TrueIDTV",
+  "devices": [
+    {"model": "CHMT52", "codename": "GIU7AG0D", "name": "CHMT52", "source": "google-play"},
+    {"model": "T3AMX3", "codename": "SEI600TID", "name": "T3AMX3", "source": "google-play"}
+  ]
+}

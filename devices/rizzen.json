@@ -1,0 +1,15 @@
+{
+  "brand": "Rizzen",
+  "devices": [
+    {"model": "LunaPadG1", "codename": "LunaPadG1", "name": "LunaPadG1", "source": "google-play"},
+    {"model": "S1s", "codename": "S1s", "name": "Novatab", "source": "google-play"},
+    {"model": "NovaTab_R10", "codename": "NovaTab_R10", "name": "NovaTab_R10", "source": "google-play"},
+    {"model": "R10s", "codename": "NovaTab_R10s", "name": "NovaTab_R10s", "source": "google-play"},
+    {"model": "Ultra_26S50", "codename": "Rizzen_Ultra_26S50", "name": "Rizzen_Ultra_26S50", "source": "google-play"},
+    {"model": "Rizzen_X_26X2", "codename": "Rizzen_X_26X2", "name": "Rizzen_X_26X2", "source": "google-play"},
+    {"model": "S1", "codename": "S1", "name": "S1", "source": "google-play"},
+    {"model": "S1_pro_26501", "codename": "S1_pro_26501", "name": "S1_pro_26501", "source": "google-play"},
+    {"model": "X1", "codename": "X1", "name": "X1", "source": "google-play"},
+    {"model": "X1x", "codename": "X1x", "name": "X1x", "source": "google-play"}
+  ]
+}

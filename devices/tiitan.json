@@ -1,0 +1,6 @@
+{
+  "brand": "Tiitan",
+  "devices": [
+    {"model": "T54", "codename": "T54", "name": "T54", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Formovie",
+  "devices": [
+    {"model": "Formovie Google TV", "codename": "koroli", "name": "Formovie Cinema Edge Laser Projector", "source": "google-play"},
+    {"model": "L206FGN-X2", "codename": "koroli", "name": "Formovie Theater Premium Laser TV", "source": "google-play"},
+    {"model": "Formovie Laser 4K projector", "codename": "hanlla", "name": "Theater Laser Projector", "source": "google-play"}
+  ]
+}

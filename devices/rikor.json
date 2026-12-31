@@ -1,0 +1,8 @@
+{
+  "brand": "RIKOR",
+  "devices": [
+    {"model": "S3", "codename": "S3_RU", "name": "S3", "source": "google-play"},
+    {"model": "S5", "codename": "S5_RU", "name": "S5", "source": "google-play"},
+    {"model": "S7", "codename": "S7_RU", "name": "S7", "source": "google-play"}
+  ]
+}

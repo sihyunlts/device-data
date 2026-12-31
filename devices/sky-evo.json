@@ -1,0 +1,12 @@
+{
+  "brand": "SKY EVO",
+  "devices": [
+    {"model": "Elite L55", "codename": "Elite_L55", "name": "Elite L55", "source": "google-play"},
+    {"model": "Elite OctaPlus", "codename": "Elite_OctaPlus", "name": "Elite OctaPlus", "source": "google-play"},
+    {"model": "Elite OctaPlus", "codename": "Elite_OctaPlusa2", "name": "Elite OctaPlus", "source": "google-play"},
+    {"model": "ELITE_Octaplus", "codename": "Elite_OctaPlus3us", "name": "Elite OctaPlus", "source": "google-play"},
+    {"model": "Elite OctaX", "codename": "Elite_OctaXK2", "name": "Elite OctaX", "source": "google-play"},
+    {"model": "Elite_OctaXS", "codename": "Elite_OctaXS", "name": "Elite_OctaXS", "source": "google-play"},
+    {"model": "SA100", "codename": "HY40A", "name": "SA100", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "brand": "Honda",
+  "devices": [
+    {"model": "14A-DA", "codename": "e1853", "name": "A-DA", "source": "google-play"},
+    {"model": "MY15ADA", "codename": "e1853", "name": "A-DA", "source": "google-play"},
+    {"model": "MY17ADA", "codename": "vcm30t30", "name": "A-DA", "source": "google-play"},
+    {"model": "MY18ADA", "codename": "sakura", "name": "A-DA", "source": "google-play"},
+    {"model": "MY18ADA", "codename": "vcm30t30", "name": "A-DA", "source": "google-play"},
+    {"model": "MY20ADA", "codename": "yebisuAA", "name": "A-DA", "source": "google-play"},
+    {"model": "MY20ADA", "codename": "yebisuBA", "name": "A-DA", "source": "google-play"},
+    {"model": "MY21ADA", "codename": "yebisuCA", "name": "A-DA", "source": "google-play"},
+    {"model": "MY21ADA", "codename": "yebisuDA", "name": "A-DA", "source": "google-play"},
+    {"model": "MY22ADA", "codename": "yebisuFA", "name": "A-DA", "source": "google-play"},
+    {"model": "MY22ADA", "codename": "yebisuGA", "name": "A-DA", "source": "google-play"},
+    {"model": "MY22ADA", "codename": "yebisuHA", "name": "A-DA", "source": "google-play"},
+    {"model": "MY16ADA", "codename": "koelsch", "name": "Accord", "source": "google-play"},
+    {"model": "22M Gathers", "codename": "pl0a", "name": "Gathers", "source": "google-play"},
+    {"model": "Gathers PR3A", "codename": "pr3a_arm64", "name": "Gathers", "source": "google-play"},
+    {"model": "IVI-SYSTEM", "codename": "emu_pub_h_30a_g_car", "name": "IVI-SYSTEM", "source": "google-play"},
+    {"model": "IVI-SYSTEM", "codename": "gen4_gvm", "name": "IVI-SYSTEM", "source": "google-play"},
+    {"model": "IVI-SYSTEM", "codename": "msmnile_au", "name": "IVI-SYSTEM", "source": "google-play"},
+    {"model": "MY15ADA", "codename": "koelsch", "name": "MY15ADA", "source": "google-play"},
+    {"model": "MY15ADA", "codename": "koelsch", "name": "NSX", "source": "google-play"},
+    {"model": "MY15ADA", "codename": "koelsch", "name": "Pilot", "source": "google-play"},
+    {"model": "MY15ADA", "codename": "koelsch", "name": "Ridgeline", "source": "google-play"},
+    {"model": "MY15ADA", "codename": "koelsch", "name": "Ridgline", "source": "google-play"},
+    {"model": "MY19ADA", "codename": "koelsch", "name": "S660", "source": "google-play"},
+    {"model": "MY15ADA", "codename": "koelsch", "name": "Spirior", "source": "google-play"},
+    {"model": "SiRFSoC Android", "codename": "h16", "name": "Unit Assy AVN", "source": "google-play"}
+  ]
+}

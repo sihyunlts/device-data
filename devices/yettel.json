@@ -1,0 +1,7 @@
+{
+  "brand": "Yettel",
+  "devices": [
+    {"model": "MediaBox", "codename": "MediaBox_B866V2", "name": "MediaBox", "source": "google-play"},
+    {"model": "STB BG", "codename": "STB_BG_B866V2H01", "name": "STB BG", "source": "google-play"}
+  ]
+}

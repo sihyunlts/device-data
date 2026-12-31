@@ -1,0 +1,6 @@
+{
+  "brand": "Rainbow",
+  "devices": [
+    {"model": "RAINBOW", "codename": "s5501", "name": "WIKO", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "HAVIT",
+  "devices": [
+    {"model": "PJ209APlus", "codename": "himalaya", "name": "PJ209APlus", "source": "google-play"}
+  ]
+}

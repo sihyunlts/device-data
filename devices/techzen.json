@@ -1,0 +1,6 @@
+{
+  "brand": "TechZen",
+  "devices": [
+    {"model": "HT10Pro", "codename": "HT10Pro", "name": "HT10Pro", "source": "google-play"}
+  ]
+}

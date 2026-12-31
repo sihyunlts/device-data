@@ -1,0 +1,7 @@
+{
+  "brand": "DTAB",
+  "devices": [
+    {"model": "TK_P617_3_3Ghz", "codename": "TK_P617_3_3Ghz", "name": "TK-P617_3.3Ghz", "source": "google-play"},
+    {"model": "TK_P617_3_3Ghz", "codename": "TK_P617_3_3Ghz", "name": "TK_P617_3_3Ghz", "source": "google-play"}
+  ]
+}

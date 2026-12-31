@@ -1,0 +1,8 @@
+{
+  "brand": "Posiflex",
+  "devices": [
+    {"model": "BT-2000", "codename": "BT-2000", "name": "BT-2000", "source": "google-play"},
+    {"model": "MK_1000", "codename": "MK_1000", "name": "MK_1000", "source": "google-play"},
+    {"model": "Posiflex MT62", "codename": "Opera", "name": "MT-6208A", "source": "google-play"}
+  ]
+}

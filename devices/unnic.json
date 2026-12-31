@@ -1,0 +1,6 @@
+{
+  "brand": "UNNIC",
+  "devices": [
+    {"model": "UC_TK03", "codename": "UC_TK03", "name": "UC_TK03", "source": "google-play"}
+  ]
+}

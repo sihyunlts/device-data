@@ -1,0 +1,13 @@
+{
+  "brand": "Microtech",
+  "devices": [
+    {"model": "e-tab_Style", "codename": "e-tab_Style", "name": "e-tab_Style", "source": "google-play"},
+    {"model": "e-tab_style_REV3", "codename": "e-tab_style_REV3", "name": "e-tab_style_rev.3", "source": "google-play"},
+    {"model": "ETL101AL", "codename": "etab_LTE", "name": "etab_LTE", "source": "google-play"},
+    {"model": "ETL101A_EEA", "codename": "ETL101A_EEA", "name": "ETL101A_EEA", "source": "google-play"},
+    {"model": "ETL101GB", "codename": "ETL101GB", "name": "ETL101GB", "source": "google-play"},
+    {"model": "ETW101GT_C", "codename": "ETW101GT_C_EEA", "name": "ETW101GT_C_EEA", "source": "google-play"},
+    {"model": "ETW101GT", "codename": "ETW101GT_EEA", "name": "ETW101GT_EEA", "source": "google-play"},
+    {"model": "Microtech_etabStyle", "codename": "Microtech_etabStyle", "name": "Microtech_e-tab_Style", "source": "google-play"}
+  ]
+}

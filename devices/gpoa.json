@@ -1,0 +1,6 @@
+{
+  "brand": "GPOA",
+  "devices": [
+    {"model": "UAI_Series", "codename": "UAI_PRO", "name": "UAI PRO", "source": "google-play"}
+  ]
+}

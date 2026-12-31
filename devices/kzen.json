@@ -1,0 +1,7 @@
+{
+  "brand": "Kzen",
+  "devices": [
+    {"model": "Eva_E01", "codename": "Eva_E01", "name": "Eva_E01", "source": "google-play"},
+    {"model": "Lamia L01", "codename": "Lamia_L01", "name": "Lamia_L01", "source": "google-play"}
+  ]
+}

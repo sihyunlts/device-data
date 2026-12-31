@@ -1,0 +1,8 @@
+{
+  "brand": "XRZ(sz)",
+  "devices": [
+    {"model": "XRZ", "codename": "Smartphone", "name": "XRZPro_EEA", "source": "google-play"},
+    {"model": "XRZ", "codename": "Smartphone", "name": "XRZPro_NON_EU", "source": "google-play"},
+    {"model": "XRZ", "codename": "Smartphone", "name": "XRZPro_USA", "source": "google-play"}
+  ]
+}

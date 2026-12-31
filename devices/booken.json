@@ -1,0 +1,6 @@
+{
+  "brand": "Booken",
+  "devices": [
+    {"model": "Cybook-Tablet", "codename": "cybtt10_bk", "name": "Cybook Tablet", "source": "google-play"}
+  ]
+}

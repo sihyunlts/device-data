@@ -1,0 +1,13 @@
+{
+  "brand": "LUNA",
+  "devices": [
+    {"model": "LUNA G9", "codename": "LUNA_G9", "name": "LUNA G9", "source": "google-play"},
+    {"model": "LUNA T10", "codename": "LUNA_T10", "name": "LUNA T10", "source": "google-play"},
+    {"model": "LUNA V6", "codename": "LUNA_V6", "name": "LUNA V6", "source": "google-play"},
+    {"model": "LUNA V6 3GB", "codename": "LUNA_V6_3GB", "name": "LUNA V6 3GB", "source": "google-play"},
+    {"model": "LUNA V6 4GB", "codename": "LUNA_V6_4GB", "name": "LUNA V6 4GB", "source": "google-play"},
+    {"model": "LUNA V10", "codename": "LUNA_V10", "name": "LUNA V10", "source": "google-play"},
+    {"model": "LUNA G6", "codename": "G6", "name": "LUNA_G6", "source": "google-play"},
+    {"model": "LUNA G6E", "codename": "G6E", "name": "LUNA_G6E", "source": "google-play"}
+  ]
+}

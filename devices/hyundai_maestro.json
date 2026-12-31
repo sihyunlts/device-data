@@ -1,0 +1,16 @@
+{
+  "brand": "HYUNDAI_MAESTRO",
+  "devices": [
+    {"model": "HDT-7427GU", "codename": "HDT-7427GU", "name": "HDT-7427GU", "source": "google-play"},
+    {"model": "HDT-7433X", "codename": "HDT-7433X", "name": "HDT-7433X", "source": "google-play"},
+    {"model": "HDT-9421G", "codename": "HDT-9421G", "name": "HDT-9421G", "source": "google-play"},
+    {"model": "HDT-9421GU", "codename": "HDT-9421GU", "name": "HDT-9421GU", "source": "google-play"},
+    {"model": "HDT-9433X", "codename": "HDT-9433X", "name": "HDT-9433X", "source": "google-play"},
+    {"model": "HDT-A421GU", "codename": "HDT-A421GU", "name": "HDT-A421GU", "source": "google-play"},
+    {"model": "HDT-A435G4", "codename": "HDT_A435G4", "name": "HDT-A435G4", "source": "google-play"},
+    {"model": "HDT_1064GS", "codename": "HDT_1064GS", "name": "HDT_1064GS", "source": "google-play"},
+    {"model": "HDT_7427G", "codename": "HDT_7427G", "name": "HDT_7427G", "source": "google-play"},
+    {"model": "HDT_7427G_PLUS", "codename": "HDT_7427G_PLUS", "name": "HDT_7427G_PLUS", "source": "google-play"},
+    {"model": "HDT_7433H_PLUS", "codename": "HDT_7433H_PLUS", "name": "HDT_7433H_PLUS", "source": "google-play"}
+  ]
+}

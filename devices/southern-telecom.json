@@ -1,0 +1,33 @@
+{
+  "brand": "Southern Telecom",
+  "devices": [
+    {"model": "a4", "codename": "a4", "name": "a4", "source": "google-play"},
+    {"model": "A5", "codename": "A5", "name": "A5", "source": "google-play"},
+    {"model": "A400", "codename": "A400", "name": "A400", "source": "google-play"},
+    {"model": "a500", "codename": "Polaroid_Phone", "name": "A500", "source": "google-play"},
+    {"model": "A600", "codename": "A600", "name": "A600", "source": "google-play"},
+    {"model": "A1000/P1003/P1010", "codename": "A1000", "name": "A1000/P1003/P1010", "source": "google-play"},
+    {"model": "EM756", "codename": "EM756", "name": "Emerson EM756", "source": "google-play"},
+    {"model": "M10", "codename": "ST1009", "name": "M10", "source": "google-play"},
+    {"model": "M10/Q1010", "codename": "ST1009", "name": "M10", "source": "google-play"},
+    {"model": "M11H/Q1100", "codename": "M11H", "name": "M11H/Q1100", "source": "google-play"},
+    {"model": "P709/P716", "codename": "P709", "name": "P709/P716", "source": "google-play"},
+    {"model": "P909", "codename": "P909", "name": "P909", "source": "google-play"},
+    {"model": "P7100", "codename": "P7100", "name": "P7100", "source": "google-play"},
+    {"model": "PDT9000", "codename": "PDT9000", "name": "PDT9000", "source": "google-play"},
+    {"model": "L10", "codename": "L10", "name": "Polaroid L10/P1000", "source": "google-play"},
+    {"model": "M11", "codename": "M11", "name": "Polaroid M11", "source": "google-play"},
+    {"model": "P700/A700", "codename": "P700", "name": "Polaroid P700/A700", "source": "google-play"},
+    {"model": "P902/A900", "codename": "P902", "name": "Polaroid P902/A900", "source": "google-play"},
+    {"model": "P600", "codename": "P600", "name": "Polaroid Power P600", "source": "google-play"},
+    {"model": "S50", "codename": "S50", "name": "Polaroid Snap S50", "source": "google-play"},
+    {"model": "S55", "codename": "S55", "name": "Polaroid Snap S55", "source": "google-play"},
+    {"model": "S60", "codename": "S60", "name": "Polaroid Snap S60", "source": "google-play"},
+    {"model": "ST7/ST7x", "codename": "ST7", "name": "Smartab ST7", "source": "google-play"},
+    {"model": "ST10/ST10x", "codename": "ST10", "name": "Smartab ST10", "source": "google-play"},
+    {"model": "ST13", "codename": "ST13", "name": "ST13", "source": "google-play"},
+    {"model": "ST706", "codename": "P709", "name": "ST706", "source": "google-play"},
+    {"model": "ST1009", "codename": "ST1009", "name": "ST1009", "source": "google-play"},
+    {"model": "X13", "codename": "X13", "name": "Streamachine", "source": "google-play"}
+  ]
+}

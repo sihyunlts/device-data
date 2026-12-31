@@ -1,0 +1,8 @@
+{
+  "brand": "JAV Smartboard",
+  "devices": [
+    {"model": "LEDxxH16S", "codename": "rk3588_t", "name": "Flagship model", "source": "google-play"},
+    {"model": "LEDxxH10S_PRO", "codename": "mt9679_u", "name": "H10S_PRO-Series", "source": "google-play"},
+    {"model": "LED65H19S", "codename": "LED65H19S", "name": "JAV_smartboard", "source": "google-play"}
+  ]
+}

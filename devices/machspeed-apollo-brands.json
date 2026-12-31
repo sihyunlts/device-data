@@ -1,0 +1,10 @@
+{
+  "brand": "MachSpeed (Apollo Brands)",
+  "devices": [
+    {"model": "STR-9.6-Tablet", "codename": "STR_96_Tablet", "name": "STR-9.6-Tablet", "source": "google-play"},
+    {"model": "Trio Stealth_8", "codename": "D_8AL", "name": "Trio Stealth_8 Tablet", "source": "google-play"},
+    {"model": "Trio Stealth_9", "codename": "D_9AL", "name": "Trio Stealth_9 Tablet", "source": "google-play"},
+    {"model": "Trio Stealth_10", "codename": "D_10AL", "name": "Trio Stealth_10 Tablet", "source": "google-play"},
+    {"model": "TrioStealth-7", "codename": "TrioStealth-7", "name": "TrioStealth-7", "source": "google-play"}
+  ]
+}

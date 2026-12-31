@@ -1,0 +1,6 @@
+{
+  "brand": "Foxtel",
+  "devices": [
+    {"model": "Foxtel Now box", "codename": "dwt765fxt", "name": "Foxtel Now box", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "KEP-Tech",
+  "devices": [
+    {"model": "K-S18", "codename": "K-S18", "name": "K-S18", "source": "google-play"},
+    {"model": "M1513", "codename": "M1513", "name": "Tablet", "source": "google-play"}
+  ]
+}

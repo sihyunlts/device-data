@@ -1,0 +1,6 @@
+{
+  "brand": "LUCOMS-T",
+  "devices": [
+    {"model": "siwxxf1x", "codename": "rk3588_t", "name": "IWB", "source": "google-play"}
+  ]
+}

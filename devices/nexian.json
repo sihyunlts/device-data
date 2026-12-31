@@ -1,0 +1,6 @@
+{
+  "brand": "Nexian",
+  "devices": [
+    {"model": "Mi438S", "codename": "Mi438S_sprout", "name": "journey one", "source": "google-play"}
+  ]
+}

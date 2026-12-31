@@ -1,0 +1,6 @@
+{
+  "brand": "MOREFUN",
+  "devices": [
+    {"model": "M90", "codename": "M90", "name": "M90", "source": "google-play"}
+  ]
+}

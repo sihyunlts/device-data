@@ -1,0 +1,29 @@
+{
+  "brand": "Winnovo",
+  "devices": [
+    {"model": "H7_EEA", "codename": "H7", "name": "H7", "source": "google-play"},
+    {"model": "H7_US", "codename": "H7_US", "name": "H7_US", "source": "google-play"},
+    {"model": "H8_EEA", "codename": "H8", "name": "H8", "source": "google-play"},
+    {"model": "H8_US", "codename": "H8_US", "name": "H8_US", "source": "google-play"},
+    {"model": "H10_EEA", "codename": "H10", "name": "H10", "source": "google-play"},
+    {"model": "H10_US", "codename": "H10_US", "name": "H10_US", "source": "google-play"},
+    {"model": "H10Pro", "codename": "H10Pro", "name": "H10Pro_eea", "source": "google-play"},
+    {"model": "M8", "codename": "M8", "name": "M8_EEA", "source": "google-play"},
+    {"model": "M86", "codename": "M86", "name": "M86", "source": "google-play"},
+    {"model": "P20-Tab", "codename": "P20-Tab", "name": "P20-Tab", "source": "google-play"},
+    {"model": "P20-Tab_EEA", "codename": "P20-Tab_EEA", "name": "P20-Tab_EEA", "source": "google-play"},
+    {"model": "T7", "codename": "T7", "name": "T7_eea", "source": "google-play"},
+    {"model": "T8", "codename": "T8", "name": "T8", "source": "google-play"},
+    {"model": "T8", "codename": "T8", "name": "T8_eea", "source": "google-play"},
+    {"model": "T10", "codename": "T10", "name": "T10", "source": "google-play"},
+    {"model": "T10LTE", "codename": "T10LTE", "name": "T10LTE_eea", "source": "google-play"},
+    {"model": "T113", "codename": "T113", "name": "T113", "source": "google-play"},
+    {"model": "T113", "codename": "T113", "name": "T113_eea", "source": "google-play"},
+    {"model": "TS7", "codename": "TS7", "name": "TS7", "source": "google-play"},
+    {"model": "TS7_EEA", "codename": "TS7_EEA", "name": "TS7", "source": "google-play"},
+    {"model": "TS10", "codename": "TS10", "name": "TS10", "source": "google-play"},
+    {"model": "TS10_EEA", "codename": "TS10_EEA", "name": "TS10_EEA", "source": "google-play"},
+    {"model": "M8", "codename": "M8", "name": "Winnovo", "source": "google-play"},
+    {"model": "WinnovoT5", "codename": "WinnovoT5", "name": "WinnovoT5", "source": "google-play"}
+  ]
+}

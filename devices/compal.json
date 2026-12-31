@@ -1,0 +1,14 @@
+{
+  "brand": "Compal",
+  "devices": [
+    {"model": "A8", "codename": "CAP7", "name": "", "source": "google-play"},
+    {"model": "A300", "codename": "CAP7", "name": "", "source": "google-play"},
+    {"model": "A600", "codename": "CAP5", "name": "", "source": "google-play"},
+    {"model": "A600", "codename": "CAP6", "name": "", "source": "google-play"},
+    {"model": "Andy", "codename": "cap2", "name": "", "source": "google-play"},
+    {"model": "AX 8.6", "codename": "penguin", "name": "", "source": "google-play"},
+    {"model": "COSMO DUO", "codename": "CA22", "name": "", "source": "google-play"},
+    {"model": "W12", "codename": "CAP7", "name": "", "source": "google-play"},
+    {"model": "TANK 4.5", "codename": "ka09", "name": "TANK 4.5", "source": "google-play"}
+  ]
+}

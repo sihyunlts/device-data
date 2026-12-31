@@ -1,0 +1,6 @@
+{
+  "brand": "Tvstar",
+  "devices": [
+    {"model": "TVSTAR 4K Android TV", "codename": "seocho", "name": "TVSTAR", "source": "google-play"}
+  ]
+}

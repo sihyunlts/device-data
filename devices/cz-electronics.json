@@ -1,0 +1,14 @@
+{
+  "brand": "CZ Electronics",
+  "devices": [
+    {"model": "M3CR", "codename": "Mint_Fox", "name": "M3CR", "source": "google-play"},
+    {"model": "M3CRD", "codename": "Mint_Fox", "name": "M3CRD", "source": "google-play"},
+    {"model": "M3s", "codename": "M3s", "name": "M3s", "source": "google-play"},
+    {"model": "M5CR", "codename": "M5CR", "name": "M5CR", "source": "google-play"},
+    {"model": "M5CRD", "codename": "M5CR", "name": "M5CRD", "source": "google-play"},
+    {"model": "M7", "codename": "M7", "name": "M7 Sapphire", "source": "google-play"},
+    {"model": "M7L_Sapphire", "codename": "Mint_Iris", "name": "Mint_Iris", "source": "google-play"},
+    {"model": "M5E01", "codename": "Mint_Jane", "name": "Mint_Jane", "source": "google-play"},
+    {"model": "MX16", "codename": "Mint_Diamond", "name": "MX16", "source": "google-play"}
+  ]
+}

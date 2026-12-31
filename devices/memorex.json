@@ -1,0 +1,10 @@
+{
+  "brand": "Memorex",
+  "devices": [
+    {"model": "MTAB-07535AK", "codename": "MTAB-07535AK", "name": "MTAB-0753AK", "source": "google-play"},
+    {"model": "MTAB-07530A", "codename": "MTAB-07530A", "name": "MTAB-07530A", "source": "google-play"},
+    {"model": "MTAB-08530A", "codename": "MTAB-08530A", "name": "MTAB-08530A", "source": "google-play"},
+    {"model": "MTAB-09541AB", "codename": "MTAB-09541AB", "name": "MTAB-09541AB", "source": "google-play"},
+    {"model": "MTAB_PRO_2600", "codename": "MTAB_PRO_2600", "name": "MTAB_PRO_2600", "source": "google-play"}
+  ]
+}

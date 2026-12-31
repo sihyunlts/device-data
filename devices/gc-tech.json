@@ -1,0 +1,6 @@
+{
+  "brand": "GC(TECH)",
+  "devices": [
+    {"model": "GC-AA1", "codename": "GC-AA1", "name": "GC AA1", "source": "google-play"}
+  ]
+}

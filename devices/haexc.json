@@ -1,0 +1,8 @@
+{
+  "brand": "HAEXC",
+  "devices": [
+    {"model": "FP103Ex", "codename": "FP103Ex", "name": "FP103Ex", "source": "google-play"},
+    {"model": "SP104Ex", "codename": "SP104Ex", "name": "SP104Ex", "source": "google-play"},
+    {"model": "SP207Ex", "codename": "SP207Ex", "name": "SP207Ex", "source": "google-play"}
+  ]
+}

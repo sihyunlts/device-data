@@ -1,0 +1,16 @@
+{
+  "brand": "Mantra",
+  "devices": [
+    {"model": "mDESK", "codename": "mDESK", "name": "mDESK", "source": "google-play"},
+    {"model": "MFSTAB", "codename": "MFSTAB", "name": "MFSTAB", "source": "google-play"},
+    {"model": "MFSTAB_74G", "codename": "MFSTAB_74G", "name": "MFSTAB_74G", "source": "google-play"},
+    {"model": "MFSTABII", "codename": "MFSTABII", "name": "MFSTABII", "source": "google-play"},
+    {"model": "MFSTABIV", "codename": "MFSTABIV", "name": "MFSTABIV", "source": "google-play"},
+    {"model": "MISTAB_74G", "codename": "MISTAB_74G", "name": "MISTAB_74G", "source": "google-play"},
+    {"model": "MOXA7", "codename": "MOXA7", "name": "MOXA7", "source": "google-play"},
+    {"model": "MOXA7X", "codename": "Terminal", "name": "MOXA7X", "source": "google-play"},
+    {"model": "MOXA71", "codename": "MOXA71", "name": "MOXA71", "source": "google-play"},
+    {"model": "Start", "codename": "Start", "name": "mTerminal100", "source": "google-play"},
+    {"model": "MTR100", "codename": "MTR100", "name": "MTR100", "source": "google-play"}
+  ]
+}

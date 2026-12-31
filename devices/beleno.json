@@ -1,0 +1,7 @@
+{
+  "brand": "BeLeno",
+  "devices": [
+    {"model": "BeLeno_Neod_8", "codename": "BeLeno_Neod_8", "name": "BeLeno_Neod_8", "source": "google-play"},
+    {"model": "BeLeno_Turbo_101", "codename": "BeLeno_Turbo_101", "name": "BeLeno_Turbo_101", "source": "google-play"}
+  ]
+}

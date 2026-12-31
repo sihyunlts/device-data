@@ -1,0 +1,9 @@
+{
+  "brand": "Funai Electric",
+  "devices": [
+    {"model": "ALM-001J", "codename": "smdkv210", "name": "", "source": "google-play"},
+    {"model": "FAS_K2150", "codename": "FAS_K2150", "name": "FAS_K2150", "source": "google-play"},
+    {"model": "POE-SMB400-FN1", "codename": "daitou", "name": "POE-SMB400-FN1", "source": "google-play"},
+    {"model": "FUNAI 4K TV", "codename": "peach", "name": "Smart TV", "source": "google-play"}
+  ]
+}

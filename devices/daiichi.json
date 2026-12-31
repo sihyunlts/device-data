@@ -1,0 +1,8 @@
+{
+  "brand": "DAIICHI",
+  "devices": [
+    {"model": "Daiichi 2K SMART TV", "codename": "martin", "name": "Vietnam", "source": "google-play"},
+    {"model": "Daiichi FHD Android TV", "codename": "tamachi", "name": "Vietnam", "source": "google-play"},
+    {"model": "Daiichi UHD Android TV", "codename": "yeongdeungpo", "name": "Vietnam", "source": "google-play"}
+  ]
+}

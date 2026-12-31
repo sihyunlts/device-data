@@ -1,0 +1,32 @@
+{
+  "brand": "Trimble Navigation",
+  "devices": [
+    {"model": "MobileMapper50_4G", "codename": "EE773X_4G", "name": "MM50", "source": "google-play"},
+    {"model": "MobileMapper50_WiFi", "codename": "EE773X_WiFi", "name": "MM50", "source": "google-play"},
+    {"model": "TDC100_4G", "codename": "EE773X_4G", "name": "MM50", "source": "google-play"},
+    {"model": "TDC100_WiFi", "codename": "EE773X_WiFi", "name": "MM50", "source": "google-play"},
+    {"model": "PD5", "codename": "PD5", "name": "MobileDisplayTerminal", "source": "google-play"},
+    {"model": "Nomad 5", "codename": "pdog", "name": "Nomad 5", "source": "google-play"},
+    {"model": "MS5", "codename": "MS5", "name": "PeopleNet ConnectedTablet", "source": "google-play"},
+    {"model": "RGR5", "codename": "bcat", "name": "Ranger 5", "source": "google-play"},
+    {"model": "T70", "codename": "thorpe", "name": "T70", "source": "google-play"},
+    {"model": "TD520", "codename": "td520", "name": "TD-520", "source": "google-play"},
+    {"model": "MobileMapper50_WiFi", "codename": "EE773X_WiFi", "name": "TDC100_WiFi", "source": "google-play"},
+    {"model": "TDC100_WiFi", "codename": "EE773X_WiFi", "name": "TDC100_WiFi", "source": "google-play"},
+    {"model": "TDC500", "codename": "workhorse", "name": "TDC500 Handheld", "source": "google-play"},
+    {"model": "TDC500", "codename": "workhorse_wifi", "name": "TDC500 Handheld", "source": "google-play"},
+    {"model": "MobileMapper60", "codename": "E7167", "name": "TDC600/MM60", "source": "google-play"},
+    {"model": "TDC600", "codename": "E7167", "name": "TDC600/MM60", "source": "google-play"},
+    {"model": "TDC600_2", "codename": "TDC600_2", "name": "TDC600_2", "source": "google-play"},
+    {"model": "TDC800", "codename": "pelican", "name": "TDC800 Handheld", "source": "google-play"},
+    {"model": "TDC800", "codename": "pelican_wifi", "name": "TDC800 Handheld", "source": "google-play"},
+    {"model": "Rugged Tablet", "codename": "ulmo_pro", "name": "TDI 600", "source": "google-play"},
+    {"model": "TDI 600", "codename": "ulmo_pro", "name": "TDI 600", "source": "google-play"},
+    {"model": "MS5", "codename": "MS5", "name": "Trimble ConnectedTablet", "source": "google-play"},
+    {"model": "DUO", "codename": "DUO", "name": "Trimble DUO", "source": "google-play"},
+    {"model": "TDC6", "codename": "TDC6", "name": "Trimble TDC6", "source": "google-play"},
+    {"model": "TSC5", "codename": "bcat", "name": "TSC5", "source": "google-play"},
+    {"model": "TSC510", "codename": "meerkat", "name": "TSC510", "source": "google-play"},
+    {"model": "TSC710", "codename": "akita", "name": "TSC710", "source": "google-play"}
+  ]
+}

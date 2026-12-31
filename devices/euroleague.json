@@ -1,0 +1,6 @@
+{
+  "brand": "EuroLeague",
+  "devices": [
+    {"model": "EuroleaguePhone", "codename": "Euroleague", "name": "I7a", "source": "google-play"}
+  ]
+}

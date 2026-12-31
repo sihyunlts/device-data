@@ -1,0 +1,6 @@
+{
+  "brand": "Creato",
+  "devices": [
+    {"model": "DVT101B", "codename": "mdt1005_mk_32", "name": "DVT101B", "source": "google-play"}
+  ]
+}

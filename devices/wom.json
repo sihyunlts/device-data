@@ -1,0 +1,7 @@
+{
+  "brand": "WOM",
+  "devices": [
+    {"model": "WOM", "codename": "SEI500W", "name": "SEI500W", "source": "google-play"},
+    {"model": "WOM", "codename": "SEI500W", "name": "WOM", "source": "google-play"}
+  ]
+}

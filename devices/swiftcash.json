@@ -1,0 +1,6 @@
+{
+  "brand": "Swiftcash",
+  "devices": [
+    {"model": "M4", "codename": "M4", "name": "M4", "source": "google-play"}
+  ]
+}

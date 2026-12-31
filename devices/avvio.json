@@ -1,0 +1,19 @@
+{
+  "brand": "Avvio",
+  "devices": [
+    {"model": "aiworks", "codename": "A680", "name": "A680", "source": "google-play"},
+    {"model": "Avvio_4GO", "codename": "Avvio_4GO", "name": "Avvio 4GO", "source": "google-play"},
+    {"model": "Avvio_A400", "codename": "Avvio_A400", "name": "Avvio A400", "source": "google-play"},
+    {"model": "BSC451", "codename": "Avvio_BSC451", "name": "Avvio BSC451", "source": "google-play"},
+    {"model": "Colombia_2018", "codename": "Colombia_2018", "name": "Avvio Copa 18", "source": "google-play"},
+    {"model": "Avvio_A50", "codename": "Avvio_A50", "name": "Avvio Platinum A50", "source": "google-play"},
+    {"model": "Avvio_Pro450", "codename": "Avvio_PRO450", "name": "Avvio PRO450", "source": "google-play"},
+    {"model": "Avvio_Pro450", "codename": "Avvio_Pro450", "name": "Avvio PRO450", "source": "google-play"},
+    {"model": "Avvio_Pro550", "codename": "Avvio_Pro550", "name": "Avvio PRO550", "source": "google-play"},
+    {"model": "Avvio_A600", "codename": "Avvio_A600", "name": "Avvio_A600", "source": "google-play"},
+    {"model": "CHIVAS_50", "codename": "CHIVAS_50", "name": "CHIVAS 50", "source": "google-play"},
+    {"model": "CHIVAS_55", "codename": "CHIVAS_55", "name": "CHIVAS 55", "source": "google-play"},
+    {"model": "Mint_M353", "codename": "Mint_M353", "name": "Mint_M353", "source": "google-play"},
+    {"model": "Avvio_Q503", "codename": "Avvio_Q503", "name": "Q503", "source": "google-play"}
+  ]
+}

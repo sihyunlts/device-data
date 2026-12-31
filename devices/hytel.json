@@ -1,0 +1,8 @@
+{
+  "brand": "Hytel",
+  "devices": [
+    {"model": "HOT MINI", "codename": "HOT_MINI", "name": "HOT MINI", "source": "google-play"},
+    {"model": "M15A", "codename": "M15A", "name": "M15A", "source": "google-play"},
+    {"model": "M30A", "codename": "M30A", "name": "M30A", "source": "google-play"}
+  ]
+}

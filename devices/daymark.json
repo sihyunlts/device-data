@@ -1,0 +1,7 @@
+{
+  "brand": "DayMark",
+  "devices": [
+    {"model": "IT119345", "codename": "IT119345", "name": "IT119345", "source": "google-play"},
+    {"model": "IT119411", "codename": "IT119411", "name": "IT119411", "source": "google-play"}
+  ]
+}

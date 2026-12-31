@@ -1,0 +1,16 @@
+{
+  "brand": "F150",
+  "devices": [
+    {"model": "Air1", "codename": "Air1", "name": "Air1", "source": "google-play"},
+    {"model": "Air1 Pro", "codename": "Air1_Pro", "name": "Air1 Pro", "source": "google-play"},
+    {"model": "B1", "codename": "B1", "name": "B1", "source": "google-play"},
+    {"model": "B1 Pro", "codename": "B1_Pro", "name": "B1 Pro", "source": "google-play"},
+    {"model": "B2021", "codename": "B2021", "name": "B2021", "source": "google-play"},
+    {"model": "H2022", "codename": "H2022", "name": "B2021", "source": "google-play"},
+    {"model": "B2021", "codename": "B2021", "name": "B2021_EEA", "source": "google-play"},
+    {"model": "Bison2021", "codename": "Bison2021", "name": "Bison2021_EEA", "source": "google-play"},
+    {"model": "H2022", "codename": "H2022", "name": "H2022_EEA", "source": "google-play"},
+    {"model": "R2022", "codename": "R2022", "name": "R2022", "source": "google-play"},
+    {"model": "R2022", "codename": "R2022", "name": "R2022_EEA", "source": "google-play"}
+  ]
+}

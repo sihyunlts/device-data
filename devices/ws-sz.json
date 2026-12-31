@@ -1,0 +1,8 @@
+{
+  "brand": "WS(SZ)",
+  "devices": [
+    {"model": "TD-TP010G-2", "codename": "TD-TP010G-2", "name": "TD-TP010G-2", "source": "google-play"},
+    {"model": "WS-T01", "codename": "WS-T01", "name": "WS-T01", "source": "google-play"},
+    {"model": "WS_T02", "codename": "WS_T02", "name": "WS_T02", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "brand": "KRIP",
+  "devices": [
+    {"model": "K4b", "codename": "K4b", "name": "K4b", "source": "google-play"},
+    {"model": "K4m", "codename": "K4m", "name": "K4m", "source": "google-play"},
+    {"model": "K5", "codename": "K5", "name": "K5", "source": "google-play"},
+    {"model": "K5b", "codename": "K5b", "name": "K5b", "source": "google-play"},
+    {"model": "K5c", "codename": "K5c", "name": "K5c", "source": "google-play"},
+    {"model": "K5d", "codename": "K5d", "name": "K5d", "source": "google-play"},
+    {"model": "K5m", "codename": "K5m", "name": "K5m", "source": "google-play"},
+    {"model": "K6", "codename": "K6", "name": "K6", "source": "google-play"},
+    {"model": "K6b", "codename": "K6b", "name": "K6b", "source": "google-play"},
+    {"model": "K50", "codename": "K50", "name": "K50", "source": "google-play"},
+    {"model": "K51", "codename": "K51", "name": "K51", "source": "google-play"},
+    {"model": "K55g", "codename": "K55g", "name": "K55g", "source": "google-play"},
+    {"model": "K55h", "codename": "K55h", "name": "K55h", "source": "google-play"},
+    {"model": "K56", "codename": "K56", "name": "K56", "source": "google-play"},
+    {"model": "K57", "codename": "K57", "name": "K57", "source": "google-play"},
+    {"model": "K58", "codename": "K58", "name": "K58", "source": "google-play"},
+    {"model": "K58b", "codename": "K58b", "name": "K58b", "source": "google-play"},
+    {"model": "K60", "codename": "K60", "name": "K60", "source": "google-play"},
+    {"model": "K65", "codename": "K65", "name": "K65", "source": "google-play"},
+    {"model": "K66", "codename": "K66", "name": "K66", "source": "google-play"},
+    {"model": "K700A", "codename": "KRIP_K700A", "name": "K700A", "source": "google-play"},
+    {"model": "K68", "codename": "K68", "name": "KRIP K68", "source": "google-play"},
+    {"model": "K69", "codename": "K69", "name": "KRIP K69", "source": "google-play"},
+    {"model": "KRIP_K4", "codename": "KRIP_K4", "name": "KRIP_K4", "source": "google-play"},
+    {"model": "KRIP_K55", "codename": "KRIP_K55", "name": "KRIP_K55", "source": "google-play"}
+  ]
+}

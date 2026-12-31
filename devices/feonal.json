@@ -1,0 +1,20 @@
+{
+  "brand": "FEONAL",
+  "devices": [
+    {"model": "D105_EEA", "codename": "D105_EEA", "name": "D105_EEA", "source": "google-play"},
+    {"model": "D106_EEA", "codename": "D106_EEA", "name": "D106_EEA", "source": "google-play"},
+    {"model": "D108_EEA", "codename": "D108_EEA", "name": "D108_EEA", "source": "google-play"},
+    {"model": "D109_EEA", "codename": "D109_EEA", "name": "D109_EEA", "source": "google-play"},
+    {"model": "D115", "codename": "D115", "name": "D115", "source": "google-play"},
+    {"model": "D115_EEA", "codename": "D115_EEA", "name": "D115_EEA", "source": "google-play"},
+    {"model": "D117_EEA", "codename": "D117_EEA", "name": "D117_EEA", "source": "google-play"},
+    {"model": "D118_EEA", "codename": "D118_EEA", "name": "D118_EEA", "source": "google-play"},
+    {"model": "D122_EEA", "codename": "D122_EEA", "name": "D122_EEA", "source": "google-play"},
+    {"model": "D123_EEA", "codename": "D123_EEA", "name": "D123_EEA", "source": "google-play"},
+    {"model": "D138_EEA", "codename": "D138_EEA", "name": "D138_EEA", "source": "google-play"},
+    {"model": "K104", "codename": "K104", "name": "K104", "source": "google-play"},
+    {"model": "K110_EEA", "codename": "K110_EEA", "name": "K110_EEA", "source": "google-play"},
+    {"model": "K118_EEA", "codename": "K118_EEA", "name": "K118_EEA", "source": "google-play"},
+    {"model": "K711_EEA", "codename": "K711_EEA", "name": "K711_EEA", "source": "google-play"}
+  ]
+}

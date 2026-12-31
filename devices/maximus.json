@@ -1,0 +1,15 @@
+{
+  "brand": "Maximus",
+  "devices": [
+    {"model": "Maximus D1", "codename": "D1", "name": "D1", "source": "google-play"},
+    {"model": "D7", "codename": "D7", "name": "D7", "source": "google-play"},
+    {"model": "G10 max", "codename": "G10_max", "name": "G10 max", "source": "google-play"},
+    {"model": "Noir X", "codename": "Noir_X", "name": "Noir X", "source": "google-play"},
+    {"model": "P1", "codename": "MAXIMUS_P1", "name": "P1", "source": "google-play"},
+    {"model": "P2", "codename": "P2", "name": "P2", "source": "google-play"},
+    {"model": "P3", "codename": "P3", "name": "P3", "source": "google-play"},
+    {"model": "P7", "codename": "P7", "name": "P7", "source": "google-play"},
+    {"model": "P7 Plus", "codename": "P7_Plus", "name": "P7_Plus", "source": "google-play"},
+    {"model": "R1 Pro", "codename": "R1_Pro", "name": "R1_Pro", "source": "google-play"}
+  ]
+}

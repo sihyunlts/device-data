@@ -1,0 +1,7 @@
+{
+  "brand": "Advanced_Rugged",
+  "devices": [
+    {"model": "Z_Voyage", "codename": "Z_Voyage", "name": "Advanced_Rugged", "source": "google-play"},
+    {"model": "Z_Voyage", "codename": "Z_Voyage", "name": "Z_Voyage", "source": "google-play"}
+  ]
+}

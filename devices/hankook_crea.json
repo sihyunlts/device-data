@@ -1,0 +1,7 @@
+{
+  "brand": "HANKOOK_CREA",
+  "devices": [
+    {"model": "CREA_LEAP_Series", "codename": "CREA_LEAP_Series", "name": "CREA_LEAP_Series", "source": "google-play"},
+    {"model": "CREA_86135_Series", "codename": "HANKOOK_CREA_RK3588", "name": "HANKOOK_CREA_IFPD", "source": "google-play"}
+  ]
+}

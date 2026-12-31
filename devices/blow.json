@@ -1,0 +1,25 @@
+{
+  "brand": "BLOW",
+  "devices": [
+    {"model": "BlackTAB7", "codename": "BlackTAB7", "name": "BlackTAB7", "source": "google-play"},
+    {"model": "BlackTab7_3G_V2", "codename": "BlackTab7_3G_V2", "name": "BlackTab7_3G_V2", "source": "google-play"},
+    {"model": "BlackTAB8_4G", "codename": "BlackTAB8_4G", "name": "BlackTAB8_4G", "source": "google-play"},
+    {"model": "GPSTAB7 4G", "codename": "GPSTAB7_4G", "name": "GPSTAB7_4G", "source": "google-play"},
+    {"model": "KidsTAB7", "codename": "KidsTAB7", "name": "KidsTAB7", "source": "google-play"},
+    {"model": "KidsTAB7", "codename": "KidsTAB7", "name": "KidsTAB7_EEA", "source": "google-play"},
+    {"model": "KidsTAB7_EEA", "codename": "KidsTAB7_EEA", "name": "KidsTAB7_EEA", "source": "google-play"},
+    {"model": "KidsTAB7_V2", "codename": "KidsTAB7_V2_EEA", "name": "KidsTAB7_V2_EEA", "source": "google-play"},
+    {"model": "KidsTAB7_V2_EEA", "codename": "KidsTAB7_V2_EEA", "name": "KidsTAB7_V2_EEA", "source": "google-play"},
+    {"model": "KidsTAB10_4G_EEA", "codename": "KidsTAB10_4G_EEA", "name": "KidsTAB10_4G_EEA", "source": "google-play"},
+    {"model": "LaserTAB10", "codename": "LaserTAB10", "name": "LaserTAB10", "source": "google-play"},
+    {"model": "PlatinumTAB8_4G", "codename": "PlatinumTAB8_4G", "name": "PlatinumTAB8_4G", "source": "google-play"},
+    {"model": "PlatinumTAB10", "codename": "PlatinumTAB10", "name": "PlatinumTAB10", "source": "google-play"},
+    {"model": "PlatinumTAB10_4G_V1", "codename": "PlatinumTAB10_4G_V1", "name": "PlatinumTAB10_4G_V1", "source": "google-play"},
+    {"model": "PlatinumTAB10_4G_V2", "codename": "PlatinumTAB10_4G_V2", "name": "PlatinumTAB10_4G_V2", "source": "google-play"},
+    {"model": "PlatinumTAB10_4G_V3", "codename": "PlatinumTAB10_4G_V3", "name": "PlatinumTAB10_4G_V3", "source": "google-play"},
+    {"model": "PlatinumTAB10V11", "codename": "PlatinumTAB10V11", "name": "PlatinumTAB10V11", "source": "google-play"},
+    {"model": "PlatinumTAB10V22", "codename": "PlatinumTAB10V22", "name": "PlatinumTAB10V22", "source": "google-play"},
+    {"model": "PlatinumTAB11_4G", "codename": "PlatinumTAB11_4G", "name": "PlatinumTAB11_4G", "source": "google-play"},
+    {"model": "PlatinumTAB11_4G_V2", "codename": "PlatinumTAB11_4G_V2", "name": "PlatinumTAB11_4G_V2", "source": "google-play"}
+  ]
+}

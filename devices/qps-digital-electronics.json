@@ -1,0 +1,16 @@
+{
+  "brand": "QPS Digital Electronics",
+  "devices": [
+    {"model": "ASIUR-702", "codename": "ASIUR-702", "name": "ASIUR-702", "source": "google-play"},
+    {"model": "ASIUR-703", "codename": "ASIUR-703", "name": "ASIUR-703", "source": "google-play"},
+    {"model": "ASIUR_101", "codename": "ASIUR_101", "name": "ASIUR_101", "source": "google-play"},
+    {"model": "KID15", "codename": "KID15", "name": "KID15", "source": "google-play"},
+    {"model": "KIDS01", "codename": "KIDS01", "name": "KIDS01", "source": "google-play"},
+    {"model": "M002KID-15", "codename": "M002KID-15", "name": "M002KID-15", "source": "google-play"},
+    {"model": "P50", "codename": "P50", "name": "P50", "source": "google-play"},
+    {"model": "P70-EEA", "codename": "P70-EEA", "name": "P70-EEA", "source": "google-play"},
+    {"model": "S11", "codename": "S11", "name": "S11", "source": "google-play"},
+    {"model": "T1", "codename": "T1", "name": "T1", "source": "google-play"},
+    {"model": "T1mini", "codename": "T1mini", "name": "T1mini", "source": "google-play"}
+  ]
+}

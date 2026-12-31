@@ -1,0 +1,7 @@
+{
+  "brand": "GETESA",
+  "devices": [
+    {"model": "GETESA Sky blue", "codename": "GETESA_Sky_blue", "name": "GETESA Sky blue", "source": "google-play"},
+    {"model": "GETESA_niebla", "codename": "GETESA_niebla", "name": "GETESA_niebla", "source": "google-play"}
+  ]
+}

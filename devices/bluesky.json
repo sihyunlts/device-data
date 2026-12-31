@@ -1,0 +1,7 @@
+{
+  "brand": "Bluesky",
+  "devices": [
+    {"model": "BSS45", "codename": "BSS45", "name": "BSS45", "source": "google-play"},
+    {"model": "BSS50", "codename": "BSS50", "name": "BSS50", "source": "google-play"}
+  ]
+}

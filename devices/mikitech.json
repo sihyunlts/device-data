@@ -1,0 +1,6 @@
+{
+  "brand": "MIKITECH",
+  "devices": [
+    {"model": "MK-ES300", "codename": "MK-ES300", "name": "MK-ES300", "source": "google-play"}
+  ]
+}

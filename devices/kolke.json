@@ -1,0 +1,6 @@
+{
+  "brand": "Kolke",
+  "devices": [
+    {"model": "Kolke_KTK611", "codename": "KTK-611", "name": "KTK-611", "source": "google-play"}
+  ]
+}

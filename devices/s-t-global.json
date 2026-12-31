@@ -1,0 +1,7 @@
+{
+  "brand": "S&T Global",
+  "devices": [
+    {"model": "8788_7", "codename": "8788_7", "name": "8788_7", "source": "google-play"},
+    {"model": "C20", "codename": "C20", "name": "C20", "source": "google-play"}
+  ]
+}

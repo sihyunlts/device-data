@@ -1,0 +1,25 @@
+{
+  "brand": "Athesi",
+  "devices": [
+    {"model": "AP5501", "codename": "AP5501", "name": "AP5501", "source": "google-play"},
+    {"model": "AP5701", "codename": "AP5701", "name": "AP5701", "source": "google-play"},
+    {"model": "AP5801", "codename": "AP5801", "name": "AP5801", "source": "google-play"},
+    {"model": "AP6001", "codename": "AP6001", "name": "AP6001_EEA", "source": "google-play"},
+    {"model": "AP6301", "codename": "AP6301", "name": "AP6301", "source": "google-play"},
+    {"model": "AP8003TL", "codename": "AP8003TL", "name": "AP8003TL", "source": "google-play"},
+    {"model": "AT-E8T", "codename": "AT-E8T", "name": "AT-E8T", "source": "google-play"},
+    {"model": "AP5702", "codename": "AP5702", "name": "Athesi AP5702", "source": "google-play"},
+    {"model": "Athesi_AP5706", "codename": "AP5706", "name": "Athesi AP5706", "source": "google-play"},
+    {"model": "AP5705S", "codename": "AP5705S", "name": "Athesi professional AP5705S", "source": "google-play"},
+    {"model": "E6A", "codename": "E6A", "name": "E6A", "source": "google-play"},
+    {"model": "E55", "codename": "E55", "name": "E55", "source": "google-play"},
+    {"model": "E65", "codename": "E65", "name": "E65", "source": "google-play"},
+    {"model": "E65", "codename": "E651", "name": "E65", "source": "google-play"},
+    {"model": "E550", "codename": "E550_EEA", "name": "E550_EEA", "source": "google-play"},
+    {"model": "RT55", "codename": "RT55", "name": "RT55_EEA", "source": "google-play"},
+    {"model": "RT80A9", "codename": "RT80A", "name": "RT80A", "source": "google-play"},
+    {"model": "RT101A9", "codename": "RT101A", "name": "RT101A", "source": "google-play"},
+    {"model": "RT4300", "codename": "RT4300", "name": "RT4300_EEA", "source": "google-play"},
+    {"model": "RT4500", "codename": "RT4500", "name": "RT4500_EEA", "source": "google-play"}
+  ]
+}

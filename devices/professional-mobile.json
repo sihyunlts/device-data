@@ -1,0 +1,6 @@
+{
+  "brand": "Professional Mobile",
+  "devices": [
+    {"model": "Pro V5", "codename": "Pro_V5", "name": "Pro V5", "source": "google-play"}
+  ]
+}

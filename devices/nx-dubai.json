@@ -1,0 +1,7 @@
+{
+  "brand": "NX(Dubai)",
+  "devices": [
+    {"model": "GS6806", "codename": "NX_NXE5001", "name": "NXE5001", "source": "google-play"},
+    {"model": "NXE5001", "codename": "NX_NXE5001", "name": "NXE5001", "source": "google-play"}
+  ]
+}

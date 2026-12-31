@@ -1,0 +1,25 @@
+{
+  "brand": "MIRAY",
+  "devices": [
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "MIDM_737", "codename": "MIDM_737", "name": "MIDM_737", "source": "google-play"},
+    {"model": "MIDM_F10", "codename": "MIDM_F10", "name": "MIDM_F10", "source": "google-play"},
+    {"model": "Miray 2k google tv", "codename": "dongnae", "name": "Miray 2k google tv", "source": "google-play"},
+    {"model": "Miray 4k google tv", "codename": "sepolia", "name": "Peru", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R3G", "codename": "R3_GTV", "name": "R3_GTV", "source": "google-play"},
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"},
+    {"model": "R4G", "codename": "R4_GTV", "name": "R4_GTV", "source": "google-play"},
+    {"model": "R10G", "codename": "R10G", "name": "R10G", "source": "google-play"},
+    {"model": "TABM_P86", "codename": "TABM_P86", "name": "TABM_P86", "source": "google-play"},
+    {"model": "TABM_P1095", "codename": "TABM_P1095", "name": "TABM_P1095", "source": "google-play"},
+    {"model": "TM4G_806", "codename": "TM4G_806", "name": "TM4G_806", "source": "google-play"},
+    {"model": "TM4G_1006", "codename": "TM4G_1006", "name": "TM4G_1006", "source": "google-play"},
+    {"model": "TPM4G_105", "codename": "TPM4G_105", "name": "TPM4G_105", "source": "google-play"},
+    {"model": "TPM4G_E108", "codename": "TPM4G_E108", "name": "TPM4G_E108", "source": "google-play"},
+    {"model": "TPM4G_E108", "codename": "TPM4G_E108_A", "name": "TPM4G_E108_A", "source": "google-play"},
+    {"model": "TPM4G_E9863", "codename": "TPM4G_E9863", "name": "TPM4G_E9863", "source": "google-play"},
+    {"model": "R6G", "codename": "vileparle", "name": "vileparle", "source": "google-play"}
+  ]
+}

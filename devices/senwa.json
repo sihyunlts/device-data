@@ -1,0 +1,25 @@
+{
+  "brand": "Senwa",
+  "devices": [
+    {"model": "LS5", "codename": "Telcel_LS5", "name": "LS5", "source": "google-play"},
+    {"model": "LS5U", "codename": "Senwa_LS5U", "name": "LS5U", "source": "google-play"},
+    {"model": "LS55M", "codename": "Senwa_LS55M", "name": "LS55M", "source": "google-play"},
+    {"model": "LS5000", "codename": "Senwa_LS5000", "name": "LS5000", "source": "google-play"},
+    {"model": "LS5018FP", "codename": "LS5018FP", "name": "LS5018FP", "source": "google-play"},
+    {"model": "LS5518H", "codename": "Senwa_LS5518H", "name": "LS5518H", "source": "google-play"},
+    {"model": "LS5718", "codename": "Senwa_LS5718", "name": "LS5718", "source": "google-play"},
+    {"model": "S40E", "codename": "S40E_Claro_CO", "name": "S40E_Claro_CO", "source": "google-play"},
+    {"model": "S40E", "codename": "S40E_Claro_EC", "name": "S40E_Claro_EC", "source": "google-play"},
+    {"model": "S45", "codename": "Senwa_S45", "name": "S45", "source": "google-play"},
+    {"model": "S50", "codename": "Senwa_S50", "name": "S50", "source": "google-play"},
+    {"model": "LS5018", "codename": "Senwa_LS5018", "name": "Senwa_LS5018", "source": "google-play"},
+    {"model": "LS5018F", "codename": "Senwa_LS5018F", "name": "Senwa_LS5018F", "source": "google-play"},
+    {"model": "S5 PLUS", "codename": "Senwa_S5_PLUS", "name": "Senwa_S5_PLUS", "source": "google-play"},
+    {"model": "S40", "codename": "Senwa_S40", "name": "Senwa_S40", "source": "google-play"},
+    {"model": "S50", "codename": "Senwa_S50V24", "name": "Senwa_S50V24", "source": "google-play"},
+    {"model": "S571", "codename": "Senwa_S571", "name": "Senwa_S571", "source": "google-play"},
+    {"model": "S6000", "codename": "Telcel_S6000", "name": "Telcel S6000", "source": "google-play"},
+    {"model": "LS50", "codename": "Telcel_LS50", "name": "Telcel_LS50", "source": "google-play"},
+    {"model": "LS55", "codename": "Telcel_LS55", "name": "Telcel_LS55", "source": "google-play"}
+  ]
+}

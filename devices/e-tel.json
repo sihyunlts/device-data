@@ -1,0 +1,15 @@
+{
+  "brand": "E-Tel",
+  "devices": [
+    {"model": "E-tel_i20", "codename": "E-tel_i20", "name": "E-tel_i20", "source": "google-play"},
+    {"model": "E-tel_i250", "codename": "E-tel_i250", "name": "E-tel_i250", "source": "google-play"},
+    {"model": "E-tel_M1", "codename": "E-tel_M1", "name": "E-tel_M1", "source": "google-play"},
+    {"model": "E-tel_Q5", "codename": "E-tel_Q5", "name": "E-tel_Q5", "source": "google-play"},
+    {"model": "E-tel i240", "codename": "i240", "name": "i240", "source": "google-play"},
+    {"model": "M4", "codename": "M4", "name": "M4", "source": "google-play"},
+    {"model": "E-tel_Q7", "codename": "E-tel_Q7", "name": "Q7", "source": "google-play"},
+    {"model": "Q25", "codename": "Q25", "name": "Q25", "source": "google-play"},
+    {"model": "Q30", "codename": "Q30", "name": "Q30", "source": "google-play"},
+    {"model": "Zen One", "codename": "Zen_One", "name": "Zen_One", "source": "google-play"}
+  ]
+}

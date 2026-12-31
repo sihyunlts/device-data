@@ -1,0 +1,7 @@
+{
+  "brand": "SQ(max)",
+  "devices": [
+    {"model": "Hope8_Max", "codename": "Hope8_Max", "name": "Hope8_Max", "source": "google-play"},
+    {"model": "Hope10 Max", "codename": "Hope10_Max", "name": "Hope10_Max", "source": "google-play"}
+  ]
+}

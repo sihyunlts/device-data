@@ -1,0 +1,27 @@
+{
+  "brand": "Vulcan",
+  "devices": [
+    {"model": "Hyundai_Eternity_G57", "codename": "HT2G57K", "name": "Eternity_G57", "source": "google-play"},
+    {"model": "HT0704W08", "codename": "HT0704W08", "name": "Koral 7W4", "source": "google-play"},
+    {"model": "HT1003W16", "codename": "Koral_10W3", "name": "Koral_10W3", "source": "google-play"},
+    {"model": "VT0701A08", "codename": "VT0701A08", "name": "Pulse 7", "source": "google-play"},
+    {"model": "VT0702A16", "codename": "VT0702A16", "name": "Pulse 7S", "source": "google-play"},
+    {"model": "TA10TA2", "codename": "TA10TA2_1", "name": "TA10TA2", "source": "google-play"},
+    {"model": "TA71CA1", "codename": "TA71CA1", "name": "TA71CA1", "source": "google-play"},
+    {"model": "TA71CA2", "codename": "TA71CA2_1", "name": "TA71CA2", "source": "google-play"},
+    {"model": "VP5004A", "codename": "VP5004A", "name": "Tempo 5", "source": "google-play"},
+    {"model": "VR5014", "codename": "VR5014", "name": "TEMPO R14", "source": "google-play"},
+    {"model": "VS4011", "codename": "VS4011", "name": "TEMPO S11", "source": "google-play"},
+    {"model": "VS5012", "codename": "VS5012", "name": "TEMPO S12", "source": "google-play"},
+    {"model": "VS5513", "codename": "VS5513", "name": "TEMPO S13", "source": "google-play"},
+    {"model": "VS5016", "codename": "VS5016", "name": "TEMPO S16", "source": "google-play"},
+    {"model": "VM5021", "codename": "VM5021", "name": "VM5021", "source": "google-play"},
+    {"model": "VT0702A08", "codename": "VT0702A08", "name": "VT0702A08", "source": "google-play"},
+    {"model": "VT0703C16", "codename": "VT0703", "name": "Vulcan Rhyme 7C", "source": "google-play"},
+    {"model": "VT1002A16", "codename": "VT1002A16", "name": "Vulcan Rhyme 10A", "source": "google-play"},
+    {"model": "VT1003J16", "codename": "VT1003J16", "name": "Vulcan Rhyme 10J", "source": "google-play"},
+    {"model": "VR5533", "codename": "VR5533", "name": "Vulcan VR5533", "source": "google-play"},
+    {"model": "VR6031", "codename": "VR6031", "name": "Vulcan VR6031", "source": "google-play"},
+    {"model": "VR6032", "codename": "VR6032", "name": "Vulcan VR6032", "source": "google-play"}
+  ]
+}

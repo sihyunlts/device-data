@@ -1,0 +1,8 @@
+{
+  "brand": "E-Boda",
+  "devices": [
+    {"model": "Eclipse_G400M", "codename": "Eclipse_G400M", "name": "Eclipse G400M", "source": "google-play"},
+    {"model": "Eclipse G500HD", "codename": "E-Boda_Eclipse_G500HD", "name": "Eclipse G500HD", "source": "google-play"},
+    {"model": "Eclipse_G500M", "codename": "Eclipse_G500M", "name": "Eclipse G500M", "source": "google-play"}
+  ]
+}

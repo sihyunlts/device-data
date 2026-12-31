@@ -1,0 +1,10 @@
+{
+  "brand": "DO Mobile",
+  "devices": [
+    {"model": "Mate2", "codename": "Mate2", "name": "DO_Mate2", "source": "google-play"},
+    {"model": "DO_S1", "codename": "Mate1", "name": "Mate1", "source": "google-play"},
+    {"model": "Mate1", "codename": "Mate1", "name": "Mate1", "source": "google-play"},
+    {"model": "Mate6 Pro", "codename": "Mate6_Pro", "name": "Mate6 Pro", "source": "google-play"},
+    {"model": "S10_Plus", "codename": "S10_Plus", "name": "S10_Plus", "source": "google-play"}
+  ]
+}

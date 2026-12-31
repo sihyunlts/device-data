@@ -1,0 +1,6 @@
+{
+  "brand": "MIO_NANOTECH",
+  "devices": [
+    {"model": "X101", "codename": "X101", "name": "X101", "source": "google-play"}
+  ]
+}

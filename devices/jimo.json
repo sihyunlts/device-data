@@ -1,0 +1,6 @@
+{
+  "brand": "Jimo",
+  "devices": [
+    {"model": "S5006", "codename": "S5006", "name": "S5006", "source": "google-play"}
+  ]
+}

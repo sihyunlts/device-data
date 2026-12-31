@@ -1,0 +1,19 @@
+{
+  "brand": "Dghrti",
+  "devices": [
+    {"model": "TAB8_EEA", "codename": "TAB8_EEA", "name": "TAB8_EEA", "source": "google-play"},
+    {"model": "TAB8_US", "codename": "TAB8_US", "name": "TAB8_US", "source": "google-play"},
+    {"model": "TAB20_EEA", "codename": "TAB20_EEA", "name": "TAB20_EEA", "source": "google-play"},
+    {"model": "TAB20_US", "codename": "TAB20_US", "name": "TAB20_US", "source": "google-play"},
+    {"model": "TAB30", "codename": "TAB30-EU", "name": "TAB30-EU", "source": "google-play"},
+    {"model": "TAB30-EU", "codename": "TAB30-EU", "name": "TAB30-EU", "source": "google-play"},
+    {"model": "TAB30", "codename": "TAB30-W", "name": "TAB30-W", "source": "google-play"},
+    {"model": "TAB30-W", "codename": "TAB30-W", "name": "TAB30-W", "source": "google-play"},
+    {"model": "TAB30_E", "codename": "TAB30_E", "name": "TAB30_E", "source": "google-play"},
+    {"model": "TAB30_EEA", "codename": "TAB30_EEA", "name": "TAB30_EEA", "source": "google-play"},
+    {"model": "TAB30_U", "codename": "TAB30_U", "name": "TAB30_U", "source": "google-play"},
+    {"model": "TAB30_US", "codename": "TAB30_US", "name": "TAB30_US", "source": "google-play"},
+    {"model": "TAB50_EEA", "codename": "TAB50_EEA", "name": "TAB50_EEA", "source": "google-play"},
+    {"model": "TAB50_US", "codename": "TAB50_US", "name": "TAB50_US", "source": "google-play"}
+  ]
+}

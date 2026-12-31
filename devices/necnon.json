@@ -1,0 +1,14 @@
+{
+  "brand": "Necnon",
+  "devices": [
+    {"model": "3L-2", "codename": "3L-2", "name": "3L-2", "source": "google-play"},
+    {"model": "M002K-2", "codename": "M002K-2", "name": "M002K-2", "source": "google-play"},
+    {"model": "M002K-2", "codename": "M002K_2", "name": "M002K-2", "source": "google-play"},
+    {"model": "M002N", "codename": "M002N", "name": "M002N", "source": "google-play"},
+    {"model": "M002Q-2", "codename": "M002Q-2", "name": "M002Q-2", "source": "google-play"},
+    {"model": "M002U-2T", "codename": "M002U-2T", "name": "M002U-2T", "source": "google-play"},
+    {"model": "M002U-2T", "codename": "M002U_2T", "name": "M002U_2T", "source": "google-play"},
+    {"model": "M002W-2T", "codename": "M002W-2T", "name": "M002W-2T", "source": "google-play"},
+    {"model": "M002N-3T", "codename": "M002N-3T", "name": "MOO2N-3T", "source": "google-play"}
+  ]
+}

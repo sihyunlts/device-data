@@ -1,0 +1,9 @@
+{
+  "brand": "Denali",
+  "devices": [
+    {"model": "DT0702W08", "codename": "DT0702W08", "name": "DT0702W08", "source": "google-play"},
+    {"model": "DT0704K08", "codename": "DT0704K08", "name": "DT0704K08", "source": "google-play"},
+    {"model": "DT0705W08", "codename": "DT0705W08", "name": "Etab2", "source": "google-play"},
+    {"model": "ETAB3", "codename": "DT0706W08", "name": "ETAB3", "source": "google-play"}
+  ]
+}

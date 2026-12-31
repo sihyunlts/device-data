@@ -1,0 +1,6 @@
+{
+  "brand": "ATECcomputer",
+  "devices": [
+    {"model": "A8KD", "codename": "A8KD", "name": "A8KD", "source": "google-play"}
+  ]
+}

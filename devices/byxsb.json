@@ -1,0 +1,8 @@
+{
+  "brand": "Byxsb",
+  "devices": [
+    {"model": "X134", "codename": "X134", "name": "X134", "source": "google-play"},
+    {"model": "X134L", "codename": "X134L", "name": "X134L", "source": "google-play"},
+    {"model": "X134L", "codename": "X134L", "name": "X134L_EEA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "GeoPhone",
+  "devices": [
+    {"model": "Geo S5", "codename": "geo_S5", "name": "geo_S5", "source": "google-play"},
+    {"model": "Geo S7", "codename": "geo_S7", "name": "geo_s7", "source": "google-play"},
+    {"model": "Geo S8", "codename": "geo_S8", "name": "geo_S8", "source": "google-play"},
+    {"model": "Geo S9", "codename": "geo_S9", "name": "geo_s9", "source": "google-play"}
+  ]
+}

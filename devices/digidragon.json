@@ -1,0 +1,11 @@
+{
+  "brand": "Digidragon",
+  "devices": [
+    {"model": "706Z", "codename": "706Z", "name": "706Z", "source": "google-play"},
+    {"model": "708Z", "codename": "708Z", "name": "708Z", "source": "google-play"},
+    {"model": "DS502", "codename": "DS502", "name": "DS502", "source": "google-play"},
+    {"model": "DS571", "codename": "DS571", "name": "DS571", "source": "google-play"},
+    {"model": "DS6018", "codename": "DS6018", "name": "DS6018", "source": "google-play"},
+    {"model": "DS6261", "codename": "DS6261", "name": "DS6261", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "POWERPAD",
+  "devices": [
+    {"model": "G11pro", "codename": "G11pro", "name": "G11pro", "source": "google-play"}
+  ]
+}

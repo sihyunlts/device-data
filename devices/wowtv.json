@@ -1,0 +1,6 @@
+{
+  "brand": "WOWtv",
+  "devices": [
+    {"model": "WOWYTVBox", "codename": "SEI800WOW", "name": "WOWYTVBox", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "brand": "LUO(A)",
+  "devices": [
+    {"model": "i18 Pro Max", "codename": "i18_Pro_Max", "name": "i18 Pro Max", "source": "google-play"},
+    {"model": "P70 Pro", "codename": "P70_Pro", "name": "P70 Pro", "source": "google-play"},
+    {"model": "Pad 17 Pro", "codename": "Pad_17Pro", "name": "Pad 17 Pro", "source": "google-play"},
+    {"model": "Pad 31 Ultra", "codename": "Pad_31_Ultra", "name": "Pad 31 Ultra", "source": "google-play"},
+    {"model": "S15 Pro", "codename": "S15_Pro", "name": "S15 Pro", "source": "google-play"},
+    {"model": "S16 Pro", "codename": "S16_Pro", "name": "S16 Pro", "source": "google-play"},
+    {"model": "S17 Pro", "codename": "S17_Pro", "name": "S17 Pro", "source": "google-play"},
+    {"model": "S18 Max", "codename": "S18_Max", "name": "S18 Max", "source": "google-play"}
+  ]
+}

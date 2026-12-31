@@ -1,0 +1,7 @@
+{
+  "brand": "PointMobile",
+  "devices": [
+    {"model": "PM452", "codename": "PM452", "name": "PM452", "source": "google-play"},
+    {"model": "PS32", "codename": "PS32", "name": "PS32", "source": "google-play"}
+  ]
+}

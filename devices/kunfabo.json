@@ -1,0 +1,6 @@
+{
+  "brand": "Kunfabo",
+  "devices": [
+    {"model": "F99Pro", "codename": "F99Pro", "name": "F99Pro", "source": "google-play"}
+  ]
+}

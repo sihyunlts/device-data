@@ -1,0 +1,6 @@
+{
+  "brand": "QWILI",
+  "devices": [
+    {"model": "Pula", "codename": "Pula", "name": "pula", "source": "google-play"}
+  ]
+}

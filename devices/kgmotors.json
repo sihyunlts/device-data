@@ -1,0 +1,6 @@
+{
+  "brand": "KGMotors",
+  "devices": [
+    {"model": "mibot", "codename": "mibot", "name": "mibot", "source": "google-play"}
+  ]
+}

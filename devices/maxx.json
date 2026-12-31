@@ -1,0 +1,6 @@
+{
+  "brand": "MAXX",
+  "devices": [
+    {"model": "Grand Prime", "codename": "Grand_Prime", "name": "Grand Prime", "source": "google-play"}
+  ]
+}

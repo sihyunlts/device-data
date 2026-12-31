@@ -1,0 +1,7 @@
+{
+  "brand": "Net+",
+  "devices": [
+    {"model": "Box TV", "codename": "uzw4068nps", "name": "TV", "source": "google-play"},
+    {"model": "TV", "codename": "uzx4020nps", "name": "TV", "source": "google-play"}
+  ]
+}

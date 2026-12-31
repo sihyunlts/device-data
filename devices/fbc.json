@@ -1,0 +1,7 @@
+{
+  "brand": "FBC",
+  "devices": [
+    {"model": "TDA02", "codename": "MX24", "name": "M24IS810", "source": "google-play"},
+    {"model": "M24IS820", "codename": "fst01ms", "name": "M24IS820", "source": "google-play"}
+  ]
+}

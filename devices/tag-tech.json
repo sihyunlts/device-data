@@ -1,0 +1,12 @@
+{
+  "brand": "TAG-TECH",
+  "devices": [
+    {"model": "TAG_Phone", "codename": "TAG_Phone", "name": "TAG Phone", "source": "google-play"},
+    {"model": "TAG-TAB-III", "codename": "TAG-TAB-III", "name": "TAG-TAB-III", "source": "google-play"},
+    {"model": "TT-III", "codename": "TAG-TABKIDS", "name": "TAG-TABKIDS", "source": "google-play"},
+    {"model": "studybook_Tablets", "codename": "TAG_Pluto_TAB_II", "name": "TAG_Pluto_TAB_II", "source": "google-play"},
+    {"model": "TAG_Pluto_TAB_II", "codename": "TAG_Pluto_TAB_II", "name": "TAG_Pluto_TAB_II", "source": "google-play"},
+    {"model": "TAG TAB II", "codename": "TAG_TAB_II", "name": "TAG_TAB_II", "source": "google-play"},
+    {"model": "Tagphone plus", "codename": "Tagphone_plus", "name": "Tagphone plus", "source": "google-play"}
+  ]
+}

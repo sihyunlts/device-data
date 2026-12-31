@@ -1,0 +1,9 @@
+{
+  "brand": "Pixela",
+  "devices": [
+    {"model": "PIX-SMB400", "codename": "tennouji", "name": "4K SmartTuner", "source": "google-play"},
+    {"model": "KSTB5043", "codename": "KSTB5043", "name": "KSTB5043", "source": "google-play"},
+    {"model": "PIX-SMB400", "codename": "tennouji", "name": "PIX-SMB400", "source": "google-play"},
+    {"model": "PIX-VP100", "codename": "kyobashi", "name": "PIX_VP100", "source": "google-play"}
+  ]
+}

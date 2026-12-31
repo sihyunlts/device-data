@@ -1,0 +1,9 @@
+{
+  "brand": "TOKYO",
+  "devices": [
+    {"model": "TOKYO 4K GOOGLE TV", "codename": "sepolia", "name": "Paraguay", "source": "google-play"},
+    {"model": "TOKYO SMART 2K TV", "codename": "nagata", "name": "Paraguay", "source": "google-play"},
+    {"model": "TOKYO SMART 4K TV", "codename": "marina", "name": "Paraguay", "source": "google-play"},
+    {"model": "TOKYO 2K Google TV", "codename": "dongnae", "name": "TOKYO 2K GOOGLE TV", "source": "google-play"}
+  ]
+}

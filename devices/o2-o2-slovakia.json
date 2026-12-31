@@ -1,0 +1,6 @@
+{
+  "brand": "O2 (O2 Slovakia)",
+  "devices": [
+    {"model": "KSTB7268", "codename": "KSTB7268", "name": "KPP STB", "source": "google-play"}
+  ]
+}

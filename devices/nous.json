@@ -1,0 +1,9 @@
+{
+  "brand": "Nous",
+  "devices": [
+    {"model": "NS5005", "codename": "NS5005", "name": "Fabulous", "source": "google-play"},
+    {"model": "NS5002", "codename": "NS5002", "name": "NS5002", "source": "google-play"},
+    {"model": "NS5502", "codename": "NS5502", "name": "NS5502", "source": "google-play"},
+    {"model": "NS5008", "codename": "NS5008", "name": "Optimum", "source": "google-play"}
+  ]
+}

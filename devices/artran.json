@@ -1,0 +1,14 @@
+{
+  "brand": "ARTRAN",
+  "devices": [
+    {"model": "EI101F", "codename": "ARTRAN_EI101F", "name": "ARTRAN _EI101F", "source": "google-play"},
+    {"model": "AZ101F", "codename": "AZ101F", "name": "AZ101F", "source": "google-play"},
+    {"model": "IB101F Pro", "codename": "IB101F_Pro", "name": "IB101F_Pro", "source": "google-play"},
+    {"model": "IB119Q", "codename": "IB119Q", "name": "IB119Q", "source": "google-play"},
+    {"model": "IB868H", "codename": "IB868H", "name": "IB868H", "source": "google-play"},
+    {"model": "IB868H_A", "codename": "IB868H_A", "name": "IB868H_A", "source": "google-play"},
+    {"model": "IH101F", "codename": "IH101F", "name": "IH101F", "source": "google-play"},
+    {"model": "IH101F_Pro", "codename": "IH101F_Pro", "name": "IH101F_Pro", "source": "google-play"},
+    {"model": "LI109Q", "codename": "ARTRAN_Tablet_1095", "name": "LI109Q", "source": "google-play"}
+  ]
+}

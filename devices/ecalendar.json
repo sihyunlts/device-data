@@ -1,0 +1,6 @@
+{
+  "brand": "ecalendar",
+  "devices": [
+    {"model": "Smart_PTV", "codename": "Smart_PTV", "name": "Smart_PTV_EEA", "source": "google-play"}
+  ]
+}

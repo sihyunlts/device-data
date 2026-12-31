@@ -1,0 +1,6 @@
+{
+  "brand": "Airtel-Xstream",
+  "devices": [
+    {"model": "XstreamIPTV2-SM", "codename": "ASD6101SR", "name": "XstreamIPTV2-SM", "source": "google-play"}
+  ]
+}

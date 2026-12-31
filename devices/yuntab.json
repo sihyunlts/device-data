@@ -1,0 +1,9 @@
+{
+  "brand": "YUNTAB",
+  "devices": [
+    {"model": "D107", "codename": "D107", "name": "D107", "source": "google-play"},
+    {"model": "YUNTAB-K107", "codename": "YUNTAB-K107", "name": "YUNTAB-K107", "source": "google-play"},
+    {"model": "YUNTAB-K107_EEA", "codename": "YUNTAB-K107_EEA", "name": "YUNTAB-K107_EEA", "source": "google-play"},
+    {"model": "YUNTAB-Q88", "codename": "YUNTAB-Q88", "name": "YUNTAB-Q88", "source": "google-play"}
+  ]
+}

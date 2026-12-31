@@ -1,0 +1,6 @@
+{
+  "brand": "NOVATAB",
+  "devices": [
+    {"model": "NOVAT-10", "codename": "NOVAT-10", "name": "T10", "source": "google-play"}
+  ]
+}

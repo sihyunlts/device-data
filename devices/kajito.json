@@ -1,0 +1,7 @@
+{
+  "brand": "KAJITO",
+  "devices": [
+    {"model": "KAJITO Google TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "KAJITO Google TV", "codename": "osaka", "name": "Smart TV", "source": "google-play"}
+  ]
+}

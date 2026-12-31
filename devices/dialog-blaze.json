@@ -1,0 +1,8 @@
+{
+  "brand": "Dialog Blaze",
+  "devices": [
+    {"model": "5701A", "codename": "5701A", "name": "5701A", "source": "google-play"},
+    {"model": "Dialog_Blaze_Mini", "codename": "Dialog_Blaze_Mini", "name": "Dialog_Blaze_Mini", "source": "google-play"},
+    {"model": "M50E-1A", "codename": "M50E-1A", "name": "M50E-1A", "source": "google-play"}
+  ]
+}

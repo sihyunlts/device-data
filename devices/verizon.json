@@ -1,0 +1,14 @@
+{
+  "brand": "Verizon",
+  "devices": [
+    {"model": "Fios TV", "codename": "SCSIP02", "name": "Fios TV", "source": "google-play"},
+    {"model": "Stream TV", "codename": "f354", "name": "Stream TV", "source": "google-play"},
+    {"model": "Stream TV", "codename": "JS8V", "name": "Stream TV", "source": "google-play"},
+    {"model": "Stream TV", "codename": "SCSIP02", "name": "Stream TV", "source": "google-play"},
+    {"model": "Stream TV", "codename": "sti6220d315", "name": "Stream TV", "source": "google-play"},
+    {"model": "Stream TV Soundbar", "codename": "sti6251d315", "name": "Stream TV Soundbar", "source": "google-play"},
+    {"model": "Stream TV Soundbar Pro", "codename": "sti6250d315", "name": "Stream TV Soundbar Pro", "source": "google-play"},
+    {"model": "Stream TV", "codename": "f354", "name": "StreamTV", "source": "google-play"},
+    {"model": "WTVIS01", "codename": "WTVIS01", "name": "Visible Midnight", "source": "google-play"}
+  ]
+}

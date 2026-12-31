@@ -1,0 +1,13 @@
+{
+  "brand": "ONIDA",
+  "devices": [
+    {"model": "ONI41F", "codename": "landen", "name": "MIRC Electronics Ltd.", "source": "google-play"},
+    {"model": "ONI65P", "codename": "jialu", "name": "MIRC Electronics Ltd.", "source": "google-play"},
+    {"model": "ONI75P", "codename": "chester", "name": "MIRC Electronics Ltd.", "source": "google-play"},
+    {"model": "ONX75P", "codename": "chester", "name": "MIRC Electronics Ltd.", "source": "google-play"},
+    {"model": "ONIDA 2K Android TV", "codename": "lasalle", "name": "ONIDA 2K Android TV", "source": "google-play"},
+    {"model": "ONIDA 4K Android TV", "codename": "kenton", "name": "ONIDA 4K Android TV", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R4G", "codename": "R4_GTV", "name": "R4_GTV", "source": "google-play"}
+  ]
+}

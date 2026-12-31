@@ -1,0 +1,6 @@
+{
+  "brand": "THL",
+  "devices": [
+    {"model": "Knight 2", "codename": "Knight_2", "name": "Knight 2", "source": "google-play"}
+  ]
+}

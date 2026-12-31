@@ -1,0 +1,7 @@
+{
+  "brand": "4iG TV",
+  "devices": [
+    {"model": "4iG M391", "codename": "m3918_4iG", "name": "4iG M391", "source": "google-play"},
+    {"model": "4iG DIW252V", "codename": "m252_4iG", "name": "Mini Box", "source": "google-play"}
+  ]
+}

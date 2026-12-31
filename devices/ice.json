@@ -1,0 +1,7 @@
+{
+  "brand": "Ice",
+  "devices": [
+    {"model": "SMART TV", "codename": "stanford", "name": "ICE", "source": "google-play"},
+    {"model": "Smart UHD TV", "codename": "zhongshan", "name": "ICE", "source": "google-play"}
+  ]
+}

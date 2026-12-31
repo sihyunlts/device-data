@@ -1,0 +1,21 @@
+{
+  "brand": "KXD mobile",
+  "devices": [
+    {"model": "15C", "codename": "15C", "name": "15C", "source": "google-play"},
+    {"model": "18_Max", "codename": "18_Max", "name": "18_Max", "source": "google-play"},
+    {"model": "A06", "codename": "A06", "name": "A06", "source": "google-play"},
+    {"model": "A6", "codename": "A6", "name": "A6", "source": "google-play"},
+    {"model": "A07", "codename": "A07", "name": "A07", "source": "google-play"},
+    {"model": "A07_go", "codename": "A07_go", "name": "A07 go", "source": "google-play"},
+    {"model": "A07_go", "codename": "A07_go", "name": "A07_go", "source": "google-play"},
+    {"model": "A08", "codename": "A08", "name": "A08", "source": "google-play"},
+    {"model": "A11", "codename": "A11", "name": "A11", "source": "google-play"},
+    {"model": "A17_PLUS", "codename": "A17_PLUS", "name": "A17 PLUS", "source": "google-play"},
+    {"model": "Blus_Sea_S25_Plus", "codename": "Blus_Sea_S25_Plus", "name": "Blus Sea S25 Plus", "source": "google-play"},
+    {"model": "Blus_Sea_S25_Plus", "codename": "Blus_Sea_S25_Plus", "name": "Blus_Sea_S25_Plus", "source": "google-play"},
+    {"model": "D68S", "codename": "D68S", "name": "D68S", "source": "google-play"},
+    {"model": "D70R", "codename": "D70R", "name": "D70R", "source": "google-play"},
+    {"model": "Universe_S24_Plus", "codename": "Universe_S24_Plus", "name": "Universe S24_Plus", "source": "google-play"},
+    {"model": "Universe_S24_Plus", "codename": "Universe_S24_Plus", "name": "Universe_S24_Plus", "source": "google-play"}
+  ]
+}

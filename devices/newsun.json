@@ -1,0 +1,8 @@
+{
+  "brand": "NEWSUN",
+  "devices": [
+    {"model": "S9", "codename": "S9", "name": "S9", "source": "google-play"},
+    {"model": "S13", "codename": "S13", "name": "S13", "source": "google-play"},
+    {"model": "S20", "codename": "S20", "name": "S20", "source": "google-play"}
+  ]
+}

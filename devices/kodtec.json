@@ -1,0 +1,6 @@
+{
+  "brand": "KODTEC",
+  "devices": [
+    {"model": "L10", "codename": "L10", "name": "L10", "source": "google-play"}
+  ]
+}

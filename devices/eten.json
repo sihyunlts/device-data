@@ -1,0 +1,6 @@
+{
+  "brand": "Eten",
+  "devices": [
+    {"model": "ET660", "codename": "ETEN", "name": "ET660", "source": "google-play"}
+  ]
+}

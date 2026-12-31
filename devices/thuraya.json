@@ -1,0 +1,6 @@
+{
+  "brand": "Thuraya",
+  "devices": [
+    {"model": "Thuraya X5-Touch", "codename": "X5-Touch", "name": "Thuraya X5-Touch", "source": "google-play"}
+  ]
+}

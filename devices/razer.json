@@ -1,0 +1,13 @@
+{
+  "brand": "Razer",
+  "devices": [
+    {"model": "Forge", "codename": "pearlyn", "name": "Forge TV", "source": "google-play"},
+    {"model": "Phone 2", "codename": "aura", "name": "Phone 2", "source": "google-play"},
+    {"model": "Phone 2", "codename": "bolt", "name": "Phone 2", "source": "google-play"},
+    {"model": "Phone 2", "codename": "linus", "name": "Phone 2", "source": "google-play"},
+    {"model": "Razer Edge WiFi", "codename": "Razer-Edge-WiFi", "name": "Razer Edge", "source": "google-play"},
+    {"model": "Razer Edge 5G", "codename": "RZ45-0460", "name": "Razer Edge 5G", "source": "google-play"},
+    {"model": "Phone", "codename": "cheryl", "name": "Razer Phone", "source": "google-play"},
+    {"model": "Phone", "codename": "cheryl_ckh", "name": "Razer phone", "source": "google-play"}
+  ]
+}

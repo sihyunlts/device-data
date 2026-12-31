@@ -1,0 +1,6 @@
+{
+  "brand": "Trend Solar",
+  "devices": [
+    {"model": "TS-X", "codename": "TRENDPHONE2_0", "name": "TS-X", "source": "google-play"}
+  ]
+}

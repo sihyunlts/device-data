@@ -1,0 +1,6 @@
+{
+  "brand": "Xnano",
+  "devices": [
+    {"model": "GT350", "codename": "coorg", "name": "GT350", "source": "google-play"}
+  ]
+}

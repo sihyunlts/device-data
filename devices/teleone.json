@@ -1,0 +1,6 @@
+{
+  "brand": "Teleone",
+  "devices": [
+    {"model": "I06", "codename": "I06", "name": "I06", "source": "google-play"}
+  ]
+}

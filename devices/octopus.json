@@ -1,0 +1,6 @@
+{
+  "brand": "Octopus",
+  "devices": [
+    {"model": "Octopus_One", "codename": "Octopus_One", "name": "Octopus_One", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "brand": "Yuho",
+  "devices": [
+    {"model": "A1332E", "codename": "A1332E", "name": "A1332E", "source": "google-play"},
+    {"model": "Candy", "codename": "Candy", "name": "Candy", "source": "google-play"},
+    {"model": "Candy_Pro", "codename": "Candy_Pro", "name": "Candy_Pro", "source": "google-play"},
+    {"model": "Netra", "codename": "Netra", "name": "Netra", "source": "google-play"},
+    {"model": "Netra_Lite", "codename": "Netra_Lite", "name": "Netra_Lite", "source": "google-play"},
+    {"model": "Netra_Plus", "codename": "Netra_Plus", "name": "Netra_Plus", "source": "google-play"},
+    {"model": "YUHO_O2_PRO", "codename": "YUHO_O2_PRO", "name": "O2 PRO", "source": "google-play"},
+    {"model": "YUHO_Y1_ACE", "codename": "YUHO_Y1_ACE", "name": "Y1 ACE", "source": "google-play"},
+    {"model": "YUHO_Y1_PRO", "codename": "YUHO_Y1_PRO", "name": "Y1 PRO", "source": "google-play"},
+    {"model": "YUHO_Y2", "codename": "YUHO_Y2", "name": "Y2", "source": "google-play"},
+    {"model": "YUHO_Y2_PRO", "codename": "YUHO_Y2_PRO", "name": "Y2_PRO", "source": "google-play"},
+    {"model": "YUHO_O1", "codename": "YUHO_O1", "name": "YUHO_O1", "source": "google-play"},
+    {"model": "YUHO_O1_LITE", "codename": "YUHO_O1_LITE", "name": "YUHO_O1", "source": "google-play"},
+    {"model": "TC8091", "codename": "Yuho_Tab8", "name": "Yuho_Tab8", "source": "google-play"},
+    {"model": "TC1031", "codename": "Yuho_Tab10", "name": "Yuho_Tab10", "source": "google-play"},
+    {"model": "YUHO_Vast", "codename": "YUHO_Vast", "name": "YUHO_Vast", "source": "google-play"},
+    {"model": "YUHO_Vast2", "codename": "YUHO_Vast2", "name": "YUHO_Vast2", "source": "google-play"},
+    {"model": "YUHO_Vast2_Plus", "codename": "YUHO_Vast2_Plus", "name": "YUHO_Vast2_Plus", "source": "google-play"},
+    {"model": "YUHO_Vast_Plus", "codename": "YUHO_Vast_Plus", "name": "YUHO_Vast_Plus", "source": "google-play"},
+    {"model": "YUHO_Y1_STAR", "codename": "YUHO_Y1_STAR", "name": "YUHO_Y1_STAR", "source": "google-play"},
+    {"model": "YUHO_Y1_StarS", "codename": "YUHO_Y1_StarS", "name": "YUHO_Y1_StarS", "source": "google-play"},
+    {"model": "YUHO_Y3_PRO", "codename": "YUHO_Y3_PRO", "name": "YUHO_Y3_PRO", "source": "google-play"}
+  ]
+}

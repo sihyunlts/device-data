@@ -1,0 +1,8 @@
+{
+  "brand": "Mikona",
+  "devices": [
+    {"model": "MFHD_BT1067QC16IPS2", "codename": "MFHD_BT1067QC16IPS2", "name": "MFHD_BT1067QC16IPS2", "source": "google-play"},
+    {"model": "MHDBT10267", "codename": "MHDBT10267", "name": "MHDBT10267", "source": "google-play"},
+    {"model": "MSW_BT767QC8TN", "codename": "MSW_BT767QC8TN", "name": "MIKONA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Sinum",
+  "devices": [
+    {"model": "TAB-11", "codename": "TAB-11", "name": "TAB-11", "source": "google-play"}
+  ]
+}

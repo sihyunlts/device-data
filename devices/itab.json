@@ -1,0 +1,7 @@
+{
+  "brand": "ITAB",
+  "devices": [
+    {"model": "ITAB_X40L_Plus", "codename": "ITAB_X40L_Plus", "name": "ITAB_X40L_Plus", "source": "google-play"},
+    {"model": "X40L", "codename": "X40L", "name": "X40L", "source": "google-play"}
+  ]
+}

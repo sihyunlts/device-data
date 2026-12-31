@@ -1,0 +1,25 @@
+{
+  "brand": "Nomu",
+  "devices": [
+    {"model": "EA200", "codename": "EA200", "name": "EA200", "source": "google-play"},
+    {"model": "EA300", "codename": "EA300", "name": "EA300", "source": "google-play"},
+    {"model": "G200", "codename": "G200", "name": "G200", "source": "google-play"},
+    {"model": "G300", "codename": "G300", "name": "G300", "source": "google-play"},
+    {"model": "G500", "codename": "G500", "name": "G500", "source": "google-play"},
+    {"model": "G510", "codename": "G510", "name": "G510", "source": "google-play"},
+    {"model": "M8", "codename": "M8", "name": "M8", "source": "google-play"},
+    {"model": "S10", "codename": "S10", "name": "S10", "source": "google-play"},
+    {"model": "S15", "codename": "S15", "name": "S15", "source": "google-play"},
+    {"model": "S40", "codename": "S40", "name": "S40", "source": "google-play"},
+    {"model": "S40E", "codename": "S40", "name": "S40+", "source": "google-play"},
+    {"model": "S50_Pro", "codename": "S50_Pro", "name": "S50 Pro", "source": "google-play"},
+    {"model": "S50PROE", "codename": "S50_Pro", "name": "S50 Pro", "source": "google-play"},
+    {"model": "T20", "codename": "T20", "name": "T20", "source": "google-play"},
+    {"model": "T20E", "codename": "T20", "name": "T20E", "source": "google-play"},
+    {"model": "T38-450", "codename": "T38-450", "name": "T38-450", "source": "google-play"},
+    {"model": "V31", "codename": "V31", "name": "V31", "source": "google-play"},
+    {"model": "V31D", "codename": "V31D", "name": "V31D", "source": "google-play"},
+    {"model": "V31E", "codename": "V31E", "name": "V31E", "source": "google-play"},
+    {"model": "V58", "codename": "V58", "name": "V58", "source": "google-play"}
+  ]
+}

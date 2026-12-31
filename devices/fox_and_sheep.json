@@ -1,0 +1,7 @@
+{
+  "brand": "Fox_and_Sheep",
+  "devices": [
+    {"model": "Kidstablet_231", "codename": "Kidstablet1", "name": "Kidstablet1", "source": "google-play"},
+    {"model": "KidstabletOne", "codename": "KidstabletOne", "name": "KidstabletOne", "source": "google-play"}
+  ]
+}

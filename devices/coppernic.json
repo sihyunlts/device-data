@@ -1,0 +1,12 @@
+{
+  "brand": "Coppernic",
+  "devices": [
+    {"model": "C-eight", "codename": "C-eight", "name": "C-eight", "source": "google-play"},
+    {"model": "C-five", "codename": "C-five", "name": "C-five", "source": "google-play"},
+    {"model": "C-five", "codename": "C-five-WIFI", "name": "C-five", "source": "google-play"},
+    {"model": "C-One", "codename": "C-One_v2", "name": "C-One", "source": "google-play"},
+    {"model": "C-One", "codename": "C-One_v2_e-ID", "name": "C-one", "source": "google-play"},
+    {"model": "C-One", "codename": "C-One_v2_NFC", "name": "C-One", "source": "google-play"},
+    {"model": "access", "codename": "access", "name": "TN502A1", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "AMTC",
+  "devices": [
+    {"model": "MD1001", "codename": "MD1001", "name": "MD1001 Tablet", "source": "google-play"},
+    {"model": "MD7008", "codename": "MD7008A", "name": "MD7008", "source": "google-play"},
+    {"model": "MD7081", "codename": "MD7081A", "name": "MD7081", "source": "google-play"}
+  ]
+}

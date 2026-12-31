@@ -1,0 +1,7 @@
+{
+  "brand": "Gangnam",
+  "devices": [
+    {"model": "GNG41RF", "codename": "anglelake", "name": "GANGNAM", "source": "google-play"},
+    {"model": "GNG51RU", "codename": "waiawa", "name": "Gangnam", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Olvy",
+  "devices": [
+    {"model": "CH10PLUS", "codename": "CH10PLUS", "name": "CH10PLUS", "source": "google-play"}
+  ]
+}

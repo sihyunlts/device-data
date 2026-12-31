@@ -1,0 +1,7 @@
+{
+  "brand": "Opay",
+  "devices": [
+    {"model": "M1 Lite", "codename": "M1_Lite", "name": "M1 Lite", "source": "google-play"},
+    {"model": "V9 Pro", "codename": "V9_Pro", "name": "V9 Pro", "source": "google-play"}
+  ]
+}

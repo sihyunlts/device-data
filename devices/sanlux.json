@@ -1,0 +1,8 @@
+{
+  "brand": "SANLUX",
+  "devices": [
+    {"model": "SANLUX 4K MONITOR", "codename": "SW4H", "name": "SANLUX 4K MONITOR", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT NA", "codename": "alimos", "name": "Smart TV", "source": "google-play"}
+  ]
+}

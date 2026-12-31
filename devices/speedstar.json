@@ -1,0 +1,6 @@
+{
+  "brand": "SPEEDSTAR",
+  "devices": [
+    {"model": "StarTab-A324G", "codename": "StarTab_A324G", "name": "StarTab_A324G", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "brand": "Nikkei",
+  "devices": [
+    {"model": "AI PONT", "codename": "longshan", "name": "Android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "NI32HG7NA9", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "NI43UG7NA9", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R3GS", "codename": "R3GS", "name": "R3GS", "source": "google-play"},
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"}
+  ]
+}

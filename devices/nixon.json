@@ -1,0 +1,6 @@
+{
+  "brand": "Nixon",
+  "devices": [
+    {"model": "The Mission", "codename": "sculpin", "name": "The Mission", "source": "google-play"}
+  ]
+}

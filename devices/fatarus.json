@@ -1,0 +1,6 @@
+{
+  "brand": "FATARUS",
+  "devices": [
+    {"model": "K10", "codename": "K10", "name": "K10", "source": "google-play"}
+  ]
+}

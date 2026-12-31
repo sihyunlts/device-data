@@ -1,0 +1,11 @@
+{
+  "brand": "High_Q",
+  "devices": [
+    {"model": "ELT0704H", "codename": "ELT0704H", "name": "ELT0704H", "source": "google-play"},
+    {"model": "ELT0704H9", "codename": "ELT0704H9", "name": "ELT0704H9", "source": "google-play"},
+    {"model": "ELT0706H", "codename": "ELT0706H", "name": "ELT0706H", "source": "google-play"},
+    {"model": "ELT0802H", "codename": "ELT0802H", "name": "ELT0802H", "source": "google-play"},
+    {"model": "ELT0802H9", "codename": "ELT0802H9", "name": "ELT0802H9", "source": "google-play"},
+    {"model": "ELT10101H9", "codename": "ELT10101H9", "name": "ELT10101H9", "source": "google-play"}
+  ]
+}

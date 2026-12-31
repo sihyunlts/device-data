@@ -1,0 +1,12 @@
+{
+  "brand": "TORNADO",
+  "devices": [
+    {"model": "TORNADO Google TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "TORNADO 2K SMART TV", "codename": "shinagawa", "name": "TORNADO 2K SMART TV", "source": "google-play"},
+    {"model": "TORNADO 2K SMART TV", "codename": "umeda", "name": "TORNADO 2K SMART TV", "source": "google-play"},
+    {"model": "TORNADO 4K SmartTV", "codename": "SW6H", "name": "TORNADO 4K SmartTV", "source": "google-play"},
+    {"model": "TORNADO Android TV", "codename": "SW4H", "name": "TORNADO Android TV", "source": "google-play"},
+    {"model": "TORNADO EA53 AndroidTV", "codename": "beaudry", "name": "TORNADO EA53 AndroidTV", "source": "google-play"},
+    {"model": "TORNADO UA53 AndroidTV", "codename": "barking", "name": "TORNADO UA53 AndroidTV", "source": "google-play"}
+  ]
+}

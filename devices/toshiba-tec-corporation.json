@@ -1,0 +1,6 @@
+{
+  "brand": "Toshiba Tec Corporation",
+  "devices": [
+    {"model": "TBL-300", "codename": "TBL-300", "name": "TBL-300", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "POWMUS",
+  "devices": [
+    {"model": "L30", "codename": "L30", "name": "L30", "source": "google-play"},
+    {"model": "L60", "codename": "L60", "name": "L60", "source": "google-play"},
+    {"model": "L211-EEA", "codename": "L211-EEA", "name": "L211-EEA", "source": "google-play"}
+  ]
+}

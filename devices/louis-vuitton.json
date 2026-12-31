@@ -1,0 +1,7 @@
+{
+  "brand": "Louis Vuitton",
+  "devices": [
+    {"model": "Tambour", "codename": "ling", "name": "Tambour Horizon", "source": "google-play"},
+    {"model": "Tambour", "codename": "sundial", "name": "Tambour Horizon", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Unionaire",
+  "devices": [
+    {"model": "Unionaire Android TV 2K", "codename": "nippori", "name": "Africa", "source": "google-play"},
+    {"model": "Unionaire Android TV", "codename": "hanyang", "name": "UnionaireATV4K", "source": "google-play"}
+  ]
+}

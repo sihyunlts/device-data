@@ -1,0 +1,8 @@
+{
+  "brand": "VANTEC",
+  "devices": [
+    {"model": "G4", "codename": "G4", "name": "G4", "source": "google-play"},
+    {"model": "G5", "codename": "G5", "name": "G5", "source": "google-play"},
+    {"model": "G4", "codename": "G4", "name": "telma_i401", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "brand": "Bitel",
+  "devices": [
+    {"model": "B8416", "codename": "B8416", "name": "B8416", "source": "google-play"},
+    {"model": "B8506", "codename": "B8506", "name": "B8506", "source": "google-play"},
+    {"model": "B9401", "codename": "B9401", "name": "B9401", "source": "google-play"},
+    {"model": "B9502", "codename": "B9502", "name": "B9502", "source": "google-play"},
+    {"model": "B9504", "codename": "B9504", "name": "B9504", "source": "google-play"},
+    {"model": "B9505", "codename": "4G_Smart_Phone_B9505", "name": "B9505", "source": "google-play"},
+    {"model": "Bitel B866V2FAS", "codename": "B866V2FAS_Bitel", "name": "Bitel B866V2FAS", "source": "google-play"},
+    {"model": "BPRO", "codename": "BPRO", "name": "BPRO", "source": "google-play"},
+    {"model": "M50", "codename": "M50", "name": "M50", "source": "google-play"},
+    {"model": "PRO9", "codename": "PRO9", "name": "Pro 9", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "brand": "Seuic",
+  "devices": [
+    {"model": "AUTIOD9N", "codename": "d500b", "name": "AUTOID9N", "source": "google-play"},
+    {"model": "AUTOID9N", "codename": "d500b", "name": "AUTOID9N", "source": "google-play"},
+    {"model": "AUTOID10", "codename": "d560", "name": "AUTOID10", "source": "google-play"},
+    {"model": "AUTOID10", "codename": "d563", "name": "AUTOID10", "source": "google-play"},
+    {"model": "AUTOID11", "codename": "d310x", "name": "AUTOID11", "source": "google-play"},
+    {"model": "AUTOID Pad Air", "codename": "d520", "name": "AUTOID Pad Air", "source": "google-play"},
+    {"model": "AUTOID Pad Air 11", "codename": "d529b", "name": "AUTOID Pad Air 11", "source": "google-play"},
+    {"model": "AUTOID Pad Air-5G", "codename": "D527", "name": "AUTOID Pad Air-5G", "source": "google-play"},
+    {"model": "AUTOID PAD Air-5G-P", "codename": "d527p", "name": "AUTOID PAD Air-5G-P", "source": "google-play"},
+    {"model": "AUTOID Q7", "codename": "d310m", "name": "AUTOID Q7", "source": "google-play"},
+    {"model": "AUTOID Q9", "codename": "D362", "name": "AUTOID Q9", "source": "google-play"},
+    {"model": "AUTOID Q9", "codename": "d550", "name": "AUTOID Q9", "source": "google-play"},
+    {"model": "AUTOIDQ9", "codename": "D360", "name": "AUTOIDQ9", "source": "google-play"},
+    {"model": "AUTOID Q9", "codename": "d550", "name": "AUTOIDQ9G", "source": "google-play"},
+    {"model": "CRUISE1", "codename": "d700s", "name": "CRUISE1", "source": "google-play"},
+    {"model": "CRUISE2", "codename": "d718g", "name": "CRUISE2", "source": "google-play"},
+    {"model": "CRUISE2", "codename": "d730", "name": "CRUISE2", "source": "google-play"},
+    {"model": "CRUISE2 5G", "codename": "d740", "name": "CRUISE2 5G", "source": "google-play"},
+    {"model": "CRUISE2 5GA", "codename": "d740p", "name": "CRUISE2 5GA", "source": "google-play"},
+    {"model": "CRUISE3", "codename": "d770", "name": "CRUISE3", "source": "google-play"},
+    {"model": "CRUISE Air", "codename": "d780", "name": "CRUISE Air", "source": "google-play"},
+    {"model": "CRUISE GeP", "codename": "D737P", "name": "CRUISE GeP", "source": "google-play"},
+    {"model": "HHT8B", "codename": "hht8b", "name": "HHT8B", "source": "google-play"}
+  ]
+}

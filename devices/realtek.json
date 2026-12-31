@@ -1,0 +1,7 @@
+{
+  "brand": "Realtek",
+  "devices": [
+    {"model": "RealtekHank", "codename": "RealtekHank", "name": "RealtekHank", "source": "google-play"},
+    {"model": "RealtekThor", "codename": "RealtekThor", "name": "RealtekThor", "source": "google-play"}
+  ]
+}

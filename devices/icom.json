@@ -1,0 +1,8 @@
+{
+  "brand": "ICOM",
+  "devices": [
+    {"model": "CTGED01", "codename": "CTGED01", "name": "CTGED01", "source": "google-play"},
+    {"model": "CTGED02", "codename": "CTGED02", "name": "CTGED02", "source": "google-play"},
+    {"model": "CTGED03", "codename": "CTGED03", "name": "CTGED03", "source": "google-play"}
+  ]
+}

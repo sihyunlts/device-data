@@ -1,0 +1,15 @@
+{
+  "brand": "Tech 4u",
+  "devices": [
+    {"model": "Aqua", "codename": "Aqua", "name": "Aqua", "source": "google-play"},
+    {"model": "Earth", "codename": "Earth", "name": "Earth", "source": "google-play"},
+    {"model": "Fire", "codename": "Fire", "name": "Fire", "source": "google-play"},
+    {"model": "Force", "codename": "t592_otd_tech_4u_we", "name": "Force", "source": "google-play"},
+    {"model": "I8", "codename": "I8", "name": "I8", "source": "google-play"},
+    {"model": "Prime", "codename": "Prime", "name": "Prime", "source": "google-play"},
+    {"model": "Prix", "codename": "Prix", "name": "Prix", "source": "google-play"},
+    {"model": "Rocket", "codename": "Rocket", "name": "Rocket", "source": "google-play"},
+    {"model": "S8_Pro", "codename": "S8_Pro", "name": "S8 Pro", "source": "google-play"},
+    {"model": "S8", "codename": "S8", "name": "Tech4U S8", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "brand": "Cozyla",
+  "devices": [
+    {"model": "Calendar2", "codename": "Calendar2", "name": "Calendar2", "source": "google-play"},
+    {"model": "Calendar2_16", "codename": "Calendar2_16", "name": "Calendar2_16", "source": "google-play"},
+    {"model": "Calendar2_24", "codename": "Calendar2_24", "name": "Calendar2_24", "source": "google-play"},
+    {"model": "Calendar2_32", "codename": "Calendar2_32", "name": "Calendar2_32", "source": "google-play"},
+    {"model": "Calendar3_32", "codename": "Calendar3_32", "name": "Calendar3_32", "source": "google-play"},
+    {"model": "CD-8V545F0", "codename": "Calendar3_32", "name": "Calendar3_32", "source": "google-play"},
+    {"model": "Calendar+", "codename": "Calendar", "name": "Calendar+", "source": "google-play"},
+    {"model": "CD-8V543F0", "codename": "Calendar", "name": "Calendar+", "source": "google-play"},
+    {"model": "CD-8V543F2", "codename": "Calendar", "name": "Calendar+", "source": "google-play"},
+    {"model": "Calendar_Go", "codename": "Calendar_Go", "name": "Calendar_Go", "source": "google-play"},
+    {"model": "CalendarPlus3_24", "codename": "CalendarPlus3_24", "name": "CalendarPlus3_24", "source": "google-play"},
+    {"model": "CD-8R545F0", "codename": "CalendarPlus3_24", "name": "CalendarPlus3_24", "source": "google-play"}
+  ]
+}

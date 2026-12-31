@@ -1,0 +1,7 @@
+{
+  "brand": "CBN Media",
+  "devices": [
+    {"model": "connect", "codename": "connect", "name": "connect", "source": "google-play"},
+    {"model": "g-mee1", "codename": "g-mee1", "name": "g-mee1", "source": "google-play"}
+  ]
+}

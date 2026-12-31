@@ -1,0 +1,10 @@
+{
+  "brand": "Coby",
+  "devices": [
+    {"model": "CTB761", "codename": "CTB761", "name": "CTB761", "source": "google-play"},
+    {"model": "Dorado", "codename": "Dorado", "name": "Dorado", "source": "google-play"},
+    {"model": "MID7052", "codename": "MID7052", "name": "MID7052", "source": "google-play"},
+    {"model": "MID8072", "codename": "MID8072", "name": "MID8072", "source": "google-play"},
+    {"model": "MID-CBY1108", "codename": "MID-CBY1108", "name": "MID-CBY1108", "source": "google-play"}
+  ]
+}

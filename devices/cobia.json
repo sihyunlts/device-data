@@ -1,0 +1,10 @@
+{
+  "brand": "Cobia",
+  "devices": [
+    {"model": "Cobia 2K Android TV", "codename": "nippori", "name": "Brazil", "source": "google-play"},
+    {"model": "Cobia 2K Android TV", "codename": "sugamo", "name": "Cobia", "source": "google-play"},
+    {"model": "Cobia 4K Android TV", "codename": "seocho", "name": "Cobia", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"}
+  ]
+}

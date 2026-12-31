@@ -1,0 +1,7 @@
+{
+  "brand": "Ekron",
+  "devices": [
+    {"model": "DE-T414", "codename": "DE-T414", "name": "DE-T414", "source": "google-play"},
+    {"model": "DE-T919", "codename": "DE-T919", "name": "DE-T919", "source": "google-play"}
+  ]
+}

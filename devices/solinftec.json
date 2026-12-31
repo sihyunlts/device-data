@@ -1,0 +1,6 @@
+{
+  "brand": "Solinftec",
+  "devices": [
+    {"model": "SOL07", "codename": "SOL07", "name": "SOL07", "source": "google-play"}
+  ]
+}

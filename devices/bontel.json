@@ -1,0 +1,7 @@
+{
+  "brand": "bontel",
+  "devices": [
+    {"model": "T20", "codename": "T20", "name": "T20", "source": "google-play"},
+    {"model": "X20", "codename": "X20", "name": "X20", "source": "google-play"}
+  ]
+}

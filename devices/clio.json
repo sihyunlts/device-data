@@ -1,0 +1,8 @@
+{
+  "brand": "CLIO",
+  "devices": [
+    {"model": "Neo 4", "codename": "Neo_4", "name": "Neo 4", "source": "google-play"},
+    {"model": "Neo 4 Plus", "codename": "Neo_4_Plus", "name": "Neo_4_Plus", "source": "google-play"},
+    {"model": "Zion_5", "codename": "Zion_5", "name": "Zion_5", "source": "google-play"}
+  ]
+}

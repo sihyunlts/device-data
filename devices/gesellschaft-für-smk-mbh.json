@@ -1,0 +1,6 @@
+{
+  "brand": "Gesellschaft für SMK mBH",
+  "devices": [
+    {"model": "CP600", "codename": "granite", "name": "Tough Mobile", "source": "google-play"}
+  ]
+}

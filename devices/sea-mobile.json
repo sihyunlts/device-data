@@ -1,0 +1,6 @@
+{
+  "brand": "Sea Mobile",
+  "devices": [
+    {"model": "S503L", "codename": "S503L", "name": "S503L", "source": "google-play"}
+  ]
+}

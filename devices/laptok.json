@@ -1,0 +1,12 @@
+{
+  "brand": "Laptok",
+  "devices": [
+    {"model": "G11", "codename": "G11", "name": "G11", "source": "google-play"},
+    {"model": "G11", "codename": "G11", "name": "G11_EEA", "source": "google-play"},
+    {"model": "G11L", "codename": "G11L", "name": "G11L", "source": "google-play"},
+    {"model": "G11L", "codename": "G11L", "name": "G11L_EEA", "source": "google-play"},
+    {"model": "G12L", "codename": "G12L", "name": "G12L", "source": "google-play"},
+    {"model": "G12L", "codename": "G12L", "name": "G12L_EEA", "source": "google-play"},
+    {"model": "X11", "codename": "X11", "name": "X11", "source": "google-play"}
+  ]
+}

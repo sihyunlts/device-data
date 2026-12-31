@@ -1,0 +1,15 @@
+{
+  "brand": "BGH S.A.",
+  "devices": [
+    {"model": "BGH 2K Android TV", "codename": "lasalle", "name": "BGH 2K Android TV", "source": "google-play"},
+    {"model": "BGH 2K SMART TV", "codename": "alameda", "name": "BGH 2K SMART TV", "source": "google-play"},
+    {"model": "BGH 4K Android TV", "codename": "kenton", "name": "BGH 4K Android TV", "source": "google-play"},
+    {"model": "BGH 4K SMART TV", "codename": "eleonas", "name": "BGH 4K SMART TV", "source": "google-play"},
+    {"model": "BGH 4K SMART TV", "codename": "katehaki", "name": "BGH 4K SMART TV", "source": "google-play"},
+    {"model": "BGH 4K SMART TV", "codename": "sapporo", "name": "BGH 4K SMART TV", "source": "google-play"},
+    {"model": "BGH Joy 303", "codename": "BGH_Joy_303", "name": "BGH Joy 303", "source": "google-play"},
+    {"model": "BGH Smart TV", "codename": "sunnyvale", "name": "BGH Smart TV", "source": "google-play"},
+    {"model": "Smart TV", "codename": "hamamatsucho", "name": "fushan_BGH", "source": "google-play"},
+    {"model": "HiSmartTV A4", "codename": "xiaoyushan", "name": "xiaoyushan-bgh", "source": "google-play"}
+  ]
+}

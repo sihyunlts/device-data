@@ -1,0 +1,6 @@
+{
+  "brand": "IQTOUCH",
+  "devices": [
+    {"model": "QA_Series", "codename": "t7_an400", "name": "IQTOUCH", "source": "google-play"}
+  ]
+}

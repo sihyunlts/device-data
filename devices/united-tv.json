@@ -1,0 +1,10 @@
+{
+  "brand": "UNITED TV",
+  "devices": [
+    {"model": "4K AI Smart TV", "codename": "gangbyeon", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "LED32HS72A9", "source": "google-play"},
+    {"model": "2K AI Smart TV", "codename": "osaki", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"}
+  ]
+}

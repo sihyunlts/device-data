@@ -1,0 +1,13 @@
+{
+  "brand": "Mookia",
+  "devices": [
+    {"model": "FF-P30", "codename": "FF-P30", "name": "FF-P30", "source": "google-play"},
+    {"model": "M10A", "codename": "M10A", "name": "M10A", "source": "google-play"},
+    {"model": "M-764", "codename": "M-764", "name": "M-764", "source": "google-play"},
+    {"model": "M-764-EEA", "codename": "M-764-EEA", "name": "M-764-EEA", "source": "google-play"},
+    {"model": "MM10A", "codename": "MM10A", "name": "MM10A", "source": "google-play"},
+    {"model": "MM-35", "codename": "MM-35", "name": "MM-35", "source": "google-play"},
+    {"model": "MM-35_EEA", "codename": "MM-35_EEA", "name": "MM-35_EEA", "source": "google-play"},
+    {"model": "YY-P30", "codename": "YY-P30", "name": "YY-P30", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "OTK",
+  "devices": [
+    {"model": "BM57_lite", "codename": "BM57_lite", "name": "BM57 lite", "source": "google-play"}
+  ]
+}

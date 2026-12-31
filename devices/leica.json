@@ -1,0 +1,8 @@
+{
+  "brand": "Leica",
+  "devices": [
+    {"model": "Leica Cine Compact 1", "codename": "fushishan", "name": "Leica Cine Compact 1", "source": "google-play"},
+    {"model": "LGT-08QA-2301", "codename": "CSX8", "name": "Leica CSX8", "source": "google-play"},
+    {"model": "SmartTV 4K", "codename": "wuyishan", "name": "Leica Laser", "source": "google-play"}
+  ]
+}

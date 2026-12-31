@@ -1,0 +1,7 @@
+{
+  "brand": "Emdoor",
+  "devices": [
+    {"model": "ARKENSTONE", "codename": "ARKENSTONE_US", "name": "ARKENSTONE", "source": "google-play"},
+    {"model": "em_i8180", "codename": "em_i8180", "name": "EM_I8180", "source": "google-play"}
+  ]
+}

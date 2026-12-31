@@ -1,0 +1,14 @@
+{
+  "brand": "BEISTA",
+  "devices": [
+    {"model": "K105", "codename": "K105", "name": "K105", "source": "google-play"},
+    {"model": "K109", "codename": "K109", "name": "K109", "source": "google-play"},
+    {"model": "M80_EEA", "codename": "M80_EEA", "name": "M80_EEA", "source": "google-play"},
+    {"model": "T30-EEA", "codename": "T30-EEA", "name": "T30", "source": "google-play"},
+    {"model": "X80-EEA", "codename": "X80-EEA", "name": "X80-EEA", "source": "google-play"},
+    {"model": "X101", "codename": "X101", "name": "X101", "source": "google-play"},
+    {"model": "X104", "codename": "X104", "name": "X104", "source": "google-play"},
+    {"model": "X104-EEA", "codename": "X104-EEA", "name": "X104-EEA", "source": "google-play"},
+    {"model": "X108", "codename": "X108", "name": "X108", "source": "google-play"}
+  ]
+}

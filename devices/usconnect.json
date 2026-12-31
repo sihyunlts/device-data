@@ -1,0 +1,6 @@
+{
+  "brand": "USConnect",
+  "devices": [
+    {"model": "VT10M2", "codename": "VT10M2", "name": "VT10M2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Malata",
+  "devices": [
+    {"model": "UR5", "codename": "UR5", "name": "UR5", "source": "google-play"},
+    {"model": "UR7", "codename": "UR7", "name": "UR7", "source": "google-play"},
+    {"model": "UV350", "codename": "UV350", "name": "UV350", "source": "google-play"}
+  ]
+}

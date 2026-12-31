@@ -1,0 +1,15 @@
+{
+  "brand": "PCBOX",
+  "devices": [
+    {"model": "PCB-T103 CURI LITE", "codename": "mid1008", "name": "Curi_Lite_PCB-T103", "source": "google-play"},
+    {"model": "Kova-PCB-T730", "codename": "Kova-PCB-T730", "name": "Kova-PCB-T730", "source": "google-play"},
+    {"model": "Kova_PCB-T730", "codename": "Kova_PCB-T730", "name": "Kova_PCB-T730", "source": "google-play"},
+    {"model": "PCB-T104", "codename": "mid1032_mk", "name": "PCB-T104", "source": "google-play"},
+    {"model": "PCB-T105", "codename": "PCB-T105", "name": "PCB-T105", "source": "google-play"},
+    {"model": "PCB-T106", "codename": "PCB-T106", "name": "PCB-T106", "source": "google-play"},
+    {"model": "PCB-T107", "codename": "PCB-T107", "name": "PCB-T107", "source": "google-play"},
+    {"model": "Kova 2 Plus PCB-T732", "codename": "MID7015A-MK", "name": "PCB-T732", "source": "google-play"},
+    {"model": "PCB_S1063", "codename": "PCB_S1063", "name": "PCB_S1063", "source": "google-play"},
+    {"model": "PCB_T801", "codename": "PCB_T801", "name": "PCB_T801", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "HORIZON",
+  "devices": [
+    {"model": "HORIZON Android TV", "codename": "tamachi", "name": "EU", "source": "google-play"},
+    {"model": "HORIZON Android TV", "codename": "yeongdeungpo", "name": "EU", "source": "google-play"},
+    {"model": "ID65HZA3B1_C", "codename": "Interactive_White_Board", "name": "ID65HZA3B1_C", "source": "google-play"},
+    {"model": "ID75HZA3B1_C", "codename": "Interactive_White_Board", "name": "ID75HZA3B1_C", "source": "google-play"},
+    {"model": "ID86HZA3B1_C", "codename": "Interactive_White_Board", "name": "ID86HZA3B1_C", "source": "google-play"}
+  ]
+}

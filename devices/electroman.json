@@ -1,0 +1,9 @@
+{
+  "brand": "Electroman",
+  "devices": [
+    {"model": "Smart FHD TV", "codename": "mountbaker", "name": "ELECTROMAN", "source": "google-play"},
+    {"model": "Smart FHD TV", "codename": "stanford", "name": "Electroman", "source": "google-play"},
+    {"model": "Smart UHD TV", "codename": "hongkong", "name": "Electroman", "source": "google-play"},
+    {"model": "Smart UHD TV", "codename": "zhongshan", "name": "Electroman", "source": "google-play"}
+  ]
+}

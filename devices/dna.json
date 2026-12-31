@@ -1,0 +1,9 @@
+{
+  "brand": "DNA",
+  "devices": [
+    {"model": "DNA Android TV", "codename": "dctiw384", "name": "DNA", "source": "google-play"},
+    {"model": "DNA Hubi 2.0", "codename": "m393gena", "name": "DNA Hubi 2.0", "source": "google-play"},
+    {"model": "DNA Hubi Soundbox", "codename": "m393vsb_dna", "name": "DNA Hubi Soundbox", "source": "google-play"},
+    {"model": "DNA Android TV", "codename": "dctiw384", "name": "DNA TV-hubi", "source": "google-play"}
+  ]
+}

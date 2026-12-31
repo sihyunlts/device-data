@@ -1,0 +1,8 @@
+{
+  "brand": "KZG (Ke Zhi Guang)",
+  "devices": [
+    {"model": "Dream one", "codename": "Dream_one", "name": "Dream one", "source": "google-play"},
+    {"model": "KZG Scope", "codename": "KZG_Scope", "name": "KZG Scope", "source": "google-play"},
+    {"model": "KZG Scope", "codename": "KZG_Scope", "name": "KZG_Scope", "source": "google-play"}
+  ]
+}

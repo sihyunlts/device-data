@@ -1,0 +1,9 @@
+{
+  "brand": "Franko",
+  "devices": [
+    {"model": "F17", "codename": "F17", "name": "F17", "source": "google-play"},
+    {"model": "H6733", "codename": "Franko_A01", "name": "Franko A01", "source": "google-play"},
+    {"model": "H6573", "codename": "Franko_A03", "name": "Franko A03", "source": "google-play"},
+    {"model": "F07", "codename": "Franko_F07", "name": "Franko F07", "source": "google-play"}
+  ]
+}

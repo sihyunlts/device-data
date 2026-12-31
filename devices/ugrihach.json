@@ -1,0 +1,11 @@
+{
+  "brand": "UGRIHACH",
+  "devices": [
+    {"model": "A7", "codename": "A7", "name": "A7", "source": "google-play"},
+    {"model": "A7", "codename": "A7", "name": "A7_EEA", "source": "google-play"},
+    {"model": "C11", "codename": "C11", "name": "C11", "source": "google-play"},
+    {"model": "C11", "codename": "C11", "name": "C11_EEA", "source": "google-play"},
+    {"model": "MB1001", "codename": "MB1001", "name": "MB1001", "source": "google-play"},
+    {"model": "MB1001", "codename": "MB1001", "name": "MB1001_EEA", "source": "google-play"}
+  ]
+}

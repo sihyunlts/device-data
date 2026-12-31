@@ -1,0 +1,15 @@
+{
+  "brand": "Clover",
+  "devices": [
+    {"model": "FTab", "codename": "FTab", "name": "FTab", "source": "google-play"},
+    {"model": "G11", "codename": "G11", "name": "G11", "source": "google-play"},
+    {"model": "G11", "codename": "G11A", "name": "G11A", "source": "google-play"},
+    {"model": "G17", "codename": "G17", "name": "G17_3_32", "source": "google-play"},
+    {"model": "gama_alta_6_128G", "codename": "gama_alta_6_128G", "name": "gama_alta_6_128G", "source": "google-play"},
+    {"model": "K1196", "codename": "K1196", "name": "K1196", "source": "google-play"},
+    {"model": "KD101", "codename": "KD101", "name": "KD101", "source": "google-play"},
+    {"model": "RWT-NE-RGPH5-12812", "codename": "R9X-01", "name": "RWT-NE-RGPH5-12812", "source": "google-play"},
+    {"model": "RWT-NE-RGPH5-25612", "codename": "R9X-01", "name": "RWT-NE-RGPH5-25612", "source": "google-play"},
+    {"model": "T12", "codename": "T12", "name": "T12", "source": "google-play"}
+  ]
+}

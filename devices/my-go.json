@@ -1,0 +1,6 @@
+{
+  "brand": "My Go",
+  "devices": [
+    {"model": "GoTab_GBT10", "codename": "GBT10", "name": "GoTab GBT10", "source": "google-play"}
+  ]
+}

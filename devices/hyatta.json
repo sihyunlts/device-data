@@ -1,0 +1,15 @@
+{
+  "brand": "Hyatta",
+  "devices": [
+    {"model": "M90", "codename": "M90", "name": "M90", "source": "google-play"},
+    {"model": "Model 4", "codename": "Model_4", "name": "Model 4", "source": "google-play"},
+    {"model": "Model 4", "codename": "Model_4EEA", "name": "Model 4", "source": "google-play"},
+    {"model": "Model 4", "codename": "Model_4TR", "name": "Model 4", "source": "google-play"},
+    {"model": "Model 6s", "codename": "Model_6s", "name": "Model 6s", "source": "google-play"},
+    {"model": "Model 5", "codename": "Model_5", "name": "Model_5", "source": "google-play"},
+    {"model": "Model 6s", "codename": "Model_6s", "name": "Model_6s_RU", "source": "google-play"},
+    {"model": "Model 6s", "codename": "Model_6s", "name": "Model_6s_TR", "source": "google-play"},
+    {"model": "Model_7", "codename": "Model_7", "name": "Model_7_EEA", "source": "google-play"},
+    {"model": "Model 10", "codename": "Model_10", "name": "Model_10", "source": "google-play"}
+  ]
+}

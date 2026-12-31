@@ -1,0 +1,6 @@
+{
+  "brand": "ASTCA",
+  "devices": [
+    {"model": "AA 787 S", "codename": "SURGE_AA_787_S", "name": "AA 787 S", "source": "google-play"}
+  ]
+}

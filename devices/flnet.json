@@ -1,0 +1,8 @@
+{
+  "brand": "Flnet",
+  "devices": [
+    {"model": "ba101", "codename": "ba101", "name": "BANDOTT", "source": "google-play"},
+    {"model": "ba101", "codename": "ba101", "name": "BandOTT", "source": "google-play"},
+    {"model": "ba201", "codename": "ba201", "name": "BANDOTT Sandwich", "source": "google-play"}
+  ]
+}

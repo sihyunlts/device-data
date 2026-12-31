@@ -1,0 +1,17 @@
+{
+  "brand": "koobee",
+  "devices": [
+    {"model": "F2", "codename": "koobee_F2", "name": "F2", "source": "google-play"},
+    {"model": "F2_Plus", "codename": "koobee_F2_Plus", "name": "F2 Plus", "source": "google-play"},
+    {"model": "F2_Plus", "codename": "koobee_F2_Plus", "name": "F2_Plus", "source": "google-play"},
+    {"model": "K8", "codename": "Koobee_K8", "name": "K8", "source": "google-play"},
+    {"model": "K20", "codename": "koobee_K20", "name": "K20", "source": "google-play"},
+    {"model": "K60", "codename": "Koobee_K60", "name": "Koobee K60", "source": "google-play"},
+    {"model": "K10", "codename": "koobee_K10", "name": "koobee_K10", "source": "google-play"},
+    {"model": "SL004T", "codename": "SL004T", "name": "Koobee_K100", "source": "google-play"},
+    {"model": "S12", "codename": "koobee_S12", "name": "koobee_S12", "source": "google-play"},
+    {"model": "S12", "codename": "koobee_S12", "name": "S12", "source": "google-play"},
+    {"model": "S16", "codename": "koobee_S16", "name": "S16", "source": "google-play"},
+    {"model": "S19", "codename": "Koobee_S19", "name": "S19", "source": "google-play"}
+  ]
+}

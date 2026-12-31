@@ -1,0 +1,7 @@
+{
+  "brand": "ZDK(SZ)",
+  "devices": [
+    {"model": "ZDKMP-T30A", "codename": "ZDKMP-T30A", "name": "ZDKMP-T30A_ROW", "source": "google-play"},
+    {"model": "ZDKMP-T30B", "codename": "ZDKMP-T30B", "name": "ZDKMP-T30B_ROW", "source": "google-play"}
+  ]
+}

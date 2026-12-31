@@ -1,0 +1,14 @@
+{
+  "brand": "CCC",
+  "devices": [
+    {"model": "AIrStick", "codename": "ts201", "name": "AirStick", "source": "google-play"},
+    {"model": "AirStick", "codename": "ts201", "name": "AirStick", "source": "google-play"},
+    {"model": "AirStick 4K", "codename": "ts302", "name": "AirStick 4K", "source": "google-play"},
+    {"model": "LifeStick", "codename": "ts201", "name": "LifeStick", "source": "google-play"},
+    {"model": "LifeStick 4K", "codename": "ts302", "name": "LifeStick 4k", "source": "google-play"},
+    {"model": "TStick", "codename": "ts201", "name": "TSUTAYA Stick", "source": "google-play"},
+    {"model": "TV Stick", "codename": "ts401", "name": "TV Stick", "source": "google-play"},
+    {"model": "TV Stick", "codename": "ts403", "name": "TV Stick", "source": "google-play"},
+    {"model": "TV StickL", "codename": "ts401", "name": "TV Stick", "source": "google-play"}
+  ]
+}

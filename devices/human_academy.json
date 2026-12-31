@@ -1,0 +1,6 @@
+{
+  "brand": "Human_Academy",
+  "devices": [
+    {"model": "HA-008", "codename": "HA-008", "name": "HA-008", "source": "google-play"}
+  ]
+}

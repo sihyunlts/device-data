@@ -1,0 +1,6 @@
+{
+  "brand": "Winny",
+  "devices": [
+    {"model": "K11", "codename": "K11", "name": "K11", "source": "google-play"}
+  ]
+}

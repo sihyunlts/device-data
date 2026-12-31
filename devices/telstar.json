@@ -1,0 +1,7 @@
+{
+  "brand": "TELSTAR",
+  "devices": [
+    {"model": "TELSTAR 2K Google TV", "codename": "capitolhill", "name": "TELSTAR 2K Google TV", "source": "google-play"},
+    {"model": "TELSTAR 4K Google TV", "codename": "keoneae", "name": "TELSTAR 4K Google TV", "source": "google-play"}
+  ]
+}

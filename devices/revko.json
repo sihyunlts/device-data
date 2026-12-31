@@ -1,0 +1,6 @@
+{
+  "brand": "Revko",
+  "devices": [
+    {"model": "BE_xl", "codename": "BE_xl", "name": "BE XL", "source": "google-play"}
+  ]
+}

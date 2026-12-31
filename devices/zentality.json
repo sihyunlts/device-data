@@ -1,0 +1,8 @@
+{
+  "brand": "ZENTALITY",
+  "devices": [
+    {"model": "C-601", "codename": "C-601", "name": "C-601", "source": "google-play"},
+    {"model": "C-700", "codename": "C-700", "name": "C-700", "source": "google-play"},
+    {"model": "C-705", "codename": "C-705", "name": "C-705", "source": "google-play"}
+  ]
+}

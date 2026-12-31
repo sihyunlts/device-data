@@ -1,0 +1,10 @@
+{
+  "brand": "REDLINE",
+  "devices": [
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "REDLINE", "source": "google-play"},
+    {"model": "Space_A10", "codename": "Space_A10", "name": "Space_A10", "source": "google-play"},
+    {"model": "Space_A8", "codename": "Space_A8", "name": "Space_A18", "source": "google-play"},
+    {"model": "Space_M10", "codename": "Space_M10", "name": "Space_M10", "source": "google-play"},
+    {"model": "Space_M10Pro", "codename": "Space_M10Pro", "name": "Space_M10Pro", "source": "google-play"}
+  ]
+}

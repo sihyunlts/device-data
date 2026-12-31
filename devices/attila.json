@@ -1,0 +1,9 @@
+{
+  "brand": "Attila",
+  "devices": [
+    {"model": "Magic_1", "codename": "Magic_1", "name": "Magic_1", "source": "google-play"},
+    {"model": "S25", "codename": "S25", "name": "S25", "source": "google-play"},
+    {"model": "SN512A", "codename": "SN512A", "name": "SN512A_RC", "source": "google-play"},
+    {"model": "WTATTRW2", "codename": "WTATTRW2", "name": "WTATTRW2", "source": "google-play"}
+  ]
+}

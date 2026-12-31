@@ -1,0 +1,16 @@
+{
+  "brand": "KD Interactive",
+  "devices": [
+    {"model": "C15100i", "codename": "C15100i", "name": "C15100i", "source": "google-play"},
+    {"model": "C15100m", "codename": "Pixi3-7_KD", "name": "C15100m", "source": "google-play"},
+    {"model": "C15150m", "codename": "Pixi3-7_KD", "name": "C15150m", "source": "google-play"},
+    {"model": "Kurio4S", "codename": "C13200A", "name": "Kurio4S", "source": "google-play"},
+    {"model": "Kurio7S", "codename": "C13000A", "name": "Kurio7S", "source": "google-play"},
+    {"model": "Kurio10S", "codename": "C13300A", "name": "Kurio10S", "source": "google-play"},
+    {"model": "KurioPhone", "codename": "C14500", "name": "Kurio Phone", "source": "google-play"},
+    {"model": "C14100", "codename": "g03k", "name": "Kurio Tab - Extrem", "source": "google-play"},
+    {"model": "01016", "codename": "Pixi4-7_WIFI_KD", "name": "TAB3-Premium-XTREME3", "source": "google-play"},
+    {"model": "01516", "codename": "Pixi4-7_WIFI_KD", "name": "TAB3-Premium-XTREME3", "source": "google-play"},
+    {"model": "02018", "codename": "U3A_10_WIFI_KD", "name": "TabXL-Smart-Smart2in1-Tab10", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "brand": "HOMTOM",
+  "devices": [
+    {"model": "C1", "codename": "C1", "name": "c1", "source": "google-play"},
+    {"model": "C2", "codename": "C2", "name": "C2", "source": "google-play"},
+    {"model": "C8", "codename": "C8", "name": "C8", "source": "google-play"},
+    {"model": "C9", "codename": "C9", "name": "C9", "source": "google-play"},
+    {"model": "C13", "codename": "C13", "name": "C13", "source": "google-play"},
+    {"model": "H1", "codename": "H1", "name": "H1", "source": "google-play"},
+    {"model": "H3", "codename": "H3", "name": "H3", "source": "google-play"},
+    {"model": "H5", "codename": "H5", "name": "H5", "source": "google-play"},
+    {"model": "HT16S", "codename": "HT16S", "name": "HT16S", "source": "google-play"},
+    {"model": "HT70", "codename": "HT70", "name": "HT70", "source": "google-play"},
+    {"model": "HT80", "codename": "HT80", "name": "HT80", "source": "google-play"},
+    {"model": "P30 Pro", "codename": "P30_Pro", "name": "P30 pro", "source": "google-play"},
+    {"model": "S7", "codename": "S7", "name": "S7", "source": "google-play"},
+    {"model": "S8", "codename": "S8", "name": "S8", "source": "google-play"},
+    {"model": "S9_Plus", "codename": "S9_Plus", "name": "S9 Plus", "source": "google-play"},
+    {"model": "S16", "codename": "S16", "name": "S16", "source": "google-play"},
+    {"model": "S17", "codename": "S17", "name": "S17", "source": "google-play"},
+    {"model": "S99", "codename": "S99", "name": "S99", "source": "google-play"},
+    {"model": "S99i", "codename": "S99i", "name": "S99i", "source": "google-play"},
+    {"model": "Z8", "codename": "Z8", "name": "Z8", "source": "google-play"}
+  ]
+}

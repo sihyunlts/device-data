@@ -1,0 +1,11 @@
+{
+  "brand": "BEYODFU",
+  "devices": [
+    {"model": "M103", "codename": "M103", "name": "M103", "source": "google-play"},
+    {"model": "M148", "codename": "M148", "name": "M148", "source": "google-play"},
+    {"model": "M193", "codename": "M193", "name": "M193", "source": "google-play"},
+    {"model": "M326-EEA", "codename": "M326-EEA", "name": "M326-EEA", "source": "google-play"},
+    {"model": "M518", "codename": "M518", "name": "M518", "source": "google-play"},
+    {"model": "M901", "codename": "M901", "name": "M901", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "MyoTab",
+  "devices": [
+    {"model": "MyoTab10", "codename": "Tablet_PC", "name": "MyoTab10", "source": "google-play"}
+  ]
+}

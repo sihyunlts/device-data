@@ -1,0 +1,8 @@
+{
+  "brand": "Figgers",
+  "devices": [
+    {"model": "F-tab", "codename": "F-tab", "name": "F-tab", "source": "google-play"},
+    {"model": "Figgers DragonX", "codename": "Figgers_DragonX", "name": "Figgers DragonX", "source": "google-play"},
+    {"model": "Figgers F3", "codename": "Figgers_F3", "name": "Figgers F3", "source": "google-play"}
+  ]
+}

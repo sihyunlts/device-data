@@ -1,0 +1,8 @@
+{
+  "brand": "ATEC",
+  "devices": [
+    {"model": "APD3", "codename": "APD3", "name": "APD3", "source": "google-play"},
+    {"model": "A8GC", "codename": "ATEC_IWB", "name": "ATEC GRANDE", "source": "google-play"},
+    {"model": "ABGC", "codename": "ATEC_IWB", "name": "ATEC_GRANDE", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Rungrace",
+  "devices": [
+    {"model": "A56", "codename": "A56", "name": "A56", "source": "google-play"}
+  ]
+}

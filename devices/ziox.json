@@ -1,0 +1,19 @@
+{
+  "brand": "Ziox",
+  "devices": [
+    {"model": "Astra Blaze", "codename": "Astra_Blaze", "name": "Astra Blaze", "source": "google-play"},
+    {"model": "Astra Curve 4G", "codename": "Astra_Curve_4G", "name": "Astra Curve 4G", "source": "google-play"},
+    {"model": "Astra Curve Pro", "codename": "Astra_Curve_Pro", "name": "Astra Curve Pro", "source": "google-play"},
+    {"model": "Astra NXT Pro", "codename": "Astra_NXT_Pro", "name": "Astra NXT Pro", "source": "google-play"},
+    {"model": "Astra Star", "codename": "Astra_Star", "name": "Astra Star", "source": "google-play"},
+    {"model": "Astra Titan 4G", "codename": "Astra_Titan_4G", "name": "Astra Titan 4G", "source": "google-play"},
+    {"model": "Astra Young Pro", "codename": "Astra_Young_Pro", "name": "Astra Young Pro", "source": "google-play"},
+    {"model": "Duopix F1", "codename": "Duopix_F1", "name": "Duopix F1", "source": "google-play"},
+    {"model": "Duopix F9", "codename": "Duopix_F9", "name": "Duopix F9", "source": "google-play"},
+    {"model": "Duopix F9 Pro", "codename": "Duopix_F9_Pro", "name": "Duopix F9 Pro", "source": "google-play"},
+    {"model": "Duopix F10", "codename": "Duopix_F10", "name": "Duopix F10", "source": "google-play"},
+    {"model": "Duopix R1", "codename": "Duopix_R1", "name": "Duopix R1", "source": "google-play"},
+    {"model": "Duotel_D1", "codename": "Duotel_D1", "name": "Duotel_D1", "source": "google-play"},
+    {"model": "Duotel_R2", "codename": "Duotel_R2", "name": "Duotel_R2", "source": "google-play"}
+  ]
+}

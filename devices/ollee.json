@@ -1,0 +1,8 @@
+{
+  "brand": "Ollee",
+  "devices": [
+    {"model": "T07TR1W", "codename": "T07TR1W", "name": "T07TR1W", "source": "google-play"},
+    {"model": "T08HM3MSA9", "codename": "T08HM3MSA9", "name": "T08HM3MSA9", "source": "google-play"},
+    {"model": "XT080", "codename": "XT080", "name": "XT080", "source": "google-play"}
+  ]
+}

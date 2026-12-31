@@ -1,0 +1,6 @@
+{
+  "brand": "Promark",
+  "devices": [
+    {"model": "PRO-AT-Series", "codename": "PRO-AT-Series", "name": "PRO AT Series", "source": "google-play"}
+  ]
+}

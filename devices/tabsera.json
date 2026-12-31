@@ -1,0 +1,6 @@
+{
+  "brand": "Tabsera",
+  "devices": [
+    {"model": "TB8A", "codename": "TAE10C10", "name": "TB8A", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "ZBOE",
+  "devices": [
+    {"model": "ZH600_Series", "codename": "t7_an400", "name": "Interactive_Flat_Display", "source": "google-play"}
+  ]
+}

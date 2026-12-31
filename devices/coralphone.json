@@ -1,0 +1,6 @@
+{
+  "brand": "CoralPhone",
+  "devices": [
+    {"model": "Coral Neural 3", "codename": "CoralNeural3", "name": "CoralPhone", "source": "google-play"}
+  ]
+}

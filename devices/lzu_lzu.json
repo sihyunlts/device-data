@@ -1,0 +1,7 @@
+{
+  "brand": "LZU_lzu",
+  "devices": [
+    {"model": "D113", "codename": "D113", "name": "D113", "source": "google-play"},
+    {"model": "D113_EEA", "codename": "D113_EEA", "name": "D113_EEA", "source": "google-play"}
+  ]
+}

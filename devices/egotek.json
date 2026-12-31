@@ -1,0 +1,13 @@
+{
+  "brand": "EGOTEK",
+  "devices": [
+    {"model": "G10", "codename": "1088T", "name": "1088T", "source": "google-play"},
+    {"model": "AK10", "codename": "AK10", "name": "AK10", "source": "google-play"},
+    {"model": "EGO1003", "codename": "EGO1003", "name": "EGO1003", "source": "google-play"},
+    {"model": "ET868", "codename": "ET868", "name": "ET868", "source": "google-play"},
+    {"model": "G10N", "codename": "G10N", "name": "G10N", "source": "google-play"},
+    {"model": "Mars8", "codename": "Mars8", "name": "Mars8", "source": "google-play"},
+    {"model": "Penguin", "codename": "Penguin", "name": "Penguin", "source": "google-play"},
+    {"model": "Venus10", "codename": "Venus10", "name": "Venus10", "source": "google-play"}
+  ]
+}

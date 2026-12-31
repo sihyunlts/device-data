@@ -1,0 +1,7 @@
+{
+  "brand": "Britania",
+  "devices": [
+    {"model": "Britania Smart plus TV", "codename": "SW6H", "name": "Britania Smart plus TV", "source": "google-play"},
+    {"model": "Britania Smart TV", "codename": "sunnyvale", "name": "Britania Smart TV", "source": "google-play"}
+  ]
+}

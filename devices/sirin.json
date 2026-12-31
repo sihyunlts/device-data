@@ -1,0 +1,8 @@
+{
+  "brand": "Sirin",
+  "devices": [
+    {"model": "FINNEY U1", "codename": "SR00300-W", "name": "FINNEY PHONE", "source": "google-play"},
+    {"model": "SOLARIN", "codename": "solarin", "name": "LABS SOLARIN", "source": "google-play"},
+    {"model": "Solarin", "codename": "solarin", "name": "LABS SOLARIN", "source": "google-play"}
+  ]
+}

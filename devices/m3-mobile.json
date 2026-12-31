@@ -1,0 +1,33 @@
+{
+  "brand": "M3 Mobile",
+  "devices": [
+    {"model": "M3SL20", "codename": "M3SL20", "name": "M3 SL20", "source": "google-play"},
+    {"model": "M3SM15N", "codename": "M3SM15N", "name": "M3 SM15N", "source": "google-play"},
+    {"model": "M3SM15X", "codename": "M3SM15X", "name": "M3 SM15X", "source": "google-play"},
+    {"model": "M3SM20", "codename": "M3SM20", "name": "M3 SM20", "source": "google-play"},
+    {"model": "M3UL20F", "codename": "M3UL20F", "name": "M3 UL20F", "source": "google-play"},
+    {"model": "M3UL20W", "codename": "M3UL20W", "name": "M3 UL20W", "source": "google-play"},
+    {"model": "M3UL20X", "codename": "M3UL20X", "name": "M3 UL20X", "source": "google-play"},
+    {"model": "M3US20W", "codename": "M3US20W", "name": "M3 US20W", "source": "google-play"},
+    {"model": "M3US20X", "codename": "M3US20X", "name": "M3 US20X", "source": "google-play"},
+    {"model": "M3-SL10", "codename": "M3-SL10", "name": "M3-SL10", "source": "google-play"},
+    {"model": "M3PC10", "codename": "M3PC10", "name": "M3PC10", "source": "google-play"},
+    {"model": "M3SL10", "codename": "M3SL10", "name": "M3SL10", "source": "google-play"},
+    {"model": "M3SL20K", "codename": "M3SL20K", "name": "M3SL20K", "source": "google-play"},
+    {"model": "M3SL20PLUS", "codename": "M3SL20PLUS", "name": "M3SL20PLUS", "source": "google-play"},
+    {"model": "M3SL25", "codename": "M3SL25", "name": "M3SL25", "source": "google-play"},
+    {"model": "M3SM15N", "codename": "M3SM15N", "name": "M3SM15N", "source": "google-play"},
+    {"model": "M3SM15N", "codename": "M3SM15N", "name": "M3SM15N_EEA", "source": "google-play"},
+    {"model": "M3SM15X", "codename": "M3SM15X", "name": "M3SM15X", "source": "google-play"},
+    {"model": "M3SM15X", "codename": "M3SM15X", "name": "M3SM15X_EEA", "source": "google-play"},
+    {"model": "M3SM24", "codename": "M3SM24", "name": "M3SM24", "source": "google-play"},
+    {"model": "M3SM25", "codename": "M3SM25", "name": "M3SM25", "source": "google-play"},
+    {"model": "M3SM30", "codename": "M3SM30", "name": "M3SM30", "source": "google-play"},
+    {"model": "M3UL20F", "codename": "M3UL20F", "name": "M3UL20F_EEA", "source": "google-play"},
+    {"model": "M3UL20W", "codename": "M3UL20W", "name": "M3UL20W_EEA", "source": "google-play"},
+    {"model": "M3UL20X", "codename": "M3UL20X", "name": "M3UL20X_EEA", "source": "google-play"},
+    {"model": "M3UL30", "codename": "M3UL30", "name": "M3UL30", "source": "google-play"},
+    {"model": "M3US30", "codename": "M3US30", "name": "M3US30", "source": "google-play"},
+    {"model": "M3WD10", "codename": "M3WD10", "name": "M3WD10", "source": "google-play"}
+  ]
+}

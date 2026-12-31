@@ -1,0 +1,6 @@
+{
+  "brand": "RED",
+  "devices": [
+    {"model": "H1A1000", "codename": "HydrogenONE", "name": "HydrogenONE", "source": "google-play"}
+  ]
+}

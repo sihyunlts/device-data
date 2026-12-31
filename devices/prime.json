@@ -1,0 +1,9 @@
+{
+  "brand": "Prime",
+  "devices": [
+    {"model": "O9", "codename": "PRIME_O9", "name": "O9", "source": "google-play"},
+    {"model": "PRIME Android TV", "codename": "shinagawa", "name": "PRIME Android TV", "source": "google-play"},
+    {"model": "P1", "codename": "PRIME_P1", "name": "PRIME P1", "source": "google-play"},
+    {"model": "X6_Pro", "codename": "X6_Pro", "name": "X6_Pro", "source": "google-play"}
+  ]
+}

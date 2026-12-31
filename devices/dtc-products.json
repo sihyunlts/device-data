@@ -1,0 +1,7 @@
+{
+  "brand": "DTC products",
+  "devices": [
+    {"model": "S10", "codename": "S10", "name": "S10", "source": "google-play"},
+    {"model": "S30", "codename": "S30", "name": "S30", "source": "google-play"}
+  ]
+}

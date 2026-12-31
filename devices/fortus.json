@@ -1,0 +1,6 @@
+{
+  "brand": "Fortus",
+  "devices": [
+    {"model": "PayTab_PT10", "codename": "PayTab_PT10", "name": "PayTab_PT10", "source": "google-play"}
+  ]
+}

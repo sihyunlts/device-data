@@ -1,0 +1,15 @@
+{
+  "brand": "BIRDCLAW",
+  "devices": [
+    {"model": "P12", "codename": "P7C-B", "name": "P7C-B", "source": "google-play"},
+    {"model": "P12 Pro", "codename": "P7S-B", "name": "P7S-B", "source": "google-play"},
+    {"model": "P13 Pro", "codename": "P8-B", "name": "P8-B", "source": "google-play"},
+    {"model": "P12 Plus", "codename": "P9T-B", "name": "P9T-B", "source": "google-play"},
+    {"model": "P10", "codename": "RK5S-B", "name": "P10", "source": "google-play"},
+    {"model": "P13", "codename": "P8C-B", "name": "P13", "source": "google-play"},
+    {"model": "P10 Kid", "codename": "RK5Kid-B", "name": "RK5Kid-B", "source": "google-play"},
+    {"model": "P11", "codename": "T2-B", "name": "T2-B", "source": "google-play"},
+    {"model": "P11 Pro", "codename": "T4-B", "name": "T4-B", "source": "google-play"},
+    {"model": "P10 Pro", "codename": "T5-B", "name": "T5-B", "source": "google-play"}
+  ]
+}

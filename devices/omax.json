@@ -1,0 +1,10 @@
+{
+  "brand": "OMAX",
+  "devices": [
+    {"model": "7PAN", "codename": "7PAN", "name": "7PAN", "source": "google-play"},
+    {"model": "FeelMook", "codename": "FeelMook", "name": "FeelMook", "source": "google-play"},
+    {"model": "FeelMooK", "codename": "rk3588_t", "name": "FeelMooK", "source": "google-play"},
+    {"model": "FeelMook6_Series", "codename": "FeelMook6_Series", "name": "FeelMook6_Series", "source": "google-play"},
+    {"model": "HANJI", "codename": "rk3588_t", "name": "OMAX-IFPD", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Obi",
+  "devices": [
+    {"model": "OBI MV1", "codename": "yam", "name": "MV1", "source": "google-play"},
+    {"model": "Obi MV1", "codename": "yam", "name": "MV1", "source": "google-play"},
+    {"model": "SJ1-5", "codename": "SJ1-5", "name": "OBJ SJ1.5", "source": "google-play"}
+  ]
+}

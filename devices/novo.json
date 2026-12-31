@@ -1,0 +1,7 @@
+{
+  "brand": "novo",
+  "devices": [
+    {"model": "Bonvi Prime", "codename": "t596_novo_37m35", "name": "Bonvi Prime", "source": "google-play"},
+    {"model": "Bonvi Pro", "codename": "t596_dp_n_37m35", "name": "Bonvi Pro", "source": "google-play"}
+  ]
+}

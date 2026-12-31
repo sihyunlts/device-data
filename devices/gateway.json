@@ -1,0 +1,13 @@
+{
+  "brand": "Gateway",
+  "devices": [
+    {"model": "GAKM10822", "codename": "GAKM10822", "name": "GAKM10822", "source": "google-play"},
+    {"model": "GATA30812", "codename": "GATA30812", "name": "GATA30812", "source": "google-play"},
+    {"model": "GATA31012", "codename": "GATA31012", "name": "GATA31012", "source": "google-play"},
+    {"model": "GATM10822", "codename": "GATM10822", "name": "GATM10822", "source": "google-play"},
+    {"model": "GATM11022", "codename": "GATM11022", "name": "GATM11022", "source": "google-play"},
+    {"model": "GATM11033", "codename": "GATM11033", "name": "GATM11033", "source": "google-play"},
+    {"model": "GWAT8_1", "codename": "GWAT8_1", "name": "GWAT8_1", "source": "google-play"},
+    {"model": "GWAT10_1", "codename": "GWAT10_1", "name": "GWAT10_1", "source": "google-play"}
+  ]
+}

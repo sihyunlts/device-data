@@ -1,0 +1,6 @@
+{
+  "brand": "GFF",
+  "devices": [
+    {"model": "StayOnYou-S2", "codename": "StayOnYou-S2", "name": "S2", "source": "google-play"}
+  ]
+}

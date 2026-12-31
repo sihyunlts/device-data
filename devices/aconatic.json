@@ -1,0 +1,24 @@
+{
+  "brand": "Aconatic",
+  "devices": [
+    {"model": "ACONATIC AndroidTV", "codename": "barking", "name": "55US800AN", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "ACONATIC", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "ACONATIC", "source": "google-play"},
+    {"model": "ACONATIC 2K Android TV", "codename": "bruno", "name": "ACONATIC", "source": "google-play"},
+    {"model": "Aconatic 2K Android TV", "codename": "komagome", "name": "Aconatic", "source": "google-play"},
+    {"model": "Aconatic 4K Android TV", "codename": "bangbae", "name": "ACONATIC", "source": "google-play"},
+    {"model": "ACONATIC 4K Android TV", "codename": "shilin", "name": "ACONATIC", "source": "google-play"},
+    {"model": "Aconatic 2K Smart TV", "codename": "beomil", "name": "Aconatic 2K Smart TV", "source": "google-play"},
+    {"model": "Aconatic 2K Smart TV", "codename": "umeda", "name": "Aconatic 2K Smart TV", "source": "google-play"},
+    {"model": "Aconatic 4K Smart TV", "codename": "eleonas", "name": "Aconatic 4K Smart TV", "source": "google-play"},
+    {"model": "ACONATIC FHD TV", "codename": "takao", "name": "ACONATIC FHD TV", "source": "google-play"},
+    {"model": "ACONATIC UHD TV", "codename": "OD0M_EA_T32", "name": "ACONATIC UHD TV", "source": "google-play"},
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "DV6068Y", "codename": "DV6068Y", "name": "DV6068Y", "source": "google-play"},
+    {"model": "DV8547", "codename": "DV8547", "name": "DV8547", "source": "google-play"},
+    {"model": "R3G", "codename": "R3_GTV", "name": "R3_GTV", "source": "google-play"},
+    {"model": "R4G", "codename": "R4_GTV", "name": "R4_GTV", "source": "google-play"},
+    {"model": "R10G", "codename": "R10G", "name": "R10G", "source": "google-play"}
+  ]
+}

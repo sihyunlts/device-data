@@ -1,0 +1,6 @@
+{
+  "brand": "Virse",
+  "devices": [
+    {"model": "E95", "codename": "E95", "name": "E95", "source": "google-play"}
+  ]
+}

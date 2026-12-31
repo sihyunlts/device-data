@@ -1,0 +1,8 @@
+{
+  "brand": "OpenPeak",
+  "devices": [
+    {"model": "cius", "codename": "cius", "name": "", "source": "google-play"},
+    {"model": "CIUS-7", "codename": "CIUS-7", "name": "", "source": "google-play"},
+    {"model": "CIUS-7-AT", "codename": "CIUS-7-AT", "name": "", "source": "google-play"}
+  ]
+}

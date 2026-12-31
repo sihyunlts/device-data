@@ -1,0 +1,8 @@
+{
+  "brand": "Emtec",
+  "devices": [
+    {"model": "f400", "codename": "f400", "name": "F400", "source": "google-play"},
+    {"model": "Gem Box F500", "codename": "F500", "name": "Gaming Android Gem Box", "source": "google-play"},
+    {"model": "PBSKD7001", "codename": "PBSKD7001", "name": "PBSKD7001", "source": "google-play"}
+  ]
+}

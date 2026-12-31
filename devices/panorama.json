@@ -1,0 +1,8 @@
+{
+  "brand": "PANORAMA",
+  "devices": [
+    {"model": "Smart TV", "codename": "kualakai", "name": "Smart TV", "source": "google-play"},
+    {"model": "Smart TV P", "codename": "kualakai", "name": "SmartTV P", "source": "google-play"},
+    {"model": "Smart TV KR", "codename": "kualakai", "name": "SmartTV_KR", "source": "google-play"}
+  ]
+}

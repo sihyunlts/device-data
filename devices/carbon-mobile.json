@@ -1,0 +1,7 @@
+{
+  "brand": "Carbon Mobile",
+  "devices": [
+    {"model": "Carbon 1 Mark II", "codename": "C1M2BD_R2", "name": "Carbon 1 Mark II", "source": "google-play"},
+    {"model": "C1M2BD_R1", "codename": "C1M2BD_R1", "name": "Carbon Mobile", "source": "google-play"}
+  ]
+}

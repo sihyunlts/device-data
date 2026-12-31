@@ -1,0 +1,7 @@
+{
+  "brand": "Permaray",
+  "devices": [
+    {"model": "Permaray3576-IFPD", "codename": "DZ-RK3576", "name": "Permaray3576-IFPD", "source": "google-play"},
+    {"model": "Permaray-IFPD", "codename": "DZ-RK3588", "name": "Permaray-IFPD", "source": "google-play"}
+  ]
+}

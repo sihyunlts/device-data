@@ -1,0 +1,6 @@
+{
+  "brand": "BrailleNote",
+  "devices": [
+    {"model": "BrailleNote Touch +", "codename": "gryphon", "name": "gryphon", "source": "google-play"}
+  ]
+}

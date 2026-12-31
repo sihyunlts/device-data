@@ -1,0 +1,7 @@
+{
+  "brand": "Lgcns",
+  "devices": [
+    {"model": "LPT_200AR", "codename": "LPT_200AR", "name": "LPT_200AR", "source": "google-play"},
+    {"model": "LPT_201AR", "codename": "LPT_201AR", "name": "LPT_201AR", "source": "google-play"}
+  ]
+}

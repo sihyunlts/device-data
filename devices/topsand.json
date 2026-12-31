@@ -1,0 +1,13 @@
+{
+  "brand": "Topsand",
+  "devices": [
+    {"model": "G12", "codename": "G12_A14", "name": "G12", "source": "google-play"},
+    {"model": "G12_Mini_S", "codename": "G12_Mini_S", "name": "G12_Mini_S", "source": "google-play"},
+    {"model": "G12_Pro", "codename": "G12_Pro", "name": "G12_Pro", "source": "google-play"},
+    {"model": "M8", "codename": "M8_U", "name": "M8_U", "source": "google-play"},
+    {"model": "N8", "codename": "N8", "name": "N8", "source": "google-play"},
+    {"model": "N8 KIDS", "codename": "N8_KIDS", "name": "N8_KIDS", "source": "google-play"},
+    {"model": "N8_Plus", "codename": "N8_Plus", "name": "N8_Plus", "source": "google-play"},
+    {"model": "N10", "codename": "N10_T", "name": "N10", "source": "google-play"}
+  ]
+}

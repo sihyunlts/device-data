@@ -1,0 +1,8 @@
+{
+  "brand": "AIS (Thailand)",
+  "devices": [
+    {"model": "AISPLAYBOX", "codename": "AISPLAYBOX", "name": "AISPLAYBOX", "source": "google-play"},
+    {"model": "AISPLAYBOX", "codename": "B866V2-HA", "name": "AISPLAYBOX", "source": "google-play"},
+    {"model": "TBBTV01", "codename": "TBBTV01", "name": "TBBTV01", "source": "google-play"}
+  ]
+}

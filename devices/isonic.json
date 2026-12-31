@@ -1,0 +1,6 @@
+{
+  "brand": "ISONIC",
+  "devices": [
+    {"model": "IFP-3576", "codename": "IFP-3576", "name": "CT-Splus", "source": "google-play"}
+  ]
+}

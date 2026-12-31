@@ -1,0 +1,10 @@
+{
+  "brand": "Mpman",
+  "devices": [
+    {"model": "MPQC10", "codename": "MPQC10", "name": "MPQC10", "source": "google-play"},
+    {"model": "MPQC_9", "codename": "MPQC_9", "name": "MPQC_9", "source": "google-play"},
+    {"model": "PH60", "codename": "PH60", "name": "PH60", "source": "google-play"},
+    {"model": "PH574", "codename": "PH574", "name": "PH574", "source": "google-play"},
+    {"model": "PH604", "codename": "PH604", "name": "PH604", "source": "google-play"}
+  ]
+}

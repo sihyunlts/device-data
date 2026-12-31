@@ -1,0 +1,6 @@
+{
+  "brand": "BLUEWORLD",
+  "devices": [
+    {"model": "TM12", "codename": "TM12", "name": "TM12", "source": "google-play"}
+  ]
+}

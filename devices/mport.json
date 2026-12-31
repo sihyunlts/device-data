@@ -1,0 +1,6 @@
+{
+  "brand": "MPORT",
+  "devices": [
+    {"model": "e_Smarter", "codename": "rk3588_t", "name": "MPORT-IFPD", "source": "google-play"}
+  ]
+}

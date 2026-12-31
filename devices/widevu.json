@@ -1,0 +1,9 @@
+{
+  "brand": "Widevu",
+  "devices": [
+    {"model": "WIDEVU Smart TV", "codename": "sepolia", "name": "korea", "source": "google-play"},
+    {"model": "Widevu UHD Android TV", "codename": "yeongdeungpo", "name": "Korea", "source": "google-play"},
+    {"model": "WIDEVU Smart TV", "codename": "dongnae", "name": "WIDEVU Smart TV", "source": "google-play"},
+    {"model": "WIDEVU Google TV", "codename": "halandri", "name": "WIDEVU_4K_ATV5S", "source": "google-play"}
+  ]
+}

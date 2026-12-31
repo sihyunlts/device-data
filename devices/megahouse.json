@@ -1,0 +1,6 @@
+{
+  "brand": "Megahouse",
+  "devices": [
+    {"model": "CP-D403", "codename": "CP-D403", "name": "CP-D403", "source": "google-play"}
+  ]
+}

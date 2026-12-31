@@ -1,0 +1,16 @@
+{
+  "brand": "We (BD)",
+  "devices": [
+    {"model": "F1", "codename": "F1", "name": "F1", "source": "google-play"},
+    {"model": "L7", "codename": "L7", "name": "L7", "source": "google-play"},
+    {"model": "T1", "codename": "WE_T1", "name": "T1", "source": "google-play"},
+    {"model": "WE B3", "codename": "WE_B3", "name": "WE B3", "source": "google-play"},
+    {"model": "WE F10", "codename": "WE_F10", "name": "WE F10", "source": "google-play"},
+    {"model": "WE F20", "codename": "WE_F20", "name": "WE F20", "source": "google-play"},
+    {"model": "WE L9", "codename": "WE_L9", "name": "WE L9", "source": "google-play"},
+    {"model": "WE R4", "codename": "WE_R4", "name": "WE R4", "source": "google-play"},
+    {"model": "WE V4", "codename": "WE_V4", "name": "WE V4", "source": "google-play"},
+    {"model": "V5", "codename": "V5", "name": "WE V5", "source": "google-play"},
+    {"model": "A15", "codename": "WE_A15", "name": "WE_A15", "source": "google-play"}
+  ]
+}

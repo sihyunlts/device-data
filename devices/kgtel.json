@@ -1,0 +1,13 @@
+{
+  "brand": "KGTEL",
+  "devices": [
+    {"model": "A56", "codename": "A56", "name": "A56", "source": "google-play"},
+    {"model": "Better10", "codename": "Better10", "name": "Better10", "source": "google-play"},
+    {"model": "Hello 10 Pro 4G", "codename": "Hello_10_Pro_4G", "name": "Hello 10 Pro 4G", "source": "google-play"},
+    {"model": "Mate 20 Pro 4G", "codename": "Mate20_Pro_4G", "name": "Mate_20_Pro_4G", "source": "google-play"},
+    {"model": "Nova_10_Pro_4G", "codename": "Nova_10_Pro_4G", "name": "Nova_10_Pro_4G", "source": "google-play"},
+    {"model": "R10", "codename": "R10A", "name": "R10", "source": "google-play"},
+    {"model": "X5", "codename": "X5A", "name": "X5", "source": "google-play"},
+    {"model": "X55E", "codename": "X55E", "name": "X55E", "source": "google-play"}
+  ]
+}

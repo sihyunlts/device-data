@@ -1,0 +1,15 @@
+{
+  "brand": "Tigers",
+  "devices": [
+    {"model": "TIS001", "codename": "TIS001", "name": "TIS001", "source": "google-play"},
+    {"model": "TIS001-T2", "codename": "TIS001-T2", "name": "TIS001", "source": "google-play"},
+    {"model": "TIS001-S3", "codename": "TIS001-S3", "name": "TIS001-S3", "source": "google-play"},
+    {"model": "TIS001_S4", "codename": "TIS001_S4", "name": "TIS001_S4", "source": "google-play"},
+    {"model": "TIS001A", "codename": "TIS001A", "name": "TIS001A", "source": "google-play"},
+    {"model": "TIS001B", "codename": "TIS001B", "name": "TIS001B", "source": "google-play"},
+    {"model": "TIS001C", "codename": "TIS001C", "name": "TIS001C", "source": "google-play"},
+    {"model": "TIS_001", "codename": "TIS_001", "name": "TIS_001", "source": "google-play"},
+    {"model": "TWIFI_08", "codename": "TWIFI_08", "name": "TWIFI_08", "source": "google-play"},
+    {"model": "TWIFI_09", "codename": "TWIFI_09", "name": "TWIFI_09", "source": "google-play"}
+  ]
+}

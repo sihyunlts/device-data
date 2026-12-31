@@ -1,0 +1,7 @@
+{
+  "brand": "NEOPAD",
+  "devices": [
+    {"model": "AD115", "codename": "AD115", "name": "AD115", "source": "google-play"},
+    {"model": "AD115_EEA", "codename": "AD115_EEA", "name": "AD115_EEA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "myBoard",
+  "devices": [
+    {"model": "myBoard_Horizon", "codename": "myBoard_Horizon", "name": "myBoard_Horizon", "source": "google-play"}
+  ]
+}

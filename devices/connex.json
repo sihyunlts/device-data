@@ -1,0 +1,9 @@
+{
+  "brand": "Connex",
+  "devices": [
+    {"model": "CTAB1044hn", "codename": "CTAB1044hn", "name": "CTAB1044hn", "source": "google-play"},
+    {"model": "CTAB-1044", "codename": "CTAB-1044", "name": "CTAB-1044", "source": "google-play"},
+    {"model": "SEN_1055_ARM", "codename": "SEN_1055_ARM", "name": "SEN_1055_ARM", "source": "google-play"},
+    {"model": "SEN_1055_ARM1064", "codename": "SEN_1055_ARM", "name": "SEN_1055_ARM1064", "source": "google-play"}
+  ]
+}

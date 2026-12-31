@@ -1,0 +1,6 @@
+{
+  "brand": "Bytello",
+  "devices": [
+    {"model": "bytello_edla", "codename": "oversea_v", "name": "general_broad_3588", "source": "google-play"}
+  ]
+}

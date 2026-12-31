@@ -1,0 +1,12 @@
+{
+  "brand": "MIRAI_TOUCH",
+  "devices": [
+    {"model": "PE3S_Series", "codename": "PE3S_Series", "name": "IFP MIRAI TOUCH", "source": "google-play"},
+    {"model": "MXXCE3XE", "codename": "rk3588_t", "name": "MXXCE3XE", "source": "google-play"},
+    {"model": "bytello_edla", "codename": "InteractiveFlatPanelDisplay", "name": "MXXCE4S", "source": "google-play"},
+    {"model": "CE4S_Series", "codename": "InteractiveFlatPanelDisplay", "name": "MXXCE4S", "source": "google-play"},
+    {"model": "CE4X_Series", "codename": "InteractiveFlatPanelDisplay", "name": "MXXCE4X", "source": "google-play"},
+    {"model": "MXXCE4X", "codename": "InteractiveFlatPanelDisplay", "name": "MXXCE4X", "source": "google-play"},
+    {"model": "PE4S_Series", "codename": "PE4S_Series", "name": "PE4S", "source": "google-play"}
+  ]
+}

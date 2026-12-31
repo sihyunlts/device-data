@@ -1,0 +1,9 @@
+{
+  "brand": "Duubee",
+  "devices": [
+    {"model": "D601L", "codename": "Gaia", "name": "D601L", "source": "google-play"},
+    {"model": "DT1052", "codename": "DT1052", "name": "DT1052", "source": "google-play"},
+    {"model": "W1", "codename": "W1", "name": "W1", "source": "google-play"},
+    {"model": "W2", "codename": "W2", "name": "W2", "source": "google-play"}
+  ]
+}

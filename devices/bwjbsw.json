@@ -1,0 +1,9 @@
+{
+  "brand": "BWJBSW",
+  "devices": [
+    {"model": "KT802_EEA", "codename": "KT802_EEA", "name": "KT802_EEA", "source": "google-play"},
+    {"model": "KT802_US", "codename": "KT802_US", "name": "KT802_US", "source": "google-play"},
+    {"model": "QZ1095W", "codename": "QZ1095W", "name": "QZ1095W", "source": "google-play"},
+    {"model": "QZ1095W_EEA", "codename": "QZ1095W_EEA", "name": "QZ1095W_EEA", "source": "google-play"}
+  ]
+}

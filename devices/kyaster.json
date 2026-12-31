@@ -1,0 +1,11 @@
+{
+  "brand": "KYASTER",
+  "devices": [
+    {"model": "KPad_U2", "codename": "KPad_U2", "name": "KPad_U2", "source": "google-play"},
+    {"model": "KPad_U2_P", "codename": "KPad_U2_P", "name": "KPad_U2_P", "source": "google-play"},
+    {"model": "KPad_U2_Pro", "codename": "KPad_U2_Pro", "name": "KPad_U2_Pro", "source": "google-play"},
+    {"model": "KPad_U2_Pro_EEA", "codename": "KPad_U2_Pro_EEA", "name": "KPad_U2_Pro_EEA", "source": "google-play"},
+    {"model": "KPad_U4", "codename": "KPad_U4", "name": "KPad_U4", "source": "google-play"},
+    {"model": "KPad_U4_EEA", "codename": "KPad_U4_EEA", "name": "KPad_U4_EEA", "source": "google-play"}
+  ]
+}

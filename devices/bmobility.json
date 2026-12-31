@@ -1,0 +1,8 @@
+{
+  "brand": "Bmobility",
+  "devices": [
+    {"model": "Belle", "codename": "Belle", "name": "Belle", "source": "google-play"},
+    {"model": "Benji", "codename": "Benji", "name": "Benji", "source": "google-play"},
+    {"model": "ORION_TG07", "codename": "Bmobile_ORION_TG07", "name": "ORION TG07", "source": "google-play"}
+  ]
+}

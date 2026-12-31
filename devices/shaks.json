@@ -1,0 +1,6 @@
+{
+  "brand": "Shaks",
+  "devices": [
+    {"model": "Shaks G1", "codename": "TSA", "name": "Gretzky", "source": "google-play"}
+  ]
+}

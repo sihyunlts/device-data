@@ -1,0 +1,11 @@
+{
+  "brand": "Axioo",
+  "devices": [
+    {"model": "Axioo_AX4", "codename": "Axioo_AX4", "name": "Axioo AX4", "source": "google-play"},
+    {"model": "MH", "codename": "MH", "name": "MH", "source": "google-play"},
+    {"model": "PICOpad-7H", "codename": "PICOpad-7H", "name": "PICOpad-7H", "source": "google-play"},
+    {"model": "PICOpad_7H_JE", "codename": "PICOpad_7H_JE", "name": "PICOpad_7H_JE", "source": "google-play"},
+    {"model": "PICOpad_7H_JL", "codename": "PICOpad_7H_JL", "name": "PICOpad_7H_JL", "source": "google-play"},
+    {"model": "PICOpad_7H_R8", "codename": "PICOpad_7H_R8", "name": "PICOpad_7H_R8", "source": "google-play"}
+  ]
+}

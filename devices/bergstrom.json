@@ -1,0 +1,8 @@
+{
+  "brand": "BERGSTROM",
+  "devices": [
+    {"model": "666770", "codename": "666770", "name": "666770", "source": "google-play"},
+    {"model": "H634 BLK", "codename": "H634_BLK", "name": "H634_BLK", "source": "google-play"},
+    {"model": "P187", "codename": "P187", "name": "P187", "source": "google-play"}
+  ]
+}

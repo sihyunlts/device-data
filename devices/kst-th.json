@@ -1,0 +1,6 @@
+{
+  "brand": "Kst(TH)",
+  "devices": [
+    {"model": "KST-900pro", "codename": "KST-900pro", "name": "KST", "source": "google-play"}
+  ]
+}

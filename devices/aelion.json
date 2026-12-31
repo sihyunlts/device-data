@@ -1,0 +1,6 @@
+{
+  "brand": "Aelion",
+  "devices": [
+    {"model": "i8", "codename": "Aelion_i8", "name": "i8", "source": "google-play"}
+  ]
+}

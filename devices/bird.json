@@ -1,0 +1,12 @@
+{
+  "brand": "Bird",
+  "devices": [
+    {"model": "A7", "codename": "A7", "name": "A7", "source": "google-play"},
+    {"model": "E5018", "codename": "E5018", "name": "E5018", "source": "google-play"},
+    {"model": "Energy", "codename": "Energy", "name": "Energy", "source": "google-play"},
+    {"model": "F07", "codename": "Bird_F07", "name": "F07", "source": "google-play"},
+    {"model": "F15", "codename": "Bird_F15", "name": "F15", "source": "google-play"},
+    {"model": "S1", "codename": "Bird_S1", "name": "S1", "source": "google-play"},
+    {"model": "X6", "codename": "Bird_X6", "name": "X6", "source": "google-play"}
+  ]
+}

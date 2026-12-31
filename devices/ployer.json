@@ -1,0 +1,8 @@
+{
+  "brand": "PLOYER",
+  "devices": [
+    {"model": "A1190", "codename": "A1190", "name": "A1190", "source": "google-play"},
+    {"model": "CP-518", "codename": "CP-518", "name": "CP-518", "source": "google-play"},
+    {"model": "CP-519", "codename": "CP-519", "name": "CP-519", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "Cisco",
+  "devices": [
+    {"model": "CP-860", "codename": "860", "name": "CP-860", "source": "google-play"},
+    {"model": "CP-860S", "codename": "860", "name": "CP-860S", "source": "google-play"},
+    {"model": "CP-DX650", "codename": "CP-DX650", "name": "CP-DX650", "source": "google-play"},
+    {"model": "CP-DX70", "codename": "CP-DX70", "name": "Desktop Collaboration Experience DX70", "source": "google-play"},
+    {"model": "CP-DX80", "codename": "CP-DX80", "name": "Desktop Collaboration Experience DX80", "source": "google-play"},
+    {"model": "CP-DX70", "codename": "CP-DX70", "name": "DX70", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "KaonMedia",
+  "devices": [
+    {"model": "KM_SH368AT", "codename": "KM_SH368AT", "name": "KM_SH368AT", "source": "google-play"},
+    {"model": "KSTB4252", "codename": "KSTB4252", "name": "KSTB4252", "source": "google-play"},
+    {"model": "KSTB6077", "codename": "KSTB6077", "name": "KSTB6077", "source": "google-play"}
+  ]
+}

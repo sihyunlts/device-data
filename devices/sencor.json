@@ -1,0 +1,11 @@
+{
+  "brand": "sencor",
+  "devices": [
+    {"model": "SENCOR_7Q105", "codename": "SENCOR_7Q105", "name": "7Q105", "source": "google-play"},
+    {"model": "7Q204", "codename": "7Q204", "name": "7Q204", "source": "google-play"},
+    {"model": "10_1Q205", "codename": "10_1Q205", "name": "10_1Q205", "source": "google-play"},
+    {"model": "P5504", "codename": "P5504", "name": "P5504", "source": "google-play"},
+    {"model": "P5700", "codename": "P5700", "name": "P5700", "source": "google-play"},
+    {"model": "SENCOR_10_1Q102", "codename": "SENCOR_10_1Q102", "name": "SENCOR_10_1Q102", "source": "google-play"}
+  ]
+}

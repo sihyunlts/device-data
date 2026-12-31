@@ -1,0 +1,7 @@
+{
+  "brand": "Jetpoint",
+  "devices": [
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"}
+  ]
+}

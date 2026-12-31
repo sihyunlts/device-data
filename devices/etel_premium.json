@@ -1,0 +1,7 @@
+{
+  "brand": "ETEL_premium",
+  "devices": [
+    {"model": "E68", "codename": "E68", "name": "E68", "source": "google-play"},
+    {"model": "E28", "codename": "ETEL-E28", "name": "ETEL-E28", "source": "google-play"}
+  ]
+}

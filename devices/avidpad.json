@@ -1,0 +1,16 @@
+{
+  "brand": "AvidPad",
+  "devices": [
+    {"model": "A30", "codename": "A30", "name": "A30", "source": "google-play"},
+    {"model": "A30PRO", "codename": "A30PRO", "name": "A30PRO", "source": "google-play"},
+    {"model": "A60", "codename": "A60", "name": "A60", "source": "google-play"},
+    {"model": "S28 ultra", "codename": "A60", "name": "A60", "source": "google-play"},
+    {"model": "A90PRO", "codename": "A90PRO", "name": "A90PRO", "source": "google-play"},
+    {"model": "A90S-1", "codename": "A90S-1", "name": "A90S-1", "source": "google-play"},
+    {"model": "S30", "codename": "S30", "name": "S30", "source": "google-play"},
+    {"model": "S30Pro", "codename": "S30Pro", "name": "S30Pro", "source": "google-play"},
+    {"model": "S60", "codename": "S60", "name": "S60", "source": "google-play"},
+    {"model": "S80", "codename": "S80", "name": "S80", "source": "google-play"},
+    {"model": "S90", "codename": "S90", "name": "S90", "source": "google-play"}
+  ]
+}

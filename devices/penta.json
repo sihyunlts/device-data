@@ -1,0 +1,8 @@
+{
+  "brand": "Penta",
+  "devices": [
+    {"model": "PENTA_83AAQ2", "codename": "PENTA_83AAQ2", "name": "ETBA0552", "source": "google-play"},
+    {"model": "PENTA_73AAQ1", "codename": "PENTA_73AAQ1", "name": "ETBA0692", "source": "google-play"},
+    {"model": "PENTA_73AAQ1", "codename": "ETBA0604", "name": "PENTA_73AAQ1", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "brand": "Synetech",
+  "devices": [
+    {"model": "G7576", "codename": "Gemini", "name": "Gemini", "source": "google-play"},
+    {"model": "Pxx79", "codename": "Piscis", "name": "infnity_Piscis_E1", "source": "google-play"},
+    {"model": "P7579L", "codename": "oversea_piscis", "name": "Piscis", "source": "google-play"},
+    {"model": "Synetech_T35", "codename": "rk3588_t", "name": "Synetech Elite Taurus", "source": "google-play"},
+    {"model": "Synetech_T7535_VC", "codename": "oversea_v", "name": "Synetech Elite Taurus-VC", "source": "google-play"},
+    {"model": "Synetech_T35", "codename": "rk3588_t", "name": "Synetech_Elite_Taurus", "source": "google-play"},
+    {"model": "Synetech_T35_V", "codename": "rk3588_t", "name": "Synetech_Elite_Taurus_V", "source": "google-play"}
+  ]
+}

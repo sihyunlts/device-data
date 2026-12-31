@@ -1,0 +1,8 @@
+{
+  "brand": "Olivetti",
+  "devices": [
+    {"model": "FORM300", "codename": "FORM300", "name": "FORM300", "source": "google-play"},
+    {"model": "Graphos A10", "codename": "Graphos_A10", "name": "Graphos A10", "source": "google-play"},
+    {"model": "OP110", "codename": "OP110", "name": "OP110", "source": "google-play"}
+  ]
+}

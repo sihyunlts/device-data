@@ -1,0 +1,9 @@
+{
+  "brand": "AOZORA",
+  "devices": [
+    {"model": "A57", "codename": "A57", "name": "A57", "source": "google-play"},
+    {"model": "A61", "codename": "A61", "name": "A61", "source": "google-play"},
+    {"model": "K8 Active", "codename": "K8", "name": "K8", "source": "google-play"},
+    {"model": "K101", "codename": "K101", "name": "k101", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "t_go(Argentina)",
+  "devices": [
+    {"model": "TGO_TB850iH", "codename": "TGO_TB850iH", "name": "TGO_TB850iH", "source": "google-play"},
+    {"model": "TGO_TB1021", "codename": "TGO_TB1021", "name": "TGO_TB1021", "source": "google-play"}
+  ]
+}

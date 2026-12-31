@@ -1,0 +1,9 @@
+{
+  "brand": "Speedata",
+  "devices": [
+    {"model": "FG50", "codename": "FG50", "name": "FG50", "source": "google-play"},
+    {"model": "FG60", "codename": "FG60", "name": "FG60", "source": "google-play"},
+    {"model": "FG60", "codename": "FG60", "name": "FG60 EEA", "source": "google-play"},
+    {"model": "SD100", "codename": "SD100", "name": "SD100", "source": "google-play"}
+  ]
+}

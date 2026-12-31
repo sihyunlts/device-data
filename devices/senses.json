@@ -1,0 +1,7 @@
+{
+  "brand": "SENSES",
+  "devices": [
+    {"model": "RK3576", "codename": "SE82B_83B", "name": "EDGE_PRO", "source": "google-play"},
+    {"model": "SE_9679", "codename": "SE_9679", "name": "XXIP1000", "source": "google-play"}
+  ]
+}

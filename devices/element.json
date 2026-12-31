@@ -1,0 +1,14 @@
+{
+  "brand": "Element",
+  "devices": [
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "ELEMENT", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "khardi", "name": "ELEMENT", "source": "google-play"},
+    {"model": "Element2KAndroidTV", "codename": "bruno", "name": "Element", "source": "google-play"},
+    {"model": "Element4KAndroidTV", "codename": "shilin", "name": "Element", "source": "google-play"},
+    {"model": "ElementDeluxe2K", "codename": "tennoji", "name": "Element", "source": "google-play"},
+    {"model": "ElementDeluxe4k", "codename": "expo", "name": "Element", "source": "google-play"},
+    {"model": "ElementPlatiumTV", "codename": "kaitak", "name": "Element", "source": "google-play"},
+    {"model": "E300AF32PBG", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "TU43GDX", "codename": "Tiger838", "name": "USA & CANADA", "source": "google-play"}
+  ]
+}

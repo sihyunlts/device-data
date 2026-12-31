@@ -1,0 +1,7 @@
+{
+  "brand": "LBQ (UK)",
+  "devices": [
+    {"model": "K102L", "codename": "LbQ-F10v2", "name": "LbQ-F10v2", "source": "google-play"},
+    {"model": "LbQ-F8v2", "codename": "LbQ_F8v2", "name": "LbQ_F8v2", "source": "google-play"}
+  ]
+}

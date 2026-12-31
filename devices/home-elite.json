@@ -1,0 +1,7 @@
+{
+  "brand": "Home Elite",
+  "devices": [
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"}
+  ]
+}

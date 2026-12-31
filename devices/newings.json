@@ -1,0 +1,6 @@
+{
+  "brand": "Newings",
+  "devices": [
+    {"model": "T18", "codename": "T18", "name": "T18", "source": "google-play"}
+  ]
+}

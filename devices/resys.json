@@ -1,0 +1,6 @@
+{
+  "brand": "ReSYS",
+  "devices": [
+    {"model": "ReSYS_IB", "codename": "oversea_v", "name": "RE SYS-IFPD", "source": "google-play"}
+  ]
+}

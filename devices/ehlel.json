@@ -1,0 +1,8 @@
+{
+  "brand": "Ehlel",
+  "devices": [
+    {"model": "Defender D23", "codename": "Ehlel_Defender_D23", "name": "Defender", "source": "google-play"},
+    {"model": "Ehlel C7 PRO", "codename": "Ehlel-C7PRO", "name": "Ehlel C7 PRO", "source": "google-play"},
+    {"model": "HULAN21 PLUS", "codename": "Ehlel-Hulan21", "name": "HULAN21 PLUS", "source": "google-play"}
+  ]
+}

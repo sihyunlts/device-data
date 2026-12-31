@@ -1,0 +1,6 @@
+{
+  "brand": "Amigo",
+  "devices": [
+    {"model": "Amigo TV 4 Mini", "codename": "vf_stb_k04_3", "name": "TV Box 4 Mini", "source": "google-play"}
+  ]
+}

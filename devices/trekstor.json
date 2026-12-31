@@ -1,0 +1,21 @@
+{
+  "brand": "Trekstor",
+  "devices": [
+    {"model": "TrekStor SurfTab breeze 9.6 quad", "codename": "SurfTab", "name": "SurfTab breeze 9.6 quad", "source": "google-play"},
+    {"model": "TrekStor SurfTab breeze 9.6 quad 3G", "codename": "ST9641602", "name": "SurfTab breeze 9.6 quad 3G", "source": "google-play"},
+    {"model": "TrekStor SurfTab breeze 9.6 quad 3G", "codename": "ST9643203", "name": "SurfTab breeze 9.6 quad 3G", "source": "google-play"},
+    {"model": "SurfTab ST70204-3", "codename": "TREKM7100KLD", "name": "SurfTab ST70204-3", "source": "google-play"},
+    {"model": "st70408_4", "codename": "st70408_4_coho", "name": "SurfTab xintron i 7.0", "source": "google-play"},
+    {"model": "st70408_4_coho", "codename": "st70408_4_coho", "name": "SurfTab xintron i 7.0", "source": "google-play"},
+    {"model": "TFMTKAW01232", "codename": "TFMTKAW01232", "name": "TFMTKAW01232", "source": "google-play"},
+    {"model": "Trekstor Surftab Y10", "codename": "THMTKAL01232", "name": "THMTKAL01232_eea", "source": "google-play"},
+    {"model": "Trekstor Surftab Y10", "codename": "THMTKAW03232", "name": "THMTKAW03232_eea", "source": "google-play"},
+    {"model": "PEAQ PET 100", "codename": "THMTKAW04232", "name": "THMTKAW04232_eea", "source": "google-play"},
+    {"model": "tolino tab 7", "codename": "tolino7", "name": "tolino tab 7", "source": "google-play"},
+    {"model": "tolino tab 8", "codename": "tolino8", "name": "tolino tab 8", "source": "google-play"},
+    {"model": "tolino tab 8.9", "codename": "tolino89", "name": "tolino tab 8.9", "source": "google-play"},
+    {"model": "Trekstor Surftab B10", "codename": "THMTKAW01232", "name": "Trekstor Surftab B10", "source": "google-play"},
+    {"model": "Trekstor Surftab theatre K13", "codename": "TFMTKAW01216", "name": "Trekstor Surftab theatre K13", "source": "google-play"},
+    {"model": "Trekstor Surftab theatre S11", "codename": "TFMTKAW01332", "name": "Trekstor Surftab theatre S11", "source": "google-play"}
+  ]
+}

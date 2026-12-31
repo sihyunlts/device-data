@@ -1,0 +1,7 @@
+{
+  "brand": "Impression",
+  "devices": [
+    {"model": "ImPAD_P101", "codename": "ImPAD_P101", "name": "ImPAD_P101", "source": "google-play"},
+    {"model": "ImPAD_P701", "codename": "ImPAD_P701", "name": "ImPAD_P701", "source": "google-play"}
+  ]
+}

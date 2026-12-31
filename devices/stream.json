@@ -1,0 +1,26 @@
+{
+  "brand": "Stream",
+  "devices": [
+    {"model": "B1", "codename": "B1", "name": "B1", "source": "google-play"},
+    {"model": "B1s", "codename": "B1s", "name": "B1s", "source": "google-play"},
+    {"model": "B2mini", "codename": "B2mini", "name": "B2mini", "source": "google-play"},
+    {"model": "B2s", "codename": "B2s", "name": "B2s", "source": "google-play"},
+    {"model": "B3Pro", "codename": "B3Pro", "name": "B3Pro", "source": "google-play"},
+    {"model": "B3S", "codename": "B3S", "name": "B3S", "source": "google-play"},
+    {"model": "Stream TV G4K", "codename": "sepolia", "name": "Europe", "source": "google-play"},
+    {"model": "S9", "codename": "Everest", "name": "Everest", "source": "google-play"},
+    {"model": "FIXION", "codename": "HS8937QC", "name": "FIXION", "source": "google-play"},
+    {"model": "HT16", "codename": "HT16", "name": "HT16", "source": "google-play"},
+    {"model": "HT28", "codename": "B2Plus", "name": "HT28", "source": "google-play"},
+    {"model": "IRON Pro", "codename": "IRON_Pro", "name": "Iron Pro", "source": "google-play"},
+    {"model": "PERLA", "codename": "PERLA", "name": "PERLA", "source": "google-play"},
+    {"model": "R10G", "codename": "R10G", "name": "R10G", "source": "google-play"},
+    {"model": "S7", "codename": "MIRROR", "name": "S7", "source": "google-play"},
+    {"model": "SHARK", "codename": "SHARK", "name": "SHARK", "source": "google-play"},
+    {"model": "STR-D2 G4K", "codename": "YYR", "name": "STR-D2 G4K", "source": "google-play"},
+    {"model": "Stream", "codename": "DV8555-Altice", "name": "Stream", "source": "google-play"},
+    {"model": "STREAM 2K Google TV", "codename": "capitolhill", "name": "STREAM 2K Google TV", "source": "google-play"},
+    {"model": "STREAM 4K Google TV", "codename": "keoneae", "name": "STREAM 4K Google TV", "source": "google-play"},
+    {"model": "Stream TV G2K", "codename": "dongnae", "name": "Stream TV G2K", "source": "google-play"}
+  ]
+}

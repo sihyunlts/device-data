@@ -1,0 +1,10 @@
+{
+  "brand": "Uneone",
+  "devices": [
+    {"model": "SD50", "codename": "SD50", "name": "SD50", "source": "google-play"},
+    {"model": "SD55", "codename": "UNEONE_SD55", "name": "SD55", "source": "google-play"},
+    {"model": "SD57", "codename": "SD57", "name": "SD57", "source": "google-play"},
+    {"model": "SD70", "codename": "SD70", "name": "SD70", "source": "google-play"},
+    {"model": "SD80", "codename": "SD80", "name": "SD80", "source": "google-play"}
+  ]
+}

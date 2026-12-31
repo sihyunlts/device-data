@@ -1,0 +1,8 @@
+{
+  "brand": "Achate",
+  "devices": [
+    {"model": "Kids Tab 1", "codename": "KidsTab1_EEA", "name": "Kids Tab 1", "source": "google-play"},
+    {"model": "Kids_Tab_2", "codename": "Kids_Tab_2", "name": "Kids_Tab_2", "source": "google-play"},
+    {"model": "KidsTab3_EEA", "codename": "KidsTab3_EEA", "name": "KidsTab3_EEA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "JECTOR",
+  "devices": [
+    {"model": "FM-U", "codename": "FM-U", "name": "FM-U", "source": "google-play"},
+    {"model": "FM-VSeries", "codename": "FM-VSeries", "name": "FM-VSeries", "source": "google-play"}
+  ]
+}

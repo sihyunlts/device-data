@@ -1,0 +1,7 @@
+{
+  "brand": "simpliTV",
+  "devices": [
+    {"model": "Strong-SRT4150", "codename": "HY43X", "name": "Strong-SRT4150", "source": "google-play"},
+    {"model": "Strong-SRT4250", "codename": "HY43X", "name": "Strong-SRT4250", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "GOODEE",
+  "devices": [
+    {"model": "GD500Plus", "codename": "himalaya", "name": "GD500Plus", "source": "google-play"},
+    {"model": "YG381", "codename": "altai", "name": "YG600-Movin", "source": "google-play"}
+  ]
+}

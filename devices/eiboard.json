@@ -1,0 +1,6 @@
+{
+  "brand": "EIBOARD",
+  "devices": [
+    {"model": "FC_75LED", "codename": "InteractiveScreen", "name": "FC_75LED", "source": "google-play"}
+  ]
+}

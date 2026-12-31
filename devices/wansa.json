@@ -1,0 +1,13 @@
+{
+  "brand": "Wansa",
+  "devices": [
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT PLUS FF", "codename": "bridgeport", "name": "Smart TV", "source": "google-play"},
+    {"model": "WANSA Google TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "WUD55JOA63S", "source": "google-play"},
+    {"model": "HiSmartTV A4", "codename": "xiaoyushan", "name": "xiaoyushan_emW", "source": "google-play"}
+  ]
+}

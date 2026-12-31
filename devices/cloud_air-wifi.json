@@ -1,0 +1,6 @@
+{
+  "brand": "CLOUD_AiR-WiFi",
+  "devices": [
+    {"model": "CAW21T101", "codename": "ATab-1", "name": "ATab-1", "source": "google-play"}
+  ]
+}

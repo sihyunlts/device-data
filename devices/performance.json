@@ -1,0 +1,8 @@
+{
+  "brand": "Performance",
+  "devices": [
+    {"model": "PR7RKTNF", "codename": "PR7RKTNF", "name": "PR7RKTNF", "source": "google-play"},
+    {"model": "T7", "codename": "T7", "name": "T7", "source": "google-play"},
+    {"model": "T9", "codename": "T9", "name": "T9", "source": "google-play"}
+  ]
+}

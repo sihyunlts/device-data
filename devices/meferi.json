@@ -1,0 +1,17 @@
+{
+  "brand": "MEFERI",
+  "devices": [
+    {"model": "CIAO", "codename": "CIAO", "name": "CIAO", "source": "google-play"},
+    {"model": "MC45", "codename": "MC45", "name": "MC45", "source": "google-play"},
+    {"model": "ME10", "codename": "ME10", "name": "ME10", "source": "google-play"},
+    {"model": "ME40K", "codename": "ME40K", "name": "ME40K", "source": "google-play"},
+    {"model": "ME40K", "codename": "ME40K_L", "name": "ME40K", "source": "google-play"},
+    {"model": "ME40K", "codename": "ME40K_M", "name": "ME40M", "source": "google-play"},
+    {"model": "ME61", "codename": "ME61", "name": "ME61", "source": "google-play"},
+    {"model": "ME61", "codename": "ME61_L", "name": "ME61", "source": "google-play"},
+    {"model": "ME63", "codename": "ME63", "name": "ME63", "source": "google-play"},
+    {"model": "ME65", "codename": "ME65", "name": "ME65", "source": "google-play"},
+    {"model": "ME74", "codename": "ME74", "name": "ME74", "source": "google-play"},
+    {"model": "ME87", "codename": "ME87", "name": "ME87", "source": "google-play"}
+  ]
+}

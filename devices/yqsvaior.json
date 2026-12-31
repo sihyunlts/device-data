@@ -1,0 +1,11 @@
+{
+  "brand": "YQSVAIOR",
+  "devices": [
+    {"model": "P80_EEA", "codename": "P80_EEA", "name": "P80_EEA", "source": "google-play"},
+    {"model": "P80_ROW", "codename": "P80_ROW", "name": "P80_ROW", "source": "google-play"},
+    {"model": "YQ10", "codename": "YQ10", "name": "YQ10", "source": "google-play"},
+    {"model": "YQ11", "codename": "YQ11", "name": "YQ11", "source": "google-play"},
+    {"model": "YQ81-ROW", "codename": "YQ81-ROW", "name": "YQ81-ROW", "source": "google-play"},
+    {"model": "YQ-SVAIOR-EEA", "codename": "YQ-SVAIOR-EEA", "name": "YQ-SVAIOR-EEA", "source": "google-play"}
+  ]
+}

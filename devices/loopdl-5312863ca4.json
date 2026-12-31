@@ -1,0 +1,7 @@
+{
+  "brand": "loopDL",
+  "devices": [
+    {"model": "theloop_ROW", "codename": "theloop_ROW", "name": "Loop", "source": "google-play"},
+    {"model": "LoopPhone", "codename": "LoopPhone", "name": "LoopPhone", "source": "google-play"}
+  ]
+}

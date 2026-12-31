@@ -1,0 +1,6 @@
+{
+  "brand": "PixFrame",
+  "devices": [
+    {"model": "MP1231001P", "codename": "MP1231001P", "name": "PixFrame", "source": "google-play"}
+  ]
+}

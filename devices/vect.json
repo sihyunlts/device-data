@@ -1,0 +1,6 @@
+{
+  "brand": "VECT",
+  "devices": [
+    {"model": "UIT", "codename": "rk3588_t", "name": "VECT-IFPD", "source": "google-play"}
+  ]
+}

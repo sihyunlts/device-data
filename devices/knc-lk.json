@@ -1,0 +1,6 @@
+{
+  "brand": "KNC (LK)",
+  "devices": [
+    {"model": "TPC_XTE10D", "codename": "TPC_XTE10D", "name": "TPC_XTE10D", "source": "google-play"}
+  ]
+}

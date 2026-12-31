@@ -1,0 +1,6 @@
+{
+  "brand": "Reeva",
+  "devices": [
+    {"model": "Reeva_Plus", "codename": "Reeva_Plus", "name": "Reeva_Plus", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "Bouygues Telecom",
+  "devices": [
+    {"model": "Bouygtel4K", "codename": "HMB9213NW", "name": "Bbox Brooklyn 4K", "source": "google-play"},
+    {"model": "BouygtelTV", "codename": "HMB4213H", "name": "Bbox Miami", "source": "google-play"},
+    {"model": "BboxTV", "codename": "UZW4020BYT", "name": "BboxTV", "source": "google-play"},
+    {"model": "BboxTV-4A", "codename": "HMB2013CW22", "name": "BboxTV-4A", "source": "google-play"},
+    {"model": "BboxTV-4B", "codename": "UIW4084BYT", "name": "BboxTV-4B", "source": "google-play"},
+    {"model": "Bs 451", "codename": "Bs_451", "name": "Bs 451", "source": "google-play"}
+  ]
+}

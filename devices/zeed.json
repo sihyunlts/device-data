@@ -1,0 +1,15 @@
+{
+  "brand": "ZEED",
+  "devices": [
+    {"model": "Z610", "codename": "Z610", "name": "Z Ultra 5G", "source": "google-play"},
+    {"model": "Z-PAD PRO ZP210P", "codename": "ZP210P", "name": "Z-PAD_PRO", "source": "google-play"},
+    {"model": "Z-PAD SE ZP105-SE", "codename": "ZP105-SE", "name": "Z-PAD_SE", "source": "google-play"},
+    {"model": "Z-PAD ULTRA ZP210U", "codename": "ZP210U", "name": "Z-PAD_ULTRA", "source": "google-play"},
+    {"model": "Z510P", "codename": "Z510P", "name": "Z-PRO PLUS 5G", "source": "google-play"},
+    {"model": "Z510", "codename": "Z510", "name": "ZEED Z PRO 5G", "source": "google-play"},
+    {"model": "Z210", "codename": "Z210", "name": "ZEED Z-ONE", "source": "google-play"},
+    {"model": "Z710", "codename": "Z710", "name": "ZEED Z-PLAY 5G", "source": "google-play"},
+    {"model": "Z510M", "codename": "Z510M", "name": "ZEED_Z-PRO_MAX_5G", "source": "google-play"},
+    {"model": "Z520", "codename": "Z520", "name": "ZEED_ZSLIM5G_TR", "source": "google-play"}
+  ]
+}

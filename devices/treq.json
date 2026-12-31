@@ -1,0 +1,6 @@
+{
+  "brand": "TREQ",
+  "devices": [
+    {"model": "SmarTab-8", "codename": "SmarTab-8", "name": "SmarTab-8", "source": "google-play"}
+  ]
+}

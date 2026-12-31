@@ -1,0 +1,6 @@
+{
+  "brand": "WirelessGate",
+  "devices": [
+    {"model": "wg_tablet_01", "codename": "wg_tablet_01", "name": "wg_tablet_01", "source": "google-play"}
+  ]
+}

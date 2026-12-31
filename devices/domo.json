@@ -1,0 +1,13 @@
+{
+  "brand": "DOMO",
+  "devices": [
+    {"model": "M90", "codename": "M90", "name": "M90", "source": "google-play"},
+    {"model": "Slate", "codename": "Slate", "name": "Slate", "source": "google-play"},
+    {"model": "T115G", "codename": "Slate", "name": "Slate", "source": "google-play"},
+    {"model": "F11", "codename": "Slate_F11", "name": "Slate_F11", "source": "google-play"},
+    {"model": "SLP28", "codename": "SLP28", "name": "SLP28", "source": "google-play"},
+    {"model": "SLP36", "codename": "SLP36", "name": "SLP36", "source": "google-play"},
+    {"model": "SSM28", "codename": "SSM28", "name": "SSM28", "source": "google-play"},
+    {"model": "VT502A", "codename": "VT502A", "name": "VT502A", "source": "google-play"}
+  ]
+}

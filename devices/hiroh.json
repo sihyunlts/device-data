@@ -1,0 +1,6 @@
+{
+  "brand": "Hiroh",
+  "devices": [
+    {"model": "Hiroh H1", "codename": "HRH_H1", "name": "HRH_H1", "source": "google-play"}
+  ]
+}

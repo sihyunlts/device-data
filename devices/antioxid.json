@@ -1,0 +1,7 @@
+{
+  "brand": "ANTIOXID",
+  "devices": [
+    {"model": "M162-EEA", "codename": "M162-EEA", "name": "M162-EEA", "source": "google-play"},
+    {"model": "M903-EEA", "codename": "M903-EEA", "name": "M903-EEA", "source": "google-play"}
+  ]
+}

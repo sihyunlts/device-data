@@ -1,0 +1,19 @@
+{
+  "brand": "HISORL",
+  "devices": [
+    {"model": "P50", "codename": "P50", "name": "P50", "source": "google-play"},
+    {"model": "T10", "codename": "P50", "name": "P50", "source": "google-play"},
+    {"model": "Y101P", "codename": "P50", "name": "P50", "source": "google-play"},
+    {"model": "P80", "codename": "P80-EEA", "name": "P80-EEA", "source": "google-play"},
+    {"model": "P80", "codename": "P80-ROW", "name": "P80-ROW", "source": "google-play"},
+    {"model": "T10P", "codename": "T10P", "name": "T10P", "source": "google-play"},
+    {"model": "T901", "codename": "T901_EEA", "name": "T901_EEA", "source": "google-play"},
+    {"model": "T901", "codename": "T901_ROW", "name": "T901_ROW", "source": "google-play"},
+    {"model": "TAB10_EEA", "codename": "TAB10_EEA", "name": "TAB10_EEA", "source": "google-play"},
+    {"model": "TAB10_ROW", "codename": "TAB10_ROW", "name": "TAB10_ROW", "source": "google-play"},
+    {"model": "TAB_10", "codename": "TAB_10", "name": "TAB_10", "source": "google-play"},
+    {"model": "TB02", "codename": "TB02_EEA", "name": "TB02_EEA", "source": "google-play"},
+    {"model": "TB02", "codename": "TB02_ROW", "name": "TB02_ROW", "source": "google-play"},
+    {"model": "Y101P", "codename": "Y101P", "name": "Y101P", "source": "google-play"}
+  ]
+}

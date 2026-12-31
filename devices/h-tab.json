@@ -1,0 +1,12 @@
+{
+  "brand": "H(tab)",
+  "devices": [
+    {"model": "H_tab_1", "codename": "H_tab_1", "name": "H_tab_1", "source": "google-play"},
+    {"model": "H_tab_1_plus", "codename": "H_tab_1_plus", "name": "H_tab_1_plus", "source": "google-play"},
+    {"model": "H_tab_1Pro", "codename": "H_tab_1Pro", "name": "H_tab_1Pro", "source": "google-play"},
+    {"model": "H_Tab_Go", "codename": "H_Tab_Go", "name": "H_Tab_Go", "source": "google-play"},
+    {"model": "H_Tab_Lite", "codename": "H_Tab_Lite", "name": "H_Tab_Lite", "source": "google-play"},
+    {"model": "H_Tab_Mini", "codename": "H_Tab_Mini", "name": "H_Tab_Mini", "source": "google-play"},
+    {"model": "H_Tab_Mini_Plus", "codename": "H_Tab_Mini_Plus", "name": "H_Tab_Mini_Plus", "source": "google-play"}
+  ]
+}

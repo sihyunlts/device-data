@@ -1,0 +1,9 @@
+{
+  "brand": "Rangs",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "RANGS", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "RANGS", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "RANGS", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "lavender", "name": "RANGS", "source": "google-play"}
+  ]
+}

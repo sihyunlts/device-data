@@ -1,0 +1,28 @@
+{
+  "brand": "KEMPLER STRAUSS",
+  "devices": [
+    {"model": "4K Smart TV", "codename": "gangbyeon", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "ZKEMPLER_11PRO", "codename": "ZKEMPLER_11PRO", "name": "11PRO", "source": "google-play"},
+    {"model": "KEMP1HEAD", "codename": "KEMP1HEAD", "name": "KEMP1HEAD", "source": "google-play"},
+    {"model": "KEMPLER_9", "codename": "KEMPLER_9", "name": "KEMPLER 9", "source": "google-play"},
+    {"model": "KEMPLER_TV", "codename": "KEMPLER_TV", "name": "KEMPLER TV", "source": "google-play"},
+    {"model": "KEMPLER_8_PLUS", "codename": "KEMPLER_8_PLUS", "name": "KEMPLER_8_PLUS", "source": "google-play"},
+    {"model": "KEMPLER_P1", "codename": "KEMPLER_P1", "name": "KEMPLER_P1", "source": "google-play"},
+    {"model": "P1_AMATEUR", "codename": "KEMPLER_P1_AMATEUR_PLUS", "name": "KEMPLER_P1_AMATEUR_PLUS", "source": "google-play"},
+    {"model": "KEMPLER_P3", "codename": "KEMPLER_P3", "name": "KEMPLER_P3", "source": "google-play"},
+    {"model": "Kempler_X_Pro", "codename": "Kempler_X_Pro", "name": "Kempler_X_Pro", "source": "google-play"},
+    {"model": "KEMPLER_X_TV", "codename": "KEMPLER_X_TV", "name": "KEMPLER_X_TV", "source": "google-play"},
+    {"model": "P1 Amateur", "codename": "P1_Amateur", "name": "KEMPLERP1_Amateur", "source": "google-play"},
+    {"model": "P1 Pro", "codename": "P1pro", "name": "KemplerP1pro", "source": "google-play"},
+    {"model": "2K Smart TV", "codename": "kanda", "name": "Smart TV", "source": "google-play"},
+    {"model": "ZKEMPLER", "codename": "ZKEMPLER", "name": "ZKEMPLER", "source": "google-play"},
+    {"model": "ZKEMPLER11", "codename": "ZKEMPLER11", "name": "ZKEMPLER11", "source": "google-play"},
+    {"model": "ZKEMPLER11PLUS", "codename": "ZKEMPLER11PLUS", "name": "ZKEMPLER11PLUS", "source": "google-play"},
+    {"model": "ZKEMPLER11PRO", "codename": "ZKEMPLER11PRO", "name": "ZKEMPLER11PRO", "source": "google-play"},
+    {"model": "ZKEMPLERPRO", "codename": "ZKEMPLER_PRO", "name": "ZKEMPLER PRO", "source": "google-play"},
+    {"model": "ZKEMPLER_11", "codename": "ZKEMPLER_11", "name": "ZKEMPLER_11", "source": "google-play"},
+    {"model": "ZKEMPLER_MAX", "codename": "ZKEMPLER_MAX", "name": "ZKEMPLER_MAX", "source": "google-play"},
+    {"model": "ZKEMPLER PLUS", "codename": "ZKEMPLER_PLUS", "name": "ZKEMPLER_PLUS", "source": "google-play"},
+    {"model": "ZKEMPLERMAX", "codename": "ZKEMPLERMAX", "name": "ZKEMPLERMAX", "source": "google-play"}
+  ]
+}

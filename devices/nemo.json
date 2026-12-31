@@ -1,0 +1,8 @@
+{
+  "brand": "NEMO",
+  "devices": [
+    {"model": "G99", "codename": "G99", "name": "G99", "source": "google-play"},
+    {"model": "N16", "codename": "N16", "name": "N16", "source": "google-play"},
+    {"model": "N36s", "codename": "N36s", "name": "N36s", "source": "google-play"}
+  ]
+}

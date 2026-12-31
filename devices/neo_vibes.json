@@ -1,0 +1,6 @@
+{
+  "brand": "NEO_VIBES",
+  "devices": [
+    {"model": "NEO N6", "codename": "NEO_N6", "name": "NEO_N6", "source": "google-play"}
+  ]
+}

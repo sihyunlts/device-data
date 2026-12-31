@@ -1,0 +1,8 @@
+{
+  "brand": "Wigor",
+  "devices": [
+    {"model": "V2", "codename": "V2", "name": "V2", "source": "google-play"},
+    {"model": "V3", "codename": "V3", "name": "V3", "source": "google-play"},
+    {"model": "V5", "codename": "V5", "name": "V5", "source": "google-play"}
+  ]
+}

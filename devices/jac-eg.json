@@ -1,0 +1,7 @@
+{
+  "brand": "jAC-EG",
+  "devices": [
+    {"model": "jAC AndroidTV", "codename": "beaudry", "name": "43JB822", "source": "google-play"},
+    {"model": "jAC AndroidTV", "codename": "barking", "name": "55JB832", "source": "google-play"}
+  ]
+}

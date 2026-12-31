@@ -1,0 +1,25 @@
+{
+  "brand": "SPECTRA",
+  "devices": [
+    {"model": "Spectra_J2", "codename": "Spectra_J2", "name": "Cell_C", "source": "google-play"},
+    {"model": "Spectra_J2_Pro", "codename": "Spectra_J2_Pro", "name": "Cell_C_Pro", "source": "google-play"},
+    {"model": "Ranger710", "codename": "akita", "name": "Ranger710", "source": "google-play"},
+    {"model": "Spectra_J2", "codename": "Spectra_J2", "name": "SALT X5", "source": "google-play"},
+    {"model": "Spectra_A1", "codename": "Spectra_A1", "name": "Spectra A1", "source": "google-play"},
+    {"model": "Spectra_A4", "codename": "Spectra_A4", "name": "Spectra A4", "source": "google-play"},
+    {"model": "Spectra_J2", "codename": "Spectra_J2", "name": "Spectra J2", "source": "google-play"},
+    {"model": "Spectra_J2_MTN", "codename": "Spectra_J2_MTN", "name": "Spectra J2 MTN", "source": "google-play"},
+    {"model": "Spectra_J2_Pro", "codename": "Spectra_J2_Pro_MTN", "name": "Spectra J2 Pro", "source": "google-play"},
+    {"model": "Spectra_J2_Pro", "codename": "Spectra_J2_Pro_VC", "name": "Spectra J2 Pro", "source": "google-play"},
+    {"model": "Spectra_J3", "codename": "Spectra_J3", "name": "Spectra J3", "source": "google-play"},
+    {"model": "Spectra_J3_MTN", "codename": "Spectra_J3_MTN", "name": "Spectra J3 MTN", "source": "google-play"},
+    {"model": "Spectra_J4", "codename": "Spectra_J4", "name": "Spectra J4", "source": "google-play"},
+    {"model": "Spectra_J5", "codename": "Spectra_J5", "name": "Spectra J5", "source": "google-play"},
+    {"model": "Spectra_J6", "codename": "Spectra_J6", "name": "Spectra J6", "source": "google-play"},
+    {"model": "MobileMapper6", "codename": "MobileMapper6", "name": "Spectra MobileMapper6", "source": "google-play"},
+    {"model": "SAH55", "codename": "TAP-POS", "name": "TAP-POS", "source": "google-play"},
+    {"model": "SAH55AM", "codename": "tap-POS-AM", "name": "tap-POS-AM", "source": "google-play"},
+    {"model": "ZCM_Z1", "codename": "ZCM_Z1", "name": "ZCM Z1", "source": "google-play"},
+    {"model": "ZCM_Z1_Pro", "codename": "ZCM_Z1_Pro", "name": "ZCM Z1 Pro", "source": "google-play"}
+  ]
+}

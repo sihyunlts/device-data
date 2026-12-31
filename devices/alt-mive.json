@@ -1,0 +1,10 @@
+{
+  "brand": "ALT.mive",
+  "devices": [
+    {"model": "AT-M130", "codename": "odin", "name": "Kids Phone", "source": "google-play"},
+    {"model": "AT-M150", "codename": "odin2", "name": "Kids Phone 2", "source": "google-play"},
+    {"model": "AT-M120", "codename": "thor", "name": "Style Folder", "source": "google-play"},
+    {"model": "AT-M140", "codename": "thor2", "name": "Style Folder 2", "source": "google-play"},
+    {"model": "AT-M160", "codename": "thor3", "name": "Style Folder 3", "source": "google-play"}
+  ]
+}

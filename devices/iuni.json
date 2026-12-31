@@ -1,0 +1,6 @@
+{
+  "brand": "IUNI",
+  "devices": [
+    {"model": "IUNI N1", "codename": "IUNI_N1", "name": "N1", "source": "google-play"}
+  ]
+}

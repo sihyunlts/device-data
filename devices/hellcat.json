@@ -1,0 +1,8 @@
+{
+  "brand": "HELLCAT",
+  "devices": [
+    {"model": "TAB8", "codename": "TAB8-1", "name": "TAB8-1", "source": "google-play"},
+    {"model": "TAB10", "codename": "TAB10_1", "name": "TAB10_1", "source": "google-play"},
+    {"model": "TAB11GT", "codename": "TAB11GT", "name": "TAB11GT", "source": "google-play"}
+  ]
+}

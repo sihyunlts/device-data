@@ -1,0 +1,6 @@
+{
+  "brand": "MyTab_pro",
+  "devices": [
+    {"model": "My-10-13-1", "codename": "MyTab_Pro_13", "name": "My-10-13-1", "source": "google-play"}
+  ]
+}

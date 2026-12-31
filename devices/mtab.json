@@ -1,0 +1,6 @@
+{
+  "brand": "MTab",
+  "devices": [
+    {"model": "MT3", "codename": "MT3", "name": "MT3", "source": "google-play"}
+  ]
+}

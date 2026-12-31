@@ -1,0 +1,6 @@
+{
+  "brand": "1XBET",
+  "devices": [
+    {"model": "1XPHONE", "codename": "1XBET_1XPHONE", "name": "1XPHONE", "source": "google-play"}
+  ]
+}

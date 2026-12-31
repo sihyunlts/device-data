@@ -1,0 +1,10 @@
+{
+  "brand": "Hamlet",
+  "devices": [
+    {"model": "Hamlet_XZPAD412W", "codename": "XZPAD412W", "name": "Hamlet_XZPAD412W", "source": "google-play"},
+    {"model": "XZPAD412LTE", "codename": "XZPAD412LTE", "name": "XZPAD412LTE", "source": "google-play"},
+    {"model": "XZPAD414LTE", "codename": "XZPAD414LTE", "name": "XZPAD414LTE", "source": "google-play"},
+    {"model": "XZPAD414W", "codename": "XZPAD414W", "name": "XZPAD414W", "source": "google-play"},
+    {"model": "XZPAD470LTE", "codename": "XZPAD470LTE", "name": "XZPAD470LTE", "source": "google-play"}
+  ]
+}

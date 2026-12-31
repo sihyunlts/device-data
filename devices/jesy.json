@@ -1,0 +1,10 @@
+{
+  "brand": "Jesy",
+  "devices": [
+    {"model": "J9S", "codename": "J9S", "name": "J9S", "source": "google-play"},
+    {"model": "J11", "codename": "J11", "name": "J11", "source": "google-play"},
+    {"model": "JESY J20", "codename": "JESY_J20", "name": "JESY J20", "source": "google-play"},
+    {"model": "JESY K1", "codename": "JESY_K1", "name": "JESY K1", "source": "google-play"},
+    {"model": "JESY_K1", "codename": "JESY_K1", "name": "JESY_K1", "source": "google-play"}
+  ]
+}

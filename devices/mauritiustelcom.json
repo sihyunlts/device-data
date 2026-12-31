@@ -1,0 +1,6 @@
+{
+  "brand": "MauritiusTelcom",
+  "devices": [
+    {"model": "HE2704", "codename": "MTIPTVBox", "name": "HE2704", "source": "google-play"}
+  ]
+}

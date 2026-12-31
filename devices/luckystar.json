@@ -1,0 +1,6 @@
+{
+  "brand": "LUCKYSTAR",
+  "devices": [
+    {"model": "T10A", "codename": "T10A", "name": "T10A", "source": "google-play"}
+  ]
+}

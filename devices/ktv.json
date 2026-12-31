@@ -1,0 +1,7 @@
+{
+  "brand": "KTV",
+  "devices": [
+    {"model": "Pure", "codename": "DV8219", "name": "PureKTV", "source": "google-play"},
+    {"model": "PureKTV", "codename": "DV8219", "name": "PureKTV", "source": "google-play"}
+  ]
+}

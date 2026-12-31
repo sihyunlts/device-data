@@ -1,0 +1,10 @@
+{
+  "brand": "IQ Touch",
+  "devices": [
+    {"model": "IFP", "codename": "rk3588_t", "name": "IFP", "source": "google-play"},
+    {"model": "iMax_EC1053", "codename": "iMax_EC1053", "name": "iMax_EC1053", "source": "google-play"},
+    {"model": "VIATABQX730", "codename": "VIATABQX730", "name": "VIATABQX730", "source": "google-play"},
+    {"model": "VIATABQX740", "codename": "VIATABQX740", "name": "VIATABQX740", "source": "google-play"},
+    {"model": "VIATABQX1040", "codename": "VIATABQX1040", "name": "VIATABQX1040", "source": "google-play"}
+  ]
+}

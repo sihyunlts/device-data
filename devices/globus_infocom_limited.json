@@ -1,0 +1,10 @@
+{
+  "brand": "Globus_Infocom_Limited",
+  "devices": [
+    {"model": "GS01-Series", "codename": "GS01-Series", "name": "GS01-Series", "source": "google-play"},
+    {"model": "GS04-Series", "codename": "MTK9679", "name": "GS04-Series", "source": "google-play"},
+    {"model": "GS08-Series", "codename": "Globus_IFPD", "name": "GS08-Series", "source": "google-play"},
+    {"model": "GS08-Series", "codename": "GS08-Series", "name": "GS08-Series", "source": "google-play"},
+    {"model": "GS18_Series", "codename": "Globus_Interactive_Display", "name": "GS18_Series", "source": "google-play"}
+  ]
+}

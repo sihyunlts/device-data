@@ -1,0 +1,9 @@
+{
+  "brand": "cosmos",
+  "devices": [
+    {"model": "Aries_8in", "codename": "Aries_8in", "name": "Aries_8in", "source": "google-play"},
+    {"model": "Lynx_10in", "codename": "Lynx_10in", "name": "Lynx_10in", "source": "google-play"},
+    {"model": "Nova_10in", "codename": "Nova_10in", "name": "Nova_10in", "source": "google-play"},
+    {"model": "VELA_1201P", "codename": "VELA_1201P-EEA", "name": "VELA_1201P-EEA", "source": "google-play"}
+  ]
+}

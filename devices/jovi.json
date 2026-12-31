@@ -1,0 +1,23 @@
+{
+  "brand": "JOVI",
+  "devices": [
+    {"model": "J2502", "codename": "J2502", "name": "JOVI T1 5G", "source": "google-play"},
+    {"model": "V2440", "codename": "V2440B", "name": "JOVI V50 Lite 5G", "source": "google-play"},
+    {"model": "J2507", "codename": "J2507", "name": "JOVI V70 5G", "source": "google-play"},
+    {"model": "J2607", "codename": "J2607", "name": "JOVI V80", "source": "google-play"},
+    {"model": "J2612", "codename": "J2612", "name": "JOVI V80 FE", "source": "google-play"},
+    {"model": "J2505", "codename": "J2505", "name": "JOVI X300 FE", "source": "google-play"},
+    {"model": "J2510", "codename": "J2510", "name": "JOVI X300 Ultra", "source": "google-play"},
+    {"model": "V2425", "codename": "V2419B", "name": "JOVI Y19s", "source": "google-play"},
+    {"model": "V2454", "codename": "V2419B", "name": "JOVI Y19s", "source": "google-play"},
+    {"model": "J2503", "codename": "J2503", "name": "JOVI Y21", "source": "google-play"},
+    {"model": "J2609", "codename": "J2503", "name": "JOVI Y21", "source": "google-play"},
+    {"model": "J2508", "codename": "J2508", "name": "JOVI Y21 5G", "source": "google-play"},
+    {"model": "J2601", "codename": "J2601", "name": "JOVI Y21e", "source": "google-play"},
+    {"model": "V2445", "codename": "V2434B", "name": "JOVI Y29", "source": "google-play"},
+    {"model": "V2459", "codename": "V2446B", "name": "JOVI Y29s 5G", "source": "google-play"},
+    {"model": "J2506", "codename": "J2506", "name": "JOVI Y31", "source": "google-play"},
+    {"model": "J2608", "codename": "J2608", "name": "JOVI Y600 Pro 5G", "source": "google-play"},
+    {"model": "V2427", "codename": "V2427B", "name": "V50", "source": "google-play"}
+  ]
+}

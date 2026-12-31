@@ -1,0 +1,8 @@
+{
+  "brand": "XHSM",
+  "devices": [
+    {"model": "A60", "codename": "A60", "name": "A60_EEA", "source": "google-play"},
+    {"model": "XHA537", "codename": "XHA537", "name": "XHA537_EEA", "source": "google-play"},
+    {"model": "XHSM", "codename": "XHSM", "name": "XHSM", "source": "google-play"}
+  ]
+}

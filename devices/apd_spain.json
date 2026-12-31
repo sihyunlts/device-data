@@ -1,0 +1,6 @@
+{
+  "brand": "APD_Spain",
+  "devices": [
+    {"model": "APD REGGIO", "codename": "REGGIO", "name": "APD_REGGIO", "source": "google-play"}
+  ]
+}

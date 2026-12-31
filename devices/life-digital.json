@@ -1,0 +1,8 @@
+{
+  "brand": "LIFE Digital",
+  "devices": [
+    {"model": "ITELL K3102 4G", "codename": "K3102_4G", "name": "K3102_4G", "source": "google-play"},
+    {"model": "K3102_W", "codename": "K3102_W", "name": "K3102_W", "source": "google-play"},
+    {"model": "K3102 WIFI", "codename": "K3102_WIFI", "name": "K3102_WIFI", "source": "google-play"}
+  ]
+}

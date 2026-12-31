@@ -1,0 +1,6 @@
+{
+  "brand": "Le",
+  "devices": [
+    {"model": "X4-40", "codename": "X4_40", "name": "LeTV X40", "source": "google-play"}
+  ]
+}

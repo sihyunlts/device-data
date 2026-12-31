@@ -1,0 +1,20 @@
+{
+  "brand": "Tambo",
+  "devices": [
+    {"model": "Elite 3T", "codename": "S6537G", "name": "Elite 3T", "source": "google-play"},
+    {"model": "Elite 4T", "codename": "Elite4T", "name": "Elite 4T", "source": "google-play"},
+    {"model": "TA-1", "codename": "TA-1", "name": "TA-1", "source": "google-play"},
+    {"model": "TA-2", "codename": "TA-2", "name": "TA-2", "source": "google-play"},
+    {"model": "TA-2_3G", "codename": "TA-2_3G", "name": "TA-2_3G", "source": "google-play"},
+    {"model": "TA-2_Pro", "codename": "TA-2_Pro", "name": "TA-2_Pro", "source": "google-play"},
+    {"model": "TA-3", "codename": "TA-3", "name": "TA-3", "source": "google-play"},
+    {"model": "TA-4", "codename": "TA-4", "name": "TA-4", "source": "google-play"},
+    {"model": "TA-10", "codename": "TA-10", "name": "TA-10", "source": "google-play"},
+    {"model": "TA-20", "codename": "TA-20", "name": "TA-20", "source": "google-play"},
+    {"model": "TA-40", "codename": "TA-40", "name": "TA-40", "source": "google-play"},
+    {"model": "TA-40 3G", "codename": "TA-40_3G", "name": "TA-40 3G", "source": "google-play"},
+    {"model": "TA-45", "codename": "TA-45", "name": "TA-45", "source": "google-play"},
+    {"model": "TA-55_Power", "codename": "TA-55_Power", "name": "TA-55_Power", "source": "google-play"},
+    {"model": "TA-60", "codename": "TA-60", "name": "TA-60", "source": "google-play"}
+  ]
+}

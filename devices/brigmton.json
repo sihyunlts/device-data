@@ -1,0 +1,10 @@
+{
+  "brand": "BRIGMTON",
+  "devices": [
+    {"model": "BTPC-1023OC4G", "codename": "BTPC-1023OC4G", "name": "BTPC-1023OC4G_EEA", "source": "google-play"},
+    {"model": "BTPC-1024QC", "codename": "BTPC-1024QC", "name": "BTPC-1024QC", "source": "google-play"},
+    {"model": "BTPC-1025OC", "codename": "BTPC-1025OC", "name": "BTPC-1025OC", "source": "google-play"},
+    {"model": "BTPC-1027QC3G", "codename": "BTPC-1027QC3G", "name": "BTPC-1027QC3G", "source": "google-play"},
+    {"model": "BTPC-801QC", "codename": "BTPC-801QC", "name": "Spain", "source": "google-play"}
+  ]
+}

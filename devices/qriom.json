@@ -1,0 +1,8 @@
+{
+  "brand": "Qriom",
+  "devices": [
+    {"model": "QA15-80", "codename": "QA15-80", "name": "QA15-80", "source": "google-play"},
+    {"model": "QA15-101", "codename": "QA15-101", "name": "QA15-101", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "jagalchi", "name": "QRIOM", "source": "google-play"}
+  ]
+}

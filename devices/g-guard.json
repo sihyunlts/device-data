@@ -1,0 +1,16 @@
+{
+  "brand": "G-Guard",
+  "devices": [
+    {"model": "Smart TV", "codename": "hamamatsucho", "name": "fushan_Guard", "source": "google-play"},
+    {"model": "G Guard SMART TV", "codename": "SW4H", "name": "G Guard SMART TV", "source": "google-play"},
+    {"model": "G GuardTV", "codename": "shibuya", "name": "G GuardTV", "source": "google-play"},
+    {"model": "GGuardTV", "codename": "shibuya", "name": "G GuardTV", "source": "google-play"},
+    {"model": "R3G", "codename": "R3_GTV", "name": "R3_GTV", "source": "google-play"},
+    {"model": "R4G", "codename": "R4_GTV", "name": "R4_GTV", "source": "google-play"},
+    {"model": "AI PONT PLUS FF", "codename": "bridgeport", "name": "Smart TV", "source": "google-play"},
+    {"model": "G-Guard Google TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "G-Guard Google TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "R6G", "codename": "vileparle", "name": "vileparle", "source": "google-play"},
+    {"model": "HiSmartTV A4", "codename": "xiaoyushan", "name": "xiaoyushan_emG", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "generaltouch",
+  "devices": [
+    {"model": "ERGO22", "codename": "ERGO22", "name": "ERGO22", "source": "google-play"},
+    {"model": "ERGO22_eea", "codename": "ERGO22", "name": "ERGO22", "source": "google-play"}
+  ]
+}

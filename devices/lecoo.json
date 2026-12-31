@@ -1,0 +1,9 @@
+{
+  "brand": "Lecoo",
+  "devices": [
+    {"model": "P131B", "codename": "P131B", "name": "P131B", "source": "google-play"},
+    {"model": "P132W", "codename": "P132W", "name": "P132W", "source": "google-play"},
+    {"model": "P140W", "codename": "P140W", "name": "P140W", "source": "google-play"},
+    {"model": "P900A", "codename": "P900A", "name": "P900A", "source": "google-play"}
+  ]
+}

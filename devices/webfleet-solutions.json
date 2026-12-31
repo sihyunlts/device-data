@@ -1,0 +1,6 @@
+{
+  "brand": "Webfleet Solutions",
+  "devices": [
+    {"model": "PRO 8475", "codename": "triton", "name": "PRO 8475", "source": "google-play"}
+  ]
+}

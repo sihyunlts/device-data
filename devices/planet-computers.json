@@ -1,0 +1,8 @@
+{
+  "brand": "Planet Computers",
+  "devices": [
+    {"model": "Astro_Slide_5G_Transformer", "codename": "Astro", "name": "Astro_Slide_5G_Transformer", "source": "google-play"},
+    {"model": "Cosmo_Communicator", "codename": "Cosmo_Communicator", "name": "Cosmo_Communicator", "source": "google-play"},
+    {"model": "Gemini_4G", "codename": "Gemini_4G", "name": "Gemini", "source": "google-play"}
+  ]
+}

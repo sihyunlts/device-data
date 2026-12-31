@@ -1,0 +1,8 @@
+{
+  "brand": "Elink",
+  "devices": [
+    {"model": "L863-10", "codename": "L863-10", "name": "L863-10", "source": "google-play"},
+    {"model": "T201", "codename": "T201", "name": "T201", "source": "google-play"},
+    {"model": "T7", "codename": "T7", "name": "Winnovo", "source": "google-play"}
+  ]
+}

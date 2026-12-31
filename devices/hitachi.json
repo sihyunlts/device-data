@@ -1,0 +1,11 @@
+{
+  "brand": "Hitachi",
+  "devices": [
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "Hitachi 2K Android TV", "codename": "komagome", "name": "Hitachi", "source": "google-play"},
+    {"model": "Hitachi 4K Android TV", "codename": "bangbae", "name": "Hitachi", "source": "google-play"},
+    {"model": "HitachiTV", "codename": "shinjuku", "name": "HitachiTV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "LD50CHS04U", "source": "google-play"}
+  ]
+}

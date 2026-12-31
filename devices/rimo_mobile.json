@@ -1,0 +1,7 @@
+{
+  "brand": "Rimo_Mobile",
+  "devices": [
+    {"model": "Rimo", "codename": "Rimo", "name": "Rimo", "source": "google-play"},
+    {"model": "Rimo Plus", "codename": "Rimo_Plus", "name": "Rimo Plus", "source": "google-play"}
+  ]
+}

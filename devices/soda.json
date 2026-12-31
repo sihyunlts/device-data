@@ -1,0 +1,12 @@
+{
+  "brand": "Soda",
+  "devices": [
+    {"model": "soda E1", "codename": "soda_CSW1702", "name": "E1", "source": "google-play"},
+    {"model": "soda FIRE", "codename": "soda_CSW1803", "name": "FIRE", "source": "google-play"},
+    {"model": "Note 12", "codename": "Note_12", "name": "Note 12", "source": "google-play"},
+    {"model": "Note 12Pro", "codename": "Note_12Pro", "name": "Note 12Pro", "source": "google-play"},
+    {"model": "ROCK 30", "codename": "ROCK_30", "name": "ROCK_30", "source": "google-play"},
+    {"model": "soda S2", "codename": "soda_CSW1802", "name": "s2", "source": "google-play"},
+    {"model": "soda S1", "codename": "soda_SW17W16", "name": "soda", "source": "google-play"}
+  ]
+}

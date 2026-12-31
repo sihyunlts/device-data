@@ -1,0 +1,28 @@
+{
+  "brand": "Helio",
+  "devices": [
+    {"model": "helio 15", "codename": "helio_15", "name": "helio 15", "source": "google-play"},
+    {"model": "helio 20", "codename": "helio_20", "name": "helio 20", "source": "google-play"},
+    {"model": "helio 22", "codename": "helio_22", "name": "helio 22", "source": "google-play"},
+    {"model": "helio 24", "codename": "helio_24", "name": "helio 24", "source": "google-play"},
+    {"model": "helio 26", "codename": "helio_26", "name": "helio 26", "source": "google-play"},
+    {"model": "helio 40", "codename": "helio_40", "name": "helio 40", "source": "google-play"},
+    {"model": "helio 41", "codename": "helio_41", "name": "helio 41", "source": "google-play"},
+    {"model": "helio 46", "codename": "helio_46", "name": "helio 46", "source": "google-play"},
+    {"model": "helio 47", "codename": "helio_47", "name": "helio 47", "source": "google-play"},
+    {"model": "helio 50", "codename": "helio_50", "name": "helio 50", "source": "google-play"},
+    {"model": "Helio S5", "codename": "Helio_S5", "name": "Helio S5", "source": "google-play"},
+    {"model": "helio 23", "codename": "helio_23", "name": "helio_23", "source": "google-play"},
+    {"model": "helio 45", "codename": "helio_45", "name": "helio_45", "source": "google-play"},
+    {"model": "helio 55", "codename": "helio_55", "name": "helio_55", "source": "google-play"},
+    {"model": "helio 62", "codename": "helio_62", "name": "helio_62", "source": "google-play"},
+    {"model": "helio 63", "codename": "helio_63", "name": "helio_63", "source": "google-play"},
+    {"model": "helio 65", "codename": "helio_65", "name": "helio_65", "source": "google-play"},
+    {"model": "helio 110", "codename": "helio_110", "name": "helio_110", "source": "google-play"},
+    {"model": "helio 150", "codename": "helio_150", "name": "helio_150", "source": "google-play"},
+    {"model": "helio VOLT 30", "codename": "helio_VOLT_30", "name": "helio_VOLT_30", "source": "google-play"},
+    {"model": "S2", "codename": "WBL7519SY", "name": "S2", "source": "google-play"},
+    {"model": "S10", "codename": "S10", "name": "S10", "source": "google-play"},
+    {"model": "S25", "codename": "HelioS25", "name": "S25", "source": "google-play"}
+  ]
+}

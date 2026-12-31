@@ -1,0 +1,7 @@
+{
+  "brand": "Airstandard",
+  "devices": [
+    {"model": "Air8X", "codename": "Air8X", "name": "Air8X", "source": "google-play"},
+    {"model": "Air8X-EEA", "codename": "Air8X-EEA", "name": "Air8X-EEA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "PTCL SHOQ TV",
+  "devices": [
+    {"model": "B866V2F", "codename": "PTCLBox_B866V2F", "name": "PTCL B866V2F", "source": "google-play"}
+  ]
+}

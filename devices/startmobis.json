@@ -1,0 +1,6 @@
+{
+  "brand": "STARTMOBIS",
+  "devices": [
+    {"model": "START24", "codename": "START24", "name": "START24", "source": "google-play"}
+  ]
+}

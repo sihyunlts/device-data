@@ -1,0 +1,7 @@
+{
+  "brand": "KateMedia",
+  "devices": [
+    {"model": "KT-2-EEA", "codename": "KT-2-EEA", "name": "KT-2-EEA", "source": "google-play"},
+    {"model": "KT-2-other", "codename": "KT-2-other", "name": "KT-2-other", "source": "google-play"}
+  ]
+}

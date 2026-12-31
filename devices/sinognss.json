@@ -1,0 +1,6 @@
+{
+  "brand": "SinoGNSS",
+  "devices": [
+    {"model": "R60", "codename": "R60", "name": "R60 Data Collector", "source": "google-play"}
+  ]
+}

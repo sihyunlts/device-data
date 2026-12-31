@@ -1,0 +1,7 @@
+{
+  "brand": "DTResearch",
+  "devices": [
+    {"model": "DA300EX", "codename": "DA300EX", "name": "DA323EO", "source": "google-play"},
+    {"model": "DA323EO", "codename": "DA300EX", "name": "DA323EO", "source": "google-play"}
+  ]
+}

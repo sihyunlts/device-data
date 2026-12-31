@@ -1,0 +1,6 @@
+{
+  "brand": "HRSolutions",
+  "devices": [
+    {"model": "HRS2000", "codename": "HRS2000", "name": "HRS2000", "source": "google-play"}
+  ]
+}

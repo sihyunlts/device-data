@@ -1,0 +1,9 @@
+{
+  "brand": "DIJITSU",
+  "devices": [
+    {"model": "DCT 90", "codename": "DCT_90", "name": "DCT 90", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "DIJITSU", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "DIJITSU", "source": "google-play"},
+    {"model": "DIJITSU_Smart_A11s", "codename": "Smart_A11s", "name": "Smart A11s", "source": "google-play"}
+  ]
+}

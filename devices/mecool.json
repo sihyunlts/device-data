@@ -1,0 +1,25 @@
+{
+  "brand": "Mecool",
+  "devices": [
+    {"model": "KA1", "codename": "KA1", "name": "KA1", "source": "google-play"},
+    {"model": "KA2", "codename": "KA2", "name": "KA2", "source": "google-play"},
+    {"model": "KD1", "codename": "KD1", "name": "KD1", "source": "google-play"},
+    {"model": "KD2", "codename": "KD2", "name": "KD2", "source": "google-play"},
+    {"model": "4K Google TV Stick", "codename": "YYT", "name": "KD3", "source": "google-play"},
+    {"model": "TV Stick", "codename": "BOS", "name": "KD5", "source": "google-play"},
+    {"model": "KM1", "codename": "KM1", "name": "KM1", "source": "google-play"},
+    {"model": "LEAP-S1", "codename": "LAS", "name": "KM2", "source": "google-play"},
+    {"model": "4K Android TV Box", "codename": "YYC", "name": "KM2 PLUS", "source": "google-play"},
+    {"model": "KM3", "codename": "KM3", "name": "KM3", "source": "google-play"},
+    {"model": "KM6", "codename": "KM6", "name": "KM6", "source": "google-play"},
+    {"model": "KM7", "codename": "KM7", "name": "KM7", "source": "google-play"},
+    {"model": "4K Google TV Box", "codename": "YDA", "name": "KM7 PLUS", "source": "google-play"},
+    {"model": "KM8", "codename": "KM8", "name": "KM8", "source": "google-play"},
+    {"model": "KM9PRO", "codename": "KM9PRO", "name": "KM9PRO", "source": "google-play"},
+    {"model": "UHD Google TV STB", "codename": "RMQ", "name": "KM9PRO MAX", "source": "google-play"},
+    {"model": "KT1", "codename": "KT1", "name": "KT1", "source": "google-play"},
+    {"model": "KT2", "codename": "ROM", "name": "KT2", "source": "google-play"},
+    {"model": "FHD Streaming Stick", "codename": "BKK", "name": "MEgo1 2K", "source": "google-play"},
+    {"model": "UHD Google TV Stick", "codename": "KHH", "name": "MEgo1 4K", "source": "google-play"}
+  ]
+}

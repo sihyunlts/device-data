@@ -1,0 +1,7 @@
+{
+  "brand": "Ruufuuxy",
+  "devices": [
+    {"model": "R16Max", "codename": "R16Max", "name": "R16Max", "source": "google-play"},
+    {"model": "R16Plus", "codename": "R16Plus", "name": "R16Plus", "source": "google-play"}
+  ]
+}

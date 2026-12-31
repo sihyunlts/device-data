@@ -1,0 +1,8 @@
+{
+  "brand": "Freebox",
+  "devices": [
+    {"model": "Freebox Player POP", "codename": "fbx8am", "name": "Freebox Player POP", "source": "google-play"},
+    {"model": "Freebox Player Mini", "codename": "fbx6lc", "name": "Mini 4K", "source": "google-play"},
+    {"model": "Freebox Player Mini v2", "codename": "fbx6lcv2", "name": "Mini 4K", "source": "google-play"}
+  ]
+}

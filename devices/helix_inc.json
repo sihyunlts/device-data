@@ -1,0 +1,6 @@
+{
+  "brand": "HELIX_INC",
+  "devices": [
+    {"model": "C-TABLET", "codename": "C-TABLET", "name": "C-TABLET", "source": "google-play"}
+  ]
+}

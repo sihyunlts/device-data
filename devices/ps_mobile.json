@@ -1,0 +1,7 @@
+{
+  "brand": "PS_Mobile",
+  "devices": [
+    {"model": "neo", "codename": "neo", "name": "neo", "source": "google-play"},
+    {"model": "Neo Pro", "codename": "Neo_Pro", "name": "Neo_Pro", "source": "google-play"}
+  ]
+}

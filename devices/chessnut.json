@@ -1,0 +1,9 @@
+{
+  "brand": "Chessnut",
+  "devices": [
+    {"model": "Chessnut_Companion", "codename": "Chessnut_Companion", "name": "CC100", "source": "google-play"},
+    {"model": "Chessnut_Companion", "codename": "Chessnut_Companion", "name": "CC101", "source": "google-play"},
+    {"model": "CE200", "codename": "CE200", "name": "CE200", "source": "google-play"},
+    {"model": "CE201", "codename": "CE201", "name": "CE201", "source": "google-play"}
+  ]
+}

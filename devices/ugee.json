@@ -1,0 +1,13 @@
+{
+  "brand": "ugee",
+  "devices": [
+    {"model": "DT120QH", "codename": "ugeeDT120QH", "name": "DT120QH", "source": "google-play"},
+    {"model": "DT120QH", "codename": "ugeeDT120QH", "name": "DT120QH_EEA", "source": "google-play"},
+    {"model": "DT120QH", "codename": "ugeeDT120QH", "name": "DT120QH_In", "source": "google-play"},
+    {"model": "DT120QH", "codename": "ugeeDT120QH", "name": "DT120QH_RU", "source": "google-play"},
+    {"model": "UT2", "codename": "ugeeUT1Lite_NOEEA", "name": "UT1Lite_NOEEA", "source": "google-play"},
+    {"model": "UT2", "codename": "ugeeUT1Lite_EEA", "name": "UT2", "source": "google-play"},
+    {"model": "UT2", "codename": "ugeeUT1Lite_RU", "name": "UT2", "source": "google-play"},
+    {"model": "UT3", "codename": "Hera_Vis_WIFI", "name": "UT3 Drawing Pad", "source": "google-play"}
+  ]
+}

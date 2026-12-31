@@ -1,0 +1,6 @@
+{
+  "brand": "BOTHO_University",
+  "devices": [
+    {"model": "GLTAB101", "codename": "GLTAB101", "name": "GLTAB101", "source": "google-play"}
+  ]
+}

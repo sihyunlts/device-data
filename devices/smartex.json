@@ -1,0 +1,10 @@
+{
+  "brand": "Smartex",
+  "devices": [
+    {"model": "M520", "codename": "M520", "name": "M520", "source": "google-play"},
+    {"model": "M530", "codename": "M530", "name": "M530", "source": "google-play"},
+    {"model": "M700", "codename": "M700", "name": "M700", "source": "google-play"},
+    {"model": "P600", "codename": "P600", "name": "P600", "source": "google-play"},
+    {"model": "M512", "codename": "M512", "name": "SMARTEX_M512", "source": "google-play"}
+  ]
+}

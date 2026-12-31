@@ -1,0 +1,6 @@
+{
+  "brand": "FEC",
+  "devices": [
+    {"model": "XX-X15X", "codename": "XX-X15X", "name": "XX-X15X", "source": "google-play"}
+  ]
+}

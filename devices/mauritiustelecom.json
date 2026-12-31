@@ -1,0 +1,6 @@
+{
+  "brand": "MauritiusTelecom",
+  "devices": [
+    {"model": "HP4411", "codename": "HY44G", "name": "HP4411-MT", "source": "google-play"}
+  ]
+}

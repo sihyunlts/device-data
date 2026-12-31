@@ -1,0 +1,9 @@
+{
+  "brand": "AXXA",
+  "devices": [
+    {"model": "AXXA_S45", "codename": "AXXA_S45", "name": "AXXA S45", "source": "google-play"},
+    {"model": "AXXA S71", "codename": "AXXA_S71", "name": "AXXA S71", "source": "google-play"},
+    {"model": "AXXA_S45_PLUS", "codename": "AXXA_S45_PLUS", "name": "AXXA_S45_PLUS", "source": "google-play"},
+    {"model": "PRO", "codename": "PRO", "name": "PRO", "source": "google-play"}
+  ]
+}

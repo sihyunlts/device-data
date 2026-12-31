@@ -1,0 +1,6 @@
+{
+  "brand": "Stofa",
+  "devices": [
+    {"model": "IC1130", "codename": "IC1130", "name": "IC1130", "source": "google-play"}
+  ]
+}

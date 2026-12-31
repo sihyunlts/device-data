@@ -1,0 +1,9 @@
+{
+  "brand": "CANAL-PLUS",
+  "devices": [
+    {"model": "B866V5-W10", "codename": "B866V5W_CP", "name": "B866V5-W10", "source": "google-play"},
+    {"model": "CANAL PLUS BOX", "codename": "HY40A2", "name": "CANAL+ BOX", "source": "google-play"},
+    {"model": "CANAL PLUS BOX", "codename": "HY40A2", "name": "CANALATV1", "source": "google-play"},
+    {"model": "CANALATV1", "codename": "HY40A2", "name": "CANALATV1", "source": "google-play"}
+  ]
+}

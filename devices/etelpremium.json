@@ -1,0 +1,18 @@
+{
+  "brand": "ETELPREMIUM",
+  "devices": [
+    {"model": "E26", "codename": "E26", "name": "E26", "source": "google-play"},
+    {"model": "ETEL P27", "codename": "ETEL_E27", "name": "E27", "source": "google-play"},
+    {"model": "E65", "codename": "E65", "name": "E65", "source": "google-play"},
+    {"model": "ETEL-E67", "codename": "ETEL-E67", "name": "ETEL E67", "source": "google-play"},
+    {"model": "ETEL P29", "codename": "ETEL_P29", "name": "ETEL P29", "source": "google-play"},
+    {"model": "Etel_P64", "codename": "Etel_P64", "name": "Etel P64", "source": "google-play"},
+    {"model": "Etel P64 Ultra", "codename": "Etel_P64", "name": "Etel P64 Ultra", "source": "google-play"},
+    {"model": "ETEL-P65", "codename": "ETEL-P65", "name": "ETEL P65", "source": "google-play"},
+    {"model": "ETEL-P66", "codename": "ETEL-P66", "name": "ETEL P66", "source": "google-play"},
+    {"model": "ETEL_P67", "codename": "ETEL_P67", "name": "ETEL P67", "source": "google-play"},
+    {"model": "ETEL_P69", "codename": "ETEL_P69", "name": "ETEL_P69", "source": "google-play"},
+    {"model": "N2500", "codename": "NOTE_25_ULTRA", "name": "NOTE 25 ULTRA", "source": "google-play"},
+    {"model": "ETEL P68", "codename": "ETEL_P68", "name": "P68", "source": "google-play"}
+  ]
+}

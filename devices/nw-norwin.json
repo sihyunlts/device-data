@@ -1,0 +1,6 @@
+{
+  "brand": "NW(NORWIN)",
+  "devices": [
+    {"model": "NW1", "codename": "NW1", "name": "NW1", "source": "google-play"}
+  ]
+}

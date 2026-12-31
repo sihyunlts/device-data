@@ -1,0 +1,11 @@
+{
+  "brand": "Dicle_Tab",
+  "devices": [
+    {"model": "Dicle_Dtab_Active_S", "codename": "Dicle_Dtab_Active_S", "name": "Dicle Tab Active S", "source": "google-play"},
+    {"model": "Tab_MyPen_P1", "codename": "Tab_MyPen_P1", "name": "Dicle Tab MyPen P1", "source": "google-play"},
+    {"model": "Dicle_Dtab_U1008", "codename": "Dicle_Dtab_U1008", "name": "Dicle Tab U1008", "source": "google-play"},
+    {"model": "Tab_Ultra", "codename": "Tab_Ultra", "name": "Dicle Tab Ultra", "source": "google-play"},
+    {"model": "U1101", "codename": "Dicle_Tab_XPAD", "name": "Dicle Tab XPAD", "source": "google-play"},
+    {"model": "Active", "codename": "Active", "name": "Dicle_Tab_Active", "source": "google-play"}
+  ]
+}

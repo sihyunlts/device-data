@@ -1,0 +1,12 @@
+{
+  "brand": "Tesco",
+  "devices": [
+    {"model": "Hudl 2", "codename": "HTF8A4", "name": "Hudl 2", "source": "google-play"},
+    {"model": "Hudl 2", "codename": "HTF8A4", "name": "hudl 2", "source": "google-play"},
+    {"model": "Hudl HT7S3", "codename": "ht7s3", "name": "Hudl HT7S3", "source": "google-play"},
+    {"model": "hudl ht7s3", "codename": "ht7s3", "name": "Hudl HT7S3", "source": "google-play"},
+    {"model": "AQUOS-TVE19J", "codename": "ewha", "name": "Technika", "source": "google-play"},
+    {"model": "TECH-TVE19J", "codename": "ewha", "name": "Technika", "source": "google-play"},
+    {"model": "W032I_C3", "codename": "w032i_c3", "name": "W032I_C3", "source": "google-play"}
+  ]
+}

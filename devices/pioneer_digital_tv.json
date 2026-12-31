@@ -1,0 +1,7 @@
+{
+  "brand": "Pioneer_Digital_TV",
+  "devices": [
+    {"model": "PD900BOX", "codename": "SEI900PD", "name": "PD900BOX", "source": "google-play"},
+    {"model": "PD_DV_8535", "codename": "DV8535-KIP", "name": "PD_DV_8535", "source": "google-play"}
+  ]
+}

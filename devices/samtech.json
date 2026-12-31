@@ -1,0 +1,12 @@
+{
+  "brand": "Samtech",
+  "devices": [
+    {"model": "MID_M10", "codename": "MID_M1023", "name": "MID_M1023", "source": "google-play"},
+    {"model": "MID_M10", "codename": "MID_M1023_EEA", "name": "MID_M1023_EEA", "source": "google-play"},
+    {"model": "T3G_04", "codename": "T3G_04", "name": "T3G_04", "source": "google-play"},
+    {"model": "TWIFI-04", "codename": "TWIFI-04", "name": "TWIFI-04", "source": "google-play"},
+    {"model": "TWIFI-06", "codename": "TWIFI-06", "name": "TWIFI-06", "source": "google-play"},
+    {"model": "TWIFI-07", "codename": "TWIFI-07", "name": "TWIFI_07", "source": "google-play"},
+    {"model": "TWIFI_Q07", "codename": "TWIFI_Q07", "name": "TWIFI_Q07", "source": "google-play"}
+  ]
+}

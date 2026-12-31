@@ -1,0 +1,7 @@
+{
+  "brand": "Cablecolor",
+  "devices": [
+    {"model": "CAB_TAB", "codename": "CAB_TAB", "name": "CAB_TAB", "source": "google-play"},
+    {"model": "GIU3A00", "codename": "GIU3A00", "name": "GIU3A00", "source": "google-play"}
+  ]
+}

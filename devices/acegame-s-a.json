@@ -1,0 +1,11 @@
+{
+  "brand": "Acegame S.A.",
+  "devices": [
+    {"model": "NEONHD/NEONGo", "codename": "NEON", "name": "NEONHD/NEONGo", "source": "google-play"},
+    {"model": "One_Mundial", "codename": "One_Mundial", "name": "One_Mundial", "source": "google-play"},
+    {"model": "PROTON_JADE_2_PRO", "codename": "PROTON_JADE_2_PRO", "name": "PROTON_JADE_2_PRO", "source": "google-play"},
+    {"model": "SAPPHIRE_HDLT", "codename": "SAPPHIRE_HDLT", "name": "SAPPHIRE_HDLT", "source": "google-play"},
+    {"model": "TitaniumColors", "codename": "TitaniumColors", "name": "TitaniumColors", "source": "google-play"},
+    {"model": "TitaniumHD", "codename": "TitaniumHD", "name": "TitaniumHD", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Kennex",
+  "devices": [
+    {"model": "MD7053G", "codename": "MD7053G", "name": "MD7053G", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "HaloBop (ShenZhen)",
+  "devices": [
+    {"model": "BG001", "codename": "HelloGenius", "name": "BG001", "source": "google-play"}
+  ]
+}

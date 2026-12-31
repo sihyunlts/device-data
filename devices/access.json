@@ -1,0 +1,6 @@
+{
+  "brand": "Access",
+  "devices": [
+    {"model": "fm502", "codename": "fm502", "name": "fm502", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Dahl Sweden",
+  "devices": [
+    {"model": "People_Plus", "codename": "People_Plus", "name": "People Plus", "source": "google-play"}
+  ]
+}

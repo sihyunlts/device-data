@@ -1,0 +1,18 @@
+{
+  "brand": "spectramobile",
+  "devices": [
+    {"model": "SPECTRA J7", "codename": "SPECTRA_J7", "name": "SPECTRA  J7", "source": "google-play"},
+    {"model": "SPECTRA J8", "codename": "SPECTRA_J8", "name": "SPECTRA  J8", "source": "google-play"},
+    {"model": "SPECTRA GO", "codename": "SPECTRA_GO", "name": "SPECTRA GO", "source": "google-play"},
+    {"model": "Spectra J1", "codename": "Spectra_J1", "name": "Spectra J1", "source": "google-play"},
+    {"model": "Spectra J1 PRO", "codename": "Spectra_J1P", "name": "Spectra J1 PRO", "source": "google-play"},
+    {"model": "Spectra_J2_Pro", "codename": "Spectra_J2_Pro", "name": "Spectra J2 Pro", "source": "google-play"},
+    {"model": "SPECTRA PLAY", "codename": "SPECTRA_PLAY", "name": "SPECTRA PLAY", "source": "google-play"},
+    {"model": "SPECTRA A2", "codename": "SPECTRA_A2", "name": "SPECTRA_A2", "source": "google-play"},
+    {"model": "SPECTRA A2", "codename": "SPECTRA_A21", "name": "SPECTRA_A21", "source": "google-play"},
+    {"model": "SPECTRA GO", "codename": "SPECTRA_GO1", "name": "SPECTRA_GO1", "source": "google-play"},
+    {"model": "SPECTRA PLAY", "codename": "SPECTRA_PLAY1", "name": "SPECTRA_PLAY1", "source": "google-play"},
+    {"model": "Spectra_TAB", "codename": "Spectra_TAB", "name": "Spectra_TAB", "source": "google-play"},
+    {"model": "SpectraTab1", "codename": "SpectraTab1", "name": "SpectraTab1", "source": "google-play"}
+  ]
+}

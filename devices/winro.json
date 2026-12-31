@@ -1,0 +1,8 @@
+{
+  "brand": "WinRo",
+  "devices": [
+    {"model": "Voni 10", "codename": "Voni10", "name": "Voni10", "source": "google-play"},
+    {"model": "TK-P86", "codename": "Voni10Pro", "name": "Voni10Pro", "source": "google-play"},
+    {"model": "Voni 10 Pro", "codename": "Voni10Pro", "name": "Voni10Pro", "source": "google-play"}
+  ]
+}

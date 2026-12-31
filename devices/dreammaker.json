@@ -1,0 +1,6 @@
+{
+  "brand": "DreamMaker",
+  "devices": [
+    {"model": "DPLAY", "codename": "DPLAY", "name": "DreamMaker", "source": "google-play"}
+  ]
+}

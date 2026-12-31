@@ -1,0 +1,31 @@
+{
+  "brand": "Onn (Walmart)",
+  "devices": [
+    {"model": "100005207", "codename": "100005207", "name": "100005207", "source": "google-play"},
+    {"model": "100005208", "codename": "100005208", "name": "100005208", "source": "google-play"},
+    {"model": "100005208-CA", "codename": "100005208-CA", "name": "100005208-CA", "source": "google-play"},
+    {"model": "100005209", "codename": "100005209", "name": "100005209", "source": "google-play"},
+    {"model": "100011886A", "codename": "100011886A", "name": "100011886A", "source": "google-play"},
+    {"model": "100011886CA", "codename": "100011886CA", "name": "100011886CA", "source": "google-play"},
+    {"model": "100015685-E", "codename": "100015685-E", "name": "100015685-E", "source": "google-play"},
+    {"model": "100026191", "codename": "mid7018_mr_32", "name": "100026191", "source": "google-play"},
+    {"model": "100026203", "codename": "mid1035_mq", "name": "100026203", "source": "google-play"},
+    {"model": "100043279", "codename": "mid1105_mp", "name": "100043279", "source": "google-play"},
+    {"model": "M17QF21M", "codename": "M17QF21M", "name": "M17QF21M", "source": "google-play"},
+    {"model": "MID1032C", "codename": "mid1032_mr_32", "name": "MID1032C", "source": "google-play"},
+    {"model": "ONA19TB002", "codename": "ONA19TB002", "name": "ONA19TB002", "source": "google-play"},
+    {"model": "ONA19TB003", "codename": "ONA19TB003", "name": "ONA19TB003", "source": "google-play"},
+    {"model": "ONA19TB007", "codename": "ONA19TB007", "name": "ONA19TB007", "source": "google-play"},
+    {"model": "Onn 2k TV stick", "codename": "stephen", "name": "Onn 2k TV stick", "source": "google-play"},
+    {"model": "PM82T", "codename": "PM82T", "name": "PM82T", "source": "google-play"},
+    {"model": "PM106A", "codename": "PM106A", "name": "PM106A", "source": "google-play"},
+    {"model": "PM108T", "codename": "PM108T", "name": "PM108T", "source": "google-play"},
+    {"model": "PM116TPro", "codename": "PM116TPro", "name": "PM116TPro", "source": "google-play"},
+    {"model": "PP86A_W", "codename": "PP86A_W", "name": "PP86A_W", "source": "google-play"},
+    {"model": "PP86AW", "codename": "PP86AW", "name": "PP86AW", "source": "google-play"},
+    {"model": "TBBVNC100005207", "codename": "TBBVNC100005207", "name": "TBBVNC100005207", "source": "google-play"},
+    {"model": "TBBVNC100005208", "codename": "TBBVNC100005208", "name": "TBBVNC100005208", "source": "google-play"},
+    {"model": "TBBVNC100005209", "codename": "TBBVNC100005209", "name": "TBBVNC100005209", "source": "google-play"},
+    {"model": "W723", "codename": "W723", "name": "W723", "source": "google-play"}
+  ]
+}

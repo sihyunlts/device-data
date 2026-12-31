@@ -1,0 +1,7 @@
+{
+  "brand": "DIAMANT",
+  "devices": [
+    {"model": "DIAMANT Android TV", "codename": "tamachi", "name": "EU", "source": "google-play"},
+    {"model": "DIAMANT Android TV", "codename": "yeongdeungpo", "name": "EU", "source": "google-play"}
+  ]
+}

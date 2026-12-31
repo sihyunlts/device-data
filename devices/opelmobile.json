@@ -1,0 +1,28 @@
+{
+  "brand": "OpelMobile",
+  "devices": [
+    {"model": "65SX", "codename": "OM65SX25B", "name": "65SX", "source": "google-play"},
+    {"model": "67E 5G", "codename": "OM5G67E25B-L", "name": "67E 5G", "source": "google-play"},
+    {"model": "EasySmart", "codename": "EasySmart", "name": "EasySmart", "source": "google-play"},
+    {"model": "Easy_Smart_2", "codename": "Easy_Smart_2", "name": "EasySmart 2", "source": "google-play"},
+    {"model": "Smart J5", "codename": "OpelMobile_OMSJ523B", "name": "OMSJ523B", "source": "google-play"},
+    {"model": "Smart_J2", "codename": "Smart_J2", "name": "Opel Mobile_Smart_J2", "source": "google-play"},
+    {"model": "Smart60R", "codename": "OMS60R24B", "name": "Opel Smart60R", "source": "google-play"},
+    {"model": "Rugged60Q", "codename": "OMR60Q23O", "name": "Rugged60Q", "source": "google-play"},
+    {"model": "S55", "codename": "OMS5525B", "name": "S55", "source": "google-play"},
+    {"model": "S65", "codename": "OMS6524B", "name": "S65", "source": "google-play"},
+    {"model": "Smart55Q", "codename": "OMS55Q23B", "name": "Smart55Q", "source": "google-play"},
+    {"model": "OMS55R24B", "codename": "Smart55R", "name": "Smart55R", "source": "google-play"},
+    {"model": "Smart65E", "codename": "OMS65E24B", "name": "Smart65E", "source": "google-play"},
+    {"model": "Smart65Q", "codename": "OMS65Q23B", "name": "Smart65Q", "source": "google-play"},
+    {"model": "Smart65R", "codename": "OMS65R24B", "name": "Smart65R", "source": "google-play"},
+    {"model": "Opel Mobile SmartX6", "codename": "SmartX6", "name": "Smart X6", "source": "google-play"},
+    {"model": "SMARTJ5-M", "codename": "SMARTJ5-M", "name": "SMARTJ5-M", "source": "google-play"},
+    {"model": "OpelMobile_SmartJX", "codename": "SmartJX", "name": "SmartJX", "source": "google-play"},
+    {"model": "SMARTKIDS", "codename": "SMARTKIDS", "name": "SMARTKIDS", "source": "google-play"},
+    {"model": "OpelMobile_SmartX1", "codename": "SmartX1", "name": "SmartX1", "source": "google-play"},
+    {"model": "SmartX65", "codename": "OMSX6524B", "name": "SmartX65", "source": "google-play"},
+    {"model": "SmartZ6", "codename": "SmartZ6", "name": "SmartZ6", "source": "google-play"},
+    {"model": "Tab_R8", "codename": "OMR8T25", "name": "Tab_R8", "source": "google-play"}
+  ]
+}

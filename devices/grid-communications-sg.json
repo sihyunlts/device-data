@@ -1,0 +1,6 @@
+{
+  "brand": "GRID Communications (SG)",
+  "devices": [
+    {"model": "GS6100", "codename": "GRID_GS6100", "name": "GS6100", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Faiba",
+  "devices": [
+    {"model": "M1", "codename": "M1", "name": "M1", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "yyswie",
+  "devices": [
+    {"model": "A74W", "codename": "A74W", "name": "A74W", "source": "google-play"},
+    {"model": "CT1001", "codename": "CT1001", "name": "CT1001", "source": "google-play"},
+    {"model": "CT1001", "codename": "CT1001_EEA", "name": "CT1001_EEA", "source": "google-play"},
+    {"model": "Z10", "codename": "Z10", "name": "Z10", "source": "google-play"}
+  ]
+}

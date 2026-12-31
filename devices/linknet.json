@@ -1,0 +1,16 @@
+{
+  "brand": "LinkNet",
+  "devices": [
+    {"model": "OneStream-VSB-001", "codename": "vsb3918_apac", "name": "One Stream+", "source": "google-play"},
+    {"model": "SH960C-LN", "codename": "SH960C-LN", "name": "SH960C-LN", "source": "google-play"},
+    {"model": "SH940C-LN", "codename": "SH940C-LN", "name": "Smart Box HD", "source": "google-play"},
+    {"model": "ST950I-LN", "codename": "ST950I-LN", "name": "ST950I-LN", "source": "google-play"},
+    {"model": "DCN88_72604_LN", "codename": "DCN88_72604_LN", "name": "X1 Prime", "source": "google-play"},
+    {"model": "X1-Prime-c", "codename": "DTC2140", "name": "X1-Prime-c", "source": "google-play"},
+    {"model": "X1-Prime-c", "codename": "DTC9565", "name": "X1-Prime-c", "source": "google-play"},
+    {"model": "X1-Prime-i", "codename": "DTP2162", "name": "X1-Prime-i", "source": "google-play"},
+    {"model": "X1-Prime-i", "codename": "DTP9718", "name": "X1-Prime-i", "source": "google-play"},
+    {"model": "X1-Prime-R2", "codename": "DTC2160", "name": "X1-Prime-R2", "source": "google-play"},
+    {"model": "X1Lite", "codename": "DMTS21LC", "name": "X1Lite", "source": "google-play"}
+  ]
+}

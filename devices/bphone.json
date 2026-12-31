@@ -1,0 +1,8 @@
+{
+  "brand": "Bphone",
+  "devices": [
+    {"model": "Bphone A40", "codename": "Bphone_A40", "name": "Bphone_A40", "source": "google-play"},
+    {"model": "Bphone A85 5G", "codename": "Bphone_A85_5G", "name": "Bphone_A85_5G", "source": "google-play"},
+    {"model": "Bphone A Series", "codename": "Bphone_A_Series", "name": "Bphone_A_Series", "source": "google-play"}
+  ]
+}

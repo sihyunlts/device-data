@@ -1,0 +1,6 @@
+{
+  "brand": "Ricoh",
+  "devices": [
+    {"model": "AXX10", "codename": "AXX10", "name": "AXX10", "source": "google-play"}
+  ]
+}

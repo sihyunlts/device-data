@@ -1,0 +1,10 @@
+{
+  "brand": "Hosan",
+  "devices": [
+    {"model": "A67U", "codename": "A67U", "name": "A67U", "source": "google-play"},
+    {"model": "A67V", "codename": "A67V", "name": "A67V", "source": "google-play"},
+    {"model": "L62", "codename": "L62", "name": "L62", "source": "google-play"},
+    {"model": "L67", "codename": "4G_Smart_Phone", "name": "L67", "source": "google-play"},
+    {"model": "L67W", "codename": "L67W", "name": "L67W", "source": "google-play"}
+  ]
+}

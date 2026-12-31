@@ -1,0 +1,6 @@
+{
+  "brand": "Geo (GeoTechVision)",
+  "devices": [
+    {"model": "GEO10X", "codename": "GEO10", "name": "GEO10", "source": "google-play"}
+  ]
+}

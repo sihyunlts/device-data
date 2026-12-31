@@ -1,0 +1,8 @@
+{
+  "brand": "Evolio",
+  "devices": [
+    {"model": "Evolio_M5Pro", "codename": "Evolio_M5Pro", "name": "M5Pro", "source": "google-play"},
+    {"model": "Evolio_M6", "codename": "Evolio_M6", "name": "M6", "source": "google-play"},
+    {"model": "Evolio_M8", "codename": "Evolio_M8", "name": "M8", "source": "google-play"}
+  ]
+}

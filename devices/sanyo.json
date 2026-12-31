@@ -1,0 +1,17 @@
+{
+  "brand": "Sanyo",
+  "devices": [
+    {"model": "CEM1", "codename": "CEM1", "name": "55CE6139M1", "source": "google-play"},
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "31TL04", "codename": "31TL04", "name": "Benesse", "source": "google-play"},
+    {"model": "40TL04", "codename": "40TL04", "name": "Benesse", "source": "google-play"},
+    {"model": "41EA04", "codename": "41EA04", "name": "Benesse", "source": "google-play"},
+    {"model": "CEA1", "codename": "CEA1", "name": "CEA1", "source": "google-play"},
+    {"model": "CEA3", "codename": "CEA3", "name": "CEA3", "source": "google-play"},
+    {"model": "CEH1", "codename": "CEH1", "name": "CEH1", "source": "google-play"},
+    {"model": "CER2", "codename": "CER2", "name": "CER2", "source": "google-play"},
+    {"model": "CER3", "codename": "CER3", "name": "CER3", "source": "google-play"},
+    {"model": "SanyoTV", "codename": "shibuya", "name": "SanyoTV", "source": "google-play"}
+  ]
+}

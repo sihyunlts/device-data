@@ -1,0 +1,12 @@
+{
+  "brand": "Lark",
+  "devices": [
+    {"model": "Cumulus_5_HD", "codename": "Cumulus_5_HD", "name": "Cumulus 5 HD", "source": "google-play"},
+    {"model": "Cumulus_5.5_HD", "codename": "Cumulus_55_HD", "name": "Cumulus 5.5 HD", "source": "google-play"},
+    {"model": "Cumulus_6_HD", "codename": "Cumulus_6_HD", "name": "Cumulus 6 HD", "source": "google-play"},
+    {"model": "Impress_Noda", "codename": "Impress_Noda", "name": "Impress_Noda", "source": "google-play"},
+    {"model": "PHABLET 7", "codename": "PHABLET7", "name": "PHABLET 7", "source": "google-play"},
+    {"model": "Ultimate X4 8s 3G", "codename": "UltimateX48s3G", "name": "Ultimate X4 8s 3G", "source": "google-play"},
+    {"model": "Ultimate X4 10.1 3G IPS", "codename": "UltimateX41013GIPS", "name": "Ultimate X4 10.1 3G IPS", "source": "google-play"}
+  ]
+}

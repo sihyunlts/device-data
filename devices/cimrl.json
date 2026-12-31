@@ -1,0 +1,6 @@
+{
+  "brand": "CIMRL",
+  "devices": [
+    {"model": "tab10", "codename": "tab10", "name": "tab10", "source": "google-play"}
+  ]
+}

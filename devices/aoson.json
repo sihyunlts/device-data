@@ -1,0 +1,8 @@
+{
+  "brand": "aoson",
+  "devices": [
+    {"model": "M815", "codename": "M815", "name": "aoson", "source": "google-play"},
+    {"model": "M753", "codename": "M753", "name": "M753", "source": "google-play"},
+    {"model": "R103", "codename": "R103", "name": "R103", "source": "google-play"}
+  ]
+}

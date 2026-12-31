@@ -1,0 +1,19 @@
+{
+  "brand": "MobiIoT",
+  "devices": [
+    {"model": "HotahOTG", "codename": "HotahOTG_N", "name": "Hotah", "source": "google-play"},
+    {"model": "HotahOTG", "codename": "HotahOTG_V", "name": "Hotah", "source": "google-play"},
+    {"model": "WM19", "codename": "WM19", "name": "MobiGo", "source": "google-play"},
+    {"model": "MobiGo2", "codename": "MobiGo2", "name": "Mobigo2", "source": "google-play"},
+    {"model": "MobiGo2L", "codename": "MobiGo2L", "name": "Mobigo2L", "source": "google-play"},
+    {"model": "MobiGo2P", "codename": "MobiGo2P", "name": "MobiGo 2+", "source": "google-play"},
+    {"model": "MobiGo2P", "codename": "MobiGo2PQV", "name": "MobiGo 2+", "source": "google-play"},
+    {"model": "MobiGo2PP", "codename": "MobiGo2PP", "name": "MobiGo 2+ Pro", "source": "google-play"},
+    {"model": "WM18PPv2", "codename": "WM18PPv2", "name": "MobiGo 2+ Pro", "source": "google-play"},
+    {"model": "WM58", "codename": "WM58", "name": "MobiIoT", "source": "google-play"},
+    {"model": "MobiPrint4_Plus", "codename": "MobiPrint4_Plus", "name": "MobiPrint4_Plus", "source": "google-play"},
+    {"model": "MP5", "codename": "MP5", "name": "MobiPrint 5", "source": "google-play"},
+    {"model": "NAT611", "codename": "NAT611", "name": "MobiScan", "source": "google-play"},
+    {"model": "WM58", "codename": "WM58", "name": "WM58", "source": "google-play"}
+  ]
+}

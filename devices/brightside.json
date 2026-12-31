@@ -1,0 +1,8 @@
+{
+  "brand": "Brightside",
+  "devices": [
+    {"model": "BS101", "codename": "BS101", "name": "BS101", "source": "google-play"},
+    {"model": "BS701", "codename": "BS701", "name": "BS701", "source": "google-play"},
+    {"model": "KS_T01", "codename": "KS_T01", "name": "KS_T01", "source": "google-play"}
+  ]
+}

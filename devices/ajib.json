@@ -1,0 +1,10 @@
+{
+  "brand": "ajib",
+  "devices": [
+    {"model": "ajib l1", "codename": "ajib_l1", "name": "ajib l1", "source": "google-play"},
+    {"model": "ajib X1", "codename": "ajib_X1", "name": "ajib X1", "source": "google-play"},
+    {"model": "ajib i10", "codename": "ajib_i10", "name": "ajib_i10", "source": "google-play"},
+    {"model": "i15", "codename": "i15", "name": "i15", "source": "google-play"},
+    {"model": "i25", "codename": "i25", "name": "i25", "source": "google-play"}
+  ]
+}

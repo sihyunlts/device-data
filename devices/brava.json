@@ -1,0 +1,8 @@
+{
+  "brand": "BRAVA",
+  "devices": [
+    {"model": "DU_400", "codename": "DU_400", "name": "DU 400", "source": "google-play"},
+    {"model": "DU-500", "codename": "DU-500", "name": "DU-500", "source": "google-play"},
+    {"model": "DU-600", "codename": "DU_600", "name": "DU-600", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "ANEXA",
+  "devices": [
+    {"model": "ANEXA Android TV", "codename": "osaka", "name": "EUROPE", "source": "google-play"},
+    {"model": "ANEXA Android TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "ANEXA Android TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "ANEXA Android TV", "codename": "redwood", "name": "Smart TV", "source": "google-play"}
+  ]
+}

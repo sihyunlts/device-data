@@ -1,0 +1,7 @@
+{
+  "brand": "Hamic",
+  "devices": [
+    {"model": "MIELS", "codename": "MIELS", "name": "MIELS", "source": "google-play"},
+    {"model": "POCKET", "codename": "POCKET", "name": "POCKET", "source": "google-play"}
+  ]
+}

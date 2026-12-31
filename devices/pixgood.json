@@ -1,0 +1,10 @@
+{
+  "brand": "PIXGOOD",
+  "devices": [
+    {"model": "M103-EEA", "codename": "M103-EEA", "name": "M103-EEA", "source": "google-play"},
+    {"model": "M323-EEA", "codename": "M323-EEA", "name": "M323-EEA", "source": "google-play"},
+    {"model": "M328-EEA", "codename": "M328-EEA", "name": "M328-EEA", "source": "google-play"},
+    {"model": "M618-EEA", "codename": "M618-EEA", "name": "M618-EEA", "source": "google-play"},
+    {"model": "M902-EEA", "codename": "M902-EEA", "name": "M902-EEA", "source": "google-play"}
+  ]
+}

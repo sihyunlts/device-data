@@ -1,0 +1,6 @@
+{
+  "brand": "FILY",
+  "devices": [
+    {"model": "FILY", "codename": "F8", "name": "F8", "source": "google-play"}
+  ]
+}

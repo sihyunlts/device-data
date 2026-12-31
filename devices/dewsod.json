@@ -1,0 +1,6 @@
+{
+  "brand": "DEWSOD",
+  "devices": [
+    {"model": "C9", "codename": "C9", "name": "C9", "source": "google-play"}
+  ]
+}

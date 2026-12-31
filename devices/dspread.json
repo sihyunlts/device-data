@@ -1,0 +1,7 @@
+{
+  "brand": "DSPREAD",
+  "devices": [
+    {"model": "F6", "codename": "F6", "name": "F6", "source": "google-play"},
+    {"model": "F6_US", "codename": "F6_US", "name": "F6_US", "source": "google-play"}
+  ]
+}

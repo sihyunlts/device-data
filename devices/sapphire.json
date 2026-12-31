@@ -1,0 +1,6 @@
+{
+  "brand": "Sapphire",
+  "devices": [
+    {"model": "Sapphire Phone", "codename": "Sapphire_Phone", "name": "Sapphire Phone", "source": "google-play"}
+  ]
+}

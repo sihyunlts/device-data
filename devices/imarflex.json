@@ -1,0 +1,10 @@
+{
+  "brand": "IMARFLEX",
+  "devices": [
+    {"model": "IMARFLEX 2K Android TV", "codename": "lasalle", "name": "IMARFLEX 2K Android TV", "source": "google-play"},
+    {"model": "imarflex 2K Google TV", "codename": "capitolhill", "name": "imarflex 2K Google TV", "source": "google-play"},
+    {"model": "IMARFLEX 4K Android TV", "codename": "kenton", "name": "IMARFLEX 4K Android TV", "source": "google-play"},
+    {"model": "imarflex 4K Google TV", "codename": "keoneae", "name": "imarflex 4K Google TV", "source": "google-play"},
+    {"model": "imarflex 4K Google TV-A", "codename": "keoneae", "name": "imarflex 4K Google TV-A", "source": "google-play"}
+  ]
+}

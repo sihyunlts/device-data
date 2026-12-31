@@ -1,0 +1,8 @@
+{
+  "brand": "3Rtablet",
+  "devices": [
+    {"model": "Rugged Tablet", "codename": "VT-7A_Pro", "name": "VT-7A Pro", "source": "google-play"},
+    {"model": "VT-7GA", "codename": "VT-7GA", "name": "VT-7GA", "source": "google-play"},
+    {"model": "VT-7GE", "codename": "VT-7GE", "name": "VT-7GE", "source": "google-play"}
+  ]
+}

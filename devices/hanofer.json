@@ -1,0 +1,7 @@
+{
+  "brand": "hanofer",
+  "devices": [
+    {"model": "Axiom 1", "codename": "Axiom_1", "name": "Axiom 1", "source": "google-play"},
+    {"model": "Axiom 2", "codename": "Axiom_2", "name": "Axiom 2", "source": "google-play"}
+  ]
+}

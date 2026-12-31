@@ -1,0 +1,9 @@
+{
+  "brand": "Goldtech",
+  "devices": [
+    {"model": "GT7-B16", "codename": "GT7-B16", "name": "GT7-B16", "source": "google-play"},
+    {"model": "GT10-B16", "codename": "GT10-B16", "name": "GT10-B16", "source": "google-play"},
+    {"model": "GT_Tab_3G", "codename": "GT_Tab_3G", "name": "GT_Tab_3G", "source": "google-play"},
+    {"model": "JTTAB035", "codename": "JTTAB035", "name": "JTTAB035", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "efioo",
+  "devices": [
+    {"model": "Tab N7a", "codename": "efiootabn7a", "name": "efiootabn7a", "source": "google-play"}
+  ]
+}

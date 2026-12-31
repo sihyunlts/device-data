@@ -1,0 +1,19 @@
+{
+  "brand": "VORCOM",
+  "devices": [
+    {"model": "AVALON", "codename": "AVALON", "name": "AVALON", "source": "google-play"},
+    {"model": "QuartzLITE", "codename": "QuartzLITE", "name": "QuartzLITE", "source": "google-play"},
+    {"model": "QuartzPRO", "codename": "QuartzPRO", "name": "QuartzPRO", "source": "google-play"},
+    {"model": "S7-classic", "codename": "S7-classic", "name": "S7-classic", "source": "google-play"},
+    {"model": "S7-classic", "codename": "S7-classic-10", "name": "S7-classic-10", "source": "google-play"},
+    {"model": "S7Pro", "codename": "S7Pro", "name": "S7Pro", "source": "google-play"},
+    {"model": "S8-CLASSIC", "codename": "S8-CLASSIC", "name": "S8-CLASSIC", "source": "google-play"},
+    {"model": "S8Pro", "codename": "S8Pro", "name": "S8Pro", "source": "google-play"},
+    {"model": "S12_classic", "codename": "S12_classic", "name": "S12_classic", "source": "google-play"},
+    {"model": "STAB7", "codename": "STAB7", "name": "STAB7", "source": "google-play"},
+    {"model": "SXPRO", "codename": "SXPRO", "name": "SXPRO", "source": "google-play"},
+    {"model": "SXPro-P40", "codename": "SXPro-P40", "name": "SXPro-P40", "source": "google-play"},
+    {"model": "SXPRO_classic", "codename": "SXPRO_classic", "name": "SXPRO_classic", "source": "google-play"},
+    {"model": "ULTRAPAD", "codename": "ULTRAPAD", "name": "ULTRAPAD", "source": "google-play"}
+  ]
+}

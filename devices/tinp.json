@@ -1,0 +1,7 @@
+{
+  "brand": "Tinp",
+  "devices": [
+    {"model": "HaTV", "codename": "DV8330-C", "name": "HaTV", "source": "google-play"},
+    {"model": "Play TV", "codename": "DV8219", "name": "Play TV", "source": "google-play"}
+  ]
+}

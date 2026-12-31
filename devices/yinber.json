@@ -1,0 +1,8 @@
+{
+  "brand": "YINBER",
+  "devices": [
+    {"model": "matepadpro", "codename": "matepadpro", "name": "matepadpro", "source": "google-play"},
+    {"model": "S11Ultra", "codename": "S11Ultra", "name": "S11Ultra", "source": "google-play"},
+    {"model": "S12PLUS", "codename": "S12PLUS", "name": "S12PLUS", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Moka",
+  "devices": [
+    {"model": "Moka_Prime", "codename": "POS_Device", "name": "POS_Device_Moka_Prime", "source": "google-play"}
+  ]
+}

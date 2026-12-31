@@ -1,0 +1,9 @@
+{
+  "brand": "DiMora Mobile",
+  "devices": [
+    {"model": "Adrenalin Pro", "codename": "Adrenalin_Pro", "name": "Adrenalin Pro", "source": "google-play"},
+    {"model": "DiMora_LUX", "codename": "DiMora_LUX", "name": "DiMora_LUX", "source": "google-play"},
+    {"model": "InnoV8", "codename": "InnoV8", "name": "InnoV8", "source": "google-play"},
+    {"model": "InnoV8_PRO", "codename": "InnoV8_PRO", "name": "InnoV8_PRO", "source": "google-play"}
+  ]
+}

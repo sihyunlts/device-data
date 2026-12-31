@@ -1,0 +1,6 @@
+{
+  "brand": "VICKUN",
+  "devices": [
+    {"model": "N101C", "codename": "N101C", "name": "N101C", "source": "google-play"}
+  ]
+}

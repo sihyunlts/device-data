@@ -1,0 +1,8 @@
+{
+  "brand": "RIRO",
+  "devices": [
+    {"model": "RG-TB711-V1", "codename": "RIRO_X100", "name": "RIRO_X100", "source": "google-play"},
+    {"model": "RIRO Pad", "codename": "RIRO_X100", "name": "RIRO_X100", "source": "google-play"},
+    {"model": "RIRO X100", "codename": "RIRO_X100", "name": "RIRO_X100", "source": "google-play"}
+  ]
+}

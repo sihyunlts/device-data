@@ -1,0 +1,17 @@
+{
+  "brand": "ODYS",
+  "devices": [
+    {"model": "FALCON_10_PLUS_3G", "codename": "FALCON_10_PLUS_3G", "name": "FALCON_10_PLUS_3G", "source": "google-play"},
+    {"model": "GOAL_10_PLUS_3G", "codename": "GOAL_10_PLUS_3G", "name": "GOAL_10_PLUS_3G", "source": "google-play"},
+    {"model": "JUNIOR_8_PRO", "codename": "JUNIOR_8_PRO", "name": "JUNIOR_8_PRO_EEA", "source": "google-play"},
+    {"model": "Maven_T10_pro", "codename": "Maven_T10_pro", "name": "Maven_T10_pro", "source": "google-play"},
+    {"model": "MAVEN_X10_HD_LTE", "codename": "MAVEN_X10_HD_LTE", "name": "MAVEN_X10_HD_LTE", "source": "google-play"},
+    {"model": "NoteTab_Pro", "codename": "NoteTab_Pro", "name": "NoteTab_Pro", "source": "google-play"},
+    {"model": "SPACE_ONE_10SE", "codename": "T1021", "name": "ODYS SPACE ONE 10SE", "source": "google-play"},
+    {"model": "SPACE_ONE10", "codename": "T1011S", "name": "ODYS_SPACE_ONE_10", "source": "google-play"},
+    {"model": "PACE10", "codename": "PACE10", "name": "PACE 10", "source": "google-play"},
+    {"model": "THANOS_10", "codename": "THANOS_10", "name": "THANOS_10", "source": "google-play"},
+    {"model": "Titan_10_LTE", "codename": "Titan_10_LTE", "name": "Titan_10_LTE", "source": "google-play"},
+    {"model": "XELIO_HD10", "codename": "XELIO_HD10", "name": "XELIO_HD10", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "brand": "Venus",
+  "devices": [
+    {"model": "V5", "codename": "V5", "name": "V5", "source": "google-play"},
+    {"model": "V5_Plus_", "codename": "V5_Plus_", "name": "V5_Plus_", "source": "google-play"},
+    {"model": "V5_Pro", "codename": "V5_Pro", "name": "V5_Pro", "source": "google-play"},
+    {"model": "V5_Plus", "codename": "V5_Plus", "name": "V5Plus", "source": "google-play"},
+    {"model": "V5_Plus_Lite", "codename": "V5_Plus_Lite", "name": "V5Plus Lite", "source": "google-play"},
+    {"model": "V6", "codename": "V6", "name": "V6", "source": "google-play"},
+    {"model": "V1401", "codename": "V1401", "name": "V1401", "source": "google-play"},
+    {"model": "Venus V6", "codename": "Samos", "name": "Venus V6", "source": "google-play"}
+  ]
+}

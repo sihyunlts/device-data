@@ -1,0 +1,11 @@
+{
+  "brand": "Megacable",
+  "devices": [
+    {"model": "B826C-A12", "codename": "B826C-A12_ZTE", "name": "Mexico", "source": "google-play"},
+    {"model": "Xview+", "codename": "B866V2_ZTE", "name": "Mexico", "source": "google-play"},
+    {"model": "OTT Xview AV1", "codename": "HP46A", "name": "OTT Xview AV1", "source": "google-play"},
+    {"model": "OTT Xview+ AV1", "codename": "B866V2F", "name": "OTT Xview+ AV1", "source": "google-play"},
+    {"model": "Xview+", "codename": "ucw4046meg", "name": "XView+", "source": "google-play"},
+    {"model": "XView+", "codename": "uiw4059meg", "name": "XView+", "source": "google-play"}
+  ]
+}

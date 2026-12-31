@@ -1,0 +1,7 @@
+{
+  "brand": "TIANYU",
+  "devices": [
+    {"model": "S40", "codename": "S40", "name": "S40", "source": "google-play"},
+    {"model": "S40", "codename": "S40", "name": "S40E", "source": "google-play"}
+  ]
+}

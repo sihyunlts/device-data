@@ -1,0 +1,8 @@
+{
+  "brand": "TIGO",
+  "devices": [
+    {"model": "ONEtv", "codename": "uiw4054mil", "name": "ONEtv", "source": "google-play"},
+    {"model": "ONEtv", "codename": "uiw4059mil", "name": "ONEtv", "source": "google-play"},
+    {"model": "ONEtv", "codename": "vip6102w", "name": "ONEtv", "source": "google-play"}
+  ]
+}

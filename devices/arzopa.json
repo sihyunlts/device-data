@@ -1,0 +1,12 @@
+{
+  "brand": "ARZOPA",
+  "devices": [
+    {"model": "ARZOPA P1", "codename": "ARZOPA_P1", "name": "P1", "source": "google-play"},
+    {"model": "P1", "codename": "P1", "name": "P1", "source": "google-play"},
+    {"model": "P1-EEA", "codename": "P1", "name": "P1-EEA", "source": "google-play"},
+    {"model": "ARZOPA P1 Pro", "codename": "P1-Pro", "name": "P1-Pro_EEA", "source": "google-play"},
+    {"model": "ARZOPA P1S", "codename": "P1-S", "name": "P1-S", "source": "google-play"},
+    {"model": "ARZOPA P1", "codename": "ARZOPA_P1", "name": "P1_EEA", "source": "google-play"},
+    {"model": "P1S", "codename": "P1S", "name": "P1S", "source": "google-play"}
+  ]
+}

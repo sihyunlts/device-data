@@ -1,0 +1,12 @@
+{
+  "brand": "Next",
+  "devices": [
+    {"model": "4K Google TV Stick", "codename": "YYT", "name": "4K TV Stick", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "NEXT", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "NEXT", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "NEXT", "source": "google-play"},
+    {"model": "NEXT SMART TV", "codename": "jagalchi", "name": "NEXT", "source": "google-play"},
+    {"model": "4K Google TV Box", "codename": "YDA", "name": "Start-4K", "source": "google-play"},
+    {"model": "UHD Google TV STB", "codename": "RMQ", "name": "STARTPRO", "source": "google-play"}
+  ]
+}

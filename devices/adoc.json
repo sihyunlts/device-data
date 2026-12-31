@@ -1,0 +1,12 @@
+{
+  "brand": "ADOC",
+  "devices": [
+    {"model": "ADOC D18", "codename": "ADOC_D18", "name": "ADOC  D18", "source": "google-play"},
+    {"model": "ADOCEX650", "codename": "rk3588_t", "name": "ADOC EX650", "source": "google-play"},
+    {"model": "ADOC TCAT10", "codename": "ADOC_TCAT10", "name": "ADOC TCAT10", "source": "google-play"},
+    {"model": "Adoc_T20", "codename": "Adoc_T20", "name": "Adoc_T20", "source": "google-play"},
+    {"model": "D30", "codename": "D30", "name": "D30", "source": "google-play"},
+    {"model": "D40", "codename": "D40", "name": "D40", "source": "google-play"},
+    {"model": "M3", "codename": "M3", "name": "M3", "source": "google-play"}
+  ]
+}

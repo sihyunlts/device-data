@@ -1,0 +1,9 @@
+{
+  "brand": "Dunns",
+  "devices": [
+    {"model": "Dunns Pulse Pro", "codename": "Dunns_Pulse_Pro", "name": "Dunns Pulse Pro", "source": "google-play"},
+    {"model": "Dunns Slinger", "codename": "DunnsSlinger", "name": "Dunns Slinger", "source": "google-play"},
+    {"model": "ETAB_M9041G", "codename": "ETAB_M9041G", "name": "ETAB_M9041G", "source": "google-play"},
+    {"model": "Smarty_II", "codename": "Smarty_II", "name": "Smarty II", "source": "google-play"}
+  ]
+}

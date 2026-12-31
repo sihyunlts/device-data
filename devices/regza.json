@@ -1,0 +1,8 @@
+{
+  "brand": "REGZA",
+  "devices": [
+    {"model": "32P1S", "codename": "Andesite", "name": "32P1S", "source": "google-play"},
+    {"model": "REGZA Projector", "codename": "hengshan", "name": "REGZA Projector", "source": "google-play"},
+    {"model": "4K Google TV Stick", "codename": "YYT", "name": "RSG-11B", "source": "google-play"}
+  ]
+}

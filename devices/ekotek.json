@@ -1,0 +1,6 @@
+{
+  "brand": "Ekotek",
+  "devices": [
+    {"model": "Sonata", "codename": "Sonata", "name": "Sonata", "source": "google-play"}
+  ]
+}

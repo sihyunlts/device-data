@@ -1,0 +1,6 @@
+{
+  "brand": "GMMZ",
+  "devices": [
+    {"model": "DongleTV1", "codename": "DongleTV1", "name": "DongleTV1", "source": "google-play"}
+  ]
+}

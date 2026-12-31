@@ -1,0 +1,17 @@
+{
+  "brand": "Cloud (TruConnect)",
+  "devices": [
+    {"model": "AEW7", "codename": "AEW7", "name": "AEW7", "source": "google-play"},
+    {"model": "AEW7A", "codename": "AEW7A", "name": "AEW7A", "source": "google-play"},
+    {"model": "Cirrus_C2", "codename": "Cirrus_C2", "name": "Cirrus_C2", "source": "google-play"},
+    {"model": "Cyclone_C4", "codename": "Cyclone_C4", "name": "Cyclone_C4", "source": "google-play"},
+    {"model": "OTTTAB3", "codename": "OTTTAB3", "name": "OTTTAB3", "source": "google-play"},
+    {"model": "Storm_C3", "codename": "Storm_C3", "name": "Storm C3", "source": "google-play"},
+    {"model": "Stratus_C5", "codename": "Stratus_C5", "name": "Stratus_C5", "source": "google-play"},
+    {"model": "Stratus_C5_Elite", "codename": "Stratus_C5_Elite", "name": "Stratus_C5_Elite", "source": "google-play"},
+    {"model": "Stratus_C7", "codename": "Stratus_C7", "name": "Stratus_C7", "source": "google-play"},
+    {"model": "Sunshine_T1", "codename": "Sunshine_T1", "name": "Sunshine_T1", "source": "google-play"},
+    {"model": "Sunshine_T1_Elite", "codename": "Sunshine_T1_Elite", "name": "Sunshine_T1_Elite", "source": "google-play"},
+    {"model": "Typhoon_C6", "codename": "Typhoon_C6", "name": "Typhoon_C6", "source": "google-play"}
+  ]
+}

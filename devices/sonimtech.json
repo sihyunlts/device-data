@@ -1,0 +1,23 @@
+{
+  "brand": "Sonimtech",
+  "devices": [
+    {"model": "Ex-Handy 09", "codename": "XP6700Z1", "name": "Ex-Handy 09", "source": "google-play"},
+    {"model": "RS60", "codename": "RS60", "name": "RS60", "source": "google-play"},
+    {"model": "RS80", "codename": "RS80", "name": "RS80", "source": "google-play"},
+    {"model": "Smart-Ex 01", "codename": "XP7700Z1", "name": "Smart-Ex 01", "source": "google-play"},
+    {"model": "Ex-Handy 209", "codename": "XP6700", "name": "XP6", "source": "google-play"},
+    {"model": "XP6700", "codename": "XP6700", "name": "XP6", "source": "google-play"},
+    {"model": "Smart-Ex 01", "codename": "XP7700Z1", "name": "XP7", "source": "google-play"},
+    {"model": "Smart-Ex 201", "codename": "XP7700", "name": "XP7", "source": "google-play"},
+    {"model": "XP7700", "codename": "XP7700", "name": "XP7", "source": "google-play"},
+    {"model": "XP8800", "codename": "XP8800", "name": "XP8", "source": "google-play"},
+    {"model": "XP9900", "codename": "XP9900", "name": "XP10", "source": "google-play"},
+    {"model": "X400", "codename": "X400", "name": "XP400", "source": "google-play"},
+    {"model": "Smart-Ex 01", "codename": "XP7700Z1", "name": "XP7700Z1", "source": "google-play"},
+    {"model": "XP7700", "codename": "XP7705", "name": "XP7705", "source": "google-play"},
+    {"model": "X800", "codename": "X801", "name": "XP Pro", "source": "google-play"},
+    {"model": "X800", "codename": "X800", "name": "XP Pro 5G", "source": "google-play"},
+    {"model": "X802", "codename": "X803", "name": "XP Pro E", "source": "google-play"},
+    {"model": "X802", "codename": "X802", "name": "XP Pro Thermal", "source": "google-play"}
+  ]
+}

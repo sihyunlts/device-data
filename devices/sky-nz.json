@@ -1,0 +1,7 @@
+{
+  "brand": "Sky NZ",
+  "devices": [
+    {"model": "Sky Box", "codename": "SkyNZ3151", "name": "Sky Box", "source": "google-play"},
+    {"model": "Sky Pod", "codename": "SEI700SKY", "name": "Sky Pod", "source": "google-play"}
+  ]
+}

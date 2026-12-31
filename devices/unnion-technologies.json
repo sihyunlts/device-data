@@ -1,0 +1,9 @@
+{
+  "brand": "Unnion Technologies",
+  "devices": [
+    {"model": "HH25", "codename": "HH25", "name": "HH25", "source": "google-play"},
+    {"model": "UN-CT101", "codename": "UN-CT101", "name": "UN-CT101", "source": "google-play"},
+    {"model": "SP10", "codename": "SP10", "name": "Unnion SP10", "source": "google-play"},
+    {"model": "UNSP7", "codename": "UNSP7", "name": "UNSP7", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "KAT(AF)",
+  "devices": [
+    {"model": "SM1", "codename": "SM1_Tablet", "name": "SM1_Tablet", "source": "google-play"}
+  ]
+}

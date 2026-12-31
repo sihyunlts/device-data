@@ -1,0 +1,6 @@
+{
+  "brand": "Adget",
+  "devices": [
+    {"model": "Adget Alternative", "codename": "Alternative", "name": "ADGT_AL02", "source": "google-play"}
+  ]
+}

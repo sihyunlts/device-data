@@ -1,0 +1,6 @@
+{
+  "brand": "SATIR",
+  "devices": [
+    {"model": "S1", "codename": "S1", "name": "S1_ROW", "source": "google-play"}
+  ]
+}

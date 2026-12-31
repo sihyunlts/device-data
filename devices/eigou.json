@@ -1,0 +1,6 @@
+{
+  "brand": "Eigou",
+  "devices": [
+    {"model": "M5501_B", "codename": "M5501_B", "name": "M5501_B", "source": "google-play"}
+  ]
+}

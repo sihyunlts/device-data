@@ -1,0 +1,6 @@
+{
+  "brand": "CrownHeights",
+  "devices": [
+    {"model": "CROWNTAB8", "codename": "CROWNTAB8", "name": "8inchDigitalTablet", "source": "google-play"}
+  ]
+}

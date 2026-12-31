@@ -1,0 +1,6 @@
+{
+  "brand": "VALERION",
+  "devices": [
+    {"model": "VisionMaster", "codename": "hengshan", "name": "VisionMaster", "source": "google-play"}
+  ]
+}

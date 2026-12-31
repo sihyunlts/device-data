@@ -1,0 +1,26 @@
+{
+  "brand": "Figi",
+  "devices": [
+    {"model": "Fone", "codename": "Fone", "name": "FIGI Fone", "source": "google-play"},
+    {"model": "Ftwo", "codename": "Ftwo", "name": "FIGI Ftwo", "source": "google-play"},
+    {"model": "Gone", "codename": "Gone", "name": "FIGI Gone", "source": "google-play"},
+    {"model": "Fj", "codename": "Fj", "name": "Fj", "source": "google-play"},
+    {"model": "FX", "codename": "FX", "name": "FX", "source": "google-play"},
+    {"model": "FXs", "codename": "FXs", "name": "FXs", "source": "google-play"},
+    {"model": "G4", "codename": "G4", "name": "G4", "source": "google-play"},
+    {"model": "G5", "codename": "G5", "name": "G5", "source": "google-play"},
+    {"model": "G6", "codename": "G6", "name": "G6", "source": "google-play"},
+    {"model": "Gtwo", "codename": "Gtwo", "name": "Gtwo", "source": "google-play"},
+    {"model": "Hola", "codename": "Hola", "name": "Hola", "source": "google-play"},
+    {"model": "Mone", "codename": "Mone", "name": "Mone", "source": "google-play"},
+    {"model": "Mtwo", "codename": "Mtwo", "name": "Mtwo", "source": "google-play"},
+    {"model": "Nopal", "codename": "Nopal", "name": "Nopal", "source": "google-play"},
+    {"model": "Note 1", "codename": "Note_1", "name": "Note 1", "source": "google-play"},
+    {"model": "Note_1_Lite", "codename": "Note_1_Lite", "name": "Note_1_Lite", "source": "google-play"},
+    {"model": "Note_1C", "codename": "Note_1C", "name": "Note_1C", "source": "google-play"},
+    {"model": "Note_3_Pro", "codename": "Note_3_Pro", "name": "Note_3_Pro", "source": "google-play"},
+    {"model": "Note_5", "codename": "Note_5", "name": "Note_5", "source": "google-play"},
+    {"model": "Note_7_Pro", "codename": "Note_7_Pro", "name": "Note_7_Pro", "source": "google-play"},
+    {"model": "Note_11_Pro", "codename": "Note_11_Pro", "name": "Note_11_Pro", "source": "google-play"}
+  ]
+}

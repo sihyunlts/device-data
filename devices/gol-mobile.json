@@ -1,0 +1,17 @@
+{
+  "brand": "Gol Mobile",
+  "devices": [
+    {"model": "F3Prime", "codename": "F3Prime", "name": "F3Prime", "source": "google-play"},
+    {"model": "F4", "codename": "F4", "name": "F4", "source": "google-play"},
+    {"model": "F9", "codename": "F9", "name": "F9", "source": "google-play"},
+    {"model": "F9_PLUS", "codename": "F9_PLUS", "name": "F9_PLUS", "source": "google-play"},
+    {"model": "F9prime", "codename": "F9prime", "name": "F9Prime", "source": "google-play"},
+    {"model": "F10", "codename": "F10", "name": "F10", "source": "google-play"},
+    {"model": "F10_PRIME", "codename": "F10_PRIME", "name": "F10_PRIME", "source": "google-play"},
+    {"model": "F11", "codename": "F11", "name": "F11", "source": "google-play"},
+    {"model": "Team73G", "codename": "Team73G", "name": "Team73G", "source": "google-play"},
+    {"model": "Team 7.0", "codename": "Team_7", "name": "Team_7", "source": "google-play"},
+    {"model": "TEAM_7_3G", "codename": "TEAM_7_3G", "name": "TEAM_7_3G", "source": "google-play"},
+    {"model": "Team_7_Plus", "codename": "Team_7_Plus", "name": "Team_7_Plus", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "Volvo",
+  "devices": [
+    {"model": "EX30", "codename": "habanero", "name": "EX30", "source": "google-play"},
+    {"model": "moose on uxc10", "codename": "moose_uxc10", "name": "Volvo", "source": "google-play"},
+    {"model": "Volvo", "codename": "ihu42", "name": "Volvo", "source": "google-play"},
+    {"model": "Volvo", "codename": "ihu_abl_car", "name": "Volvo", "source": "google-play"},
+    {"model": "Volvo", "codename": "moose", "name": "Volvo", "source": "google-play"},
+    {"model": "Volvo XC40", "codename": "ihu_emulator", "name": "Volvo XC40 Emulator", "source": "google-play"}
+  ]
+}

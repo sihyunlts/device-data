@@ -1,0 +1,6 @@
+{
+  "brand": "ER-Telecom",
+  "devices": [
+    {"model": "Movix Pro Voice", "codename": "SEI700ER", "name": "Movix Pro Voice", "source": "google-play"}
+  ]
+}

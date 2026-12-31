@@ -1,0 +1,7 @@
+{
+  "brand": "IVA Mobile",
+  "devices": [
+    {"model": "LAMCY L400", "codename": "LAMCY_L400", "name": "LAMCY L400", "source": "google-play"},
+    {"model": "Smart8", "codename": "Smart8", "name": "Smart8", "source": "google-play"}
+  ]
+}

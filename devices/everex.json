@@ -1,0 +1,7 @@
+{
+  "brand": "Everex",
+  "devices": [
+    {"model": "FINE 7B", "codename": "Fine_7B", "name": "Fine 7B", "source": "google-play"},
+    {"model": "Fine 7B", "codename": "Fine_7B", "name": "Fine 7B", "source": "google-play"}
+  ]
+}

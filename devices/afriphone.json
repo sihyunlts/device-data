@@ -1,0 +1,6 @@
+{
+  "brand": "afriphone",
+  "devices": [
+    {"model": "smart_S5", "codename": "smart_S5", "name": "smart_S5", "source": "google-play"}
+  ]
+}

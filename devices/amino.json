@@ -1,0 +1,8 @@
+{
+  "brand": "Amino",
+  "devices": [
+    {"model": "Amigo 7Y", "codename": "Amigo7Y", "name": "Amigo7Y", "source": "google-play"},
+    {"model": "Amigo 7Y EspialTV", "codename": "Amigo7Y", "name": "Amigo 7Y EspialTV", "source": "google-play"},
+    {"model": "DFN-Amigo7x", "codename": "Amigo7x3", "name": "DFN-Amigo7x", "source": "google-play"}
+  ]
+}

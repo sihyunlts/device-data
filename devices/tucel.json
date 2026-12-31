@@ -1,0 +1,7 @@
+{
+  "brand": "TuCEL",
+  "devices": [
+    {"model": "TC504B", "codename": "TC504B", "name": "TC504B", "source": "google-play"},
+    {"model": "TL554B", "codename": "TL554B", "name": "TL554B", "source": "google-play"}
+  ]
+}

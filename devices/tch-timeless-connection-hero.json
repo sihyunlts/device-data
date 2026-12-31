@@ -1,0 +1,9 @@
+{
+  "brand": "TCH(Timeless Connection Hero)",
+  "devices": [
+    {"model": "NEO", "codename": "NEO", "name": "NEO", "source": "google-play"},
+    {"model": "ONE", "codename": "ONE", "name": "ONE", "source": "google-play"},
+    {"model": "ONE Lite", "codename": "ONE_Lite", "name": "ONE Lite", "source": "google-play"},
+    {"model": "ONE PRO", "codename": "ONE_PRO", "name": "ONE PRO", "source": "google-play"}
+  ]
+}

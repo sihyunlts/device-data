@@ -1,0 +1,7 @@
+{
+  "brand": "Todos",
+  "devices": [
+    {"model": "Tab64", "codename": "Tab64", "name": "Tab64", "source": "google-play"},
+    {"model": "TABAI1", "codename": "TABAI1", "name": "TABAI1", "source": "google-play"}
+  ]
+}

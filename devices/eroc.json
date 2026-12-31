@@ -1,0 +1,6 @@
+{
+  "brand": "eroc",
+  "devices": [
+    {"model": "TV Stick", "codename": "BOS", "name": "F1", "source": "google-play"}
+  ]
+}

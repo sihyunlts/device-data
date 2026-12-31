@@ -1,0 +1,7 @@
+{
+  "brand": "Tobii DynaVox",
+  "devices": [
+    {"model": "T7", "codename": "T7", "name": "T7", "source": "google-play"},
+    {"model": "T10+", "codename": "T10plus", "name": "T10+", "source": "google-play"}
+  ]
+}

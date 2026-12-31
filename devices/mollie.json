@@ -1,0 +1,7 @@
+{
+  "brand": "MOLLIE",
+  "devices": [
+    {"model": "Mollie Tap", "codename": "Mollie_Tap", "name": "Mollie_Tap", "source": "google-play"},
+    {"model": "Mollie Tap EEA", "codename": "Mollie_Tap_EEA", "name": "Mollie_Tap_EEA", "source": "google-play"}
+  ]
+}

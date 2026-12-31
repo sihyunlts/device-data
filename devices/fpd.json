@@ -1,0 +1,32 @@
+{
+  "brand": "FPD",
+  "devices": [
+    {"model": "CP08-C1", "codename": "CP08-C1", "name": "CP08-C1", "source": "google-play"},
+    {"model": "CP08_C1", "codename": "CP08-C1", "name": "CP08-C1", "source": "google-play"},
+    {"model": "CP08-C2", "codename": "CP08-C2", "name": "CP08-C2", "source": "google-play"},
+    {"model": "CP08-J2", "codename": "CP08-C2", "name": "CP08-C2", "source": "google-play"},
+    {"model": "CP08-J2", "codename": "CP08-J2", "name": "CP08-J2", "source": "google-play"},
+    {"model": "CP08_J1", "codename": "CP08_J1", "name": "CP08_J1", "source": "google-play"},
+    {"model": "CP10-J1", "codename": "CP10", "name": "CP10-J1", "source": "google-play"},
+    {"model": "CP11_J1", "codename": "CP11_J1", "name": "CP11_J1", "source": "google-play"},
+    {"model": "CP12-J1", "codename": "CP12-C1", "name": "CP12-C1", "source": "google-play"},
+    {"model": "CP12-J1", "codename": "CP12-J1", "name": "CP12-J1", "source": "google-play"},
+    {"model": "EcoTV1 Plus", "codename": "elliniko", "name": "EcoTV1 Plus", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "FPD", "source": "google-play"},
+    {"model": "EcoTV3 J", "codename": "minami", "name": "FPD", "source": "google-play"},
+    {"model": "EcoTV A", "codename": "mountbaker", "name": "FPD", "source": "google-play"},
+    {"model": "EcoTV C", "codename": "mountbaker", "name": "FPD", "source": "google-play"},
+    {"model": "EcoTV D", "codename": "mountbaker", "name": "FPD", "source": "google-play"},
+    {"model": "EcoTV I", "codename": "mountbaker", "name": "FPD", "source": "google-play"},
+    {"model": "EcoTV Plus C", "codename": "lavender", "name": "FPD", "source": "google-play"},
+    {"model": "EcoTV Plus D", "codename": "lavender", "name": "FPD", "source": "google-play"},
+    {"model": "EcoTV Plus I", "codename": "lavender", "name": "FPD", "source": "google-play"},
+    {"model": "EcoTV Pre A", "codename": "khardi", "name": "FPD", "source": "google-play"},
+    {"model": "EcoTV Pre D", "codename": "khardi", "name": "FPD", "source": "google-play"},
+    {"model": "EcoTV Pre I", "codename": "khardi", "name": "FPD", "source": "google-play"},
+    {"model": "EcoTV Pro A", "codename": "hongkong", "name": "FPD", "source": "google-play"},
+    {"model": "EcoTV Pro D", "codename": "hongkong", "name": "FPD", "source": "google-play"},
+    {"model": "EcoTV Pro I", "codename": "hongkong", "name": "FPD", "source": "google-play"},
+    {"model": "Projector", "codename": "araku", "name": "FPD", "source": "google-play"}
+  ]
+}

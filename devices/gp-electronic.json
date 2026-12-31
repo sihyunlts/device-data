@@ -1,0 +1,10 @@
+{
+  "brand": "GP-electronic",
+  "devices": [
+    {"model": "YC-08P", "codename": "YC-08P", "name": "YC-08P", "source": "google-play"},
+    {"model": "YC-83P", "codename": "YC-83P", "name": "YC-83P", "source": "google-play"},
+    {"model": "YC-83T", "codename": "YC-83T", "name": "YC-83T", "source": "google-play"},
+    {"model": "YC-102D", "codename": "YC-102D", "name": "YC-102D", "source": "google-play"},
+    {"model": "YC-3135D", "codename": "YC-3135D", "name": "YC-3135D", "source": "google-play"}
+  ]
+}

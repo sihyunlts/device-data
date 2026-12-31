@@ -1,0 +1,13 @@
+{
+  "brand": "Westinghouse",
+  "devices": [
+    {"model": "2K Android TV", "codename": "ueno", "name": "Smart TV", "source": "google-play"},
+    {"model": "W7T3G19", "codename": "W7T3G19", "name": "W7T3G19", "source": "google-play"},
+    {"model": "W7TBL19", "codename": "W7TBL19", "name": "W7TBL19", "source": "google-play"},
+    {"model": "W7TPK19", "codename": "W7TPK19", "name": "W7TPK19", "source": "google-play"},
+    {"model": "W7TWF19", "codename": "W7TWF19", "name": "W7TWF19", "source": "google-play"},
+    {"model": "W10TWF19", "codename": "W10TWF19", "name": "W10TWF19", "source": "google-play"},
+    {"model": "WDTLQA102", "codename": "WDTLQA102", "name": "WDTLQA102", "source": "google-play"},
+    {"model": "WH10S9863232", "codename": "WH10S9863232", "name": "WH10S9863232", "source": "google-play"}
+  ]
+}

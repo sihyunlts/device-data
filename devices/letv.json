@@ -1,0 +1,17 @@
+{
+  "brand": "LeTV",
+  "devices": [
+    {"model": "x600", "codename": "Le1", "name": "Le1", "source": "google-play"},
+    {"model": "Le X520", "codename": "le_s2", "name": "Le 2", "source": "google-play"},
+    {"model": "Le X526", "codename": "le_s2_ww", "name": "Le 2", "source": "google-play"},
+    {"model": "Le X527", "codename": "le_s2_ww", "name": "Le 2", "source": "google-play"},
+    {"model": "Le Max", "codename": "max1_in", "name": "Le Max", "source": "google-play"},
+    {"model": "Le X507", "codename": "X3_HK", "name": "Le X507", "source": "google-play"},
+    {"model": "Le X509", "codename": "X3_HK", "name": "Le X507", "source": "google-play"},
+    {"model": "Le X509", "codename": "X3_HK", "name": "Le X509", "source": "google-play"},
+    {"model": "Max3-65", "codename": "L653AN_US", "name": "Max3-65", "source": "google-play"},
+    {"model": "X3-55 Pro", "codename": "L553AN_US", "name": "Super TV X3-55 Pro", "source": "google-play"},
+    {"model": "uMax85", "codename": "DemeterDV", "name": "uMax85", "source": "google-play"},
+    {"model": "X600", "codename": "x600", "name": "x600", "source": "google-play"}
+  ]
+}

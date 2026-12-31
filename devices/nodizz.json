@@ -1,0 +1,6 @@
+{
+  "brand": "Nodizz",
+  "devices": [
+    {"model": "Npad99", "codename": "Npad99", "name": "Npad99", "source": "google-play"}
+  ]
+}

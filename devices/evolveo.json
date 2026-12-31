@@ -1,0 +1,13 @@
+{
+  "brand": "Evolveo",
+  "devices": [
+    {"model": "EVOLVEO StrongPhone G2", "codename": "EVOLVEOG2", "name": "EVOLVEO StrongPhone G2", "source": "google-play"},
+    {"model": "EVOLVEO StrongPhone G4", "codename": "EVOLVEOG4", "name": "EVOLVEO StrongPhone G4", "source": "google-play"},
+    {"model": "EVOLVEO StrongPhone G6", "codename": "EVOLVEO_StrongPhone_G6", "name": "EVOLVEO StrongPhone G6", "source": "google-play"},
+    {"model": "EVOLVEO StrongPhone G7", "codename": "StrongPhone_G7", "name": "EVOLVEO StrongPhone G7", "source": "google-play"},
+    {"model": "EVOLVEO StrongPhone G8", "codename": "EVOLVEOG8", "name": "EVOLVEO StrongPhone G8", "source": "google-play"},
+    {"model": "EVOLVEO StrongPhone G9", "codename": "StrongPhone_G9", "name": "EVOLVEO StrongPhone G9", "source": "google-play"},
+    {"model": "EVOLVEO StrongPhone G5", "codename": "StrongPhoneG5", "name": "GM6 DS", "source": "google-play"},
+    {"model": "StrongPhoneQ9", "codename": "StrongPhoneQ9", "name": "StrongPhone Q9", "source": "google-play"}
+  ]
+}

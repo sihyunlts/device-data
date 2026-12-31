@@ -1,0 +1,19 @@
+{
+  "brand": "Cell_C",
+  "devices": [
+    {"model": "CELLC_Evolve", "codename": "CELLC_Evolve", "name": "Cell C Evolve", "source": "google-play"},
+    {"model": "CELLC_Nitro", "codename": "CELLC_Nitro", "name": "Cell C Nitro", "source": "google-play"},
+    {"model": "CELLC_Extreme", "codename": "CELLC_Extreme", "name": "CellC_Extreme", "source": "google-play"},
+    {"model": "Deluxe", "codename": "Cell_C", "name": "deluxe", "source": "google-play"},
+    {"model": "Eclipse", "codename": "Eclipse", "name": "Eclipse", "source": "google-play"},
+    {"model": "Cell_C_Fame", "codename": "Cell_C_Fame", "name": "FAME", "source": "google-play"},
+    {"model": "Fantasy", "codename": "Cell_C", "name": "Fantasy", "source": "google-play"},
+    {"model": "Jazz", "codename": "Jazz", "name": "JAZZ", "source": "google-play"},
+    {"model": "Jewel", "codename": "Jewel", "name": "Jewel", "source": "google-play"},
+    {"model": "Luna", "codename": "Luna", "name": "Luna", "source": "google-play"},
+    {"model": "Summit", "codename": "Cell_C", "name": "Summit", "source": "google-play"},
+    {"model": "Cell_C_Summit_Plus", "codename": "Summit_Plus", "name": "Summit Plus", "source": "google-play"},
+    {"model": "Titan", "codename": "Titan", "name": "Titan", "source": "google-play"},
+    {"model": "Wiz", "codename": "Wiz", "name": "WIZ", "source": "google-play"}
+  ]
+}

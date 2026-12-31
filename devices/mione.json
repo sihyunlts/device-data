@@ -1,0 +1,13 @@
+{
+  "brand": "Mione",
+  "devices": [
+    {"model": "A10", "codename": "MIONEI", "name": "A10", "source": "google-play"},
+    {"model": "F1", "codename": "mione_F1", "name": "F1", "source": "google-play"},
+    {"model": "M-701Plus", "codename": "M-701Plus", "name": "M-701Plus", "source": "google-play"},
+    {"model": "mione M1", "codename": "mione_M1", "name": "mione_M1", "source": "google-play"},
+    {"model": "Mione_Pro", "codename": "MIONEI", "name": "Mione_Pro", "source": "google-play"},
+    {"model": "Mione Pro Plus", "codename": "Mione_Pro_Plus", "name": "Mione_Pro_Plus", "source": "google-play"},
+    {"model": "Mione_PUBG_1", "codename": "Mione_PUBG_1", "name": "Mione_PUBG_1", "source": "google-play"},
+    {"model": "mione_S20", "codename": "mione_S20", "name": "mione_S20", "source": "google-play"}
+  ]
+}

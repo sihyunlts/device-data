@@ -1,0 +1,10 @@
+{
+  "brand": "Vava",
+  "devices": [
+    {"model": "V1", "codename": "V1", "name": "V1", "source": "google-play"},
+    {"model": "V1 Plus", "codename": "V1_Plus", "name": "V1 Plus", "source": "google-play"},
+    {"model": "V2", "codename": "V2", "name": "V2", "source": "google-play"},
+    {"model": "X2", "codename": "X2", "name": "X2", "source": "google-play"},
+    {"model": "XP3", "codename": "XP3", "name": "XP3", "source": "google-play"}
+  ]
+}

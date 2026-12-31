@@ -1,0 +1,6 @@
+{
+  "brand": "Axxa Mobile",
+  "devices": [
+    {"model": "GEM", "codename": "GEM", "name": "GEM", "source": "google-play"}
+  ]
+}

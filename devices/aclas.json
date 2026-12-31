@@ -1,0 +1,7 @@
+{
+  "brand": "Aclas",
+  "devices": [
+    {"model": "AO4", "codename": "AO4", "name": "AO4", "source": "google-play"},
+    {"model": "AOx_A_B_C", "codename": "AOx_A_B_C", "name": "AOx_A_B_C", "source": "google-play"}
+  ]
+}

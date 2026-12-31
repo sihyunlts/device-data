@@ -1,0 +1,9 @@
+{
+  "brand": "HAPPRUN",
+  "devices": [
+    {"model": "D9", "codename": "himalaya", "name": "D9", "source": "google-play"},
+    {"model": "J7Pro", "codename": "himalaya", "name": "J7Pro", "source": "google-play"},
+    {"model": "K7", "codename": "himalaya", "name": "K7", "source": "google-play"},
+    {"model": "Q7", "codename": "himalaya", "name": "Q7", "source": "google-play"}
+  ]
+}

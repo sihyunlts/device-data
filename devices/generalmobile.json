@@ -1,0 +1,6 @@
+{
+  "brand": "GeneralMobile",
+  "devices": [
+    {"model": "E-Tab10", "codename": "blue_eye", "name": "E-Tab10", "source": "google-play"}
+  ]
+}

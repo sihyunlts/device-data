@@ -1,0 +1,7 @@
+{
+  "brand": "Grandstream",
+  "devices": [
+    {"model": "WP856", "codename": "WP856", "name": "Grandstream WP856", "source": "google-play"},
+    {"model": "WP856", "codename": "WP856", "name": "WP856", "source": "google-play"}
+  ]
+}

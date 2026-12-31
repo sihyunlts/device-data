@@ -1,0 +1,21 @@
+{
+  "brand": "Cyrus",
+  "devices": [
+    {"model": "CM17", "codename": "CM17", "name": "CM17", "source": "google-play"},
+    {"model": "CM17XA", "codename": "CM17XA", "name": "CM17XA", "source": "google-play"},
+    {"model": "CM17XA_EEA", "codename": "CM17XA", "name": "CM17XA_EEA", "source": "google-play"},
+    {"model": "CM450XA", "codename": "CM450XA", "name": "CM450XA_EEA", "source": "google-play"},
+    {"model": "CS22", "codename": "CS22", "name": "CS22", "source": "google-play"},
+    {"model": "CS22XA", "codename": "CS22XA", "name": "CS22XA", "source": "google-play"},
+    {"model": "CS22XA_EEA", "codename": "CS22XA_EEA", "name": "CS22XA_EEA", "source": "google-play"},
+    {"model": "CS24", "codename": "CS24", "name": "CS24", "source": "google-play"},
+    {"model": "CS40", "codename": "CS40", "name": "CS40", "source": "google-play"},
+    {"model": "CS45XA", "codename": "CS45XA", "name": "CS45XA", "source": "google-play"},
+    {"model": "CS45XA", "codename": "CS45XA2", "name": "CS45XA", "source": "google-play"},
+    {"model": "CS45XA_EEA", "codename": "CS45XA2", "name": "CS45XA_EEA", "source": "google-play"},
+    {"model": "CS45XA_EEA", "codename": "CS45XA_EEA", "name": "CS45XA_EEA", "source": "google-play"},
+    {"model": "CS75XA", "codename": "CS75XA", "name": "CS75XA_EEA", "source": "google-play"},
+    {"model": "CS75XB", "codename": "CS75XB", "name": "CS75XB", "source": "google-play"},
+    {"model": "ORSY_Controller", "codename": "ORSY_Controller", "name": "ORSY_Controller", "source": "google-play"}
+  ]
+}

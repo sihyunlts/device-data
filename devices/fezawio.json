@@ -1,0 +1,20 @@
+{
+  "brand": "fezawio",
+  "devices": [
+    {"model": "F8_EEA", "codename": "F8_EEA", "name": "F8_EEA", "source": "google-play"},
+    {"model": "F10_EEA", "codename": "F10_EEA", "name": "F10_EEA", "source": "google-play"},
+    {"model": "F10_US", "codename": "F10_US", "name": "F10_US", "source": "google-play"},
+    {"model": "F11_C", "codename": "F11_C", "name": "F11_C", "source": "google-play"},
+    {"model": "F11_EEA", "codename": "F11_EEA", "name": "F11_EEA", "source": "google-play"},
+    {"model": "F11_U", "codename": "F11_U_US", "name": "F11_U_US", "source": "google-play"},
+    {"model": "F11_U_US", "codename": "F11_U_US", "name": "F11_U_US", "source": "google-play"},
+    {"model": "F11_US", "codename": "F11_US", "name": "F11_US", "source": "google-play"},
+    {"model": "F11_V_EEA", "codename": "F11_V_EEA", "name": "F11_V_EEA", "source": "google-play"},
+    {"model": "F11_V_US", "codename": "F11_V_US", "name": "F11_V_US", "source": "google-play"},
+    {"model": "F12_C", "codename": "F12_C", "name": "F12_C", "source": "google-play"},
+    {"model": "F12_E", "codename": "F12_E_EEA", "name": "F12_E_EEA", "source": "google-play"},
+    {"model": "F12_EEA", "codename": "F12_EEA", "name": "F12_EEA", "source": "google-play"},
+    {"model": "F12_U", "codename": "F12_U_US", "name": "F12_U_US", "source": "google-play"},
+    {"model": "F12_US", "codename": "F12_US", "name": "F12_US", "source": "google-play"}
+  ]
+}

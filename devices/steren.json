@@ -1,0 +1,8 @@
+{
+  "brand": "Steren",
+  "devices": [
+    {"model": "INTV 1000", "codename": "INTV", "name": "INTV 1000", "source": "google-play"},
+    {"model": "INTV_ASIST", "codename": "INTV_ASIST", "name": "INTV-ASIST", "source": "google-play"},
+    {"model": "Steren INTV_1000", "codename": "INTV_1000", "name": "Steren INTV_1000", "source": "google-play"}
+  ]
+}

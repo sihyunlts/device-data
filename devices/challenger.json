@@ -1,0 +1,20 @@
+{
+  "brand": "Challenger",
+  "devices": [
+    {"model": "Challenger 4K AI Smart TV", "codename": "gangbyeon", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "CHALLENGER AndroidTV", "codename": "barking", "name": "55BO67", "source": "google-play"},
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "jagalchi", "name": "CHALLENGER", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "CHALLENGER", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "challenger", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "lavender", "name": "CHALLENGER", "source": "google-play"},
+    {"model": "40DCOL", "codename": "stanford", "name": "challenger", "source": "google-play"},
+    {"model": "43FCOL", "codename": "zhongshan", "name": "challenger", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R3G", "codename": "R3_GTV", "name": "R3_GTV", "source": "google-play"},
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"},
+    {"model": "R4G", "codename": "R4_GTV", "name": "R4_GTV", "source": "google-play"},
+    {"model": "2K AI Smart TV", "codename": "osaki", "name": "Smart TV", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "DREAMTECH",
+  "devices": [
+    {"model": "DTECH10", "codename": "DTECH10", "name": "DTECH10", "source": "google-play"},
+    {"model": "KIDDOTAB8", "codename": "KIDDOTAB8", "name": "KIDDOTAB8", "source": "google-play"},
+    {"model": "KIDDOTAB10", "codename": "KIDDOTAB10", "name": "KIDDOTAB10", "source": "google-play"},
+    {"model": "STARPAD", "codename": "STARPAD", "name": "STARPAD", "source": "google-play"},
+    {"model": "STARPAD PLUS", "codename": "STARPAD_PLUS", "name": "STARPAD_PLUS", "source": "google-play"},
+    {"model": "VOLTA X", "codename": "VOLTA_X", "name": "VOLTA_X", "source": "google-play"}
+  ]
+}

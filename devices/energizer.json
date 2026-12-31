@@ -1,0 +1,30 @@
+{
+  "brand": "Energizer",
+  "devices": [
+    {"model": "EnergyE500", "codename": "EnergyE500", "name": "EnergyE500", "source": "google-play"},
+    {"model": "EnergyE500S_EU", "codename": "EnergyE500S_EU", "name": "EnergyE500S_EU", "source": "google-play"},
+    {"model": "EnergyE500S_US", "codename": "EnergyE500S_US", "name": "EnergyE500S_US", "source": "google-play"},
+    {"model": "H67G", "codename": "H67G", "name": "H67G", "source": "google-play"},
+    {"model": "HARDCASEH550S", "codename": "HARDCASEH550S", "name": "H550S", "source": "google-play"},
+    {"model": "H620SEU", "codename": "H620SEU", "name": "Hardcase H620S", "source": "google-play"},
+    {"model": "H621SEU", "codename": "H621SEU", "name": "Hardcase H621S", "source": "google-play"},
+    {"model": "HARDCASEH500S", "codename": "HARDCASEH500S", "name": "HARDCASEH500S", "source": "google-play"},
+    {"model": "PowerMaxP490", "codename": "PowerMaxP490", "name": "PowerMaxP490", "source": "google-play"},
+    {"model": "PowerMaxP490S_AP", "codename": "PowerMaxP490S_AP", "name": "PowerMaxP490S_AP", "source": "google-play"},
+    {"model": "PowerMaxP490S_AS", "codename": "PowerMaxP490S_AS", "name": "PowerMaxP490S_AS", "source": "google-play"},
+    {"model": "PowerMaxP490S_EU", "codename": "PowerMaxP490S_EU", "name": "PowerMaxP490S_EU", "source": "google-play"},
+    {"model": "P550S", "codename": "PowerMaxP550S", "name": "PowerMaxP550S", "source": "google-play"},
+    {"model": "PowerMaxP600S", "codename": "PowerMaxP600S", "name": "PowerMaxP600S", "source": "google-play"},
+    {"model": "S550", "codename": "S550", "name": "S550", "source": "google-play"},
+    {"model": "U6G", "codename": "U6GEU64", "name": "U6GEU64", "source": "google-play"},
+    {"model": "U6G", "codename": "U6GEU256", "name": "U6GEU256", "source": "google-play"},
+    {"model": "U6G", "codename": "U6GNEU64", "name": "U6GNEU64", "source": "google-play"},
+    {"model": "U505S", "codename": "U505S", "name": "U505S", "source": "google-play"},
+    {"model": "U506S", "codename": "U506S", "name": "U506S", "source": "google-play"},
+    {"model": "U608S", "codename": "U608S", "name": "U608S", "source": "google-play"},
+    {"model": "U652S", "codename": "U652S", "name": "U652S", "source": "google-play"},
+    {"model": "U652S+", "codename": "U652S_PLUS", "name": "U652S+", "source": "google-play"},
+    {"model": "U683S", "codename": "U683S", "name": "U683S", "source": "google-play"},
+    {"model": "Ultimate U710S", "codename": "Ultimate_U710S", "name": "Ultimate U710S", "source": "google-play"}
+  ]
+}

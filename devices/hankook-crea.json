@@ -1,0 +1,6 @@
+{
+  "brand": "HANKOOK-CREA",
+  "devices": [
+    {"model": "HKCREA_Series", "codename": "oversea_v", "name": "HANKOOK_CREA_IFPD", "source": "google-play"}
+  ]
+}

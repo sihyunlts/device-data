@@ -1,0 +1,6 @@
+{
+  "brand": "TENCH",
+  "devices": [
+    {"model": "ADVAN TAB A10", "codename": "TAB_A10", "name": "TAB_A10", "source": "google-play"}
+  ]
+}

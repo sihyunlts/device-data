@@ -1,0 +1,14 @@
+{
+  "brand": "EL (Africa)",
+  "devices": [
+    {"model": "D58", "codename": "D58", "name": "D58", "source": "google-play"},
+    {"model": "D60 Pro", "codename": "D60_Pro", "name": "D60_Pro", "source": "google-play"},
+    {"model": "D68", "codename": "D68", "name": "D68", "source": "google-play"},
+    {"model": "W45S", "codename": "W45S", "name": "W45S", "source": "google-play"},
+    {"model": "W60", "codename": "W60", "name": "W60", "source": "google-play"},
+    {"model": "X60 Pro", "codename": "X60_PRO", "name": "X60 Pro", "source": "google-play"},
+    {"model": "X70", "codename": "X70", "name": "X70", "source": "google-play"},
+    {"model": "X80", "codename": "X80", "name": "X80", "source": "google-play"},
+    {"model": "X90", "codename": "X90a", "name": "X90", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "MarkaTab",
+  "devices": [
+    {"model": "Markatab-1", "codename": "Markatab-1", "name": "Markatab-1", "source": "google-play"},
+    {"model": "Speadtrum", "codename": "Speadtrum", "name": "Speadtrum", "source": "google-play"}
+  ]
+}

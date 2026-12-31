@@ -1,0 +1,21 @@
+{
+  "brand": "Bluboo",
+  "devices": [
+    {"model": "D1", "codename": "BLUBOO_D1", "name": "D1", "source": "google-play"},
+    {"model": "D1_Pro", "codename": "D1_Pro", "name": "D1_Pro", "source": "google-play"},
+    {"model": "D2_Pro", "codename": "D2_Pro", "name": "D2 Pro", "source": "google-play"},
+    {"model": "D5", "codename": "D5", "name": "D5", "source": "google-play"},
+    {"model": "D5 Pro", "codename": "D5_Pro", "name": "D5 Pro", "source": "google-play"},
+    {"model": "D6", "codename": "D6", "name": "D6", "source": "google-play"},
+    {"model": "D6 Lite", "codename": "D6Lite", "name": "D6 Lite", "source": "google-play"},
+    {"model": "D6 Pro", "codename": "D6Pro", "name": "D6 Pro", "source": "google-play"},
+    {"model": "D6 SE", "codename": "D6_SE", "name": "D6 SE", "source": "google-play"},
+    {"model": "R2 Pro", "codename": "BLUBOO_R2_Pro", "name": "R2 Pro", "source": "google-play"},
+    {"model": "S1a", "codename": "S1a", "name": "S1a", "source": "google-play"},
+    {"model": "S2", "codename": "S2", "name": "S2", "source": "google-play"},
+    {"model": "S3", "codename": "S3", "name": "S3", "source": "google-play"},
+    {"model": "S8_plus_a", "codename": "S8_plus_a", "name": "S8 Plus a", "source": "google-play"},
+    {"model": "S8a", "codename": "BLUBOO_S8a", "name": "S8a", "source": "google-play"},
+    {"model": "X Pro", "codename": "X_Pro", "name": "X Pro", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Lucentel",
+  "devices": [
+    {"model": "Siren_1", "codename": "Siren_1", "name": "Siren_1", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "New Balance",
+  "devices": [
+    {"model": "NB RunIQ", "codename": "shasta", "name": "Run IQ", "source": "google-play"}
+  ]
+}

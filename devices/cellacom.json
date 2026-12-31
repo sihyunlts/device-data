@@ -1,0 +1,9 @@
+{
+  "brand": "Cellacom",
+  "devices": [
+    {"model": "Cellacom_S62", "codename": "Cellacom_S62", "name": "Cellacom_S62", "source": "google-play"},
+    {"model": "M432", "codename": "M432", "name": "M432", "source": "google-play"},
+    {"model": "M531", "codename": "M531", "name": "M531", "source": "google-play"},
+    {"model": "S51_lite", "codename": "S51_lite", "name": "S51_lite", "source": "google-play"}
+  ]
+}

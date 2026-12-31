@@ -1,0 +1,6 @@
+{
+  "brand": "TAPC",
+  "devices": [
+    {"model": "TM1062", "codename": "TM1062", "name": "TM1062", "source": "google-play"}
+  ]
+}

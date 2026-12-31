@@ -1,0 +1,6 @@
+{
+  "brand": "Senifone",
+  "devices": [
+    {"model": "S2", "codename": "S2", "name": "S2", "source": "google-play"}
+  ]
+}

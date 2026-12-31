@@ -1,0 +1,9 @@
+{
+  "brand": "Victurio",
+  "devices": [
+    {"model": "VI86", "codename": "VI86", "name": "VI86", "source": "google-play"},
+    {"model": "VI87", "codename": "VI87", "name": "VI87", "source": "google-play"},
+    {"model": "VI106", "codename": "VI106", "name": "VI106", "source": "google-play"},
+    {"model": "VI108", "codename": "VI108", "name": "VI108", "source": "google-play"}
+  ]
+}

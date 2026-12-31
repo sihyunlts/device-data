@@ -1,0 +1,6 @@
+{
+  "brand": "GUIDE_SAMJUNG",
+  "devices": [
+    {"model": "GSJ", "codename": "rk3588_i", "name": "GSJ", "source": "google-play"}
+  ]
+}

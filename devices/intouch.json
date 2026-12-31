@@ -1,0 +1,6 @@
+{
+  "brand": "INTOUCH",
+  "devices": [
+    {"model": "int999G", "codename": "int999G", "name": "Smartboard", "source": "google-play"}
+  ]
+}

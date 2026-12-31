@@ -1,0 +1,8 @@
+{
+  "brand": "SLIDER",
+  "devices": [
+    {"model": "S800", "codename": "S800", "name": "S800", "source": "google-play"},
+    {"model": "S1000", "codename": "S1000", "name": "S1000", "source": "google-play"},
+    {"model": "TAB PRO 14", "codename": "S1000", "name": "S1000", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "Wiseasy",
+  "devices": [
+    {"model": "Nano6", "codename": "Nano6", "name": "Nano 6", "source": "google-play"},
+    {"model": "P5", "codename": "P5", "name": "P5_EEA", "source": "google-play"},
+    {"model": "T2", "codename": "T2", "name": "T2", "source": "google-play"},
+    {"model": "Nano6", "codename": "Nano6", "name": "WISEASY N6", "source": "google-play"},
+    {"model": "P5", "codename": "P5", "name": "Wiseasy P5", "source": "google-play"},
+    {"model": "WISENET5", "codename": "WISENET5", "name": "WISENET5", "source": "google-play"}
+  ]
+}

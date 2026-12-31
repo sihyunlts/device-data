@@ -1,0 +1,6 @@
+{
+  "brand": "Unionbell",
+  "devices": [
+    {"model": "U30", "codename": "U30", "name": "U30", "source": "google-play"}
+  ]
+}

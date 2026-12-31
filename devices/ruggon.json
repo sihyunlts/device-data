@@ -1,0 +1,10 @@
+{
+  "brand": "RuggON",
+  "devices": [
+    {"model": "MT7030", "codename": "MT7030", "name": "MT7030", "source": "google-play"},
+    {"model": "PA501", "codename": "PA501BG", "name": "PA501", "source": "google-play"},
+    {"model": "PA501", "codename": "PA501BW", "name": "PA501", "source": "google-play"},
+    {"model": "PA501BGR", "codename": "PA501BGR", "name": "PA501BGR", "source": "google-play"},
+    {"model": "PA501BWR", "codename": "PA501BWR", "name": "PA501BWR", "source": "google-play"}
+  ]
+}

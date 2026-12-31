@@ -1,0 +1,16 @@
+{
+  "brand": "Hafury",
+  "devices": [
+    {"model": "A7", "codename": "A7", "name": "A7", "source": "google-play"},
+    {"model": "G20", "codename": "G20", "name": "G20", "source": "google-play"},
+    {"model": "GT20", "codename": "GT20", "name": "GT20", "source": "google-play"},
+    {"model": "HAFURY MIX", "codename": "HAFURY_MIX", "name": "HAFURY MIX", "source": "google-play"},
+    {"model": "HAFURY UMAX", "codename": "HAFURY_UMAX", "name": "HAFURY UMAX", "source": "google-play"},
+    {"model": "K30", "codename": "K30", "name": "K30", "source": "google-play"},
+    {"model": "K30 PRO", "codename": "K30_PRO", "name": "K30 PRO", "source": "google-play"},
+    {"model": "M20", "codename": "M20", "name": "M20", "source": "google-play"},
+    {"model": "MEET", "codename": "MEET", "name": "MEET", "source": "google-play"},
+    {"model": "NOTE 10", "codename": "NOTE_10", "name": "NOTE 10", "source": "google-play"},
+    {"model": "V1", "codename": "V1", "name": "V1", "source": "google-play"}
+  ]
+}

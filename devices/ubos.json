@@ -1,0 +1,6 @@
+{
+  "brand": "UBOS",
+  "devices": [
+    {"model": "UTAB", "codename": "UTAB", "name": "UTAB", "source": "google-play"}
+  ]
+}

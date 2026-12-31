@@ -1,0 +1,7 @@
+{
+  "brand": "KURAEMON",
+  "devices": [
+    {"model": "KCG02", "codename": "KURAEMON_KCG02", "name": "KCG02", "source": "google-play"},
+    {"model": "KMG05", "codename": "KURAEMON_Pad_Mini_Tough", "name": "KURAEMON_Pad", "source": "google-play"}
+  ]
+}

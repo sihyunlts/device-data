@@ -1,0 +1,20 @@
+{
+  "brand": "Insignia",
+  "devices": [
+    {"model": "NS-15AT08", "codename": "ns_15at08", "name": "Flex 8\"", "source": "google-play"},
+    {"model": "NS-15T8LTE", "codename": "ns_15t8lte", "name": "FLEX 8’’ LTE Android Tablet", "source": "google-play"},
+    {"model": "NS-14T004", "codename": "ns_14t004", "name": "Flex 10.1", "source": "google-play"},
+    {"model": "NS-P16AT785HD", "codename": "MID7802RA", "name": "MID7802RA", "source": "google-play"},
+    {"model": "NS-14T002", "codename": "ns_14t002", "name": "NS-14T002", "source": "google-play"},
+    {"model": "NS-15AT07", "codename": "NS-15AT07", "name": "NS-15AT07", "source": "google-play"},
+    {"model": "NS-15AT10", "codename": "TA120", "name": "NS-15AT10", "source": "google-play"},
+    {"model": "NS-P08A7100", "codename": "NS-P08A7100", "name": "NS-P08A7100", "source": "google-play"},
+    {"model": "NS-P10A6100", "codename": "NS-P10A6100", "name": "NS-P10A6100", "source": "google-play"},
+    {"model": "NS-P10A7100", "codename": "NS-P10A7100", "name": "NS-P10A7100", "source": "google-play"},
+    {"model": "NS-P10A8100", "codename": "mid1023_ma", "name": "NS-P10A8100", "source": "google-play"},
+    {"model": "NS-P10A8100K", "codename": "mid1028_ma", "name": "NS-P10A8100K", "source": "google-play"},
+    {"model": "NS-P11A8100", "codename": "NS-P11A8100", "name": "NS-P11A8100", "source": "google-play"},
+    {"model": "NS-P16AT08", "codename": "mid8005", "name": "NS-P16AT08", "source": "google-play"},
+    {"model": "NS-P16AT10", "codename": "NS-P16AT10", "name": "NS-P16AT10", "source": "google-play"}
+  ]
+}

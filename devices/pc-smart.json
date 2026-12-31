@@ -1,0 +1,11 @@
+{
+  "brand": "PC Smart",
+  "devices": [
+    {"model": "PCSGOB10LTE-V2", "codename": "PCSGOB10LTE-V2", "name": "PCSGOB10LTE-V2", "source": "google-play"},
+    {"model": "PCSGOB10MVA-A", "codename": "PCSGOB10MVA-A", "name": "PCSGOB10MVA-A", "source": "google-play"},
+    {"model": "PCSGOB10SF-A", "codename": "PCSGOB10SF-A", "name": "PCSGOB10SF-A", "source": "google-play"},
+    {"model": "PCSGOB10MVA_A", "codename": "PCSGOB10MVA_A", "name": "PCSMART", "source": "google-play"},
+    {"model": "PC_Smart_PTSGOB8", "codename": "PTSGOB8", "name": "PTSGOB8", "source": "google-play"},
+    {"model": "QUICKTAB PLUS", "codename": "PHABLET", "name": "QUICKTAB PLUS", "source": "google-play"}
+  ]
+}

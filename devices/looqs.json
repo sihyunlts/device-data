@@ -1,0 +1,8 @@
+{
+  "brand": "LOOQS",
+  "devices": [
+    {"model": "F102-EEA", "codename": "F102-EEA", "name": "F102-EEA", "source": "google-play"},
+    {"model": "F102-T610P-EEA", "codename": "F102-T610P-EEA", "name": "F102-T610P-EEA", "source": "google-play"},
+    {"model": "L108MR", "codename": "L108MR", "name": "L108MR", "source": "google-play"}
+  ]
+}

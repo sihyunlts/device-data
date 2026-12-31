@@ -1,0 +1,7 @@
+{
+  "brand": "Lumitel",
+  "devices": [
+    {"model": "L9502", "codename": "L9502", "name": "L9502", "source": "google-play"},
+    {"model": "L9503", "codename": "L9503", "name": "L9503", "source": "google-play"}
+  ]
+}

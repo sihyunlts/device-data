@@ -1,0 +1,6 @@
+{
+  "brand": "Westgate",
+  "devices": [
+    {"model": "T801", "codename": "Westgate-T801", "name": "Westgate_T801", "source": "google-play"}
+  ]
+}

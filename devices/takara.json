@@ -1,0 +1,9 @@
+{
+  "brand": "Takara",
+  "devices": [
+    {"model": "MID169", "codename": "MID169", "name": "MID169", "source": "google-play"},
+    {"model": "MID210", "codename": "MID210", "name": "MID210", "source": "google-play"},
+    {"model": "MID225", "codename": "MID225", "name": "MID225", "source": "google-play"},
+    {"model": "MID107", "codename": "MID107", "name": "MID 107", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "LEGEND",
+  "devices": [
+    {"model": "ACE_I", "codename": "ACE_I", "name": "ACE_I", "source": "google-play"},
+    {"model": "IPF10", "codename": "IPF10", "name": "IPF10", "source": "google-play"},
+    {"model": "J10PRO", "codename": "J10PRO", "name": "J10PRO", "source": "google-play"},
+    {"model": "NEBULAE", "codename": "NEBULAE", "name": "NEBULAE", "source": "google-play"},
+    {"model": "X701", "codename": "LEGEND_X701", "name": "X701", "source": "google-play"}
+  ]
+}

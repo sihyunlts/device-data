@@ -1,0 +1,8 @@
+{
+  "brand": "Timmy",
+  "devices": [
+    {"model": "M40_plus", "codename": "M40_plus", "name": "M40_plus", "source": "google-play"},
+    {"model": "M40_pro", "codename": "M40_pro", "name": "M40_pro", "source": "google-play"},
+    {"model": "M68_Plus", "codename": "M68_Plus", "name": "M68_Plus", "source": "google-play"}
+  ]
+}

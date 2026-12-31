@@ -1,0 +1,7 @@
+{
+  "brand": "TD Tech",
+  "devices": [
+    {"model": "V800", "codename": "V800", "name": "TD Tech V800", "source": "google-play"},
+    {"model": "V900", "codename": "V900", "name": "TD Tech V900", "source": "google-play"}
+  ]
+}

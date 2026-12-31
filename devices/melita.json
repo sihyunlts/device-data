@@ -1,0 +1,7 @@
+{
+  "brand": "Melita",
+  "devices": [
+    {"model": "Melita-4K-IP-TV", "codename": "DV9651-KMM", "name": "Melita-4K-IP-TV", "source": "google-play"},
+    {"model": "DV8955C-C", "codename": "DV8955C-C-KMM", "name": "Melita-4K-TV", "source": "google-play"}
+  ]
+}

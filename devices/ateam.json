@@ -1,0 +1,7 @@
+{
+  "brand": "ATEAM",
+  "devices": [
+    {"model": "A801", "codename": "A801", "name": "A801", "source": "google-play"},
+    {"model": "A1010", "codename": "A1010", "name": "A1010", "source": "google-play"}
+  ]
+}

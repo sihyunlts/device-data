@@ -1,0 +1,7 @@
+{
+  "brand": "Essential Products",
+  "devices": [
+    {"model": "Essential", "codename": "Essential", "name": "Essential", "source": "google-play"},
+    {"model": "PH-1", "codename": "mata", "name": "PH-1", "source": "google-play"}
+  ]
+}

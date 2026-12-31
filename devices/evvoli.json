@@ -1,0 +1,12 @@
+{
+  "brand": "Evvoli",
+  "devices": [
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"},
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "evvoli Google TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "R6G", "codename": "vileparle", "name": "vileparle", "source": "google-play"}
+  ]
+}

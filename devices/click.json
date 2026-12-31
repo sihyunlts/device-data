@@ -1,0 +1,8 @@
+{
+  "brand": "Click",
+  "devices": [
+    {"model": "M9021G", "codename": "M9021G", "name": "M9021G", "source": "google-play"},
+    {"model": "S7043G", "codename": "S7043G", "name": "S7043G", "source": "google-play"},
+    {"model": "I7043G", "codename": "I7043G", "name": "Tab 7\"", "source": "google-play"}
+  ]
+}

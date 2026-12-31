@@ -1,0 +1,8 @@
+{
+  "brand": "TPLAY",
+  "devices": [
+    {"model": "Telecentro 4K", "codename": "SEI800TCT", "name": "Telecentro 4K", "source": "google-play"},
+    {"model": "Telecentro 4K S2", "codename": "SEID00TCT", "name": "Telecentro 4K", "source": "google-play"},
+    {"model": "Telecentro 4K Z1", "codename": "B866V6NT_Telecentro", "name": "Telecentro 4K Z1", "source": "google-play"}
+  ]
+}

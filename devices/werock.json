@@ -1,0 +1,9 @@
+{
+  "brand": "WEROCK",
+  "devices": [
+    {"model": "A260", "codename": "RockscanA260", "name": "RockscanA260", "source": "google-play"},
+    {"model": "A265", "codename": "RockscanA265", "name": "RockscanA265", "source": "google-play"},
+    {"model": "Rocktab S508", "codename": "S508", "name": "WEROCK Rocktab S508", "source": "google-play"},
+    {"model": "Rocktab S510", "codename": "S510", "name": "WEROCK Rocktab S510", "source": "google-play"}
+  ]
+}

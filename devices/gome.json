@@ -1,0 +1,8 @@
+{
+  "brand": "Gome",
+  "devices": [
+    {"model": "GOME_2018X07A", "codename": "GOME_C7", "name": "GOME C7", "source": "google-play"},
+    {"model": "GOME_C7_Note", "codename": "GOME_C7_Note_Mini", "name": "GOME C7 Note mini", "source": "google-play"},
+    {"model": "GOME_C7_Note", "codename": "GOME_C7_Note", "name": "GOME_C7_Note", "source": "google-play"}
+  ]
+}

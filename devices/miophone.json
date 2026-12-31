@@ -1,0 +1,7 @@
+{
+  "brand": "Miophone",
+  "devices": [
+    {"model": "Mio Phone 2016", "codename": "MioPhone2016", "name": "Mio Phone", "source": "google-play"},
+    {"model": "MioPhone2017", "codename": "MioPhone2017", "name": "Mio Phone", "source": "google-play"}
+  ]
+}

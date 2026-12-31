@@ -1,0 +1,7 @@
+{
+  "brand": "Cellcom TV",
+  "devices": [
+    {"model": "SEI-S905X2", "codename": "tai", "name": "SEI-S905X2", "source": "google-play"},
+    {"model": "SEI-S905X4", "codename": "SEI800CC", "name": "SEI-S905X4", "source": "google-play"}
+  ]
+}

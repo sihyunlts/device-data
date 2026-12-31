@@ -1,0 +1,8 @@
+{
+  "brand": "Barel",
+  "devices": [
+    {"model": "Cavion Base 7.2 Quad", "codename": "Base_7_2_Quad", "name": "Base_7_2_Quad", "source": "google-play"},
+    {"model": "Cavion_Solid_4_5", "codename": "Cavion_Solid_4_5", "name": "Cavion Solid 4.5", "source": "google-play"},
+    {"model": "WP1-N", "codename": "WP1-N", "name": "WP-N1", "source": "google-play"}
+  ]
+}

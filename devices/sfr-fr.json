@@ -1,0 +1,10 @@
+{
+  "brand": "SFR.fr",
+  "devices": [
+    {"model": "Connect TV de SFR", "codename": "DV8555-SFR", "name": "Connect TV de SFR", "source": "google-play"},
+    {"model": "Connect TV de SFR", "codename": "DV8945-KFS", "name": "Connect TV de SFR", "source": "google-play"},
+    {"model": "Connect TV de SFR", "codename": "DIW377_ALT_FR", "name": "Connect V3", "source": "google-play"},
+    {"model": "DV8219_SFR", "codename": "DV8219", "name": "DV8219_SFR", "source": "google-play"},
+    {"model": "DV8219_SFR", "codename": "DV8219", "name": "FR", "source": "google-play"}
+  ]
+}

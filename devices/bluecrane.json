@@ -1,0 +1,7 @@
+{
+  "brand": "BLUECRANE",
+  "devices": [
+    {"model": "NOTE S8 4G", "codename": "PP86M", "name": "PP86M", "source": "google-play"},
+    {"model": "PP86M", "codename": "PP86M", "name": "PP86M", "source": "google-play"}
+  ]
+}

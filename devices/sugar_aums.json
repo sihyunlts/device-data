@@ -1,0 +1,6 @@
+{
+  "brand": "sugar_aums",
+  "devices": [
+    {"model": "QPI-1", "codename": "QPI-1", "name": "QPOINT", "source": "google-play"}
+  ]
+}

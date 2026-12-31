@@ -1,0 +1,10 @@
+{
+  "brand": "Grunkel",
+  "devices": [
+    {"model": "GRUNKEL SMART TV", "codename": "nagata", "name": "Europe", "source": "google-play"},
+    {"model": "Grunkel 2K Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "GRUNKEL SMART TV", "codename": "marina", "name": "GRUNKEL SMART TV", "source": "google-play"},
+    {"model": "GRUNKEL FHD Android TV", "codename": "tamachi", "name": "Spain", "source": "google-play"},
+    {"model": "GRUNKEL UHD Android TV", "codename": "yeongdeungpo", "name": "Spain", "source": "google-play"}
+  ]
+}

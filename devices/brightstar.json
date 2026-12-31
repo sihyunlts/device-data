@@ -1,0 +1,7 @@
+{
+  "brand": "Brightstar",
+  "devices": [
+    {"model": "C8", "codename": "C8", "name": "C8", "source": "google-play"},
+    {"model": "M8047IU", "codename": "M8047IU", "name": "M8046IU", "source": "google-play"}
+  ]
+}

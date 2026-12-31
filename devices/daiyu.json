@@ -1,0 +1,6 @@
+{
+  "brand": "DAIYU",
+  "devices": [
+    {"model": "MBTWDY01", "codename": "Mediabox", "name": "MBTWDY01", "source": "google-play"}
+  ]
+}

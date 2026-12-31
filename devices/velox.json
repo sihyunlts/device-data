@@ -1,0 +1,6 @@
+{
+  "brand": "Velox",
+  "devices": [
+    {"model": "Velox 10X Pro", "codename": "Velox_10X_Pro", "name": "Velox_10X_Pro", "source": "google-play"}
+  ]
+}

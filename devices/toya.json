@@ -1,0 +1,7 @@
+{
+  "brand": "TOYA",
+  "devices": [
+    {"model": "DTC974x", "codename": "DTC974x", "name": "Poland", "source": "google-play"},
+    {"model": "DTC9740", "codename": "DTC974y", "name": "Poland", "source": "google-play"}
+  ]
+}

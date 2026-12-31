@@ -1,0 +1,6 @@
+{
+  "brand": "Mad Catz",
+  "devices": [
+    {"model": "Mad Catz M.O.J.O.", "codename": "mojo", "name": "M.O.J.O.", "source": "google-play"}
+  ]
+}

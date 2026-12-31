@@ -1,0 +1,7 @@
+{
+  "brand": "Red Mobile",
+  "devices": [
+    {"model": "Quick 5.0", "codename": "Quick_5_0", "name": "Quick_5_0", "source": "google-play"},
+    {"model": "Volt L", "codename": "Volt_L", "name": "Volt L", "source": "google-play"}
+  ]
+}

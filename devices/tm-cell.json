@@ -1,0 +1,12 @@
+{
+  "brand": "TM Cell",
+  "devices": [
+    {"model": "ISWAG KRONOS", "codename": "ISWAG_KRONOSX", "name": "ISWAG KRONOS", "source": "google-play"},
+    {"model": "LOGIC X50", "codename": "LOGIC_X50X", "name": "LOGIC X50", "source": "google-play"},
+    {"model": "LOGIC_X60_PLUS", "codename": "LOGIC_X60_PLUS", "name": "LOGIC_X60_PLUS", "source": "google-play"},
+    {"model": "UNONU W50", "codename": "UNONU_W50X", "name": "UNONU W50", "source": "google-play"},
+    {"model": "UNONU_W60_PLUS", "codename": "UNONU_W60_PLUS", "name": "UNONU_W60_PLUSt", "source": "google-play"},
+    {"model": "X40L", "codename": "X40L", "name": "X40L", "source": "google-play"},
+    {"model": "X50A", "codename": "X50A", "name": "X50A", "source": "google-play"}
+  ]
+}

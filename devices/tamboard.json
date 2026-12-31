@@ -1,0 +1,8 @@
+{
+  "brand": "TAMBOARD",
+  "devices": [
+    {"model": "TB_GQ86LDP", "codename": "oversea_v", "name": "IFPD", "source": "google-play"},
+    {"model": "TB_GH", "codename": "TB_GH", "name": "TB_GH", "source": "google-play"},
+    {"model": "TB_Series", "codename": "oversea_v", "name": "TB_Series", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "MAIBENBEN",
+  "devices": [
+    {"model": "Pad 5", "codename": "PAD5WiFi11M87", "name": "PAD5WIFI", "source": "google-play"},
+    {"model": "Pad 5", "codename": "PAD54G11M87", "name": "PAD54G", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "GlobalSec",
+  "devices": [
+    {"model": "BW819E_CR", "codename": "BW819E_CR_EEA", "name": "BW819E_CR", "source": "google-play"},
+    {"model": "BW819E_SK", "codename": "BW819E_SK_EEA", "name": "BW819E_SK", "source": "google-play"},
+    {"model": "GLOBALSEC TAB TEN", "codename": "TAB_TEN", "name": "TAB_TEN", "source": "google-play"}
+  ]
+}

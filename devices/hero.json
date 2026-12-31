@@ -1,0 +1,7 @@
+{
+  "brand": "Hero",
+  "devices": [
+    {"model": "HERO 4ALL", "codename": "HERO_4ALL", "name": "HERO 4ALL", "source": "google-play"},
+    {"model": "HERO B1", "codename": "HERO_B1", "name": "HERO B1", "source": "google-play"}
+  ]
+}

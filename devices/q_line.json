@@ -1,0 +1,6 @@
+{
+  "brand": "Q_LINE",
+  "devices": [
+    {"model": "Q_LINE_Series", "codename": "Q_LINE", "name": "Easy Touch Q_LINE", "source": "google-play"}
+  ]
+}

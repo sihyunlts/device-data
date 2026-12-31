@@ -1,0 +1,6 @@
+{
+  "brand": "GIGI",
+  "devices": [
+    {"model": "GIGI_U1", "codename": "GIGI_U1", "name": "U1", "source": "google-play"}
+  ]
+}

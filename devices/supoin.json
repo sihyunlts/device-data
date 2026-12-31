@@ -1,0 +1,6 @@
+{
+  "brand": "SUPOIN",
+  "devices": [
+    {"model": "S66", "codename": "S66", "name": "S66", "source": "google-play"}
+  ]
+}

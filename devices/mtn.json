@@ -1,0 +1,15 @@
+{
+  "brand": "MTN",
+  "devices": [
+    {"model": "H6032", "codename": "H6032_MTN", "name": "5.99", "source": "google-play"},
+    {"model": "Alola 5G", "codename": "Alola_5G", "name": "Alola 5G", "source": "google-play"},
+    {"model": "Alola Max 2", "codename": "Alola_Max2", "name": "Alola Max 2", "source": "google-play"},
+    {"model": "Alola_Max", "codename": "Alola_Max", "name": "Alola_Max", "source": "google-play"},
+    {"model": "G56", "codename": "G56", "name": "G56", "source": "google-play"},
+    {"model": "Kabode Max", "codename": "H6032_MTN", "name": "Kabode Max", "source": "google-play"},
+    {"model": "MTN Smart TV Box", "codename": "SEI740DEM", "name": "MTN", "source": "google-play"},
+    {"model": "GH67A1", "codename": "GH67A1", "name": "MTNsmart Plus", "source": "google-play"},
+    {"model": "S5012", "codename": "S5012", "name": "S5012", "source": "google-play"},
+    {"model": "Te mi ni", "codename": "H6733", "name": "Te mi ni", "source": "google-play"}
+  ]
+}

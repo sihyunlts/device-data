@@ -1,0 +1,10 @@
+{
+  "brand": "YQSAVIOR",
+  "devices": [
+    {"model": "P80_RU", "codename": "P80_RU", "name": "P80_RU", "source": "google-play"},
+    {"model": "Q2K", "codename": "Q2K", "name": "Q2K", "source": "google-play"},
+    {"model": "YQ10S", "codename": "YQ10S", "name": "YQ10S", "source": "google-play"},
+    {"model": "YQ10S_Pro", "codename": "YQ10S_Pro", "name": "YQ10S_Pro", "source": "google-play"},
+    {"model": "YQ30", "codename": "YQ30", "name": "YQ30", "source": "google-play"}
+  ]
+}

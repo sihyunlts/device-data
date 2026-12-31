@@ -1,0 +1,6 @@
+{
+  "brand": "VISIONTEK",
+  "devices": [
+    {"model": "VT 31", "codename": "VT_31", "name": "VT_31", "source": "google-play"}
+  ]
+}

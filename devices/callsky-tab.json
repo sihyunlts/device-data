@@ -1,0 +1,6 @@
+{
+  "brand": "Callsky-tab",
+  "devices": [
+    {"model": "Cpad_10", "codename": "Cpad_10", "name": "Cpad_10", "source": "google-play"}
+  ]
+}

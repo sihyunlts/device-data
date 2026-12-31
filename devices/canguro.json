@@ -1,0 +1,7 @@
+{
+  "brand": "Canguro",
+  "devices": [
+    {"model": "M75TG", "codename": "M75TG", "name": "M75TG", "source": "google-play"},
+    {"model": "M77XG", "codename": "M77XG", "name": "M77XG", "source": "google-play"}
+  ]
+}

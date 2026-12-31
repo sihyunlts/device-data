@@ -1,0 +1,6 @@
+{
+  "brand": "FieldBio",
+  "devices": [
+    {"model": "FieldBio_500", "codename": "FieldBio_500", "name": "FieldBio_500", "source": "google-play"}
+  ]
+}

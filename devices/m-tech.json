@@ -1,0 +1,9 @@
+{
+  "brand": "M-tech",
+  "devices": [
+    {"model": "EROS Power", "codename": "EROS_Power", "name": "Eros Power", "source": "google-play"},
+    {"model": "Eros Smart", "codename": "Eros_Smart", "name": "Eros Smart", "source": "google-play"},
+    {"model": "Eros_Star", "codename": "Eros_Star", "name": "Eros_Star", "source": "google-play"},
+    {"model": "Shine", "codename": "Shine", "name": "Shine", "source": "google-play"}
+  ]
+}

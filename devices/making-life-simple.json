@@ -1,0 +1,27 @@
+{
+  "brand": "Making Life Simple",
+  "devices": [
+    {"model": "iQM801", "codename": "iQM801", "name": "Brace", "source": "google-play"},
+    {"model": "iQ1012N", "codename": "iQ1012N", "name": "iQ1012N", "source": "google-play"},
+    {"model": "IQ1019N", "codename": "IQ1019N", "name": "iQ1019N", "source": "google-play"},
+    {"model": "iQ1805N", "codename": "iQ1805N", "name": "iQ1805N", "source": "google-play"},
+    {"model": "iQ5011_E", "codename": "iQ5011_E", "name": "iQ5011_E", "source": "google-play"},
+    {"model": "iQ9013_4N", "codename": "iQ9013_4N", "name": "iQ9013_4N", "source": "google-play"},
+    {"model": "iQA27X_E", "codename": "iQA27X_E", "name": "iQA27X_E", "source": "google-play"},
+    {"model": "iQD700", "codename": "iQD700", "name": "iQD700", "source": "google-play"},
+    {"model": "iQE200", "codename": "iQE200", "name": "iQE200", "source": "google-play"},
+    {"model": "iQF 200", "codename": "iQF200", "name": "iQF 200", "source": "google-play"},
+    {"model": "iQGW516", "codename": "iQGW516", "name": "iQGW516", "source": "google-play"},
+    {"model": "iQK700", "codename": "iQK700", "name": "iQK700", "source": "google-play"},
+    {"model": "iQM960", "codename": "iQM960", "name": "iQM960", "source": "google-play"},
+    {"model": "iQR704", "codename": "iQR704", "name": "iQR704", "source": "google-play"},
+    {"model": "iQS300", "codename": "iQS300", "name": "iQS300", "source": "google-play"},
+    {"model": "iQW503", "codename": "iQW503", "name": "iQW503", "source": "google-play"},
+    {"model": "iQW553N", "codename": "iQW553N", "name": "iQW553N", "source": "google-play"},
+    {"model": "iQW603", "codename": "iQW603", "name": "iQW603", "source": "google-play"},
+    {"model": "iQ1452aN", "codename": "iQ1452aN", "name": "MLS iQ1452aN", "source": "google-play"},
+    {"model": "iQ181011N", "codename": "iQ181011N", "name": "MLS Novel 3G", "source": "google-play"},
+    {"model": "iQT800", "codename": "iQT800", "name": "MLS_iQT800", "source": "google-play"},
+    {"model": "iQM1001", "codename": "iQM1001", "name": "Stage", "source": "google-play"}
+  ]
+}

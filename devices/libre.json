@@ -1,0 +1,7 @@
+{
+  "brand": "Libre",
+  "devices": [
+    {"model": "W101", "codename": "W101", "name": "W101", "source": "google-play"},
+    {"model": "W808", "codename": "W808", "name": "W808", "source": "google-play"}
+  ]
+}

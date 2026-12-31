@@ -1,0 +1,11 @@
+{
+  "brand": "Smartec",
+  "devices": [
+    {"model": "Atractivo", "codename": "Atractivo", "name": "Atractivo", "source": "google-play"},
+    {"model": "MiCA", "codename": "MiCA", "name": "MiCA", "source": "google-play"},
+    {"model": "N4", "codename": "N4", "name": "N4", "source": "google-play"},
+    {"model": "SmartabS4", "codename": "SmartabS4", "name": "SmartabS4", "source": "google-play"},
+    {"model": "SmartabS32", "codename": "SmartabS32", "name": "SmartabS32", "source": "google-play"},
+    {"model": "SmartabX8", "codename": "SmartabX8", "name": "SmartabX8", "source": "google-play"}
+  ]
+}

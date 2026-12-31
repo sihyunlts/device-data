@@ -1,0 +1,8 @@
+{
+  "brand": "Globe Phoenix",
+  "devices": [
+    {"model": "DX768Pro", "codename": "DX768Pro", "name": "DX768Pro", "source": "google-play"},
+    {"model": "PHPHOENIXONETAB", "codename": "PHPHOENIXONETAB", "name": "PHPHOENIXONETAB", "source": "google-play"},
+    {"model": "CS790Pro", "codename": "CS790Pro", "name": "Springboard", "source": "google-play"}
+  ]
+}

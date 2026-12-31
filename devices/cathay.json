@@ -1,0 +1,6 @@
+{
+  "brand": "Cathay",
+  "devices": [
+    {"model": "AS01M", "codename": "AS01M", "name": "AS01M", "source": "google-play"}
+  ]
+}

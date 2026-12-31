@@ -1,0 +1,7 @@
+{
+  "brand": "Selectron",
+  "devices": [
+    {"model": "T101G", "codename": "T101G", "name": "T101G", "source": "google-play"},
+    {"model": "T856G", "codename": "T856G", "name": "T856G", "source": "google-play"}
+  ]
+}

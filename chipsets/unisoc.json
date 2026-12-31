@@ -1,0 +1,19 @@
+{
+  "brand": "UNISOC",
+  "chipsets": [
+    {"model": "SC9832E", "name": "UNISOC SC9832E", "source": "catalog"},
+    {"model": "SC9863A", "name": "UNISOC SC9863A", "source": "catalog"},
+    {"model": "T7200", "name": "UNISOC T7200", "source": "catalog"},
+    {"model": "T7225", "name": "UNISOC T7225", "source": "catalog"},
+    {"model": "T7250", "name": "UNISOC T7250", "source": "catalog"},
+    {"model": "T7255", "name": "UNISOC T7255", "source": "catalog"},
+    {"model": "T7280", "name": "UNISOC T7280", "source": "catalog"},
+    {"model": "T7300", "name": "UNISOC T7300", "source": "catalog"},
+    {"model": "T7500", "name": "UNISOC T7500", "source": "catalog"},
+    {"model": "T8100", "name": "UNISOC T8100", "source": "catalog"},
+    {"model": "T8200", "name": "UNISOC T8200", "source": "catalog"},
+    {"model": "T8300", "name": "UNISOC T8300", "source": "catalog"},
+    {"model": "T9100", "name": "UNISOC T9100", "source": "catalog"},
+    {"model": "T9300", "name": "UNISOC T9300", "source": "catalog"}
+  ]
+}

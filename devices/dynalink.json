@@ -1,0 +1,8 @@
+{
+  "brand": "Dynalink",
+  "devices": [
+    {"model": "DL-Google TV36", "codename": "YOC", "name": "DL-Google TV", "source": "google-play"},
+    {"model": "DL-GT18", "codename": "XNA", "name": "DL-Google TV", "source": "google-play"},
+    {"model": "Dynalink TV Box", "codename": "sti6130d350", "name": "STI6130-D350", "source": "google-play"}
+  ]
+}

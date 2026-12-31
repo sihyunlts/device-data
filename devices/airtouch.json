@@ -1,0 +1,7 @@
+{
+  "brand": "AirTouch",
+  "devices": [
+    {"model": "AirTouch5", "codename": "AirTouch5", "name": "AirTouch5", "source": "google-play"},
+    {"model": "AirTouch5n", "codename": "AirTouch5n", "name": "AirTouch5n", "source": "google-play"}
+  ]
+}

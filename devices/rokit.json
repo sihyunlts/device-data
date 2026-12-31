@@ -1,0 +1,10 @@
+{
+  "brand": "ROKiT",
+  "devices": [
+    {"model": "IO 3D", "codename": "Dingo", "name": "dingo", "source": "google-play"},
+    {"model": "IO 3D", "codename": "Dingo", "name": "IO 3D", "source": "google-play"},
+    {"model": "IO Light", "codename": "Chinchilla", "name": "IO Light", "source": "google-play"},
+    {"model": "IO Pro", "codename": "Emu", "name": "IO Pro", "source": "google-play"},
+    {"model": "Orb S", "codename": "Gecko", "name": "Orb_S", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "MEDER",
+  "devices": [
+    {"model": "m60", "codename": "m60", "name": "m60", "source": "google-play"},
+    {"model": "SmartGuide_2.10", "codename": "smartguide210_eea", "name": "MEDER", "source": "google-play"},
+    {"model": "SmartGuide210-464", "codename": "SmartGuide210-464", "name": "SmartGuide210-464", "source": "google-play"}
+  ]
+}

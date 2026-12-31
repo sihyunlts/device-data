@@ -1,0 +1,8 @@
+{
+  "brand": "IDEMIA",
+  "devices": [
+    {"model": "MPH-MB003A", "codename": "ID_Screen", "name": "ID Screen", "source": "google-play"},
+    {"model": "MPH-MB004A", "codename": "ID_Screen_60", "name": "ID Screen 60", "source": "google-play"},
+    {"model": "MPH-MB005A", "codename": "IDScreen_ONE", "name": "IDScreen ONE", "source": "google-play"}
+  ]
+}

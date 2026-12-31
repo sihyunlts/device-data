@@ -1,0 +1,11 @@
+{
+  "brand": "Zopo",
+  "devices": [
+    {"model": "L63", "codename": "INHOh_L63", "name": "L63", "source": "google-play"},
+    {"model": "P5000", "codename": "P5000", "name": "P5000", "source": "google-play"},
+    {"model": "PRO1", "codename": "Benten_PRO1", "name": "PRO1", "source": "google-play"},
+    {"model": "Z5000", "codename": "Z5000", "name": "Z5000", "source": "google-play"},
+    {"model": "ZOPO Flash X3", "codename": "ZOPO_Flash_X3", "name": "ZOPO Flash X3", "source": "google-play"},
+    {"model": "ZOPO Flash X3", "codename": "ZOPO_Flash_X3", "name": "ZOPO_Flash_X3", "source": "google-play"}
+  ]
+}

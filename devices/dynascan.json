@@ -1,0 +1,6 @@
+{
+  "brand": "DynaScan",
+  "devices": [
+    {"model": "D", "codename": "mensa_an64", "name": "D", "source": "google-play"}
+  ]
+}

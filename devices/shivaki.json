@@ -1,0 +1,8 @@
+{
+  "brand": "Shivaki",
+  "devices": [
+    {"model": "R3G", "codename": "R3_GTV", "name": "R3_GTV", "source": "google-play"},
+    {"model": "R3GS", "codename": "R3GS", "name": "R3GS", "source": "google-play"},
+    {"model": "R4G", "codename": "R4_GTV", "name": "R4_GTV", "source": "google-play"}
+  ]
+}

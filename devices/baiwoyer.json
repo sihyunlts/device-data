@@ -1,0 +1,8 @@
+{
+  "brand": "BAIWOYER",
+  "devices": [
+    {"model": "E10", "codename": "E10", "name": "E10", "source": "google-play"},
+    {"model": "F11", "codename": "F11plus", "name": "F11plus", "source": "google-play"},
+    {"model": "F11Pro", "codename": "F11Pro", "name": "F11Pro", "source": "google-play"}
+  ]
+}

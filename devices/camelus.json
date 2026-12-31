@@ -1,0 +1,7 @@
+{
+  "brand": "Camelus",
+  "devices": [
+    {"model": "L7", "codename": "TR-7U", "name": "L7", "source": "google-play"},
+    {"model": "L10", "codename": "TR-10HBT", "name": "L10", "source": "google-play"}
+  ]
+}

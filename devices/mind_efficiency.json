@@ -1,0 +1,6 @@
+{
+  "brand": "Mind_Efficiency",
+  "devices": [
+    {"model": "MEAI26", "codename": "ME26", "name": "ME05_2026", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Smailo",
+  "devices": [
+    {"model": "Smailo_2GO", "codename": "Smailo_2GO", "name": "Smailo 2GO", "source": "google-play"}
+  ]
+}

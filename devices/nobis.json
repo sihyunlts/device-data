@@ -1,0 +1,10 @@
+{
+  "brand": "Nobis",
+  "devices": [
+    {"model": "NB07", "codename": "NB07", "name": "NB07", "source": "google-play"},
+    {"model": "NB09", "codename": "M9025", "name": "NB09", "source": "google-play"},
+    {"model": "NB1022", "codename": "RCT6203W46", "name": "NB1022", "source": "google-play"},
+    {"model": "NB7022S", "codename": "NB7022S", "name": "NB7022S", "source": "google-play"},
+    {"model": "NB7850S", "codename": "NB7850S", "name": "NB7850S", "source": "google-play"}
+  ]
+}

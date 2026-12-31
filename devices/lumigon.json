@@ -1,0 +1,8 @@
+{
+  "brand": "Lumigon",
+  "devices": [
+    {"model": "T2", "codename": "msm7630_fw8911", "name": "T2", "source": "google-play"},
+    {"model": "T2HD", "codename": "T2HD", "name": "T2 HD", "source": "google-play"},
+    {"model": "Lumigon_T3", "codename": "Lumigon_T3", "name": "T3", "source": "google-play"}
+  ]
+}

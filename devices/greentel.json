@@ -1,0 +1,24 @@
+{
+  "brand": "Greentel",
+  "devices": [
+    {"model": "A8", "codename": "A8", "name": "A8", "source": "google-play"},
+    {"model": "A9", "codename": "A9", "name": "A9", "source": "google-play"},
+    {"model": "A9Pro", "codename": "A9Pro", "name": "A9Pro", "source": "google-play"},
+    {"model": "A10_premium", "codename": "A10_premium", "name": "A10_premium", "source": "google-play"},
+    {"model": "A10_Pro", "codename": "A10_Pro", "name": "A10_Pro", "source": "google-play"},
+    {"model": "A10Pro", "codename": "A10Pro", "name": "A10Pro", "source": "google-play"},
+    {"model": "A10_Pro", "codename": "A100_Pro", "name": "A100_Pro", "source": "google-play"},
+    {"model": "A10", "codename": "Greentel-A10", "name": "Greentel-A10", "source": "google-play"},
+    {"model": "Tab-X", "codename": "Tab-X", "name": "Tab-X", "source": "google-play"},
+    {"model": "V2", "codename": "V2", "name": "V2", "source": "google-play"},
+    {"model": "X1_Light", "codename": "X1_Light", "name": "X1 Light", "source": "google-play"},
+    {"model": "X1 Light", "codename": "X1_Light", "name": "X1_Light", "source": "google-play"},
+    {"model": "X1_Light_Lte", "codename": "X1_Light_Lte", "name": "X1_Light_Lte", "source": "google-play"},
+    {"model": "X2", "codename": "X2", "name": "X2", "source": "google-play"},
+    {"model": "X2 Premium", "codename": "X2_Premium", "name": "X2 Premium", "source": "google-play"},
+    {"model": "X MAX", "codename": "X_MAX", "name": "X MAX", "source": "google-play"},
+    {"model": "Xmini", "codename": "P4072", "name": "Xmini", "source": "google-play"},
+    {"model": "Xmini", "codename": "Xmini", "name": "Xmini", "source": "google-play"},
+    {"model": "Xmini4G", "codename": "Xmini4G", "name": "Xmini4G", "source": "google-play"}
+  ]
+}

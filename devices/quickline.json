@@ -1,0 +1,6 @@
+{
+  "brand": "Quickline",
+  "devices": [
+    {"model": "M387_QL", "codename": "dciw387", "name": "Quickline UHD Box", "source": "google-play"}
+  ]
+}

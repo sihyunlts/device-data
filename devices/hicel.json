@@ -1,0 +1,8 @@
+{
+  "brand": "Hicel",
+  "devices": [
+    {"model": "Hope Plus", "codename": "Hope_Plus", "name": "Hope_Plus", "source": "google-play"},
+    {"model": "STAR 1", "codename": "STAR_1", "name": "STAR_1", "source": "google-play"},
+    {"model": "SUN 1", "codename": "SUN1", "name": "SUN 1", "source": "google-play"}
+  ]
+}

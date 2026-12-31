@@ -1,0 +1,6 @@
+{
+  "brand": "XMART",
+  "devices": [
+    {"model": "X10S", "codename": "X10S", "name": "X10S", "source": "google-play"}
+  ]
+}

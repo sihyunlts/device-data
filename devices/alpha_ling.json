@@ -1,0 +1,8 @@
+{
+  "brand": "ALPHA_LING",
+  "devices": [
+    {"model": "A97GT", "codename": "A97GT", "name": "A97GT", "source": "google-play"},
+    {"model": "A97GT_Pro", "codename": "A97GT_Pro", "name": "A97GT_Pro", "source": "google-play"},
+    {"model": "P10SU_PLUS", "codename": "P10SU_PLUS", "name": "P10SU_PLUS", "source": "google-play"}
+  ]
+}

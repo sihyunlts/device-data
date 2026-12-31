@@ -1,0 +1,7 @@
+{
+  "brand": "Rectron",
+  "devices": [
+    {"model": "MX101M2", "codename": "MX101M2", "name": "MX101M2", "source": "google-play"},
+    {"model": "MX702M1", "codename": "MX702M1", "name": "MX702M1", "source": "google-play"}
+  ]
+}

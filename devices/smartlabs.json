@@ -1,0 +1,6 @@
+{
+  "brand": "SmartLabs",
+  "devices": [
+    {"model": "SML-5442TW", "codename": "sml5442tw", "name": "SML-5442TW", "source": "google-play"}
+  ]
+}

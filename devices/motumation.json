@@ -1,0 +1,6 @@
+{
+  "brand": "Motumation",
+  "devices": [
+    {"model": "MTab8", "codename": "MTab8", "name": "MTab8", "source": "google-play"}
+  ]
+}

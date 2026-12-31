@@ -1,0 +1,6 @@
+{
+  "brand": "YETRUE",
+  "devices": [
+    {"model": "yetruepad21", "codename": "yetruepad21_EEA", "name": "yetruepad21", "source": "google-play"}
+  ]
+}

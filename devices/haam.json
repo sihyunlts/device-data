@@ -1,0 +1,11 @@
+{
+  "brand": "HAAM",
+  "devices": [
+    {"model": "HAAM TV 4K", "codename": "eleonas", "name": "HAAM TV 4K", "source": "google-play"},
+    {"model": "HAAM TV 4K FF", "codename": "eleonas", "name": "HAAM TV 4K FF", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R3G", "codename": "R3_GTV", "name": "R3_GTV", "source": "google-play"},
+    {"model": "R4G", "codename": "R4_GTV", "name": "R4_GTV", "source": "google-play"},
+    {"model": "R6G", "codename": "vileparle", "name": "vileparle", "source": "google-play"}
+  ]
+}

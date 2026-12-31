@@ -1,0 +1,27 @@
+{
+  "brand": "Aligator",
+  "devices": [
+    {"model": "Aligator_S5550", "codename": "Aligator_S5550", "name": "\\'Aligator_S5550", "source": "google-play"},
+    {"model": "ALIGATOR RX800", "codename": "ALIGATOR_RX800", "name": "ALIGATOR RX800", "source": "google-play"},
+    {"model": "Aligator_S5066", "codename": "Aligator_S5066", "name": "Aligator S5066", "source": "google-play"},
+    {"model": "ALIGATOR S5070", "codename": "ALIGATOR_S5070", "name": "ALIGATOR S5070", "source": "google-play"},
+    {"model": "ALIGATOR_S5520", "codename": "ALIGATOR_S5520", "name": "ALIGATOR S5520", "source": "google-play"},
+    {"model": "ALIGATOR S5540", "codename": "ALIGATOR_S5540", "name": "ALIGATOR S5540", "source": "google-play"},
+    {"model": "ALIGATOR S6000", "codename": "ALIGATOR_S6000", "name": "ALIGATOR S6000", "source": "google-play"},
+    {"model": "ALIGATOR S6500", "codename": "ALIGATOR_S6500", "name": "ALIGATOR S6500", "source": "google-play"},
+    {"model": "ALIGATOR RX710", "codename": "ALIGATOR_RX710", "name": "ALIGATOR_RX710_EEA", "source": "google-play"},
+    {"model": "Aligator_S6100", "codename": "Aligator_S6100", "name": "Aligator_S6100", "source": "google-play"},
+    {"model": "Aligator_S6550", "codename": "Aligator_S6550", "name": "Aligator_S6550", "source": "google-play"},
+    {"model": "Aligator_S6600", "codename": "Aligator_S6600", "name": "Aligator_S6600", "source": "google-play"},
+    {"model": "Aligator_S6700", "codename": "Aligator_S6700", "name": "Aligator_S6700", "source": "google-play"},
+    {"model": "Aligator S8000", "codename": "Aligator_S8000", "name": "Aligator_S8000", "source": "google-play"},
+    {"model": "RX460", "codename": "RX460", "name": "RX460", "source": "google-play"},
+    {"model": "RX600", "codename": "RX600", "name": "RX600", "source": "google-play"},
+    {"model": "RX700", "codename": "RX700", "name": "RX700", "source": "google-play"},
+    {"model": "ALIGATOR RX850", "codename": "RX850", "name": "RX850", "source": "google-play"},
+    {"model": "S4090", "codename": "S4090", "name": "S4090", "source": "google-play"},
+    {"model": "ALIGATOR S5065", "codename": "ALIGATORS5065", "name": "S5065", "source": "google-play"},
+    {"model": "S5068", "codename": "S5068", "name": "S5068", "source": "google-play"},
+    {"model": "S5710", "codename": "S5710", "name": "S5710", "source": "google-play"}
+  ]
+}

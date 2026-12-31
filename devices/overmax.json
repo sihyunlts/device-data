@@ -1,0 +1,10 @@
+{
+  "brand": "Overmax",
+  "devices": [
+    {"model": "Livecore7032", "codename": "Livecore7032", "name": "Livecore7032", "source": "google-play"},
+    {"model": "OV10273G", "codename": "OV10273G", "name": "OV10273G", "source": "google-play"},
+    {"model": "OV10274G", "codename": "OV10274G", "name": "OV10274G", "source": "google-play"},
+    {"model": "OV-Qualcore-1023-3G", "codename": "OV-Qualcore-1023-3G", "name": "OV-Qualcore-1023-3G", "source": "google-play"},
+    {"model": "OV-Qualcore-7023-3G", "codename": "OV-Qualcore-7023-3G", "name": "OV-Qualcore-7023-3G", "source": "google-play"}
+  ]
+}

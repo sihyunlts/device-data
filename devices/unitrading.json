@@ -1,0 +1,6 @@
+{
+  "brand": "UNITRADING",
+  "devices": [
+    {"model": "UNIDEAS", "codename": "rk3588_t", "name": "UNITRADING-IFPD", "source": "google-play"}
+  ]
+}

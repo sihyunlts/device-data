@@ -1,0 +1,7 @@
+{
+  "brand": "JVL (Australia)",
+  "devices": [
+    {"model": "JVL070TAB812BLK", "codename": "JVL070TAB812BLK", "name": "JVL070TAB812BLK", "source": "google-play"},
+    {"model": "JVL101TAB811BLK", "codename": "JVL101TAB811BLK", "name": "JVL101TAB811BLK", "source": "google-play"}
+  ]
+}

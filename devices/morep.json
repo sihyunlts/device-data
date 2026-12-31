@@ -1,0 +1,18 @@
+{
+  "brand": "Morep",
+  "devices": [
+    {"model": "M850", "codename": "Mavic_30", "name": "Mavic 10", "source": "google-play"},
+    {"model": "morep_mavic_40", "codename": "mavic_40", "name": "Mavic 40", "source": "google-play"},
+    {"model": "M610DS", "codename": "Mavic_Plus", "name": "Mavic_Plus_DS", "source": "google-play"},
+    {"model": "M830", "codename": "Mavic_10", "name": "Morep Mavic 10", "source": "google-play"},
+    {"model": "morep_mavic_20", "codename": "mavic_20", "name": "Morep Mavic 20", "source": "google-play"},
+    {"model": "M610", "codename": "Mavic_Plus", "name": "Morep Mavic Plus", "source": "google-play"},
+    {"model": "M320", "codename": "Morep_Pocket", "name": "Morep Pocket", "source": "google-play"},
+    {"model": "V7", "codename": "V7G", "name": "Morep_V7G", "source": "google-play"},
+    {"model": "Smart Kicka 6", "codename": "Smart_Kicka_6", "name": "Smart Kicka 6", "source": "google-play"},
+    {"model": "M521", "codename": "Smart_V1", "name": "Smart V1", "source": "google-play"},
+    {"model": "morep_v5", "codename": "morep_v5", "name": "v5", "source": "google-play"},
+    {"model": "V6", "codename": "V6", "name": "V6", "source": "google-play"},
+    {"model": "V6 Lite", "codename": "V6_Lite", "name": "V6_Lite", "source": "google-play"}
+  ]
+}

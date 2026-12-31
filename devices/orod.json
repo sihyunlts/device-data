@@ -1,0 +1,9 @@
+{
+  "brand": "OROD",
+  "devices": [
+    {"model": "M20", "codename": "M20", "name": "M20", "source": "google-play"},
+    {"model": "M30", "codename": "M30", "name": "M30", "source": "google-play"},
+    {"model": "M40", "codename": "M40", "name": "M40", "source": "google-play"},
+    {"model": "M40 Pro", "codename": "M40_Pro", "name": "M40 Pro", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "SITI_Playtop",
+  "devices": [
+    {"model": "SITIH3455N", "codename": "DTC2141", "name": "SITIH3455N", "source": "google-play"}
+  ]
+}

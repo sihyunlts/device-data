@@ -1,0 +1,7 @@
+{
+  "brand": "Melefon",
+  "devices": [
+    {"model": "Good", "codename": "Good", "name": "Good", "source": "google-play"},
+    {"model": "Melefon2", "codename": "Melefon2", "name": "Melefon 2", "source": "google-play"}
+  ]
+}

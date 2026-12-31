@@ -1,0 +1,6 @@
+{
+  "brand": "NEWTON",
+  "devices": [
+    {"model": "H1", "codename": "H1", "name": "H1", "source": "google-play"}
+  ]
+}

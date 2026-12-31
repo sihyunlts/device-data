@@ -1,0 +1,10 @@
+{
+  "brand": "SEWOO",
+  "devices": [
+    {"model": "BPR-10IIA", "codename": "BPR-10IIA", "name": "BPR-10IIA", "source": "google-play"},
+    {"model": "NBP-65", "codename": "NBP_65", "name": "NBP_65", "source": "google-play"},
+    {"model": "NBP-75", "codename": "NBP-75", "name": "SEWOO NBP-75", "source": "google-play"},
+    {"model": "ST11_EEA", "codename": "ST11_EEA", "name": "ST11_EEA", "source": "google-play"},
+    {"model": "ST11", "codename": "ST11_ROW", "name": "ST11_ROW", "source": "google-play"}
+  ]
+}

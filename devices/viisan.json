@@ -1,0 +1,6 @@
+{
+  "brand": "VIISAN",
+  "devices": [
+    {"model": "FB-K6", "codename": "FB-K6", "name": "FB-K6", "source": "google-play"}
+  ]
+}

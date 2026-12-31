@@ -1,0 +1,10 @@
+{
+  "brand": "Optoma",
+  "devices": [
+    {"model": "SXXHRK", "codename": "SXXHRK", "name": "3XX4RK", "source": "google-play"},
+    {"model": "UXXSRK", "codename": "rk3588_t", "name": "5XX3RK", "source": "google-play"},
+    {"model": "SXXSRK", "codename": "SXXSRK", "name": "IFP3Gen3", "source": "google-play"},
+    {"model": "UXXSRK", "codename": "rk3588_t", "name": "IFP5Gen3", "source": "google-play"},
+    {"model": "ACONZZ", "codename": "rk3588_t", "name": "OPS200", "source": "google-play"}
+  ]
+}

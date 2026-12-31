@@ -1,0 +1,7 @@
+{
+  "brand": "Lango",
+  "devices": [
+    {"model": "IFPD-R3576", "codename": "IFPD-R3576", "name": "IFPD-R3576", "source": "google-play"},
+    {"model": "OPS-8195A-3-V0", "codename": "OPS-8195A", "name": "LANGO OPS8195", "source": "google-play"}
+  ]
+}

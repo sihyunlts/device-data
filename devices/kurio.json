@@ -1,0 +1,20 @@
+{
+  "brand": "Kurio",
+  "devices": [
+    {"model": "K01023", "codename": "K01023", "name": "K01023", "source": "google-play"},
+    {"model": "KURIO_01023", "codename": "K01023", "name": "K01023", "source": "google-play"},
+    {"model": "K01023US", "codename": "K01023US", "name": "K01023US", "source": "google-play"},
+    {"model": "K01524", "codename": "K01524", "name": "K01524", "source": "google-play"},
+    {"model": "9309S", "codename": "U3A_7_WIFI_Refresh_KD", "name": "KURIO LITE GO NEW", "source": "google-play"},
+    {"model": "9309S2", "codename": "U3A_7_WIFI_Refresh_KD", "name": "KURIO LITE GO NEW", "source": "google-play"},
+    {"model": "9309S2_EEA", "codename": "U3A_7_WIFI_Refresh_KD", "name": "KURIO LITE GO NEW", "source": "google-play"},
+    {"model": "9309S_EEA", "codename": "U3A_7_WIFI_Refresh_KD", "name": "KURIO LITE GO NEW", "source": "google-play"},
+    {"model": "8391X", "codename": "Aquaman_10_WIFI", "name": "Kurio Smart 2 in 1 PRO", "source": "google-play"},
+    {"model": "8391X_EEA", "codename": "Aquaman_10_WIFI", "name": "Kurio Smart 2 in 1 PRO", "source": "google-play"},
+    {"model": "8076", "codename": "Hulk_7_KIDS_WIFI", "name": "Kurio Tab", "source": "google-play"},
+    {"model": "8076_EEA", "codename": "Hulk_7_KIDS_WIFI", "name": "Kurio Tab", "source": "google-play"},
+    {"model": "9317H", "codename": "Phoenix_7_KD", "name": "Smart Tab 7", "source": "google-play"},
+    {"model": "9317H1", "codename": "Phoenix_7_KD", "name": "Smart Tab 7", "source": "google-play"},
+    {"model": "01519", "codename": "M7006A", "name": "TabGo Next Connect", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Connectce",
+  "devices": [
+    {"model": "CNT07002", "codename": "CNT07002", "name": "Connect Alpha", "source": "google-play"},
+    {"model": "CP6001A", "codename": "Connect_Core_6", "name": "Connect Core 6", "source": "google-play"},
+    {"model": "Kitchen_Tablet", "codename": "Connected_Chef", "name": "Connected_Chef", "source": "google-play"}
+  ]
+}

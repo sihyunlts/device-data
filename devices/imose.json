@@ -1,0 +1,11 @@
+{
+  "brand": "imose",
+  "devices": [
+    {"model": "BAM III", "codename": "BAM_III", "name": "BAM III", "source": "google-play"},
+    {"model": "BAM-II", "codename": "BAM-II", "name": "BAM-II", "source": "google-play"},
+    {"model": "Omotab2", "codename": "Omotab2", "name": "Omotab2", "source": "google-play"},
+    {"model": "Omotab 2s", "codename": "Omotab_2s", "name": "Omotab_2s", "source": "google-play"},
+    {"model": "OPOR", "codename": "OPOR", "name": "OPOR", "source": "google-play"},
+    {"model": "SEMPE", "codename": "SEMPE", "name": "SEMPE", "source": "google-play"}
+  ]
+}

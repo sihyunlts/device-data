@@ -1,0 +1,6 @@
+{
+  "brand": "Socrates",
+  "devices": [
+    {"model": "Socrates Phone 01", "codename": "Socrates_Phone_01", "name": "Socrates Phone 01", "source": "google-play"}
+  ]
+}

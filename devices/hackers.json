@@ -1,0 +1,6 @@
+{
+  "brand": "Hackers",
+  "devices": [
+    {"model": "Hackers_Tab", "codename": "Hackers_Tab", "name": "HackersTab", "source": "google-play"}
+  ]
+}

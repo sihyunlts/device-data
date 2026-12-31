@@ -1,0 +1,6 @@
+{
+  "brand": "Qoobex",
+  "devices": [
+    {"model": "Qphone2019_A", "codename": "Qphone2019_A", "name": "Qphone2019_A", "source": "google-play"}
+  ]
+}

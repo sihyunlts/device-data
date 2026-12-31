@@ -1,0 +1,6 @@
+{
+  "brand": "XView",
+  "devices": [
+    {"model": "Quantum_Q10x+", "codename": "QUANTUM_Q10XPLUS", "name": "QUANTUM_Q10XPLUS", "source": "google-play"}
+  ]
+}

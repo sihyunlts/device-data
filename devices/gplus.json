@@ -1,0 +1,23 @@
+{
+  "brand": "Gplus",
+  "devices": [
+    {"model": "GPLUS F53", "codename": "GPLUS_F53", "name": "F53", "source": "google-play"},
+    {"model": "F68+", "codename": "F68", "name": "F68+", "source": "google-play"},
+    {"model": "GPLUS_FW6950", "codename": "GPLUS_FW6950", "name": "FW6950", "source": "google-play"},
+    {"model": "GNE-N001S", "codename": "GNE-N001S", "name": "GNE-N001S", "source": "google-play"},
+    {"model": "GNE-N003S", "codename": "GNE_N003S", "name": "GNE_N003S", "source": "google-play"},
+    {"model": "Q10", "codename": "Q10", "name": "Gplus", "source": "google-play"},
+    {"model": "T10", "codename": "T10", "name": "Gplus", "source": "google-play"},
+    {"model": "GPLUS_A2_Plus", "codename": "GPLUS_A2_Plus", "name": "GPLUS_A2_Plus", "source": "google-play"},
+    {"model": "LTE960Plus", "codename": "LTE960Plus", "name": "LTE960Plus", "source": "google-play"},
+    {"model": "Gplus P10", "codename": "P10", "name": "P10", "source": "google-play"},
+    {"model": "Gplus P10 2022", "codename": "P10_2022", "name": "P10 2022", "source": "google-play"},
+    {"model": "Gplus P10+", "codename": "P10_Plus", "name": "P10+", "source": "google-play"},
+    {"model": "GMC-668M", "codename": "Q20", "name": "Q20", "source": "google-play"},
+    {"model": "Gplus S10", "codename": "S10", "name": "S10", "source": "google-play"},
+    {"model": "GPLUS_S9701", "codename": "GPLUS_S9701", "name": "S9701", "source": "google-play"},
+    {"model": "Gplus X10", "codename": "X10", "name": "X10", "source": "google-play"},
+    {"model": "Gplus X10+", "codename": "X10_Plus", "name": "X10+", "source": "google-play"},
+    {"model": "Gplus Z10", "codename": "Z10", "name": "Z10", "source": "google-play"}
+  ]
+}

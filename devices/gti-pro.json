@@ -1,0 +1,6 @@
+{
+  "brand": "GTI-PRO",
+  "devices": [
+    {"model": "GTI_T60", "codename": "GTI_T60", "name": "GTI_T60", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "brand": "Cello",
+  "devices": [
+    {"model": "cello 2K Android TV", "codename": "tabata", "name": "Cello", "source": "google-play"},
+    {"model": "cello 4K Android TV", "codename": "sadang", "name": "Cello", "source": "google-play"},
+    {"model": "cello UK 4K Android TV", "codename": "sadang", "name": "Cello", "source": "google-play"},
+    {"model": "2K Android TV", "codename": "ueno", "name": "Smart TV", "source": "google-play"},
+    {"model": "T1045PC", "codename": "T1045PC", "name": "T1045PC", "source": "google-play"},
+    {"model": "T1045PN", "codename": "T1045PN", "name": "T1045PN", "source": "google-play"}
+  ]
+}

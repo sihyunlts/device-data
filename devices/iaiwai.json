@@ -1,0 +1,6 @@
+{
+  "brand": "IAIWAI",
+  "devices": [
+    {"model": "A103", "codename": "A103", "name": "A103", "source": "google-play"}
+  ]
+}

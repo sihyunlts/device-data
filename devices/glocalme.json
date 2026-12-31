@@ -1,0 +1,7 @@
+{
+  "brand": "Glocalme",
+  "devices": [
+    {"model": "P3S18", "codename": "P3S18", "name": "P3S18", "source": "google-play"},
+    {"model": "S20iQ19", "codename": "S20iQ19", "name": "S20i", "source": "google-play"}
+  ]
+}

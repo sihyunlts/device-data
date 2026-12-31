@@ -1,0 +1,7 @@
+{
+  "brand": "OMMI",
+  "devices": [
+    {"model": "OMMI_A08", "codename": "OMMI_A08", "name": "OMMI_A08", "source": "google-play"},
+    {"model": "OMMI A17S", "codename": "OMMI_A17S", "name": "OMMI_A17S", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "NEXAL",
+  "devices": [
+    {"model": "NXLPAD1", "codename": "NXLPAD1", "name": "Nexal Pad", "source": "google-play"}
+  ]
+}

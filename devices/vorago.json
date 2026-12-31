@@ -1,0 +1,10 @@
+{
+  "brand": "Vorago",
+  "devices": [
+    {"model": "PAD-7", "codename": "PAD-7", "name": "PAD-7", "source": "google-play"},
+    {"model": "PAD-7-KIDS", "codename": "PAD-7-KIDS", "name": "PAD-7-KIDS", "source": "google-play"},
+    {"model": "PAD-7-V5", "codename": "PAD-7-V5", "name": "PAD-7-V5", "source": "google-play"},
+    {"model": "PAD-7-V6", "codename": "PAD-7-V6", "name": "PAD-7-V6", "source": "google-play"},
+    {"model": "PAD-8", "codename": "PAD-8", "name": "PAD-8", "source": "google-play"}
+  ]
+}

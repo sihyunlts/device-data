@@ -1,0 +1,6 @@
+{
+  "brand": "Komu",
+  "devices": [
+    {"model": "K22", "codename": "K22", "name": "K22", "source": "google-play"}
+  ]
+}

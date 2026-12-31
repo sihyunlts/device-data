@@ -1,0 +1,6 @@
+{
+  "brand": "Spotside",
+  "devices": [
+    {"model": "Spotside S Pro 8", "codename": "Spro", "name": "S_PRO_08_01_EU", "source": "google-play"}
+  ]
+}

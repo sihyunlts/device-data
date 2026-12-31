@@ -1,0 +1,6 @@
+{
+  "brand": "ElliQ",
+  "devices": [
+    {"model": "ElliQTablet", "codename": "ElliQTablet", "name": "ElliQTablet", "source": "google-play"}
+  ]
+}

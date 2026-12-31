@@ -1,0 +1,7 @@
+{
+  "brand": "VOD_Horizon",
+  "devices": [
+    {"model": "Pro Max", "codename": "Pro_Max", "name": "Pro Max", "source": "google-play"},
+    {"model": "Pro 8", "codename": "5G_Smart_Phone", "name": "Web 3 Pro 8", "source": "google-play"}
+  ]
+}

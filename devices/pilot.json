@@ -1,0 +1,10 @@
+{
+  "brand": "PILOT",
+  "devices": [
+    {"model": "AI PONT", "codename": "longshan", "name": "Android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "PQ55CH", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"},
+    {"model": "PILOT Google TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "PILOT Google TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"}
+  ]
+}

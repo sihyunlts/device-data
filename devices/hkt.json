@@ -1,0 +1,6 @@
+{
+  "brand": "HKT",
+  "devices": [
+    {"model": "eye3", "codename": "UY3-PCW", "name": "eye3", "source": "google-play"}
+  ]
+}

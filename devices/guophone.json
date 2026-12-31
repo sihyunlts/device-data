@@ -1,0 +1,7 @@
+{
+  "brand": "Guophone",
+  "devices": [
+    {"model": "X3", "codename": "X3", "name": "X3", "source": "google-play"},
+    {"model": "XP9800", "codename": "Guophone_XP9800", "name": "XP9800", "source": "google-play"}
+  ]
+}

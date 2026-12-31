@@ -1,0 +1,6 @@
+{
+  "brand": "GeoMax",
+  "devices": [
+    {"model": "GMT-08QA-2301", "codename": "Zenius08", "name": "GeoMax Zenius08", "source": "google-play"}
+  ]
+}

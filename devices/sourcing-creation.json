@@ -1,0 +1,30 @@
+{
+  "brand": "Sourcing Creation",
+  "devices": [
+    {"model": "Connect502", "codename": "Connect502", "name": "Connect502", "source": "google-play"},
+    {"model": "Connect502", "codename": "MT502", "name": "Connect502", "source": "google-play"},
+    {"model": "Connect551", "codename": "Connect551", "name": "Connect551", "source": "google-play"},
+    {"model": "Connect 451", "codename": "Connect451", "name": "Connect 451", "source": "google-play"},
+    {"model": "Connect504", "codename": "Q9", "name": "Connect 504", "source": "google-play"},
+    {"model": "Smarttab_9701", "codename": "MB979T9", "name": "Key\\'TAB 1001", "source": "google-play"},
+    {"model": "SmartTab_1004_XS", "codename": "SmartTab_1004_XS", "name": "Smart Tab 1004XS", "source": "google-play"},
+    {"model": "SmartTab1005", "codename": "M16Q1C", "name": "Smart TAB 1005", "source": "google-play"},
+    {"model": "SmartTab1006", "codename": "M16Q1A", "name": "Smart Tab 1006", "source": "google-play"},
+    {"model": "SmartTab1006", "codename": "M16Q1A", "name": "Smart\\' Tab 1006", "source": "google-play"},
+    {"model": "SmartTab_8004", "codename": "T814", "name": "SmartTab_8004", "source": "google-play"},
+    {"model": "sp401", "codename": "sp401", "name": "sp401", "source": "google-play"},
+    {"model": "SP402", "codename": "SP402", "name": "SP402", "source": "google-play"},
+    {"model": "Smart_TAB_1003s", "codename": "T1882R", "name": "ST1003S", "source": "google-play"},
+    {"model": "Webpad_1002_02", "codename": "Webpad_1002_02", "name": "Web\\'Pad_1002_02", "source": "google-play"},
+    {"model": "WebPad1004", "codename": "WebPad1004", "name": "WebPad1004", "source": "google-play"},
+    {"model": "Webpad7006", "codename": "ES721", "name": "Webpad7006", "source": "google-play"},
+    {"model": "WebPad7007", "codename": "WebPad7007", "name": "WebPad7007", "source": "google-play"},
+    {"model": "WebPad_1003", "codename": "WebPad_1003", "name": "WebPad_1003", "source": "google-play"},
+    {"model": "Webpad_7005", "codename": "MB709Q5", "name": "webpad_7005", "source": "google-play"},
+    {"model": "Wooze_I5", "codename": "Wooze_I5", "name": "Wooze I 5", "source": "google-play"},
+    {"model": "Wooze_I55", "codename": "Wooze_I55", "name": "Wooze I 5.5 Gris", "source": "google-play"},
+    {"model": "Wooze_L", "codename": "Wooze_L", "name": "Wooze L", "source": "google-play"},
+    {"model": "Wooze_XL", "codename": "Wooze_XL", "name": "Wooze XL", "source": "google-play"},
+    {"model": "WoozeI45", "codename": "WoozeI45", "name": "WoozeI45", "source": "google-play"}
+  ]
+}

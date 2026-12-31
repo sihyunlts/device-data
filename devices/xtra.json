@@ -1,0 +1,6 @@
+{
+  "brand": "XTRA",
+  "devices": [
+    {"model": "XT1", "codename": "XT1", "name": "XT1", "source": "google-play"}
+  ]
+}

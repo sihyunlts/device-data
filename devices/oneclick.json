@@ -1,0 +1,7 @@
+{
+  "brand": "OneClick",
+  "devices": [
+    {"model": "C2 pro", "codename": "C2_pro", "name": "C2 Pro", "source": "google-play"},
+    {"model": "X1", "codename": "X1", "name": "X1", "source": "google-play"}
+  ]
+}

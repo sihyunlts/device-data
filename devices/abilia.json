@@ -1,0 +1,7 @@
+{
+  "brand": "ABILIA",
+  "devices": [
+    {"model": "MPMedium5", "codename": "MPM5", "name": "MPM5", "source": "google-play"},
+    {"model": "MPMedium5", "codename": "MPMedium5", "name": "MPMedium5", "source": "google-play"}
+  ]
+}

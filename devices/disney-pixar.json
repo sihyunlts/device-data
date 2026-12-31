@@ -1,0 +1,6 @@
+{
+  "brand": "Disney Pixar",
+  "devices": [
+    {"model": "Toy_story", "codename": "Toy_story", "name": "Toy_story", "source": "google-play"}
+  ]
+}

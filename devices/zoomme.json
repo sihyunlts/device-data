@@ -1,0 +1,10 @@
+{
+  "brand": "ZOOMME",
+  "devices": [
+    {"model": "M1", "codename": "M1", "name": "M1", "source": "google-play"},
+    {"model": "M2", "codename": "M2", "name": "M2", "source": "google-play"},
+    {"model": "M3", "codename": "M3", "name": "M3", "source": "google-play"},
+    {"model": "M6", "codename": "M6", "name": "M6", "source": "google-play"},
+    {"model": "Z1", "codename": "Z1", "name": "Z1", "source": "google-play"}
+  ]
+}

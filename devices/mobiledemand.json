@@ -1,0 +1,9 @@
+{
+  "brand": "MobileDemand",
+  "devices": [
+    {"model": "A1180", "codename": "A1180", "name": "A1180", "source": "google-play"},
+    {"model": "Flex10AND", "codename": "Flex10AND", "name": "Flex10AND", "source": "google-play"},
+    {"model": "xTablet-A680", "codename": "xTablet-A680", "name": "xTablet-A680", "source": "google-play"},
+    {"model": "xTabletA680", "codename": "xTabletA680", "name": "xTabletA680", "source": "google-play"}
+  ]
+}

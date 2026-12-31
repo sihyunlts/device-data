@@ -1,0 +1,8 @@
+{
+  "brand": "Promethean",
+  "devices": [
+    {"model": "APLE", "codename": "ActivPanel-LE", "name": "ActivPanel-LE", "source": "google-play"},
+    {"model": "OPS-A1", "codename": "XM3566D", "name": "Promethean OPS-A1", "source": "google-play"},
+    {"model": "OPS-A2", "codename": "OPS-A2", "name": "Promethean OPS-A2", "source": "google-play"}
+  ]
+}

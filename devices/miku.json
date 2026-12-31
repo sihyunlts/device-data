@@ -1,0 +1,6 @@
+{
+  "brand": "MIKU",
+  "devices": [
+    {"model": "TAB63A", "codename": "TAB63A", "name": "TAB63A", "source": "google-play"}
+  ]
+}

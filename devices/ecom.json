@@ -1,0 +1,10 @@
+{
+  "brand": "ecom",
+  "devices": [
+    {"model": "Ex-Handy 10 ROW", "codename": "Ex-Handy10", "name": "Ex-Handy 10", "source": "google-play"},
+    {"model": "Ex-Handy 10 RUS", "codename": "Ex-Handy10", "name": "Ex-Handy 10", "source": "google-play"},
+    {"model": "Smart-Ex02 ROW", "codename": "Smart-Ex02", "name": "Smart-Ex02", "source": "google-play"},
+    {"model": "Smart-Ex02 RUS", "codename": "Smart-Ex02", "name": "Smart-Ex02", "source": "google-play"},
+    {"model": "Smart-Ex 02 RUS", "codename": "Smart-Ex02", "name": "Smart-Ex02", "source": "google-play"}
+  ]
+}

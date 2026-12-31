@@ -1,0 +1,27 @@
+{
+  "brand": "DEERTiME",
+  "devices": [
+    {"model": "E6_EEA", "codename": "E6_EEA", "name": "E6_EEA", "source": "google-play"},
+    {"model": "E6_RU", "codename": "E6_RU", "name": "E6_RU", "source": "google-play"},
+    {"model": "E6_US", "codename": "E6_US", "name": "E6_US", "source": "google-play"},
+    {"model": "E9-EU", "codename": "E9-EU", "name": "E9-EU", "source": "google-play"},
+    {"model": "E9-W", "codename": "E9-W", "name": "E9-W", "source": "google-play"},
+    {"model": "E9_C", "codename": "E9_C", "name": "E9_C", "source": "google-play"},
+    {"model": "E9_E", "codename": "E9_E", "name": "E9_E", "source": "google-play"},
+    {"model": "E9_EEA", "codename": "E9_EEA", "name": "E9_EEA", "source": "google-play"},
+    {"model": "E9_US", "codename": "E9_US", "name": "E9_US", "source": "google-play"},
+    {"model": "E10_EEA", "codename": "E10_EEA", "name": "E10_EEA", "source": "google-play"},
+    {"model": "E10_US", "codename": "E10_US", "name": "E10_US", "source": "google-play"},
+    {"model": "E11_C", "codename": "E11_C", "name": "E11_C", "source": "google-play"},
+    {"model": "E11_E", "codename": "E11_E", "name": "E11_E", "source": "google-play"},
+    {"model": "E11_EEA", "codename": "E11_EEA", "name": "E11_EEA", "source": "google-play"},
+    {"model": "E11_U", "codename": "E11_U", "name": "E11_U", "source": "google-play"},
+    {"model": "E11_US", "codename": "E11_US", "name": "E11_US", "source": "google-play"},
+    {"model": "E15_E", "codename": "E15_E", "name": "E15_E", "source": "google-play"},
+    {"model": "E15_EEA", "codename": "E15_EEA", "name": "E15_EEA", "source": "google-play"},
+    {"model": "E15_U", "codename": "E15_U", "name": "E15_U", "source": "google-play"},
+    {"model": "E15_US", "codename": "E15_US", "name": "E15_US", "source": "google-play"},
+    {"model": "E15_V_EEA", "codename": "E15_V_EEA", "name": "E15_V_EEA", "source": "google-play"},
+    {"model": "E15_V_US", "codename": "E15_V_US", "name": "E15_V_US", "source": "google-play"}
+  ]
+}

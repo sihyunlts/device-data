@@ -1,0 +1,6 @@
+{
+  "brand": "HTStyle",
+  "devices": [
+    {"model": "HTStyle HMX70", "codename": "T5", "name": "HMX70", "source": "google-play"}
+  ]
+}

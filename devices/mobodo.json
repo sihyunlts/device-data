@@ -1,0 +1,7 @@
+{
+  "brand": "MOBODO",
+  "devices": [
+    {"model": "MOBOE1", "codename": "MOBOE1", "name": "MOBODO MOBO E1", "source": "google-play"},
+    {"model": "MOBOK2", "codename": "MOBOK2", "name": "MOBODO MOBO K2", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "TBC (TW)",
+  "devices": [
+    {"model": "TATV-8000", "codename": "TATV_8000", "name": "TATV-8000", "source": "google-play"},
+    {"model": "TATV-8000", "codename": "TATV_8000", "name": "TATV_8000", "source": "google-play"}
+  ]
+}

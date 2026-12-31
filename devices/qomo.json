@@ -1,0 +1,6 @@
+{
+  "brand": "QOMO",
+  "devices": [
+    {"model": "QITBBxxI", "codename": "BundleBoardI", "name": "QITBBxxI", "source": "google-play"}
+  ]
+}

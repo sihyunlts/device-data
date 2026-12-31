@@ -1,0 +1,14 @@
+{
+  "brand": "Soneview",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "jagalchi", "name": "SONEVIEW", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "SONEVIEW", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "SONEVIEW", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "SONEVIEW", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "SONEVIEW", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "lavender", "name": "SONEVIEW", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "SONEVIEW", "source": "google-play"},
+    {"model": "SONEVIEW 4K SMART TV", "codename": "elliniko", "name": "SONEVIEW", "source": "google-play"},
+    {"model": "SV_TAB10", "codename": "SV_TAB10", "name": "SV_TAB10", "source": "google-play"}
+  ]
+}

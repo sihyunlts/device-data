@@ -1,0 +1,9 @@
+{
+  "brand": "ZAIKAI",
+  "devices": [
+    {"model": "GPROseries", "codename": "t7_an400", "name": "GPROseries", "source": "google-play"},
+    {"model": "Gseries", "codename": "mensa_an64", "name": "Gseries", "source": "google-play"},
+    {"model": "G-8600", "codename": "mensa_an64", "name": "Mannat_Smart_Board", "source": "google-play"},
+    {"model": "G-8600", "codename": "t7_an400", "name": "ZAIKAI", "source": "google-play"}
+  ]
+}

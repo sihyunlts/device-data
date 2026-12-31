@@ -1,0 +1,6 @@
+{
+  "brand": "NEXWIN",
+  "devices": [
+    {"model": "NXW_GB86_13UP", "codename": "IFPD_RK3588", "name": "interactive flat panel display", "source": "google-play"}
+  ]
+}

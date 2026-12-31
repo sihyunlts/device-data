@@ -1,0 +1,6 @@
+{
+  "brand": "Phoenix",
+  "devices": [
+    {"model": "PHONETABPRO", "codename": "PHONETABPRO", "name": "PHONETABPRO", "source": "google-play"}
+  ]
+}

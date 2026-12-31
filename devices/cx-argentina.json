@@ -1,0 +1,7 @@
+{
+  "brand": "CX Argentina",
+  "devices": [
+    {"model": "CX9011", "codename": "CX9011", "name": "CX9011", "source": "google-play"},
+    {"model": "EDU-AI251", "codename": "SMART-BLACKBOARD", "name": "EDU-AI", "source": "google-play"}
+  ]
+}

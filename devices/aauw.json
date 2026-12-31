@@ -1,0 +1,15 @@
+{
+  "brand": "AAUW",
+  "devices": [
+    {"model": "M50", "codename": "M50", "name": "M50", "source": "google-play"},
+    {"model": "M50_NEW", "codename": "M50_NEW", "name": "M50_NEW", "source": "google-play"},
+    {"model": "M60_NEW", "codename": "M60_NEW", "name": "M60_NEW", "source": "google-play"},
+    {"model": "T10", "codename": "T10", "name": "T10", "source": "google-play"},
+    {"model": "T50_2023", "codename": "T50_2023", "name": "T50_2023", "source": "google-play"},
+    {"model": "T60Pro", "codename": "T60Pro", "name": "T60Pro", "source": "google-play"},
+    {"model": "T60PRO_ROW", "codename": "T60PRO_ROW", "name": "T60PRO", "source": "google-play"},
+    {"model": "T60Pro_2023", "codename": "T60Pro_2023", "name": "T60Pro_2023", "source": "google-play"},
+    {"model": "T90", "codename": "T90", "name": "T90", "source": "google-play"},
+    {"model": "T_50", "codename": "T_50", "name": "T_50", "source": "google-play"}
+  ]
+}

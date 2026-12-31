@@ -1,0 +1,18 @@
+{
+  "brand": "iVOOMi",
+  "devices": [
+    {"model": "i1", "codename": "i1", "name": "i1", "source": "google-play"},
+    {"model": "i1s", "codename": "i1s", "name": "i1s", "source": "google-play"},
+    {"model": "i2", "codename": "i2", "name": "i2", "source": "google-play"},
+    {"model": "i2_Lite", "codename": "i2_Lite", "name": "i2 Lite", "source": "google-play"},
+    {"model": "iV_301", "codename": "iV_301", "name": "iV_301", "source": "google-play"},
+    {"model": "iV 505", "codename": "Me_1", "name": "Me 1", "source": "google-play"},
+    {"model": "Me 1+", "codename": "Me_1_plus", "name": "Me 1+", "source": "google-play"},
+    {"model": "Me 2", "codename": "Me_2", "name": "Me 2", "source": "google-play"},
+    {"model": "Me 3", "codename": "Me_3", "name": "Me 3", "source": "google-play"},
+    {"model": "Me 3S", "codename": "Me_3S", "name": "Me 3S", "source": "google-play"},
+    {"model": "Me 4", "codename": "Me_4", "name": "Me 4", "source": "google-play"},
+    {"model": "Me 5", "codename": "Me_5", "name": "Me 5", "source": "google-play"},
+    {"model": "V5", "codename": "V5", "name": "V5", "source": "google-play"}
+  ]
+}

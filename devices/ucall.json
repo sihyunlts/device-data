@@ -1,0 +1,6 @@
+{
+  "brand": "ucall",
+  "devices": [
+    {"model": "EASY1", "codename": "EASY1", "name": "EASY1", "source": "google-play"}
+  ]
+}

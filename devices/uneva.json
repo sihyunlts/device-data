@@ -1,0 +1,8 @@
+{
+  "brand": "UNEVA",
+  "devices": [
+    {"model": "AI PONT", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "UNEVA Google TV", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "UNEVA Google TV", "codename": "dangni", "name": "Smart TV", "source": "google-play"}
+  ]
+}

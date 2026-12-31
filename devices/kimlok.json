@@ -1,0 +1,7 @@
+{
+  "brand": "Kimlok",
+  "devices": [
+    {"model": "D103_EEA", "codename": "D103_EEA", "name": "D103_EEA", "source": "google-play"},
+    {"model": "K712_EEA", "codename": "K712_EEA", "name": "K712_EEA", "source": "google-play"}
+  ]
+}

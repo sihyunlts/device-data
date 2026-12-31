@@ -1,0 +1,32 @@
+{
+  "brand": "FCNT",
+  "devices": [
+    {"model": "A401FC", "codename": "A401FC", "name": "A401FC", "source": "google-play"},
+    {"model": "F-51G", "codename": "F-51G", "name": "arrows Alpha2 F-51G", "source": "google-play"},
+    {"model": "M10", "codename": "M10", "name": "arrows Alpha2 M10", "source": "google-play"},
+    {"model": "F-51F", "codename": "F-51F", "name": "arrows Alpha F-51F", "source": "google-play"},
+    {"model": "M08", "codename": "fuji", "name": "arrows Alpha M08", "source": "google-play"},
+    {"model": "F-41B", "codename": "F41B", "name": "arrows Be4 Plus F-41B", "source": "google-play"},
+    {"model": "BZ02", "codename": "BZ02", "name": "arrows BZ02", "source": "google-play"},
+    {"model": "BZ03", "codename": "BZ03", "name": "arrows BZ03", "source": "google-play"},
+    {"model": "F-51C", "codename": "F51C", "name": "arrows N F-51C", "source": "google-play"},
+    {"model": "A402FC", "codename": "A402FC", "name": "arrows We2 A402FC", "source": "google-play"},
+    {"model": "F-52E", "codename": "F52E", "name": "arrows We2 F-52E", "source": "google-play"},
+    {"model": "FCG02", "codename": "FCG02", "name": "arrows We2 FCG02", "source": "google-play"},
+    {"model": "M07", "codename": "M07", "name": "arrows We2 M07", "source": "google-play"},
+    {"model": "F-51E", "codename": "F51E", "name": "arrows We2 Plus F-51E", "source": "google-play"},
+    {"model": "M06", "codename": "M06", "name": "arrows We2 Plus M06", "source": "google-play"},
+    {"model": "F-52G", "codename": "F-52G", "name": "arrows We3", "source": "google-play"},
+    {"model": "M09", "codename": "M09", "name": "arrows We3", "source": "google-play"},
+    {"model": "M09", "codename": "M09", "name": "arrows We3 M09", "source": "google-play"},
+    {"model": "A101FC", "codename": "A101FC", "name": "arrows We A101FC", "source": "google-play"},
+    {"model": "F-51B", "codename": "F51B", "name": "arrows We F-51B", "source": "google-play"},
+    {"model": "FCG01", "codename": "FCG01", "name": "arrows We FCG01", "source": "google-play"},
+    {"model": "AW02", "codename": "AW02", "name": "AW02", "source": "google-play"},
+    {"model": "F-52B", "codename": "F52B", "name": "F-52B", "source": "google-play"},
+    {"model": "F-53E", "codename": "F53E", "name": "F-53E", "source": "google-play"},
+    {"model": "F-53G", "codename": "F-53G", "name": "F-53G", "source": "google-play"},
+    {"model": "MR01", "codename": "MR01", "name": "MR01", "source": "google-play"},
+    {"model": "SD01", "codename": "SD01", "name": "SD01", "source": "google-play"}
+  ]
+}

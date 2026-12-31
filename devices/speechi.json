@@ -1,0 +1,8 @@
+{
+  "brand": "Speechi",
+  "devices": [
+    {"model": "ST_55_CONNECT_SMARTMOVE", "codename": "ST_55_CONNECT_SMARTMOVE", "name": "ST_55_CONNECT_SMARTMOVE", "source": "google-play"},
+    {"model": "ST_xx_CONNECT_PRO5", "codename": "RK3576", "name": "ST_xx_CONNECT_PRO5", "source": "google-play"},
+    {"model": "ST_xx_CONNECT_SE5", "codename": "RK3576", "name": "SUPERGLASS PRO", "source": "google-play"}
+  ]
+}

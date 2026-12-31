@@ -1,0 +1,6 @@
+{
+  "brand": "HKC",
+  "devices": [
+    {"model": "A79", "codename": "EM62", "name": "A79 Tablet", "source": "google-play"}
+  ]
+}

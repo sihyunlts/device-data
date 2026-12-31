@@ -1,0 +1,13 @@
+{
+  "brand": "Raylandz",
+  "devices": [
+    {"model": "PHOENIX_H1PLUS", "codename": "PHOENIX_H1PLUS", "name": "H1 PLUS", "source": "google-play"},
+    {"model": "P20 PLUS", "codename": "RAYLAN_P20_Plus", "name": "P20 PLUS", "source": "google-play"},
+    {"model": "P5000", "codename": "P5000", "name": "P5000", "source": "google-play"},
+    {"model": "PHOENIX N1", "codename": "PHOENIX_N1", "name": "PHOENIX_N1", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "V6_Pro", "codename": "V6_Pro", "name": "V6_Pro", "source": "google-play"},
+    {"model": "X3_Pro", "codename": "X3_Pro", "name": "X3_Pro", "source": "google-play"},
+    {"model": "XPOWER_P6000", "codename": "XPOWER_P6000", "name": "XPOWER_P6000", "source": "google-play"}
+  ]
+}

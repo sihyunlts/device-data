@@ -1,0 +1,7 @@
+{
+  "brand": "ProGLP",
+  "devices": [
+    {"model": "SMIG_VI", "codename": "SMIG_VI", "name": "SMIG_VI", "source": "google-play"},
+    {"model": "SMIG_VII", "codename": "SMIG_VII", "name": "SMIG_VII", "source": "google-play"}
+  ]
+}

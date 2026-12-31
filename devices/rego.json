@@ -1,0 +1,6 @@
+{
+  "brand": "Rego",
+  "devices": [
+    {"model": "Rego", "codename": "chocolate", "name": "Chocolate", "source": "google-play"}
+  ]
+}

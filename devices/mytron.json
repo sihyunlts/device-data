@@ -1,0 +1,6 @@
+{
+  "brand": "Mytron",
+  "devices": [
+    {"model": "Pad_60", "codename": "Pad_60", "name": "Pad_60", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "brand": "Mecer",
+  "devices": [
+    {"model": "101P51C", "codename": "101P51C", "name": "101P51C", "source": "google-play"},
+    {"model": "101P51D", "codename": "101P51D", "name": "101P51D", "source": "google-play"},
+    {"model": "800P31C", "codename": "800P31C", "name": "800P31C", "source": "google-play"},
+    {"model": "800P71D", "codename": "800P71D", "name": "800P71D", "source": "google-play"},
+    {"model": "DX10-66", "codename": "DX10-66", "name": "DX10-66", "source": "google-play"},
+    {"model": "DX10-66-LTE", "codename": "DX10-66-LTE", "name": "DX10-66-LTE", "source": "google-play"},
+    {"model": "M17QF6-3Gplus", "codename": "M17QF6-3Gplus", "name": "M17QF6-3Gplus", "source": "google-play"},
+    {"model": "M17QF6_3G", "codename": "M17QF6_3G", "name": "M17QF6_3G", "source": "google-play"},
+    {"model": "M17QF6_4G", "codename": "M17QF6_4G", "name": "M17QF6_4G", "source": "google-play"},
+    {"model": "M17QF7_4G", "codename": "M17QF7_4G", "name": "M17QF7_4G", "source": "google-play"},
+    {"model": "M17QF8_4G", "codename": "M17QF8_4G", "name": "M17QF8_4G", "source": "google-play"},
+    {"model": "M76QF6", "codename": "M76QF6", "name": "M76QF6", "source": "google-play"},
+    {"model": "M77QF6", "codename": "M77QF6", "name": "M77QF6", "source": "google-play"},
+    {"model": "M78QF6-4G", "codename": "M78QF6-4G", "name": "M78QF6-4G", "source": "google-play"},
+    {"model": "M86Q9-3G", "codename": "M86Q9-3G", "name": "M86Q9-3G", "source": "google-play"},
+    {"model": "M785P", "codename": "M785P", "name": "M785P", "source": "google-play"},
+    {"model": "MF716", "codename": "MF716", "name": "MF716", "source": "google-play"},
+    {"model": "MF716+", "codename": "MF716_Plus", "name": "MF716+", "source": "google-play"},
+    {"model": "MK7000PRO", "codename": "MK7000PRO", "name": "MK7000Pro", "source": "google-play"},
+    {"model": "MW16Q9_3G", "codename": "MW16Q9_3G", "name": "MW16Q9-3G", "source": "google-play"},
+    {"model": "MW16Q9_4G", "codename": "MW16Q9_4G", "name": "MW16Q9-4G", "source": "google-play"},
+    {"model": "TEI11011MST", "codename": "TEI11011MST", "name": "TEI11011", "source": "google-play"},
+    {"model": "TF10EA2", "codename": "TF10EA2_11", "name": "TF10EA2", "source": "google-play"},
+    {"model": "TF10MK1", "codename": "TF10MK1_2", "name": "TF10MK1", "source": "google-play"},
+    {"model": "TF10MK1", "codename": "TF10MK1_3", "name": "TF10MK1", "source": "google-play"}
+  ]
+}

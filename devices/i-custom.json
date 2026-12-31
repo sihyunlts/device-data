@@ -1,0 +1,10 @@
+{
+  "brand": "i-custom",
+  "devices": [
+    {"model": "S10", "codename": "S10", "name": "S10", "source": "google-play"},
+    {"model": "S11", "codename": "S11", "name": "S11", "source": "google-play"},
+    {"model": "S13", "codename": "V25T1F", "name": "S13", "source": "google-play"},
+    {"model": "S18", "codename": "S18", "name": "S18", "source": "google-play"},
+    {"model": "S32", "codename": "S32", "name": "S32", "source": "google-play"}
+  ]
+}

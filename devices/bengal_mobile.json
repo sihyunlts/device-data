@@ -1,0 +1,6 @@
+{
+  "brand": "Bengal_Mobile",
+  "devices": [
+    {"model": "BG Smart", "codename": "BG_Smart", "name": "BG_Smart", "source": "google-play"}
+  ]
+}

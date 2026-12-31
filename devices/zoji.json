@@ -1,0 +1,8 @@
+{
+  "brand": "Zoji",
+  "devices": [
+    {"model": "Z9", "codename": "Z9", "name": "Z9", "source": "google-play"},
+    {"model": "Z11", "codename": "Z11", "name": "Z11", "source": "google-play"},
+    {"model": "Z33", "codename": "Z33", "name": "Z33", "source": "google-play"}
+  ]
+}

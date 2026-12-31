@@ -1,0 +1,7 @@
+{
+  "brand": "Tagtech",
+  "devices": [
+    {"model": "TAG-Pluto-TAB", "codename": "TAG-Pluto-TAB", "name": "TAG-Pluto-TAB", "source": "google-play"},
+    {"model": "TAGPhone", "codename": "TAGPhone", "name": "TAGPhone", "source": "google-play"}
+  ]
+}

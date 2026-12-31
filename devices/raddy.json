@@ -1,0 +1,14 @@
+{
+  "brand": "RADDY",
+  "devices": [
+    {"model": "A-K1061PRO", "codename": "A-K1061PRO", "name": "A-K1061PRO", "source": "google-play"},
+    {"model": "Raddy P1", "codename": "Raddy_P1", "name": "Raddy Prime", "source": "google-play"},
+    {"model": "Raddy ST2", "codename": "Raddy_ST2", "name": "Raddy Pro", "source": "google-play"},
+    {"model": "Raddy ST1", "codename": "Raddy_ST1", "name": "Raddy X", "source": "google-play"},
+    {"model": "Raddy Aqua Pro", "codename": "Raddy_Aqua_Pro", "name": "Raddy_Aqua_Pro", "source": "google-play"},
+    {"model": "Raddy_Aqua_Pro", "codename": "Raddy_Aqua_Pro", "name": "Raddy_Aqua_Pro", "source": "google-play"},
+    {"model": "RADDY AQUAMATE", "codename": "Raddy_Aquamate", "name": "Raddy_Aquamate", "source": "google-play"},
+    {"model": "R_6503", "codename": "RADDY_JANJA", "name": "RADDY_JANJA", "source": "google-play"},
+    {"model": "R-6502", "codename": "RADDY_JANJA_PRO", "name": "RADDY_JANJA_PRO", "source": "google-play"}
+  ]
+}

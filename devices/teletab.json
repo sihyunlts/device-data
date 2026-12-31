@@ -1,0 +1,11 @@
+{
+  "brand": "Teletab",
+  "devices": [
+    {"model": "TL-4", "codename": "TL-4", "name": "TL-4", "source": "google-play"},
+    {"model": "TL-5", "codename": "TL-5", "name": "TL-5", "source": "google-play"},
+    {"model": "TL-5_ROW", "codename": "TL-5_ROW", "name": "TL-5_ROW", "source": "google-play"},
+    {"model": "TL-9", "codename": "TL-9", "name": "TL-9", "source": "google-play"},
+    {"model": "TL_4_ROW", "codename": "TL_4_ROW", "name": "TL_4_ROW", "source": "google-play"},
+    {"model": "TL-9", "codename": "TL_9_ROW", "name": "TL_9_ROW", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Elecost",
+  "devices": [
+    {"model": "QuadTab E10.1", "codename": "QuadTab_E101", "name": "QuadTab E10.1", "source": "google-play"}
+  ]
+}

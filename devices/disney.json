@@ -1,0 +1,11 @@
+{
+  "brand": "Disney",
+  "devices": [
+    {"model": "CPT06", "codename": "CPT06", "name": "CPT06", "source": "google-play"},
+    {"model": "CTS05", "codename": "CTS05", "name": "CTS05", "source": "google-play"},
+    {"model": "CTS07", "codename": "CTS07", "name": "CTS07", "source": "google-play"},
+    {"model": "DISNEYTAB", "codename": "DISNEYTAB", "name": "DISNEYTAB", "source": "google-play"},
+    {"model": "Frozen_G9", "codename": "Frozen_G9", "name": "Frozen_G9", "source": "google-play"},
+    {"model": "Princess_G9", "codename": "Princess_G9", "name": "Princess_G9", "source": "google-play"}
+  ]
+}

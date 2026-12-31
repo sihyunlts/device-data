@@ -1,0 +1,6 @@
+{
+  "brand": "CarePad",
+  "devices": [
+    {"model": "C101", "codename": "C101", "name": "C101", "source": "google-play"}
+  ]
+}

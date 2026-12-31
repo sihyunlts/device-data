@@ -1,0 +1,10 @@
+{
+  "brand": "Telemor",
+  "devices": [
+    {"model": "T8408", "codename": "Telemor_T8408", "name": "T8408", "source": "google-play"},
+    {"model": "T9501", "codename": "T9501", "name": "T9501", "source": "google-play"},
+    {"model": "T9503", "codename": "T9503", "name": "T9503", "source": "google-play"},
+    {"model": "Telemor T9503", "codename": "Telemor_T9503", "name": "T9503", "source": "google-play"},
+    {"model": "Telemor T9502", "codename": "T9502", "name": "Telemor T9502", "source": "google-play"}
+  ]
+}

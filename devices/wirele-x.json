@@ -1,0 +1,6 @@
+{
+  "brand": "Wirele-X",
+  "devices": [
+    {"model": "MT70", "codename": "MT70", "name": "MT70", "source": "google-play"}
+  ]
+}

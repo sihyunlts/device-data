@@ -1,0 +1,7 @@
+{
+  "brand": "ENACOM",
+  "devices": [
+    {"model": "M765P", "codename": "M765P", "name": "M765P", "source": "google-play"},
+    {"model": "PIXBA2019", "codename": "PIXBA2019", "name": "PIXBA2019", "source": "google-play"}
+  ]
+}

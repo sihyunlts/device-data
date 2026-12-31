@@ -1,0 +1,6 @@
+{
+  "brand": "Shelby",
+  "devices": [
+    {"model": "ZA555", "codename": "ZA555", "name": "ZA555", "source": "google-play"}
+  ]
+}

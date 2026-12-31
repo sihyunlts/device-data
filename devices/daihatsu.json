@@ -1,0 +1,6 @@
+{
+  "brand": "Daihatsu",
+  "devices": [
+    {"model": "MY22ADA", "codename": "balticaAA", "name": "A-DA", "source": "google-play"}
+  ]
+}

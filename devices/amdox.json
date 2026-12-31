@@ -1,0 +1,9 @@
+{
+  "brand": "Amdox",
+  "devices": [
+    {"model": "AME_QT08UM", "codename": "Smart_Whiteboard", "name": "AME_QT08UM", "source": "google-play"},
+    {"model": "AME_RX78KB", "codename": "AME_RX78KB", "name": "AME_RX78KB", "source": "google-play"},
+    {"model": "EP-01", "codename": "EP-01", "name": "EP-01", "source": "google-play"},
+    {"model": "X086AF", "codename": "rk3588_t", "name": "X086AF", "source": "google-play"}
+  ]
+}

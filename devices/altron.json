@@ -1,0 +1,17 @@
+{
+  "brand": "Altron",
+  "devices": [
+    {"model": "BE-730", "codename": "BE-730", "name": "BE-730", "source": "google-play"},
+    {"model": "GH1", "codename": "GH1", "name": "GHIA", "source": "google-play"},
+    {"model": "GI-420", "codename": "GI-420", "name": "GI-420", "source": "google-play"},
+    {"model": "GI-530", "codename": "GI-530", "name": "GI-530", "source": "google-play"},
+    {"model": "OB-627", "codename": "OB-627", "name": "OB-627", "source": "google-play"},
+    {"model": "OB-728", "codename": "OB-728", "name": "OB-728", "source": "google-play"},
+    {"model": "OB-1021", "codename": "OB-1021", "name": "OB-1021", "source": "google-play"},
+    {"model": "OB_421", "codename": "OB_421", "name": "OB_421", "source": "google-play"},
+    {"model": "OB_421", "codename": "OB_421_Plus", "name": "OB_421_Plus", "source": "google-play"},
+    {"model": "OB_588", "codename": "OB_588", "name": "OB_588", "source": "google-play"},
+    {"model": "OB_627", "codename": "OB_627", "name": "OB_627", "source": "google-play"},
+    {"model": "OB_628", "codename": "OB_628", "name": "OB_628", "source": "google-play"}
+  ]
+}

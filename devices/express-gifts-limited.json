@@ -1,0 +1,11 @@
+{
+  "brand": "Express Gifts Limited",
+  "devices": [
+    {"model": "EGL11QF6", "codename": "EGL11QF6", "name": "EGL11QF6", "source": "google-play"},
+    {"model": "EGL15QF6", "codename": "EGL15QF6", "name": "EGL15QF6", "source": "google-play"},
+    {"model": "EGL1529I", "codename": "EGL1529I", "name": "EGL1529I", "source": "google-play"},
+    {"model": "EGLM103", "codename": "EGLM103", "name": "EGLM103", "source": "google-play"},
+    {"model": "EGLMW1528I", "codename": "EGLMW1528I", "name": "EGLMW1528I", "source": "google-play"},
+    {"model": "R726", "codename": "R726", "name": "R726", "source": "google-play"}
+  ]
+}

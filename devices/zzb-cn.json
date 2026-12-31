@@ -1,0 +1,11 @@
+{
+  "brand": "ZZB (cn)",
+  "devices": [
+    {"model": "ZB10", "codename": "ZB10", "name": "ZB10", "source": "google-play"},
+    {"model": "ZB10_EEA", "codename": "ZB10_EEA", "name": "ZB10_EEA", "source": "google-play"},
+    {"model": "ZB10M", "codename": "ZB10M", "name": "ZB10M", "source": "google-play"},
+    {"model": "ZB40", "codename": "ZB40", "name": "ZB40", "source": "google-play"},
+    {"model": "ZB40_EEA", "codename": "ZB40_EEA", "name": "ZB40_EEA", "source": "google-play"},
+    {"model": "ZZB_ZB30", "codename": "ZZB_ZB30", "name": "ZZB_ZB30", "source": "google-play"}
+  ]
+}

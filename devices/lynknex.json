@@ -1,0 +1,8 @@
+{
+  "brand": "LYNKNEX",
+  "devices": [
+    {"model": "PX5", "codename": "LYNKNEX-PX5", "name": "LYNKNEX PX5", "source": "google-play"},
+    {"model": "PX5", "codename": "LYNKNEX-PX5", "name": "PX5", "source": "google-play"},
+    {"model": "PX350", "codename": "PX350", "name": "PX350", "source": "google-play"}
+  ]
+}

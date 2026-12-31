@@ -1,0 +1,6 @@
+{
+  "brand": "Telcel",
+  "devices": [
+    {"model": "i50F", "codename": "i50F", "name": "i50F", "source": "google-play"}
+  ]
+}

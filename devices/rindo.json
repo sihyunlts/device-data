@@ -1,0 +1,10 @@
+{
+  "brand": "Rindo",
+  "devices": [
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "R-32B6600", "source": "google-play"},
+    {"model": "RINDO 2K Android TV", "codename": "lasalle", "name": "RINDO 2K Android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "longshan", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "redwood", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "samseong", "name": "Smart TV", "source": "google-play"}
+  ]
+}

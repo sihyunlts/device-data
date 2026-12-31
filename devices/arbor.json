@@ -1,0 +1,8 @@
+{
+  "brand": "ARBOR",
+  "devices": [
+    {"model": "G47", "codename": "G47", "name": "G47", "source": "google-play"},
+    {"model": "GT78-VN", "codename": "GT78-VN", "name": "GT78-VN", "source": "google-play"},
+    {"model": "HT10", "codename": "HT10", "name": "HT10", "source": "google-play"}
+  ]
+}

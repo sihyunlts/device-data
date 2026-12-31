@@ -1,0 +1,8 @@
+{
+  "brand": "Laiq",
+  "devices": [
+    {"model": "LAIQ Glam", "codename": "LAIQ_Glam", "name": "GLAM", "source": "google-play"},
+    {"model": "Glow", "codename": "Glow", "name": "Glow", "source": "google-play"},
+    {"model": "STARTRAIL 8", "codename": "STARTRAIL", "name": "STARTRAIL 8", "source": "google-play"}
+  ]
+}

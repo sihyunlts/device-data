@@ -1,0 +1,6 @@
+{
+  "brand": "FaceVsion",
+  "devices": [
+    {"model": "FV-FG6", "codename": "OC1020A", "name": "OC1020A", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "GABA",
+  "devices": [
+    {"model": "GABA 2K Android TV", "codename": "komagome", "name": "GABA", "source": "google-play"},
+    {"model": "GABA 4K Android TV", "codename": "bangbae", "name": "GABA", "source": "google-play"}
+  ]
+}

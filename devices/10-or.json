@@ -1,0 +1,11 @@
+{
+  "brand": "10.or",
+  "devices": [
+    {"model": "10or G2", "codename": "G2", "name": "10or_G2", "source": "google-play"},
+    {"model": "D", "codename": "10or_D", "name": "D", "source": "google-play"},
+    {"model": "E", "codename": "E", "name": "E", "source": "google-play"},
+    {"model": "G", "codename": "G", "name": "G", "source": "google-play"},
+    {"model": "G2", "codename": "G2", "name": "G2", "source": "google-play"},
+    {"model": "T705J", "codename": "Sunrise_CAN", "name": "TCL 60 XE NXTPAPER 5G", "source": "google-play"}
+  ]
+}

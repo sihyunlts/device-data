@@ -1,0 +1,6 @@
+{
+  "brand": "Inspire Mobile",
+  "devices": [
+    {"model": "IMP-R01W", "codename": "IMP-R01W", "name": "IMP-R01W", "source": "google-play"}
+  ]
+}

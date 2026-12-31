@@ -1,0 +1,6 @@
+{
+  "brand": "Dom.ru",
+  "devices": [
+    {"model": "Movix Pro", "codename": "SEI200", "name": "Movix Pro", "source": "google-play"}
+  ]
+}

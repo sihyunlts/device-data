@@ -1,0 +1,10 @@
+{
+  "brand": "Aikun",
+  "devices": [
+    {"model": "LC-TS08A", "codename": "LC-TS08A", "name": "EDSTAR LC-TS08A", "source": "google-play"},
+    {"model": "LC-TS08S", "codename": "LC-TS08S", "name": "EDSTAR LC-TS08S", "source": "google-play"},
+    {"model": "X300", "codename": "X300", "name": "RX300", "source": "google-play"},
+    {"model": "S7", "codename": "HV1A", "name": "Solely Tab S7", "source": "google-play"},
+    {"model": "S8", "codename": "HV1A", "name": "Solely Tab S8", "source": "google-play"}
+  ]
+}

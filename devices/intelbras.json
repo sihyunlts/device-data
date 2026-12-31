@@ -1,0 +1,7 @@
+{
+  "brand": "Intelbras",
+  "devices": [
+    {"model": "G Dongle 4K", "codename": "YYR", "name": "G Dongle 4K", "source": "google-play"},
+    {"model": "IZY01", "codename": "DV8038", "name": "IZY01", "source": "google-play"}
+  ]
+}

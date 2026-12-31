@@ -1,0 +1,7 @@
+{
+  "brand": "Wibox",
+  "devices": [
+    {"model": "WiBox.tv V3", "codename": "WiBox-tv", "name": "WiBox.tv V3", "source": "google-play"},
+    {"model": "m384wb", "codename": "dtiw384wb", "name": "WiboxTv", "source": "google-play"}
+  ]
+}

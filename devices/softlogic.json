@@ -1,0 +1,7 @@
+{
+  "brand": "Softlogic",
+  "devices": [
+    {"model": "E1006", "codename": "Max_Ai_Tab_Alpha", "name": "Max_Ai_Tab_Alpha", "source": "google-play"},
+    {"model": "Max-M8", "codename": "MaxAiPlus", "name": "MaxAiPlus", "source": "google-play"}
+  ]
+}

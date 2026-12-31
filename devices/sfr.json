@@ -1,0 +1,12 @@
+{
+  "brand": "SFR",
+  "devices": [
+    {"model": "SFR-G8800", "codename": "stb_dvb_sfr", "name": "G8800", "source": "google-play"},
+    {"model": "STARSHINE II", "codename": "up11_sfr_mensa", "name": "Star Shine II", "source": "google-play"},
+    {"model": "STARTRAIL5", "codename": "STARTRAIL5", "name": "Star Trail 5", "source": "google-play"},
+    {"model": "STARTRAIL6", "codename": "STARTRAIL6", "name": "Star Trail 6", "source": "google-play"},
+    {"model": "StarTrail III", "codename": "mobiwire_startrail3", "name": "Star Trail III", "source": "google-play"},
+    {"model": "STARADDICT 4", "codename": "staraddict4", "name": "STARADDICT 4", "source": "google-play"},
+    {"model": "STARXTREM3", "codename": "STARXTREM3", "name": "STARXTREM3", "source": "google-play"}
+  ]
+}

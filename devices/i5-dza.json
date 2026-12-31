@@ -1,0 +1,7 @@
+{
+  "brand": "i5 (dza)",
+  "devices": [
+    {"model": "10080", "codename": "10080", "name": "TABLET_PC", "source": "google-play"},
+    {"model": "V10", "codename": "V10", "name": "V10", "source": "google-play"}
+  ]
+}

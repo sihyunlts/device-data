@@ -1,0 +1,7 @@
+{
+  "brand": "Brasiltec",
+  "devices": [
+    {"model": "B1", "codename": "B1", "name": "B1", "source": "google-play"},
+    {"model": "B1_Max", "codename": "B1_Max", "name": "B1_Max", "source": "google-play"}
+  ]
+}

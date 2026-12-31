@@ -1,0 +1,9 @@
+{
+  "brand": "TELOX",
+  "devices": [
+    {"model": "BN500", "codename": "BN500", "name": "BN500", "source": "google-play"},
+    {"model": "BP900", "codename": "BP900", "name": "BP900", "source": "google-play"},
+    {"model": "TE620G", "codename": "TE620G", "name": "TE620G", "source": "google-play"},
+    {"model": "TELOX_TE850", "codename": "TELOX_TE850", "name": "TE850", "source": "google-play"}
+  ]
+}

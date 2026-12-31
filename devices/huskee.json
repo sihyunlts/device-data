@@ -1,0 +1,10 @@
+{
+  "brand": "Huskee",
+  "devices": [
+    {"model": "HELIOS", "codename": "HELIOS", "name": "HELIOS", "source": "google-play"},
+    {"model": "HELIOS_Plus", "codename": "HELIOS_Plus", "name": "HELIOS_Plus", "source": "google-play"},
+    {"model": "ST-810", "codename": "ST-810", "name": "ST-810", "source": "google-play"},
+    {"model": "VULKANO", "codename": "VULKANO", "name": "VULKANO", "source": "google-play"},
+    {"model": "VULKANO_Plus", "codename": "VULKANO_Plus", "name": "VULKANO_Plus", "source": "google-play"}
+  ]
+}

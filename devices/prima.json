@@ -1,0 +1,12 @@
+{
+  "brand": "PRIMA",
+  "devices": [
+    {"model": "RC_Series", "codename": "RC", "name": "Interactive_Screens", "source": "google-play"},
+    {"model": "PRIMA 2K Android TV", "codename": "lasalle", "name": "PRIMA 2K Android TV", "source": "google-play"},
+    {"model": "PRIMA 4K Android TV", "codename": "kenton", "name": "PRIMA 4K Android TV", "source": "google-play"},
+    {"model": "SA_Series", "codename": "SA", "name": "SA_Interactive_Screens", "source": "google-play"},
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT SA", "codename": "osaka", "name": "Smart TV", "source": "google-play"}
+  ]
+}

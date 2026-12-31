@@ -1,0 +1,7 @@
+{
+  "brand": "Peninsula",
+  "devices": [
+    {"model": "WP20", "codename": "WP20", "name": "WP20", "source": "google-play"},
+    {"model": "WP20N", "codename": "WP20N", "name": "WP20N", "source": "google-play"}
+  ]
+}

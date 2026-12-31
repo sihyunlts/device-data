@@ -1,0 +1,8 @@
+{
+  "brand": "LUMIO",
+  "devices": [
+    {"model": "LUMIO VISION", "codename": "khardi", "name": "LUMIO", "source": "google-play"},
+    {"model": "Lumio Arc 5", "codename": "himalaya", "name": "Lumio Arc 5", "source": "google-play"},
+    {"model": "Lumio Arc 7", "codename": "himalaya", "name": "Lumio Arc 7", "source": "google-play"}
+  ]
+}

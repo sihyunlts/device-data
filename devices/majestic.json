@@ -1,0 +1,30 @@
+{
+  "brand": "Majestic",
+  "devices": [
+    {"model": "JACK", "codename": "JACK", "name": "JACK", "source": "google-play"},
+    {"model": "JOE", "codename": "JOE", "name": "JOE", "source": "google-play"},
+    {"model": "MAJESTIC 2K Android TV", "codename": "lasalle", "name": "MAJESTIC 2K Android TV", "source": "google-play"},
+    {"model": "MAJESTIC 4K Android TV", "codename": "kenton", "name": "MAJESTIC 4K Android TV", "source": "google-play"},
+    {"model": "TAB 611 3G", "codename": "TAB_611_3G", "name": "TAB 611 3G", "source": "google-play"},
+    {"model": "TAB-714", "codename": "TAB-714", "name": "TAB-714", "source": "google-play"},
+    {"model": "TAB-746", "codename": "TAB-746", "name": "TAB-746", "source": "google-play"},
+    {"model": "TAB 711 4G", "codename": "TAB_711_4G", "name": "TAB_711_4G", "source": "google-play"},
+    {"model": "TAB 720 PLUS", "codename": "TAB_720_PLUS", "name": "TAB_720_PLUS", "source": "google-play"},
+    {"model": "TAB_724", "codename": "TAB_724", "name": "TAB_724", "source": "google-play"},
+    {"model": "TAB_811_4G", "codename": "TAB_811_4G", "name": "TAB_811_4G", "source": "google-play"},
+    {"model": "TAB_812_4G", "codename": "TAB_812_4G", "name": "TAB_812_4G", "source": "google-play"},
+    {"model": "TAB_814", "codename": "TAB_814", "name": "TAB_814", "source": "google-play"},
+    {"model": "TAB_824_PLUS", "codename": "TAB_824_PLUS", "name": "TAB_824_PLUS", "source": "google-play"},
+    {"model": "TAB_847_3G", "codename": "TAB_847_3G", "name": "TAB_847_3G", "source": "google-play"},
+    {"model": "TAB_911_3G", "codename": "TAB_911_3G", "name": "TAB_911_3G", "source": "google-play"},
+    {"model": "TAB_912_4G", "codename": "TAB_912_4G", "name": "TAB_912_4G", "source": "google-play"},
+    {"model": "TAB_912_PRO_4G", "codename": "TAB_912_PRO_4G", "name": "TAB_912_PRO_4G", "source": "google-play"},
+    {"model": "TAB_914", "codename": "TAB_914", "name": "TAB_914", "source": "google-play"},
+    {"model": "TAB_915_4G", "codename": "TAB_915_4G", "name": "TAB_915_4G", "source": "google-play"},
+    {"model": "TAB_916_4G", "codename": "TAB_916_4G", "name": "TAB_916_4G", "source": "google-play"},
+    {"model": "TAB_918_PRO_4G", "codename": "TAB_918_PRO_4G", "name": "TAB_918_PRO_4G", "source": "google-play"},
+    {"model": "TAB_920_PLUS_4G", "codename": "TAB_920_PLUS_4G", "name": "TAB_920_PLUS_4G", "source": "google-play"},
+    {"model": "TAB 922 MAX", "codename": "TAB_922_MAX", "name": "TAB_922_MAX", "source": "google-play"},
+    {"model": "TAB_923_MAX", "codename": "TAB_923_MAX", "name": "TAB_923_MAX", "source": "google-play"}
+  ]
+}

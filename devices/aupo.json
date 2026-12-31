@@ -1,0 +1,8 @@
+{
+  "brand": "AUPO",
+  "devices": [
+    {"model": "AUPO Cute 75", "codename": "AUPO_Cute_75", "name": "AUPO_Cute_75_EEA", "source": "google-play"},
+    {"model": "AUPO_Zeus_10_Pro", "codename": "AUPO_Zeus_10_Pro", "name": "AUPO_Zeus_10_Pro", "source": "google-play"},
+    {"model": "AUPO_Zeus_10_Pro", "codename": "AUPO_Zeus_10_Pro_ROW", "name": "AUPO_Zeus_10_Pro_ROW", "source": "google-play"}
+  ]
+}

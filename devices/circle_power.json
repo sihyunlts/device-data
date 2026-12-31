@@ -1,0 +1,6 @@
+{
+  "brand": "CIRCLE_POWER",
+  "devices": [
+    {"model": "CP1", "codename": "CP1", "name": "CP1", "source": "google-play"}
+  ]
+}

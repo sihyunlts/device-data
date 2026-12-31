@@ -1,0 +1,14 @@
+{
+  "brand": "Riviera",
+  "devices": [
+    {"model": "AI PONT", "codename": "ikebukuro", "name": "Android TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "sindorim", "name": "Android TV", "source": "google-play"},
+    {"model": "SmartTV 4K", "codename": "songshan", "name": "HIKA5", "source": "google-play"},
+    {"model": "Smart TV", "codename": "hamamatsucho", "name": "Riviera", "source": "google-play"},
+    {"model": "AI PONT", "codename": "alimos", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT", "codename": "dangni", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT PLUS FF", "codename": "bridgeport", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT SA", "codename": "osaka", "name": "Smart TV", "source": "google-play"},
+    {"model": "HiSmartTV A4", "codename": "xiaoyushan", "name": "xiaoyushan_riviera", "source": "google-play"}
+  ]
+}

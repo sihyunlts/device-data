@@ -1,0 +1,8 @@
+{
+  "brand": "QTab",
+  "devices": [
+    {"model": "V5", "codename": "V5", "name": "V5", "source": "google-play"},
+    {"model": "V5_Plus", "codename": "V5_Plus", "name": "V5_Plus", "source": "google-play"},
+    {"model": "V7_Pro", "codename": "V7_Pro", "name": "V7_Pro", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Kudae",
+  "devices": [
+    {"model": "K10", "codename": "K10", "name": "K10", "source": "google-play"},
+    {"model": "K10 PRO", "codename": "K10_PRO", "name": "K10 PRO", "source": "google-play"},
+    {"model": "K101", "codename": "K101", "name": "K101", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "TrumpMobile",
+  "devices": [
+    {"model": "SGG-06", "codename": "T1", "name": "T1", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "brand": "DIRECTV",
+  "devices": [
+    {"model": "AT&T TV", "codename": "c71kw400-4gb", "name": "DIRECTV", "source": "google-play"},
+    {"model": "AT&T TV", "codename": "c71kw400-BEAM", "name": "DIRECTV", "source": "google-play"},
+    {"model": "AT&T TV", "codename": "c71kw200", "name": "DIRECTV STREAM", "source": "google-play"},
+    {"model": "AT&T TV", "codename": "c71kw400", "name": "DIRECTV STREAM", "source": "google-play"},
+    {"model": "c71kw200", "codename": "c71kw200", "name": "DIRECTV STREAM", "source": "google-play"},
+    {"model": "LK02", "codename": "HYS0A", "name": "LK02", "source": "google-play"},
+    {"model": "OTT-01", "codename": "HP40A", "name": "OTT-01", "source": "google-play"},
+    {"model": "Pendant", "codename": "p21kw500", "name": "Pendant", "source": "google-play"}
+  ]
+}

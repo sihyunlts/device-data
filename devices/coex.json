@@ -1,0 +1,8 @@
+{
+  "brand": "COEX",
+  "devices": [
+    {"model": "COEX 2K Smart TV", "codename": "sunnyvale", "name": "COEX 2K Smart TV", "source": "google-play"},
+    {"model": "COEX 4K Smart TV", "codename": "SW6H", "name": "COEX 4K Smart TV", "source": "google-play"},
+    {"model": "COEX 4K Smart TV FF", "codename": "SW6H", "name": "COEX 4K Smart TV FF", "source": "google-play"}
+  ]
+}

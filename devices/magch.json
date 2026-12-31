@@ -1,0 +1,19 @@
+{
+  "brand": "MAGCH",
+  "devices": [
+    {"model": "M210", "codename": "M210", "name": "M210", "source": "google-play"},
+    {"model": "M220", "codename": "M220", "name": "M220", "source": "google-play"},
+    {"model": "M310-EEA", "codename": "M310-EEA", "name": "M310-EEA", "source": "google-play"},
+    {"model": "M321", "codename": "M321", "name": "M321", "source": "google-play"},
+    {"model": "M321-EEA", "codename": "M321-EEA", "name": "M321-EEA", "source": "google-play"},
+    {"model": "M520", "codename": "M520", "name": "M520", "source": "google-play"},
+    {"model": "M610", "codename": "M610", "name": "M610", "source": "google-play"},
+    {"model": "M610-EEA", "codename": "M610-EEA", "name": "M610-EEA", "source": "google-play"},
+    {"model": "M820", "codename": "M820", "name": "M820", "source": "google-play"},
+    {"model": "M820-EEA", "codename": "M820-EEA", "name": "M820-EEA", "source": "google-play"},
+    {"model": "M821", "codename": "M821", "name": "M821", "source": "google-play"},
+    {"model": "M821-EEA", "codename": "M821-EEA", "name": "M821-EEA", "source": "google-play"},
+    {"model": "M910", "codename": "M910", "name": "M910", "source": "google-play"},
+    {"model": "T7", "codename": "T7_Pro", "name": "T7", "source": "google-play"}
+  ]
+}

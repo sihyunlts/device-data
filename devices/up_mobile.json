@@ -1,0 +1,7 @@
+{
+  "brand": "Up_Mobile",
+  "devices": [
+    {"model": "Up_Mobile_Mover_Edition", "codename": "Mover_Edition", "name": "Mover_Edition", "source": "google-play"},
+    {"model": "Up_Mobile_Mover_Edition", "codename": "Mover_Edition", "name": "Mover_Edition_EEA", "source": "google-play"}
+  ]
+}

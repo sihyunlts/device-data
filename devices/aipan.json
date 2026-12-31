@@ -1,0 +1,6 @@
+{
+  "brand": "aipan",
+  "devices": [
+    {"model": "F819", "codename": "F819", "name": "F819", "source": "google-play"}
+  ]
+}

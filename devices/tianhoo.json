@@ -1,0 +1,6 @@
+{
+  "brand": "TIANHOO",
+  "devices": [
+    {"model": "EOS Pro", "codename": "EOS_Pro", "name": "EOS Pro", "source": "google-play"}
+  ]
+}

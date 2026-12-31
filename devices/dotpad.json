@@ -1,0 +1,6 @@
+{
+  "brand": "Dotpad",
+  "devices": [
+    {"model": "FIRE_V8", "codename": "FIRE_V8", "name": "Fire V8", "source": "google-play"}
+  ]
+}

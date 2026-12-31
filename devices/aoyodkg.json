@@ -1,0 +1,11 @@
+{
+  "brand": "AOYODKG",
+  "devices": [
+    {"model": "A7", "codename": "A7", "name": "A7", "source": "google-play"},
+    {"model": "A21S", "codename": "A21S", "name": "A21S", "source": "google-play"},
+    {"model": "A21S", "codename": "A21S", "name": "A21S_US", "source": "google-play"},
+    {"model": "M50", "codename": "M50", "name": "M50", "source": "google-play"},
+    {"model": "M50_EEA", "codename": "M50_EEA", "name": "M50_EEA", "source": "google-play"},
+    {"model": "TAB-A8", "codename": "TAB-A8", "name": "TAB-A8", "source": "google-play"}
+  ]
+}

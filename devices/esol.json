@@ -1,0 +1,9 @@
+{
+  "brand": "ESOL",
+  "devices": [
+    {"model": "CCBEK", "codename": "rk3588_t", "name": "CCBEK", "source": "google-play"},
+    {"model": "HCB", "codename": "rk3588_t", "name": "ESOL_Board", "source": "google-play"},
+    {"model": "HCB_52series", "codename": "Interactive_White_Board", "name": "HCB_52series", "source": "google-play"},
+    {"model": "HCB_5186", "codename": "Interactive_White_Board", "name": "HCB_5186", "source": "google-play"}
+  ]
+}

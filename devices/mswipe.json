@@ -1,0 +1,6 @@
+{
+  "brand": "Mswipe",
+  "devices": [
+    {"model": "L200", "codename": "L200", "name": "WiseposGo", "source": "google-play"}
+  ]
+}

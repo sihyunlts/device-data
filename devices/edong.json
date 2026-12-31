@@ -1,0 +1,8 @@
+{
+  "brand": "Edong",
+  "devices": [
+    {"model": "1EY4G", "codename": "1EY4G", "name": "1EY4G", "source": "google-play"},
+    {"model": "LOL-775", "codename": "LOL_775", "name": "LOL-775", "source": "google-play"},
+    {"model": "PortableS", "codename": "PortableS", "name": "PortableS", "source": "google-play"}
+  ]
+}

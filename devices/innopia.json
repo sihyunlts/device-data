@@ -1,0 +1,8 @@
+{
+  "brand": "Innopia",
+  "devices": [
+    {"model": "IMTCTATV01", "codename": "IMTCTATV01", "name": "IMTCTATV01", "source": "google-play"},
+    {"model": "IMTM4000R", "codename": "IMTM4000R", "name": "INNOPIA", "source": "google-play"},
+    {"model": "IMTM5000R", "codename": "IMTM5000R", "name": "KCTV", "source": "google-play"}
+  ]
+}

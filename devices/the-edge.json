@@ -1,0 +1,6 @@
+{
+  "brand": "The Edge",
+  "devices": [
+    {"model": "NLE", "codename": "oversea_v", "name": "NLE", "source": "google-play"}
+  ]
+}

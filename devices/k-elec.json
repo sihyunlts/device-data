@@ -1,0 +1,8 @@
+{
+  "brand": "K-ELEC",
+  "devices": [
+    {"model": "K-Elec 4K Android TV", "codename": "bangbae", "name": "K-ELEC", "source": "google-play"},
+    {"model": "40D", "codename": "stanford", "name": "KELEC", "source": "google-play"},
+    {"model": "43F", "codename": "zhongshan", "name": "KELEC", "source": "google-play"}
+  ]
+}

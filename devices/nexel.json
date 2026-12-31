@@ -1,0 +1,8 @@
+{
+  "brand": "Nexel",
+  "devices": [
+    {"model": "Infinity", "codename": "Infinity", "name": "Infinity", "source": "google-play"},
+    {"model": "Infinity_Lite", "codename": "Infinity_Lite", "name": "Infinity_Lite", "source": "google-play"},
+    {"model": "INFINITY_V2", "codename": "INFINITY_V2", "name": "INFINITY_V2", "source": "google-play"}
+  ]
+}

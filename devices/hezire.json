@@ -1,0 +1,9 @@
+{
+  "brand": "Hezire",
+  "devices": [
+    {"model": "HBook Note", "codename": "HBook_Note", "name": "HBook Note", "source": "google-play"},
+    {"model": "HBook-Prime", "codename": "HBook-Prime", "name": "HBook-Prime", "source": "google-play"},
+    {"model": "HBook-Pro", "codename": "HBook-Pro", "name": "HBook-Pro", "source": "google-play"},
+    {"model": "HTB801", "codename": "HTB801", "name": "HTB801", "source": "google-play"}
+  ]
+}

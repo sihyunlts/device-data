@@ -1,0 +1,8 @@
+{
+  "brand": "Visiontech",
+  "devices": [
+    {"model": "4K SMART TV", "codename": "marina", "name": "4K SMART TV", "source": "google-play"},
+    {"model": "100011885", "codename": "100011885", "name": "100011885", "source": "google-play"},
+    {"model": "PVT-8-A50-R1", "codename": "PVT-8-A50-R1", "name": "PVT-8-A50-R1", "source": "google-play"}
+  ]
+}

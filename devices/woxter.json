@@ -1,0 +1,17 @@
+{
+  "brand": "Woxter",
+  "devices": [
+    {"model": "Woxter_N70", "codename": "Woxter_N70", "name": "Woxter", "source": "google-play"},
+    {"model": "Woxter_N90", "codename": "Woxter_N90", "name": "Woxter_N90", "source": "google-play"},
+    {"model": "Woxter_N100", "codename": "Woxter_N100", "name": "Woxter_N100", "source": "google-play"},
+    {"model": "Woxter_N200", "codename": "Woxter_N200", "name": "Woxter_N200", "source": "google-play"},
+    {"model": "X70", "codename": "X70", "name": "X70", "source": "google-play"},
+    {"model": "X70_PRO", "codename": "X70_PRO", "name": "X70_PRO", "source": "google-play"},
+    {"model": "X70v2", "codename": "X70v2", "name": "X70v2", "source": "google-play"},
+    {"model": "X100", "codename": "X100", "name": "X100", "source": "google-play"},
+    {"model": "X100_PRO", "codename": "X100_PRO", "name": "X100_PRO", "source": "google-play"},
+    {"model": "X100v3", "codename": "X100v3", "name": "X100v3", "source": "google-play"},
+    {"model": "X200", "codename": "X200", "name": "X200", "source": "google-play"},
+    {"model": "X200_PRO_v2", "codename": "X200_PRO_v2", "name": "X200_PRO_v2", "source": "google-play"}
+  ]
+}

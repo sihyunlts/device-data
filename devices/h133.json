@@ -1,0 +1,6 @@
+{
+  "brand": "H133",
+  "devices": [
+    {"model": "Betacrux", "codename": "Betacrux", "name": "Betacrux", "source": "google-play"}
+  ]
+}

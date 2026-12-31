@@ -1,0 +1,6 @@
+{
+  "brand": "SORIANA",
+  "devices": [
+    {"model": "BE_ets", "codename": "BE_ets", "name": "BE_ets", "source": "google-play"}
+  ]
+}

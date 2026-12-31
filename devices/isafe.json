@@ -1,0 +1,14 @@
+{
+  "brand": "Isafe",
+  "devices": [
+    {"model": "IS330", "codename": "IS330", "name": "IS330", "source": "google-play"},
+    {"model": "IS520", "codename": "IS520", "name": "IS520", "source": "google-play"},
+    {"model": "IS520_1", "codename": "IS520_1", "name": "IS520.1", "source": "google-play"},
+    {"model": "IS530", "codename": "IS530", "name": "IS530", "source": "google-play"},
+    {"model": "IS655", "codename": "IS655", "name": "IS655", "source": "google-play"},
+    {"model": "IS880", "codename": "IS880", "name": "IS880", "source": "google-play"},
+    {"model": "IS910_1", "codename": "IS910_1", "name": "IS910.1", "source": "google-play"},
+    {"model": "IS930", "codename": "IS930", "name": "IS930", "source": "google-play"},
+    {"model": "IS940", "codename": "IS940", "name": "IS940", "source": "google-play"}
+  ]
+}

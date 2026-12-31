@@ -1,0 +1,32 @@
+{
+  "brand": "ACE France",
+  "devices": [
+    {"model": "BUZZ 1", "codename": "AS0218", "name": "AS0218", "source": "google-play"},
+    {"model": "URBAN 1 Pro", "codename": "AS0518", "name": "AS0518", "source": "google-play"},
+    {"model": "CLEVER 1", "codename": "AS0618", "name": "AS0618", "source": "google-play"},
+    {"model": "BUZZ 2", "codename": "BUZZ_2", "name": "BUZZ 2", "source": "google-play"},
+    {"model": "BUZZ 2 Plus", "codename": "BUZZ_2_Plus", "name": "BUZZ 2", "source": "google-play"},
+    {"model": "BUZZ 3 Lite", "codename": "BUZZ_3_Lite", "name": "BUZZ 3 Lite", "source": "google-play"},
+    {"model": "BUZZ 4Lite", "codename": "BUZZ_4Lite", "name": "BUZZ 4Lite", "source": "google-play"},
+    {"model": "BUZZ 4Pro", "codename": "BUZZ_4Pro", "name": "BUZZ 4Pro", "source": "google-play"},
+    {"model": "BUZZ 4S", "codename": "BUZZ_4S", "name": "BUZZ 4S", "source": "google-play"},
+    {"model": "BUZZ 5 Pro", "codename": "BUZZ_5_Pro", "name": "BUZZ 5 Pro", "source": "google-play"},
+    {"model": "BUZZ 5 Pro PLUS", "codename": "BUZZ_5_Pro_PLUS", "name": "BUZZ 5 Pro PLUS", "source": "google-play"},
+    {"model": "BUZZ 6 Pro", "codename": "BUZZ_6_Pro", "name": "BUZZ 6 Pro", "source": "google-play"},
+    {"model": "BUZZ 7 GT", "codename": "BUZZ_7_GT", "name": "BUZZ 7 GT", "source": "google-play"},
+    {"model": "BUZZ 7 Note", "codename": "BUZZ_7_Note", "name": "BUZZ 7 Note", "source": "google-play"},
+    {"model": "BUZZ 7 Prime", "codename": "BUZZ_7_Prime", "name": "BUZZ 7 Prime", "source": "google-play"},
+    {"model": "BUZZ 7 Prime PLUS", "codename": "BUZZ_7_Prime_PLUS", "name": "BUZZ 7 Prime PLUS", "source": "google-play"},
+    {"model": "buzz 8 Lite", "codename": "buzz_8_Lite", "name": "buzz 8 Lite", "source": "google-play"},
+    {"model": "buzz 8 Prime", "codename": "buzz_8_Prime", "name": "buzz 8 Prime", "source": "google-play"},
+    {"model": "buzz 8 Pro", "codename": "buzz_8_Pro", "name": "buzz 8 Pro", "source": "google-play"},
+    {"model": "buzz 8 Pro Plus", "codename": "buzz_8_Pro_Plus", "name": "buzz 8 Pro Plus", "source": "google-play"},
+    {"model": "buzz Neo 5G", "codename": "buzz_Neo_5G", "name": "buzz Neo 5G", "source": "google-play"},
+    {"model": "BUZZ 1 Lite", "codename": "BUZZ_1_Lite", "name": "BUZZ_1_Lite", "source": "google-play"},
+    {"model": "BUZZ 1 Plus", "codename": "BUZZ_1_Plus", "name": "BUZZ_1_Plus", "source": "google-play"},
+    {"model": "BUZZ 3", "codename": "BUZZ_3E", "name": "BUZZ_3E", "source": "google-play"},
+    {"model": "URBAN 1", "codename": "URBAN_1", "name": "URBAN 1", "source": "google-play"},
+    {"model": "URBAN 2", "codename": "URBAN_2", "name": "URBAN 2", "source": "google-play"},
+    {"model": "URBAN 3", "codename": "URBAN_3E", "name": "URBAN 3", "source": "google-play"}
+  ]
+}

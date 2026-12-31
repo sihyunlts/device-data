@@ -1,0 +1,6 @@
+{
+  "brand": "Tinmo",
+  "devices": [
+    {"model": "K1", "codename": "K1", "name": "K1", "source": "google-play"}
+  ]
+}

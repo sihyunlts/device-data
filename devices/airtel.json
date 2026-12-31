@@ -1,0 +1,16 @@
+{
+  "brand": "Airtel",
+  "devices": [
+    {"model": "Airtel Smart Box", "codename": "DV9108-KNA", "name": "Airtel Smart Box", "source": "google-play"},
+    {"model": "AIRTEL SMART ROUTER", "codename": "SEI700ATLN", "name": "AIRTEL SMART ROUTER", "source": "google-play"},
+    {"model": "AIRTEL SMART ROUTER", "codename": "SEI740DEM", "name": "AIRTEL SMART ROUTER", "source": "google-play"},
+    {"model": "H6682_Airtel_DRC", "codename": "H6682", "name": "H6682_Airtel_DRC", "source": "google-play"},
+    {"model": "HP2707", "codename": "AirtelOTTBox", "name": "HP2707", "source": "google-play"},
+    {"model": "SH960S-AT", "codename": "ganesa", "name": "SH960S-AT", "source": "google-play"},
+    {"model": "Xstream4_AR", "codename": "VIP7220SIAI", "name": "Xstream4_AR", "source": "google-play"},
+    {"model": "hsw4026atl", "codename": "hsw4026atl", "name": "XStream Smart Box", "source": "google-play"},
+    {"model": "XStream_Smart_Box_001", "codename": "hsw4026atl", "name": "XStream Smart Box", "source": "google-play"},
+    {"model": "XstreamIPTV1-VT", "codename": "UIW4078ATL", "name": "XstreamIPTV1", "source": "google-play"},
+    {"model": "XstreamIPTV4-VT", "codename": "UIW4082ATL", "name": "XstreamIPTV4", "source": "google-play"}
+  ]
+}

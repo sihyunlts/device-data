@@ -1,0 +1,14 @@
+{
+  "brand": "Clevertouch",
+  "devices": [
+    {"model": "LUX_Mini", "codename": "rk3588_t", "name": "Clevertouch LUX Mini", "source": "google-play"},
+    {"model": "LUX_Mini_Module", "codename": "rk3588_t", "name": "Clevertouch LUX Mini", "source": "google-play"},
+    {"model": "FOCUS", "codename": "Interactive_Flat_Panel", "name": "Clevertouch_Focus", "source": "google-play"},
+    {"model": "Impact_Lux_Display", "codename": "rk3588_t", "name": "IMPACT Lux", "source": "google-play"},
+    {"model": "IFPD3576_Pro", "codename": "Clevertouch_Unify", "name": "Interactive_Touchscreen_Display", "source": "google-play"},
+    {"model": "Pro_C_Display", "codename": "rk3576_u", "name": "Pro-C", "source": "google-play"},
+    {"model": "Pro_Series_3_Display", "codename": "rk3576_u", "name": "Pro_Series_3", "source": "google-play"},
+    {"model": "UX_Pro_Edge_Display", "codename": "rk3588_t", "name": "UX Pro Edge", "source": "google-play"},
+    {"model": "X5_Display", "codename": "MT9679", "name": "X5", "source": "google-play"}
+  ]
+}

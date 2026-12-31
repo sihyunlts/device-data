@@ -1,0 +1,8 @@
+{
+  "brand": "Fanvil",
+  "devices": [
+    {"model": "W635C", "codename": "W635C", "name": "W635C", "source": "google-play"},
+    {"model": "W635W", "codename": "W635W", "name": "W635W", "source": "google-play"},
+    {"model": "W638C", "codename": "W638C", "name": "W638C", "source": "google-play"}
+  ]
+}

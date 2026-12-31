@@ -1,0 +1,21 @@
+{
+  "brand": "JMGO",
+  "devices": [
+    {"model": "C61A", "codename": "holan", "name": "C61A", "source": "google-play"},
+    {"model": "C62A", "codename": "holan", "name": "C62A", "source": "google-play"},
+    {"model": "H93A", "codename": "songni", "name": "H93A", "source": "google-play"},
+    {"model": "KD21AN", "codename": "shillong", "name": "JMGO Iris Ultra", "source": "google-play"},
+    {"model": "KD11AX", "codename": "shillong", "name": "JMGO Iris Ultra Max", "source": "google-play"},
+    {"model": "K931AO", "codename": "shillong", "name": "JMGO N3 Ultimate", "source": "google-play"},
+    {"model": "K62A", "codename": "holan", "name": "K62A", "source": "google-play"},
+    {"model": "K80A", "codename": "holan", "name": "K80A", "source": "google-play"},
+    {"model": "S70A", "codename": "songni", "name": "N1", "source": "google-play"},
+    {"model": "H80A", "codename": "songni", "name": "N1 Pro", "source": "google-play"},
+    {"model": "K92A", "codename": "lonavla", "name": "N1S Infinity", "source": "google-play"},
+    {"model": "K93A", "codename": "lonavla", "name": "N1S Pro", "source": "google-play"},
+    {"model": "K610AO", "codename": "sirumalai", "name": "N1S SE", "source": "google-play"},
+    {"model": "T91A", "codename": "shillong", "name": "O2S Ultra", "source": "google-play"},
+    {"model": "S91A", "codename": "lonavla", "name": "S91A", "source": "google-play"},
+    {"model": "V62A", "codename": "holan", "name": "V62A", "source": "google-play"}
+  ]
+}

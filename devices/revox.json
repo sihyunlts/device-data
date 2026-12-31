@@ -1,0 +1,6 @@
+{
+  "brand": "REVOX",
+  "devices": [
+    {"model": "C200-RM-RX1", "codename": "REVOX-RM-RX1-EU", "name": "REVOX-RM-RX1-EU", "source": "google-play"}
+  ]
+}

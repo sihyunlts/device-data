@@ -1,0 +1,12 @@
+{
+  "brand": "A1",
+  "devices": [
+    {"model": "A1 Alpha 20+", "codename": "P671F60", "name": "A1 Alpha 20+", "source": "google-play"},
+    {"model": "B866V2F02", "codename": "A1_B866V2F02", "name": "A1 Bulgaria B866V2F02", "source": "google-play"},
+    {"model": "B866V2F02", "codename": "A1_B866V2F02", "name": "A1 Hrvatska B866V2F02", "source": "google-play"},
+    {"model": "VFD 720", "codename": "VFD720", "name": "A1 Smart N9", "source": "google-play"},
+    {"model": "A1-Smart-Box-DV9161", "codename": "DV9161-KBA", "name": "A1-Smart-Box-DV9161", "source": "google-play"},
+    {"model": "ADT-3", "codename": "adt3", "name": "ADT-3", "source": "google-play"},
+    {"model": "Ai-ES1059", "codename": "Ai-ES1059", "name": "Ai-ES1059", "source": "google-play"}
+  ]
+}

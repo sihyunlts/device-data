@@ -1,0 +1,11 @@
+{
+  "brand": "Ascom Wireless Solutions",
+  "devices": [
+    {"model": "SH1", "codename": "ACBB", "name": "Ascom Myco 2 Cellular", "source": "google-play"},
+    {"model": "SH1", "codename": "ABBB", "name": "Ascom Myco 2 WiFi", "source": "google-play"},
+    {"model": "SH1", "codename": "ACBA", "name": "Ascom Myco 2 WiFi", "source": "google-play"},
+    {"model": "SH1", "codename": "ACBA", "name": "Ascom Myco Cellular", "source": "google-play"},
+    {"model": "SH1", "codename": "myco_gms", "name": "Ascom Myco Cellular", "source": "google-play"},
+    {"model": "SH1", "codename": "ABBA", "name": "Ascom Myco Wi-Fi", "source": "google-play"}
+  ]
+}

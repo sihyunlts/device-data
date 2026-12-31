@@ -1,0 +1,8 @@
+{
+  "brand": "EDUTAB",
+  "devices": [
+    {"model": "X1100S", "codename": "EDUTAB_X1100S", "name": "EDUTAB_X1100S", "source": "google-play"},
+    {"model": "ELITE_10", "codename": "ELITE_10", "name": "ELITE_10", "source": "google-play"},
+    {"model": "ELITE_10_PRO", "codename": "ELITE_10_PRO", "name": "ELITE_10_PRO", "source": "google-play"}
+  ]
+}

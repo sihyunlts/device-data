@@ -1,0 +1,6 @@
+{
+  "brand": "TekSavvy",
+  "devices": [
+    {"model": "TekSavvy_DV8219", "codename": "DV8219", "name": "TekSavvy_DV8219", "source": "google-play"}
+  ]
+}

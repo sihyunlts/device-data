@@ -1,0 +1,7 @@
+{
+  "brand": "ACT",
+  "devices": [
+    {"model": "ACT4K1007", "codename": "IPBox", "name": "ACT4K1007", "source": "google-play"},
+    {"model": "ACT4K2020", "codename": "HP40A", "name": "ACT4K2020", "source": "google-play"}
+  ]
+}

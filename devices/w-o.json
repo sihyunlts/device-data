@@ -1,0 +1,8 @@
+{
+  "brand": "W&O",
+  "devices": [
+    {"model": "MAX 7", "codename": "MAX_7", "name": "Max 7", "source": "google-play"},
+    {"model": "MAX 7i", "codename": "MAX_7i", "name": "Max 7i", "source": "google-play"},
+    {"model": "X6", "codename": "X6", "name": "X6", "source": "google-play"}
+  ]
+}

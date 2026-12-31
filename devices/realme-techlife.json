@@ -1,0 +1,11 @@
+{
+  "brand": "Realme Techlife",
+  "devices": [
+    {"model": "Realme Smart TV", "codename": "jialu", "name": "Flipkart India Private Limited", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "REALME TECHLIFE", "source": "google-play"},
+    {"model": "Realme TV", "codename": "beomil", "name": "Realme TV", "source": "google-play"},
+    {"model": "Realme TV", "codename": "eleonas", "name": "Realme TV", "source": "google-play"},
+    {"model": "Realme TV", "codename": "katehaki", "name": "Realme TV", "source": "google-play"},
+    {"model": "Realme TV FF", "codename": "eleonas", "name": "Realme TV FF", "source": "google-play"}
+  ]
+}

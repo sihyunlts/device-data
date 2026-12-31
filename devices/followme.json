@@ -1,0 +1,6 @@
+{
+  "brand": "FollowMe",
+  "devices": [
+    {"model": "27PM01", "codename": "PM01", "name": "PM01", "source": "google-play"}
+  ]
+}

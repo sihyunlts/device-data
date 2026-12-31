@@ -1,0 +1,6 @@
+{
+  "brand": "BROJ",
+  "devices": [
+    {"model": "AZ101FB", "codename": "AZ101FB", "name": "AZ101FB", "source": "google-play"}
+  ]
+}

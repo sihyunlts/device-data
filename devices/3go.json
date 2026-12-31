@@ -1,0 +1,8 @@
+{
+  "brand": "3Go",
+  "devices": [
+    {"model": "GT10K3IPS", "codename": "GT10K3IPS", "name": "GT10K3IPS", "source": "google-play"},
+    {"model": "GT7007EQC", "codename": "GT7007EQC", "name": "GT7007EQC", "source": "google-play"},
+    {"model": "GT70053G", "codename": "GT70053G", "name": "GT70053G", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Olike",
+  "devices": [
+    {"model": "E1", "codename": "E1", "name": "E1", "source": "google-play"},
+    {"model": "E3", "codename": "E3", "name": "E3", "source": "google-play"}
+  ]
+}

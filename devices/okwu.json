@@ -1,0 +1,6 @@
+{
+  "brand": "OKWU",
+  "devices": [
+    {"model": "PI Plus", "codename": "PI_Plus", "name": "PI Plus", "source": "google-play"}
+  ]
+}

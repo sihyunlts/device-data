@@ -1,0 +1,6 @@
+{
+  "brand": "DIZOPRO",
+  "devices": [
+    {"model": "K10", "codename": "K10", "name": "KGZ_PRO", "source": "google-play"}
+  ]
+}

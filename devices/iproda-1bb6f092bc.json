@@ -1,0 +1,9 @@
+{
+  "brand": "Iproda",
+  "devices": [
+    {"model": "GG", "codename": "GG", "name": "GG", "source": "google-play"},
+    {"model": "T1045LI", "codename": "T1045LI", "name": "T1045LI", "source": "google-play"},
+    {"model": "T1085P4LE", "codename": "T1085P4LE", "name": "T1085P4LE", "source": "google-play"},
+    {"model": "T7044NP", "codename": "T7044NP", "name": "T7044NP", "source": "google-play"}
+  ]
+}

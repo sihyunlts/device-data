@@ -1,0 +1,8 @@
+{
+  "brand": "Movix",
+  "devices": [
+    {"model": "Movix", "codename": "MVX01", "name": "Movix", "source": "google-play"},
+    {"model": "Movix Go", "codename": "MVX02", "name": "Movix Go", "source": "google-play"},
+    {"model": "Movix Pro", "codename": "MVX03", "name": "Movix Pro", "source": "google-play"}
+  ]
+}

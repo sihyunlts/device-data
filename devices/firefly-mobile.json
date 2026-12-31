@@ -1,0 +1,11 @@
+{
+  "brand": "FIREFLY MOBILE",
+  "devices": [
+    {"model": "AURII_AMUSE_3G", "codename": "AURII_AMUSE_3G", "name": "AURII_AMUSE_3G", "source": "google-play"},
+    {"model": "AURII_XCITE", "codename": "AURII_XCITE", "name": "FIREFLY MOBILE", "source": "google-play"},
+    {"model": "INSPIRE_4G", "codename": "INSPIRE_4G", "name": "Inspire_4G", "source": "google-play"},
+    {"model": "INTENSE_XT", "codename": "INTENSE_XT", "name": "INTENSE_XT", "source": "google-play"},
+    {"model": "SECRET_XR", "codename": "SECRET_XR", "name": "SECRET_XR", "source": "google-play"},
+    {"model": "VIVID_PRO", "codename": "VIVID_PRO", "name": "VIVID_PRO", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Juniper Systems",
+  "devices": [
+    {"model": "Cedar CT8", "codename": "CT8", "name": "Cedar CT8", "source": "google-play"},
+    {"model": "MS3A", "codename": "MS3A", "name": "Mesa3", "source": "google-play"}
+  ]
+}

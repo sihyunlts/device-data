@@ -1,0 +1,9 @@
+{
+  "brand": "INQ Mobile",
+  "devices": [
+    {"model": "Camden", "codename": "camden", "name": "", "source": "google-play"},
+    {"model": "INQ Cloud Touch", "codename": "camden", "name": "", "source": "google-play"},
+    {"model": "INQ Cloud Touch -parrot", "codename": "camden", "name": "", "source": "google-play"},
+    {"model": "INQ Mayfair (EU)", "codename": "msm7627_surf", "name": "", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "USEN",
+  "devices": [
+    {"model": "V11", "codename": "V11", "name": "V11", "source": "google-play"}
+  ]
+}

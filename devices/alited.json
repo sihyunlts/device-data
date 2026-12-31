@@ -1,0 +1,6 @@
+{
+  "brand": "Alited",
+  "devices": [
+    {"model": "PA650", "codename": "PA650", "name": "PA650", "source": "google-play"}
+  ]
+}

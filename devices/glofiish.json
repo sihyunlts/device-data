@@ -1,0 +1,6 @@
+{
+  "brand": "Glofiish",
+  "devices": [
+    {"model": "Gpad_U", "codename": "Gpad_U", "name": "Gpad_U", "source": "google-play"}
+  ]
+}

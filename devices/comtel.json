@@ -1,0 +1,7 @@
+{
+  "brand": "COMTEL",
+  "devices": [
+    {"model": "Tivo Core", "codename": "Tivo_Core", "name": "Tivo Core", "source": "google-play"},
+    {"model": "Tivo Lite", "codename": "Tivo_Lite", "name": "Tivo Lite", "source": "google-play"}
+  ]
+}

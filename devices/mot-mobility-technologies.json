@@ -1,0 +1,6 @@
+{
+  "brand": "MoT(Mobility Technologies)",
+  "devices": [
+    {"model": "S22-8A", "codename": "S22-8A", "name": "S22-8A", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "OX_TAB",
+  "devices": [
+    {"model": "Ox-p010-2", "codename": "OX_TAB_10", "name": "Ox-p010-2", "source": "google-play"}
+  ]
+}

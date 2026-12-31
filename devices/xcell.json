@@ -1,0 +1,8 @@
+{
+  "brand": "Xcell",
+  "devices": [
+    {"model": "Enia", "codename": "Xcell_Enia", "name": "Enia", "source": "google-play"},
+    {"model": "View", "codename": "View", "name": "View", "source": "google-play"},
+    {"model": "Zoom", "codename": "Xcell_Zoom", "name": "Zoom", "source": "google-play"}
+  ]
+}

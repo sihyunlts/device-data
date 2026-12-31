@@ -1,0 +1,27 @@
+{
+  "brand": "BYD",
+  "devices": [
+    {"model": "BYD100F", "codename": "BYD100F", "name": "BYD", "source": "google-play"},
+    {"model": "BYD300F_G", "codename": "BYD300F_IVI_G", "name": "BYD", "source": "google-play"},
+    {"model": "BYD300F_G_P", "codename": "BYD300F_IVI_G", "name": "BYD", "source": "google-play"},
+    {"model": "BYD300F_VCP_G", "codename": "BYD300F_VCP_IVI_G", "name": "BYD", "source": "google-play"},
+    {"model": "BYD300F_VCP_G_P", "codename": "BYD300F_VCP_IVI_G", "name": "BYD", "source": "google-play"},
+    {"model": "T10", "codename": "T10", "name": "DynaVox T10", "source": "google-play"},
+    {"model": "Smart 502", "codename": "Smart502", "name": "FarEastone Smart 502", "source": "google-play"},
+    {"model": "G3", "codename": "G3", "name": "INHON G3", "source": "google-play"},
+    {"model": "E815", "codename": "E815", "name": "K-Touch E815", "source": "google-play"},
+    {"model": "M601", "codename": "M601", "name": "M601", "source": "google-play"},
+    {"model": "moii E996+", "codename": "E996plus", "name": "Moii E996+", "source": "google-play"},
+    {"model": "PAP5430", "codename": "PAP5430", "name": "Prestigio PAP5430", "source": "google-play"},
+    {"model": "Digma Linx 4.5 PT452E", "codename": "PT452E", "name": "PT452E", "source": "google-play"},
+    {"model": "SI4301", "codename": "SI4301", "name": "SI4301", "source": "google-play"},
+    {"model": "Smart 401", "codename": "tianyu72_wet_jb3", "name": "Smart 401", "source": "google-play"},
+    {"model": "Smart402", "codename": "hawaii_garnet_c_w68tk", "name": "Smart 402", "source": "google-play"},
+    {"model": "S350", "codename": "S350", "name": "Solo S350", "source": "google-play"},
+    {"model": "S450", "codename": "S450", "name": "SOLO S450", "source": "google-play"},
+    {"model": "SP355AWG", "codename": "msm7627a_sku3", "name": "SP355AWG", "source": "google-play"},
+    {"model": "W032I", "codename": "W032I", "name": "WISKY W032I", "source": "google-play"},
+    {"model": "XOLO X910", "codename": "X910", "name": "X910", "source": "google-play"},
+    {"model": "Vexia Zippers", "codename": "Zippers", "name": "Zippers", "source": "google-play"}
+  ]
+}

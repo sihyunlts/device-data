@@ -1,0 +1,19 @@
+{
+  "brand": "Naxa",
+  "devices": [
+    {"model": "NID-1055", "codename": "NID_1055", "name": "Naxa", "source": "google-play"},
+    {"model": "NID-7055", "codename": "NID_7055", "name": "Naxa", "source": "google-play"},
+    {"model": "NID-1009", "codename": "NID1009", "name": "NID1009", "source": "google-play"},
+    {"model": "NID-7019", "codename": "NID7019", "name": "NID7019", "source": "google-play"},
+    {"model": "NID-9009", "codename": "NID9009", "name": "NID9009", "source": "google-play"},
+    {"model": "NID-1020", "codename": "NID_1020", "name": "NID-1020", "source": "google-play"},
+    {"model": "NID-1050", "codename": "NID-1050", "name": "NID-1050", "source": "google-play"},
+    {"model": "NID-7020", "codename": "NID_7020", "name": "NID-7020", "source": "google-play"},
+    {"model": "NID-1021", "codename": "NID_1021", "name": "NID_1021", "source": "google-play"},
+    {"model": "NID-1056", "codename": "NID_1056", "name": "NID_1056", "source": "google-play"},
+    {"model": "NID_1070", "codename": "NID_1070", "name": "NID_1070", "source": "google-play"},
+    {"model": "NID-7021", "codename": "NID_7021", "name": "NID_7021", "source": "google-play"},
+    {"model": "NID-7022", "codename": "NID_7022", "name": "NID_7022", "source": "google-play"},
+    {"model": "NID-7056", "codename": "NID_7056", "name": "NID_7056", "source": "google-play"}
+  ]
+}

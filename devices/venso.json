@@ -1,0 +1,7 @@
+{
+  "brand": "Venso",
+  "devices": [
+    {"model": "CX-508", "codename": "CX-508", "name": "CX-508", "source": "google-play"},
+    {"model": "Venso CX-551", "codename": "Venso_CX_551", "name": "Venso CX-551", "source": "google-play"}
+  ]
+}

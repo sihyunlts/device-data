@@ -1,0 +1,28 @@
+{
+  "brand": "iData",
+  "devices": [
+    {"model": "iData 50", "codename": "iData_50_EEA", "name": "iData 50", "source": "google-play"},
+    {"model": "iData i2", "codename": "i2", "name": "iData i2", "source": "google-play"},
+    {"model": "iData i3", "codename": "i3", "name": "iData i3", "source": "google-play"},
+    {"model": "iData K1", "codename": "iData_K1_EEA", "name": "iData K1", "source": "google-play"},
+    {"model": "K3Pro", "codename": "K3Pro", "name": "iData K3 Pro", "source": "google-play"},
+    {"model": "iData P1", "codename": "iData_P1", "name": "iData P1", "source": "google-play"},
+    {"model": "iData P1 mini", "codename": "iData_P1_mini", "name": "iData P1 mini", "source": "google-play"},
+    {"model": "iData T1", "codename": "T1", "name": "iData T1", "source": "google-play"},
+    {"model": "T1Pro", "codename": "T1Pro", "name": "iData T1 Pro", "source": "google-play"},
+    {"model": "iData T1S", "codename": "iData_T1S", "name": "iData T1S", "source": "google-play"},
+    {"model": "iData_T2", "codename": "iData_T2", "name": "iData T2", "source": "google-play"},
+    {"model": "T3_Pro", "codename": "T3_Pro", "name": "iData T3 Pro", "source": "google-play"},
+    {"model": "iData T5", "codename": "iDataT5", "name": "iData T5", "source": "google-play"},
+    {"model": "iData T5", "codename": "iDataT5X", "name": "iData T5X", "source": "google-play"},
+    {"model": "iData 50", "codename": "iData_50", "name": "iData_50", "source": "google-play"},
+    {"model": "iData K1", "codename": "iData_K1", "name": "iData_K1", "source": "google-play"},
+    {"model": "iDataP5", "codename": "iDataP5", "name": "iDataP5", "source": "google-play"},
+    {"model": "iDataT2", "codename": "iDataT2", "name": "iDataT2", "source": "google-play"},
+    {"model": "iDataW7", "codename": "iDataW7", "name": "iDataW7", "source": "google-play"},
+    {"model": "K3S", "codename": "K3S", "name": "K3S", "source": "google-play"},
+    {"model": "K8", "codename": "K8", "name": "K8", "source": "google-play"},
+    {"model": "K8Pro", "codename": "K8Pro", "name": "K8Pro", "source": "google-play"},
+    {"model": "iData T1 UHF", "codename": "iData_T1_UHF", "name": "T1UHF", "source": "google-play"}
+  ]
+}

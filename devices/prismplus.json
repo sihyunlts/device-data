@@ -1,0 +1,15 @@
+{
+  "brand": "PRISMPLUS",
+  "devices": [
+    {"model": "4K Smart TV Plus", "codename": "anaheim", "name": "4K Smart TV Plus", "source": "google-play"},
+    {"model": "PrismPlus 2KA", "codename": "beomil", "name": "PrismPlus 2KA", "source": "google-play"},
+    {"model": "PrismPlus 2KA", "codename": "umeda", "name": "PrismPlus 2KA", "source": "google-play"},
+    {"model": "PrismPlus 4K Android TV", "codename": "SW4H", "name": "PrismPlus 4K Android TV", "source": "google-play"},
+    {"model": "PrismPlus 4K Pro Android TV", "codename": "SW4H_FF", "name": "PrismPlus 4K Pro Android TV", "source": "google-play"},
+    {"model": "PrismPlus 4K TV", "codename": "eleonas", "name": "PrismPlus 4K TV", "source": "google-play"},
+    {"model": "PrismPlus 4KA", "codename": "SW6H", "name": "PrismPlus 4KA", "source": "google-play"},
+    {"model": "PrismPlus Android TV", "codename": "sunnyvale", "name": "PrismPlus Android TV", "source": "google-play"},
+    {"model": "PrismPlus P4KA", "codename": "SW6H", "name": "PrismPlus P4KA", "source": "google-play"},
+    {"model": "Prismplus TV", "codename": "shibuya", "name": "Prismplus TV", "source": "google-play"}
+  ]
+}

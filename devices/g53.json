@@ -1,0 +1,6 @@
+{
+  "brand": "G53",
+  "devices": [
+    {"model": "TA71CA3", "codename": "TA71CA3_1", "name": "TA71CA3", "source": "google-play"}
+  ]
+}

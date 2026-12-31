@@ -1,0 +1,7 @@
+{
+  "brand": "NSVauto",
+  "devices": [
+    {"model": "UNUNI-1640P-RSE", "codename": "UNUNI-1640P-RSE", "name": "UNUNI_1640P_RSE", "source": "google-play"},
+    {"model": "UNUNI-1641P-RSE", "codename": "UNUNI-1641P-RSE", "name": "UNUNI_1641P_RSE", "source": "google-play"}
+  ]
+}

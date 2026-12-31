@@ -1,0 +1,6 @@
+{
+  "brand": "Fiteye",
+  "devices": [
+    {"model": "FIT-32", "codename": "FIT-32", "name": "Mobile smart screen", "source": "google-play"}
+  ]
+}

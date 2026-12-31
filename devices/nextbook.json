@@ -1,0 +1,20 @@
+{
+  "brand": "Nextbook",
+  "devices": [
+    {"model": "BRT81", "codename": "BRT81", "name": "BRT81", "source": "google-play"},
+    {"model": "M-MP7NB3G", "codename": "7_Plus_HD3G", "name": "M-MP7NB3G", "source": "google-play"},
+    {"model": "N11A", "codename": "N11A", "name": "N11A", "source": "google-play"},
+    {"model": "NX16A8116K", "codename": "NX16A8116K", "name": "NX16A8116K", "source": "google-play"},
+    {"model": "NX16A8116KP", "codename": "NX16A8116KP", "name": "NX16A8116KP", "source": "google-play"},
+    {"model": "NX16A10132S", "codename": "NX16A10132S", "name": "NX16A10132S", "source": "google-play"},
+    {"model": "NX16A10132SPS", "codename": "NX16A10132SPS", "name": "NX16A10132SPS", "source": "google-play"},
+    {"model": "NX16A11264", "codename": "NX16A11264", "name": "NX16A11264", "source": "google-play"},
+    {"model": "NX700QC", "codename": "nxm7100lvd_wm", "name": "NX700QC", "source": "google-play"},
+    {"model": "NX785QC", "codename": "nxm865lvd_wm", "name": "NX785QC", "source": "google-play"},
+    {"model": "NX785QC8G", "codename": "NXM865FD", "name": "NX785QC8G", "source": "google-play"},
+    {"model": "NXA8LTE116", "codename": "NXA8LTE116", "name": "NXA8LTE116", "source": "google-play"},
+    {"model": "NXA8QC116", "codename": "NXA8QC116", "name": "NXA8QC116", "source": "google-play"},
+    {"model": "NXA101LTE116", "codename": "NXA101LTE116", "name": "NXA101LTE116", "source": "google-play"},
+    {"model": "NXA116QC164", "codename": "NXA116QC164", "name": "NXA116QC164", "source": "google-play"}
+  ]
+}

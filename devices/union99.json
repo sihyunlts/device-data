@@ -1,0 +1,7 @@
+{
+  "brand": "UNION99",
+  "devices": [
+    {"model": "ZL833", "codename": "UNION99_ZL833", "name": "UNION99_ZL833", "source": "google-play"},
+    {"model": "ZLQ9", "codename": "ZLQ9", "name": "ZLQ9", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "Radger",
+  "devices": [
+    {"model": "IMP-F01K", "codename": "IMP-F01K", "name": "IMP-F01K", "source": "google-play"},
+    {"model": "21061119BI", "codename": "selene", "name": "Redmi 10 Prime", "source": "google-play"},
+    {"model": "22011119TI", "codename": "selene", "name": "Redmi 10 Prime", "source": "google-play"},
+    {"model": "220333QAG", "codename": "fog", "name": "Redmi 10C", "source": "google-play"}
+  ]
+}

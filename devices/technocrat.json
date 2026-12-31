@@ -1,0 +1,7 @@
+{
+  "brand": "Technocrat",
+  "devices": [
+    {"model": "SC777", "codename": "SC777", "name": "SC777", "source": "google-play"},
+    {"model": "SC777-F", "codename": "SC777-F", "name": "SC777-F", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "T-SOURCE",
+  "devices": [
+    {"model": "T70", "codename": "T70", "name": "SA70", "source": "google-play"},
+    {"model": "Smarti Gen 3", "codename": "T19_Plus", "name": "T19_Plus", "source": "google-play"},
+    {"model": "T19_Plus", "codename": "T19_Plus", "name": "T19_Plus", "source": "google-play"}
+  ]
+}

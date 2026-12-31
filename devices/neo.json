@@ -1,0 +1,8 @@
+{
+  "brand": "NEO",
+  "devices": [
+    {"model": "GF214-NEO", "codename": "GF214-NEO", "name": "GF214-NEO", "source": "google-play"},
+    {"model": "GF215-REY", "codename": "GF214-NEO", "name": "GF215-REY", "source": "google-play"},
+    {"model": "Neo-Tab-T606-Plus", "codename": "Neo-Tab-T606-Plus", "name": "Neo-Tab-T606-Plus", "source": "google-play"}
+  ]
+}

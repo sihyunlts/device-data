@@ -1,0 +1,6 @@
+{
+  "brand": "BOLVA",
+  "devices": [
+    {"model": "B_TAB1021", "codename": "B_TAB1021", "name": "B_TAB1021", "source": "google-play"}
+  ]
+}

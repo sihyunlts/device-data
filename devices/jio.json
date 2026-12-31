@@ -1,0 +1,7 @@
+{
+  "brand": "Jio",
+  "devices": [
+    {"model": "LS1542QW", "codename": "LS1542QW", "name": "JioPhone Next", "source": "google-play"},
+    {"model": "LS1542QWN", "codename": "LS1542QWN", "name": "JioPhone Next", "source": "google-play"}
+  ]
+}

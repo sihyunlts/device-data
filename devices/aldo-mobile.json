@@ -1,0 +1,10 @@
+{
+  "brand": "Aldo Mobile",
+  "devices": [
+    {"model": "AI_789", "codename": "AI_789", "name": "AI_789", "source": "google-play"},
+    {"model": "S12", "codename": "S12", "name": "S12", "source": "google-play"},
+    {"model": "T7Q-4G", "codename": "T7Q-4G", "name": "T7Q-4G", "source": "google-play"},
+    {"model": "T8S", "codename": "T8S", "name": "T8S", "source": "google-play"},
+    {"model": "T10S", "codename": "T10S", "name": "T10S", "source": "google-play"}
+  ]
+}

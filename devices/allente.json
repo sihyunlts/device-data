@@ -1,0 +1,7 @@
+{
+  "brand": "Allente",
+  "devices": [
+    {"model": "Allente 1", "codename": "OnePlace2", "name": "Allente 1", "source": "google-play"},
+    {"model": "Allente Streaming Hub", "codename": "SEI700ALLG", "name": "Allente Streaming Hub", "source": "google-play"}
+  ]
+}

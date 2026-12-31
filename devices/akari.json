@@ -1,0 +1,7 @@
+{
+  "brand": "Akari",
+  "devices": [
+    {"model": "AX-115ATV", "codename": "DV8035", "name": "AX-115ATV", "source": "google-play"},
+    {"model": "AX-117ATV", "codename": "DV8219", "name": "AX-117ATV", "source": "google-play"}
+  ]
+}

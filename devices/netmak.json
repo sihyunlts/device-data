@@ -1,0 +1,10 @@
+{
+  "brand": "Netmak",
+  "devices": [
+    {"model": "NM-NETPAD7", "codename": "NM-NETPAD7", "name": "NETPAD7", "source": "google-play"},
+    {"model": "NM-VELOCITY", "codename": "NM_VELOCITY", "name": "NM-VELOCITY", "source": "google-play"},
+    {"model": "NM_PADPRO", "codename": "NM_PADPRO", "name": "NM_PADPRO", "source": "google-play"},
+    {"model": "NM_VISION", "codename": "NM_VISION", "name": "NM_VISION", "source": "google-play"},
+    {"model": "SMART KIDS A10", "codename": "NM_VISION", "name": "NM_VISION", "source": "google-play"}
+  ]
+}

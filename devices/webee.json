@@ -1,0 +1,6 @@
+{
+  "brand": "Webee",
+  "devices": [
+    {"model": "Webee_Tab_8", "codename": "Webee_Tab_8", "name": "Webee_Tab_8", "source": "google-play"}
+  ]
+}

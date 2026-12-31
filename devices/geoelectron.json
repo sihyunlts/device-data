@@ -1,0 +1,7 @@
+{
+  "brand": "Geoelectron",
+  "devices": [
+    {"model": "P9IV", "codename": "P9IV_Handheld", "name": "P9IV", "source": "google-play"},
+    {"model": "P9IV", "codename": "P9IV_Handheld", "name": "P9IV_Handheld_EEA", "source": "google-play"}
+  ]
+}

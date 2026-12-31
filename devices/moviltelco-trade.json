@@ -1,0 +1,14 @@
+{
+  "brand": "Moviltelco Trade",
+  "devices": [
+    {"model": "A58B", "codename": "A58B", "name": "A58B", "source": "google-play"},
+    {"model": "A85", "codename": "A85", "name": "A85", "source": "google-play"},
+    {"model": "A87", "codename": "A87", "name": "A87", "source": "google-play"},
+    {"model": "KIREI A5Q PLUS", "codename": "Azumi_KIREI_A5Q_PLUS", "name": "KIREI A5Q PLUS", "source": "google-play"},
+    {"model": "L506", "codename": "L506", "name": "L506", "source": "google-play"},
+    {"model": "L570", "codename": "L570", "name": "L570", "source": "google-play"},
+    {"model": "L570a", "codename": "L570a", "name": "L570a", "source": "google-play"},
+    {"model": "L452", "codename": "L452", "name": "mtt L452", "source": "google-play"},
+    {"model": "MTT_L509", "codename": "L509", "name": "mtt L509", "source": "google-play"}
+  ]
+}

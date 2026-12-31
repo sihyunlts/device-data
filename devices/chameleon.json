@@ -1,0 +1,6 @@
+{
+  "brand": "Chameleon",
+  "devices": [
+    {"model": "E9XG-A05-M", "codename": "Chameleon-H", "name": "Chameleon-H", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "brand": "Safaricom",
+  "devices": [
+    {"model": "NEON LITE", "codename": "NEON_LITE", "name": "NEON LITE", "source": "google-play"},
+    {"model": "NEON PLUS", "codename": "NEON_PLUS", "name": "NEON PLUS", "source": "google-play"},
+    {"model": "NEON RAY 2", "codename": "NEON-RAY-2", "name": "NEON RAY 2", "source": "google-play"},
+    {"model": "NEON_SKY", "codename": "NEON_SKY", "name": "NEON SKY", "source": "google-play"},
+    {"model": "Neon Storm", "codename": "Neon_Storm", "name": "Neon Storm", "source": "google-play"},
+    {"model": "NEON_STREAM", "codename": "NEON_STREAM", "name": "NEON STREAM", "source": "google-play"},
+    {"model": "Neon Ultra 2", "codename": "Neon_Ultra_2", "name": "Neon Ultra 2", "source": "google-play"},
+    {"model": "NEON_VISION", "codename": "NEON_VISION", "name": "NEON VISION", "source": "google-play"},
+    {"model": "NEON RAY 2", "codename": "NEON-RAY-2", "name": "NEON-RAY-2", "source": "google-play"},
+    {"model": "NEON_NOVA", "codename": "NEON_NOVA", "name": "NEON_NOVA", "source": "google-play"},
+    {"model": "NEON_RAY", "codename": "NEON_RAY", "name": "NEON_RAY", "source": "google-play"},
+    {"model": "NEON RAY 2", "codename": "NEON_RAY_2", "name": "NEON_RAY_2", "source": "google-play"},
+    {"model": "NEON_RAY_PRO", "codename": "NEON_RAY_PRO", "name": "NEON_RAY_PRO", "source": "google-play"},
+    {"model": "Neon Smarta 2", "codename": "Neon_Smarta_2", "name": "Neon_Smarta_2", "source": "google-play"},
+    {"model": "Neon Smarta 2 H", "codename": "Neon_Smarta_2", "name": "Neon_Smarta_2", "source": "google-play"},
+    {"model": "Neon Smarta 2 K", "codename": "Neon_Smarta_2", "name": "Neon_Smarta_2", "source": "google-play"},
+    {"model": "Neon Smarta 2 T", "codename": "Neon_Smarta_2", "name": "Neon_Smarta_2", "source": "google-play"},
+    {"model": "Neon Smarta 3", "codename": "Neon_Smarta_3", "name": "Neon_Smarta_3", "source": "google-play"},
+    {"model": "Neon Ultra 2 M", "codename": "Neon_Ultra_2_M", "name": "Neon_Ultra_2_M", "source": "google-play"},
+    {"model": "Neon Ultra 3", "codename": "Neon_Ultra_3", "name": "Neon_Ultra_3", "source": "google-play"},
+    {"model": "Safaricom ET Kimem", "codename": "Safaricom_ET_Kimem", "name": "Safaricom ET Kimem", "source": "google-play"},
+    {"model": "Sajipro", "codename": "Sajipro", "name": "Sajipro", "source": "google-play"},
+    {"model": "SFCSTB2LITE", "codename": "SFCSTB2LITE", "name": "SFCSTB2LITE", "source": "google-play"}
+  ]
+}

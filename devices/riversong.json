@@ -1,0 +1,7 @@
+{
+  "brand": "RIVERSONG",
+  "devices": [
+    {"model": "Astro_6", "codename": "Astro_6", "name": "Astro_6", "source": "google-play"},
+    {"model": "BLACK", "codename": "BLACK", "name": "BLACK", "source": "google-play"}
+  ]
+}

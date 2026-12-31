@@ -1,0 +1,27 @@
+{
+  "brand": "ECOPAD",
+  "devices": [
+    {"model": "A30L1", "codename": "A30L1", "name": "A30L1_EEA", "source": "google-play"},
+    {"model": "A30L1", "codename": "A30L1", "name": "A30L1_US", "source": "google-play"},
+    {"model": "A30L2", "codename": "A30L1", "name": "A30L1_US", "source": "google-play"},
+    {"model": "E30-A", "codename": "A30L1", "name": "A30L1_US", "source": "google-play"},
+    {"model": "A30Pro_A", "codename": "A30Pro_A", "name": "A30Pro_A", "source": "google-play"},
+    {"model": "A30Pro_A", "codename": "A30Pro_A", "name": "A30Pro_A_EEA", "source": "google-play"},
+    {"model": "A30Pro_A", "codename": "A30Pro_A", "name": "A30Pro_A_US", "source": "google-play"},
+    {"model": "A30Pro_A_US", "codename": "A30Pro_A", "name": "A30Pro_A_US", "source": "google-play"},
+    {"model": "C5L1", "codename": "C5L1", "name": "C5L1_US", "source": "google-play"},
+    {"model": "C5L2", "codename": "C5L1", "name": "C5L1_US", "source": "google-play"},
+    {"model": "C5Pro", "codename": "C5Pro", "name": "C5Pro", "source": "google-play"},
+    {"model": "C5Pro", "codename": "C5Pro", "name": "C5Pro_EEA", "source": "google-play"},
+    {"model": "C5Pro", "codename": "C5Pro", "name": "C5Pro_US", "source": "google-play"},
+    {"model": "C30plus", "codename": "C30plus", "name": "C30plus", "source": "google-play"},
+    {"model": "C30plus", "codename": "C30plus", "name": "C30plus_EEA", "source": "google-play"},
+    {"model": "C30plus", "codename": "C30plus", "name": "C30plus_US", "source": "google-play"},
+    {"model": "K12L1", "codename": "K12L1", "name": "K12L1", "source": "google-play"},
+    {"model": "K90", "codename": "K90", "name": "K90", "source": "google-play"},
+    {"model": "R20", "codename": "R20", "name": "R20_EEA", "source": "google-play"},
+    {"model": "R20", "codename": "R20", "name": "R20_ROW", "source": "google-play"},
+    {"model": "R20", "codename": "R20", "name": "R20_US", "source": "google-play"},
+    {"model": "T60", "codename": "T60", "name": "T60_US", "source": "google-play"}
+  ]
+}

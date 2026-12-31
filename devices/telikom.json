@@ -1,0 +1,6 @@
+{
+  "brand": "Telikom",
+  "devices": [
+    {"model": "TA810", "codename": "TA810", "name": "TA810", "source": "google-play"}
+  ]
+}

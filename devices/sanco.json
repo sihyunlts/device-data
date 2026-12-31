@@ -1,0 +1,8 @@
+{
+  "brand": "SANCO",
+  "devices": [
+    {"model": "S3201", "codename": "S3201", "name": "S3201", "source": "google-play"},
+    {"model": "SANCO Android TV", "codename": "tamachi", "name": "Vietnam", "source": "google-play"},
+    {"model": "SANCO Android TV", "codename": "yeongdeungpo", "name": "Vietnam", "source": "google-play"}
+  ]
+}

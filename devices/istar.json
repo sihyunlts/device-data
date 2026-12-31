@@ -1,0 +1,7 @@
+{
+  "brand": "iSTAR",
+  "devices": [
+    {"model": "iSTAR AndroidTV", "codename": "beaudry", "name": "S32WD02", "source": "google-play"},
+    {"model": "iSTAR AndroidTV", "codename": "barking", "name": "S55WD01", "source": "google-play"}
+  ]
+}

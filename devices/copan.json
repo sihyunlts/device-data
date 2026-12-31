@@ -1,0 +1,6 @@
+{
+  "brand": "COPAN",
+  "devices": [
+    {"model": "Aplus", "codename": "Aplus", "name": "Aplus", "source": "google-play"}
+  ]
+}

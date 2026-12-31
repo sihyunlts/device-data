@@ -1,0 +1,6 @@
+{
+  "brand": "CignalPlayTV",
+  "devices": [
+    {"model": "CIGSEI100", "codename": "CIGSEI100", "name": "CIGSEI100", "source": "google-play"}
+  ]
+}

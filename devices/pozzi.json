@@ -1,0 +1,7 @@
+{
+  "brand": "Pozzi",
+  "devices": [
+    {"model": "Neo 1", "codename": "Pozzi_Neo_1", "name": "Pozzi Neo 1", "source": "google-play"},
+    {"model": "Turbo", "codename": "Turbo", "name": "Turbo", "source": "google-play"}
+  ]
+}

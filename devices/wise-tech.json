@@ -1,0 +1,15 @@
+{
+  "brand": "Wise-Tech",
+  "devices": [
+    {"model": "NOTE17PROMAX", "codename": "NOTE17PROMAX", "name": "NOTE17PROMAX", "source": "google-play"},
+    {"model": "NOTE26", "codename": "NOTE26", "name": "NOTE26", "source": "google-play"},
+    {"model": "P19", "codename": "P19", "name": "P19", "source": "google-play"},
+    {"model": "P33", "codename": "P33", "name": "P33", "source": "google-play"},
+    {"model": "P33Lite", "codename": "P33Lite", "name": "P33Lite", "source": "google-play"},
+    {"model": "P55", "codename": "P55", "name": "P55", "source": "google-play"},
+    {"model": "Tech A1", "codename": "Tech-A1", "name": "Tech-A1", "source": "google-play"},
+    {"model": "Tech_A1_Plus", "codename": "Tech_A1_Plus", "name": "Tech_A1_Plus", "source": "google-play"},
+    {"model": "Wise-Tech_M1", "codename": "Wise-Tech_M1", "name": "Wise-Tech_M1", "source": "google-play"},
+    {"model": "WiseTech Note 12", "codename": "WiseTech_Note_12", "name": "WiseTech_Note_12", "source": "google-play"}
+  ]
+}

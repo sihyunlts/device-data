@@ -1,0 +1,6 @@
+{
+  "brand": "Rombica",
+  "devices": [
+    {"model": "myPhone Jet", "codename": "myPhone_Jet", "name": "myPhone Jet", "source": "google-play"}
+  ]
+}

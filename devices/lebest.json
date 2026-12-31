@@ -1,0 +1,12 @@
+{
+  "brand": "LeBest",
+  "devices": [
+    {"model": "A1", "codename": "A1", "name": "A1", "source": "google-play"},
+    {"model": "i17 mini", "codename": "i17mini", "name": "i17mini", "source": "google-play"},
+    {"model": "L3", "codename": "L3", "name": "L3", "source": "google-play"},
+    {"model": "L7", "codename": "L7", "name": "L7", "source": "google-play"},
+    {"model": "L2", "codename": "L2", "name": "LeBest L2", "source": "google-play"},
+    {"model": "LeBest L22025", "codename": "L22025", "name": "LeBest L22025", "source": "google-play"},
+    {"model": "S1", "codename": "S1", "name": "S1", "source": "google-play"}
+  ]
+}

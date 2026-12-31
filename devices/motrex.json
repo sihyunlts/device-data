@@ -1,0 +1,6 @@
+{
+  "brand": "MOTREX",
+  "devices": [
+    {"model": "RS300A", "codename": "RS300A", "name": "RS300A", "source": "google-play"}
+  ]
+}

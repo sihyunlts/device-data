@@ -1,0 +1,11 @@
+{
+  "brand": "AOpen",
+  "devices": [
+    {"model": "FT12X-M2", "codename": "AOPEN_X12M2", "name": "Fire Legend FT12", "source": "google-play"},
+    {"model": "FT12X-M2_EEA", "codename": "AOPEN_X12M2", "name": "Fire Legend FT12", "source": "google-play"},
+    {"model": "", "codename": "", "name": "RK3288 10\" Chromebase", "source": "google-play"},
+    {"model": "AOpen Chromebase Mini", "codename": "tiger_cheets", "name": "RK3288 10\" Chromebase", "source": "google-play"},
+    {"model": "", "codename": "", "name": "RK3288 Mini Chromebox", "source": "google-play"},
+    {"model": "AOpen Chromebox Mini", "codename": "fievel_cheets", "name": "RK3288 Mini Chromebox", "source": "google-play"}
+  ]
+}

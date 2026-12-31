@@ -1,0 +1,9 @@
+{
+  "brand": "HIGRACE",
+  "devices": [
+    {"model": "G15", "codename": "G15", "name": "G15", "source": "google-play"},
+    {"model": "G15", "codename": "G15", "name": "G15_EEA", "source": "google-play"},
+    {"model": "OC101", "codename": "OC101", "name": "OC101", "source": "google-play"},
+    {"model": "OC101", "codename": "OC101_EEA", "name": "OC101", "source": "google-play"}
+  ]
+}

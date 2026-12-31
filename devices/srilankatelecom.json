@@ -1,0 +1,6 @@
+{
+  "brand": "SriLankaTelecom",
+  "devices": [
+    {"model": "DV8040", "codename": "DV8040", "name": "DV8040", "source": "google-play"}
+  ]
+}

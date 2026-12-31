@@ -1,0 +1,9 @@
+{
+  "brand": "Jubiter",
+  "devices": [
+    {"model": "A08 CORE", "codename": "AJA08", "name": "A08 CORE", "source": "google-play"},
+    {"model": "K10", "codename": "AJK10SC", "name": "K10_ROW", "source": "google-play"},
+    {"model": "K20", "codename": "AJK20", "name": "K20_ROW", "source": "google-play"},
+    {"model": "M25", "codename": "M25", "name": "M25", "source": "google-play"}
+  ]
+}

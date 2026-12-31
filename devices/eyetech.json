@@ -1,0 +1,6 @@
+{
+  "brand": "EyeTech",
+  "devices": [
+    {"model": "EyeOnGo", "codename": "EyeOnGo", "name": "EyeOnGo10", "source": "google-play"}
+  ]
+}

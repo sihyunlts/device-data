@@ -1,0 +1,6 @@
+{
+  "brand": "Aisino",
+  "devices": [
+    {"model": "A99", "codename": "A99", "name": "A99", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Woongjin",
+  "devices": [
+    {"model": "BP-1001", "codename": "BP-1001", "name": "WoongjinThinkbig", "source": "google-play"}
+  ]
+}

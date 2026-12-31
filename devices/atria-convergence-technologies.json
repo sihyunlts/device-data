@@ -1,0 +1,6 @@
+{
+  "brand": "Atria Convergence Technologies",
+  "devices": [
+    {"model": "B860H", "codename": "B860H_V1", "name": "ACT", "source": "google-play"}
+  ]
+}

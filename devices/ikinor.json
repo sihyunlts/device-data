@@ -1,0 +1,6 @@
+{
+  "brand": "IKINOR",
+  "devices": [
+    {"model": "IFP_3576", "codename": "IFP_3576", "name": "IFP_3576", "source": "google-play"}
+  ]
+}

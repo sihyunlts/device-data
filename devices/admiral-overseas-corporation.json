@@ -1,0 +1,21 @@
+{
+  "brand": "Admiral Overseas Corporation",
+  "devices": [
+    {"model": "A7", "codename": "A7", "name": "A7", "source": "google-play"},
+    {"model": "G3SMNTA22", "codename": "AOC_WW", "name": "A2272PW4T", "source": "google-play"},
+    {"model": "G3SMNTA24", "codename": "AOC_WW", "name": "A2272PW4T", "source": "google-play"},
+    {"model": "G2SMNT", "codename": "AOC_WW", "name": "A2272PWHT", "source": "google-play"},
+    {"model": "G3SMNTA24", "codename": "G3SMNTA24", "name": "A2472PW4T", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "ADMIRAL", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "ADMIRAL", "source": "google-play"},
+    {"model": "ADS41F", "codename": "anglelake", "name": "Admiral", "source": "google-play"},
+    {"model": "ADS51U", "codename": "waiawa", "name": "Admiral", "source": "google-play"},
+    {"model": "ADMIRAL 4K TV", "codename": "SW4H", "name": "ADMIRAL 4K TV", "source": "google-play"},
+    {"model": "ADS75P", "codename": "chester", "name": "ADMIRAL AMERICA CORPORATION PRIVATE LIMITED", "source": "google-play"},
+    {"model": "ADMIRAL TV", "codename": "sunnyvale", "name": "ADMIRAL TV", "source": "google-play"},
+    {"model": "C7", "codename": "C7", "name": "C7", "source": "google-play"},
+    {"model": "Fire", "codename": "Fire", "name": "Fire", "source": "google-play"},
+    {"model": "O7", "codename": "O7", "name": "O7", "source": "google-play"},
+    {"model": "One", "codename": "One", "name": "One", "source": "google-play"}
+  ]
+}

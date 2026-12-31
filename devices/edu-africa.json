@@ -1,0 +1,8 @@
+{
+  "brand": "edu-africa",
+  "devices": [
+    {"model": "edu-africa2026_ROW", "codename": "edu-africa2026_ROW", "name": "edu-africa2026_ROW", "source": "google-play"},
+    {"model": "bnd", "codename": "eduafrica2026", "name": "eduafrica2026", "source": "google-play"},
+    {"model": "edu-africa2026", "codename": "eduafrica2026", "name": "eduafrica2026", "source": "google-play"}
+  ]
+}

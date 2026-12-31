@@ -1,0 +1,6 @@
+{
+  "brand": "Poslab",
+  "devices": [
+    {"model": "SF1560", "codename": "SF1560", "name": "SF1560", "source": "google-play"}
+  ]
+}

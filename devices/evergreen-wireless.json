@@ -1,0 +1,6 @@
+{
+  "brand": "Evergreen Wireless",
+  "devices": [
+    {"model": "PULSE", "codename": "PULSE", "name": "PULSE", "source": "google-play"}
+  ]
+}

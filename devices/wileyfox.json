@@ -1,0 +1,19 @@
+{
+  "brand": "Wileyfox",
+  "devices": [
+    {"model": "Wileyfox Spark", "codename": "porridge", "name": "Spark", "source": "google-play"},
+    {"model": "Wileyfox Spark +", "codename": "porridge", "name": "Spark", "source": "google-play"},
+    {"model": "Wileyfox Spark X", "codename": "porridgek3", "name": "Spark", "source": "google-play"},
+    {"model": "Wileyfox Spark", "codename": "porridge", "name": "Spark Add-X", "source": "google-play"},
+    {"model": "Wileyfox Spark +", "codename": "porridge", "name": "Spark Add-X", "source": "google-play"},
+    {"model": "Wileyfox Spark X", "codename": "porridgek3", "name": "Spark X", "source": "google-play"},
+    {"model": "Wileyfox Spark X", "codename": "porridgek3", "name": "Spark X Add-X", "source": "google-play"},
+    {"model": "Wileyfox Storm", "codename": "kipper", "name": "Storm", "source": "google-play"},
+    {"model": "Wileyfox Swift", "codename": "crackling", "name": "Swift", "source": "google-play"},
+    {"model": "Swift 2 Plus", "codename": "marmite", "name": "Swift2 Add-X", "source": "google-play"},
+    {"model": "Swift 2", "codename": "marmite", "name": "Swift 2", "source": "google-play"},
+    {"model": "Swift 2 Plus", "codename": "marmite", "name": "Swift 2", "source": "google-play"},
+    {"model": "Swift 2 X", "codename": "marmite", "name": "Swift 2", "source": "google-play"},
+    {"model": "Wileyfox Swift 2 Plus", "codename": "marmite", "name": "Swift 2", "source": "google-play"}
+  ]
+}

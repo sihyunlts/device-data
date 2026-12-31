@@ -1,0 +1,7 @@
+{
+  "brand": "WHOOP",
+  "devices": [
+    {"model": "TAB-8US2", "codename": "TAB-8US2", "name": "TAB-8US2", "source": "google-play"},
+    {"model": "TAB_8US1", "codename": "TAB_8US1", "name": "TAB_8US1", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "ECONNECT",
+  "devices": [
+    {"model": "BH105", "codename": "BH105", "name": "BH105", "source": "google-play"},
+    {"model": "BH505GS", "codename": "BH505GS", "name": "BH505GS", "source": "google-play"},
+    {"model": "RH511G", "codename": "RH511G", "name": "RH511G", "source": "google-play"},
+    {"model": "SQ126G", "codename": "SQ126G", "name": "SQ126G", "source": "google-play"}
+  ]
+}

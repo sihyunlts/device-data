@@ -1,0 +1,7 @@
+{
+  "brand": "Audiovox",
+  "devices": [
+    {"model": "T752", "codename": "AD7L", "name": "T752 Tablet", "source": "google-play"},
+    {"model": "T852", "codename": "MID30801", "name": "T852 Tablet", "source": "google-play"}
+  ]
+}

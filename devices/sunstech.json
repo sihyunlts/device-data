@@ -1,0 +1,13 @@
+{
+  "brand": "Sunstech",
+  "devices": [
+    {"model": "SUNSTECH SD ANDROID TV", "codename": "martin", "name": "Spain / Portugal", "source": "google-play"},
+    {"model": "TAB781", "codename": "TAB781", "name": "TAB781", "source": "google-play"},
+    {"model": "TAB1011", "codename": "TAB1011", "name": "TAB1011", "source": "google-play"},
+    {"model": "TAB1012", "codename": "TAB1012", "name": "TAB1012", "source": "google-play"},
+    {"model": "TAB1015GY", "codename": "TAB1015GY", "name": "TAB1015GY", "source": "google-play"},
+    {"model": "TAB1081", "codename": "TAB1081", "name": "TAB1081", "source": "google-play"},
+    {"model": "TAB1081", "codename": "TAB1081", "name": "TAB1081_eea", "source": "google-play"},
+    {"model": "TAB1090", "codename": "TAB1090", "name": "TAB1090", "source": "google-play"}
+  ]
+}

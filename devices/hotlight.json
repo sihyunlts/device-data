@@ -1,0 +1,11 @@
+{
+  "brand": "HotLight",
+  "devices": [
+    {"model": "C108", "codename": "C108", "name": "C108", "source": "google-play"},
+    {"model": "C108", "codename": "C108", "name": "C108_EEA", "source": "google-play"},
+    {"model": "G9A", "codename": "G9A", "name": "G9A", "source": "google-play"},
+    {"model": "G9A", "codename": "G9A", "name": "G9A_EEA", "source": "google-play"},
+    {"model": "TP1003", "codename": "TP1003", "name": "TP1003", "source": "google-play"},
+    {"model": "TP1003", "codename": "TP1003_EEA", "name": "TP1003", "source": "google-play"}
+  ]
+}

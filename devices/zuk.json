@@ -1,0 +1,13 @@
+{
+  "brand": "Zuk",
+  "devices": [
+    {"model": "ZUK Z2132", "codename": "z2_plus_hw", "name": "Lenovo Z2 Plus", "source": "google-play"},
+    {"model": "Z1", "codename": "Z1", "name": "Z1", "source": "google-play"},
+    {"model": "ZUK Z1", "codename": "k9", "name": "Z1", "source": "google-play"},
+    {"model": "ZUK Z1", "codename": "Z1", "name": "Z1", "source": "google-play"},
+    {"model": "ZUK Z2131", "codename": "z2_plus", "name": "Z2", "source": "google-play"},
+    {"model": "ZUK Z2121", "codename": "z2_row", "name": "Z2 Pro", "source": "google-play"},
+    {"model": "ZTE B2015", "codename": "msm8916_64", "name": "ZTE B2015", "source": "google-play"},
+    {"model": "ZTE BLADE A5 PRO", "codename": "P731A20", "name": "ZTE BLADE A5 PRO", "source": "google-play"}
+  ]
+}

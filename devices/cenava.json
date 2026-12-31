@@ -1,0 +1,12 @@
+{
+  "brand": "CENAVA",
+  "devices": [
+    {"model": "6769-4G", "codename": "6769-4G", "name": "6769-4G", "source": "google-play"},
+    {"model": "A10ST-5G", "codename": "A10ST-5G", "name": "A10ST-5G", "source": "google-play"},
+    {"model": "A18ST", "codename": "A18ST", "name": "A18ST", "source": "google-play"},
+    {"model": "A80PT", "codename": "A80PT", "name": "A80PT", "source": "google-play"},
+    {"model": "A80ST", "codename": "A80ST", "name": "A80ST", "source": "google-play"},
+    {"model": "A88ST", "codename": "A88ST", "name": "A88ST", "source": "google-play"},
+    {"model": "A1095Z-5G", "codename": "A1095Z-5G", "name": "A1095Z-5G", "source": "google-play"}
+  ]
+}

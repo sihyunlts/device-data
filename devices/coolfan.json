@@ -1,0 +1,9 @@
+{
+  "brand": "COOLFAN",
+  "devices": [
+    {"model": "C107", "codename": "C107", "name": "C107", "source": "google-play"},
+    {"model": "C107", "codename": "C107", "name": "C107_EEA", "source": "google-play"},
+    {"model": "OC106", "codename": "OC106", "name": "OC106", "source": "google-play"},
+    {"model": "OC106", "codename": "OC106_EEA", "name": "OC106", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "brand": "TaiwanMobile",
+  "devices": [
+    {"model": "A5C", "codename": "A5C", "name": "A5C", "source": "google-play"},
+    {"model": "A6S", "codename": "A6S", "name": "A6S", "source": "google-play"},
+    {"model": "Amazing A8", "codename": "D78", "name": "Amazing A8", "source": "google-play"},
+    {"model": "Amazing X3", "codename": "TX3", "name": "Amazing X3", "source": "google-play"},
+    {"model": "Amazing_A32", "codename": "Amazing_A32", "name": "Amazing_A32", "source": "google-play"},
+    {"model": "Amazing_A35", "codename": "Amazing_A35", "name": "Amazing_A35", "source": "google-play"},
+    {"model": "Amazing_A55", "codename": "Amazing_A55", "name": "Amazing_A55", "source": "google-play"},
+    {"model": "Amazing_A57", "codename": "Amazing_A57", "name": "Amazing_A57", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "brand": "g-mee",
+  "devices": [
+    {"model": "connect 2 US", "codename": "connect_2_US", "name": "connect 2 US", "source": "google-play"},
+    {"model": "connect 2", "codename": "connect_2", "name": "connect_2", "source": "google-play"},
+    {"model": "connect 2", "codename": "connect_2V", "name": "connect_2", "source": "google-play"},
+    {"model": "ConnectPro", "codename": "ConnectPro", "name": "ConnectPro", "source": "google-play"},
+    {"model": "ConnectPro_L", "codename": "ConnectPro_L", "name": "ConnectPro_L", "source": "google-play"},
+    {"model": "G-mee Play Pro", "codename": "G-mee_Play_Pro", "name": "G-mee Play Pro", "source": "google-play"},
+    {"model": "play2", "codename": "play2", "name": "play2", "source": "google-play"},
+    {"model": "Play_Pro_2", "codename": "Play_Pro_2", "name": "Play_Pro_2", "source": "google-play"},
+    {"model": "Play_Pro_2", "codename": "Play_Pro_2", "name": "Play_Pro_2_EEA", "source": "google-play"},
+    {"model": "Play_Pro_2", "codename": "Play_Pro_2", "name": "Play_Pro_2_USA", "source": "google-play"}
+  ]
+}

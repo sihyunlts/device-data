@@ -1,0 +1,6 @@
+{
+  "brand": "Tunisie Telecom",
+  "devices": [
+    {"model": "StarTrail TT", "codename": "startrail3_tt", "name": "Star Trail by TT", "source": "google-play"}
+  ]
+}

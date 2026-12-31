@@ -1,0 +1,8 @@
+{
+  "brand": "WOREGOO",
+  "devices": [
+    {"model": "M166-EEA", "codename": "M166-EEA", "name": "M166-EEA", "source": "google-play"},
+    {"model": "M226-EEA", "codename": "M226-EEA", "name": "M226-EEA", "source": "google-play"},
+    {"model": "M396-EEA", "codename": "M396-EEA", "name": "M396-EEA", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "brand": "VIMOQ",
+  "devices": [
+    {"model": "VIMOQ A512WS", "codename": "VIMOQ-A512WS", "name": "A18", "source": "google-play"},
+    {"model": "VIMOQ A662LS", "codename": "VIMOQ-A662LS", "name": "A662LS", "source": "google-play"},
+    {"model": "VIMOQ A512WS", "codename": "VIMOQ-A512WS", "name": "itel A18", "source": "google-play"},
+    {"model": "VIMOQ P662LO", "codename": "VIMOQ-P662LO", "name": "SE668S", "source": "google-play"},
+    {"model": "VIMOQ A507LD", "codename": "VIMOQ-A507LD", "name": "VIMOQ  AC50", "source": "google-play"},
+    {"model": "VIMOQ A632WS", "codename": "VIMOQ-A632WS", "name": "VIMOQ A20 Core", "source": "google-play"},
+    {"model": "Orange Nola ultra", "codename": "Nola-ultra", "name": "VIMOQ A40", "source": "google-play"},
+    {"model": "VIMOQ A662LMO", "codename": "VIMOQ-A662LMO", "name": "VIMOQ A40", "source": "google-play"},
+    {"model": "VIMOQ A662LMS", "codename": "VIMOQ-A662LMS", "name": "VIMOQ A40", "source": "google-play"},
+    {"model": "VIMOQ A662LO", "codename": "VIMOQ-A662LO", "name": "VIMOQ A40", "source": "google-play"},
+    {"model": "VIMOQ A662LS", "codename": "VIMOQ-A662LS", "name": "VIMOQ A40", "source": "google-play"},
+    {"model": "VIMOQ A631LO", "codename": "VIMOQ-A631LO", "name": "VIMOQ A49 Play", "source": "google-play"},
+    {"model": "VIMOQ A631LS", "codename": "VIMOQ-A631LS", "name": "VIMOQ A49 Play", "source": "google-play"},
+    {"model": "VIMOQ A507LT", "codename": "VIMOQ-A507LT", "name": "VIMOQ A507LT", "source": "google-play"},
+    {"model": "VIMOQ A507LE", "codename": "VIMOQ-A507LE", "name": "VIMOQ V51 LTE", "source": "google-play"},
+    {"model": "VIMOQ S661LS", "codename": "VIMOQ-S661LS", "name": "VIMOQ Vision 3", "source": "google-play"},
+    {"model": "VIMOQ A661WS", "codename": "VIMOQ-A661WS", "name": "VIMOQ-A661WS", "source": "google-play"}
+  ]
+}

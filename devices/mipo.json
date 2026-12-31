@@ -1,0 +1,13 @@
+{
+  "brand": "mipo",
+  "devices": [
+    {"model": "mipo_M34", "codename": "mipo_M34", "name": "M34", "source": "google-play"},
+    {"model": "mipo_M36", "codename": "mipo_M36", "name": "M36", "source": "google-play"},
+    {"model": "mipo_M17", "codename": "mipo_M17", "name": "mipo_M17", "source": "google-play"},
+    {"model": "mipo_M25", "codename": "mipo_M25", "name": "mipo_M25", "source": "google-play"},
+    {"model": "mipo_m26", "codename": "mipo_m26", "name": "mipo_m26", "source": "google-play"},
+    {"model": "mipo_m28", "codename": "mipo_m28", "name": "mipo_m28", "source": "google-play"},
+    {"model": "mipo_M46_Plus", "codename": "mipo_M46_Plus", "name": "mipo_M46_Plus", "source": "google-play"},
+    {"model": "mipo_M59", "codename": "mipo_M59", "name": "mipo_M59", "source": "google-play"}
+  ]
+}

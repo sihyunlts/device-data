@@ -1,0 +1,10 @@
+{
+  "brand": "Telus",
+  "devices": [
+    {"model": "HMB2213PW22TS", "codename": "HMB2213PW22TS", "name": "HMB2213PW22TS", "source": "google-play"},
+    {"model": "HMB2213PW22TS", "codename": "HMB2213PW22TS", "name": "Pik TV Media Box", "source": "google-play"},
+    {"model": "TELUSTV-21T", "codename": "uiw4054tlu", "name": "TELUSTV-21T", "source": "google-play"},
+    {"model": "TELUSTV-24S", "codename": "SER2024TLU", "name": "TELUSTV-24S", "source": "google-play"},
+    {"model": "UIW4020TLU", "codename": "uiw4020tlu", "name": "UIW4020TLU", "source": "google-play"}
+  ]
+}

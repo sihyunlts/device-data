@@ -1,0 +1,6 @@
+{
+  "brand": "Equator",
+  "devices": [
+    {"model": "Axis", "codename": "Axis", "name": "Axis", "source": "google-play"}
+  ]
+}

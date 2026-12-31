@@ -1,0 +1,13 @@
+{
+  "brand": "iQual",
+  "devices": [
+    {"model": "T7G", "codename": "T7G", "name": "T7G", "source": "google-play"},
+    {"model": "T7K", "codename": "T7K", "name": "T7K", "source": "google-play"},
+    {"model": "T7L", "codename": "T7L", "name": "T7L", "source": "google-play"},
+    {"model": "T7W", "codename": "T7W", "name": "T7W", "source": "google-play"},
+    {"model": "T10G", "codename": "T10G", "name": "T10G", "source": "google-play"},
+    {"model": "T10L", "codename": "T10L", "name": "T10L", "source": "google-play"},
+    {"model": "T10W", "codename": "T10W", "name": "T10W", "source": "google-play"},
+    {"model": "T10W2", "codename": "T10W2", "name": "T10W2", "source": "google-play"}
+  ]
+}

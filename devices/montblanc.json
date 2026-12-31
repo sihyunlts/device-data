@@ -1,0 +1,11 @@
+{
+  "brand": "Montblanc",
+  "devices": [
+    {"model": "MB SUMMIT", "codename": "lionfish", "name": "SUMMIT", "source": "google-play"},
+    {"model": "MB SUMMIT", "codename": "lionfish", "name": "Summit", "source": "google-play"},
+    {"model": "SUMMIT", "codename": "bluefish", "name": "Summit", "source": "google-play"},
+    {"model": "SUMMIT", "codename": "triton", "name": "SUMMIT", "source": "google-play"},
+    {"model": "Summit 2+", "codename": "coralia", "name": "Summit 2+", "source": "google-play"},
+    {"model": "SUMMIT LITE", "codename": "icefish", "name": "Summit Lite", "source": "google-play"}
+  ]
+}

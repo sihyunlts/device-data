@@ -1,0 +1,7 @@
+{
+  "brand": "iCare",
+  "devices": [
+    {"model": "iCare07", "codename": "iCare07", "name": "iCare07", "source": "google-play"},
+    {"model": "iCare10", "codename": "iCare10", "name": "iCare10", "source": "google-play"}
+  ]
+}

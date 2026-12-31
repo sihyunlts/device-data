@@ -1,0 +1,6 @@
+{
+  "brand": "Mindphone",
+  "devices": [
+    {"model": "Mindphone2", "codename": "Mindphone2", "name": "Mindphone2", "source": "google-play"}
+  ]
+}

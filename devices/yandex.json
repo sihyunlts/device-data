@@ -1,0 +1,7 @@
+{
+  "brand": "Yandex",
+  "devices": [
+    {"model": "YNDX-000SB", "codename": "Amber", "name": "Amber", "source": "google-play"},
+    {"model": "YNDX-000SB", "codename": "Amber", "name": "YNDX-000SB", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "Euskaltel",
+  "devices": [
+    {"model": "Deco 4K con Android TV", "codename": "m392", "name": "Deco 4K con Android TV", "source": "google-play"},
+    {"model": "Deco 4K con Android TV", "codename": "m393gena_esk", "name": "Deco 4K con Android TV", "source": "google-play"},
+    {"model": "Deco 4K con Android TV", "codename": "uze4052ekt", "name": "Deco 4K con Android TV", "source": "google-play"},
+    {"model": "Sagemcom_4k ATV", "codename": "dciw384eus", "name": "Euskaltel", "source": "google-play"}
+  ]
+}

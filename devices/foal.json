@@ -1,0 +1,6 @@
+{
+  "brand": "FOAL",
+  "devices": [
+    {"model": "F18 Pro", "codename": "F18_Pro", "name": "F18_Pro", "source": "google-play"}
+  ]
+}

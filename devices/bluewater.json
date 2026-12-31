@@ -1,0 +1,7 @@
+{
+  "brand": "Bluewater",
+  "devices": [
+    {"model": "L1108_EU_FW19", "codename": "L1108_EU_FW19", "name": "L1108_EU_FW19", "source": "google-play"},
+    {"model": "L1108_EU_FW19", "codename": "L1108_EU_FW19", "name": "L1108_NEU_FW19", "source": "google-play"}
+  ]
+}

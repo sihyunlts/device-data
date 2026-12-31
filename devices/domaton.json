@@ -1,0 +1,13 @@
+{
+  "brand": "DOMATON",
+  "devices": [
+    {"model": "D102", "codename": "D102", "name": "D102", "source": "google-play"},
+    {"model": "D103", "codename": "D103", "name": "D103", "source": "google-play"},
+    {"model": "D103_US", "codename": "D103_US", "name": "D103_US", "source": "google-play"},
+    {"model": "D718", "codename": "D718", "name": "D718", "source": "google-play"},
+    {"model": "K111", "codename": "K111", "name": "K111", "source": "google-play"},
+    {"model": "K712", "codename": "K712", "name": "K712", "source": "google-play"},
+    {"model": "MID_1099IPS", "codename": "MID_1099IPS", "name": "MID_1099IPS", "source": "google-play"},
+    {"model": "Ocean K10", "codename": "Ocean_K10", "name": "Ocean_K10", "source": "google-play"}
+  ]
+}

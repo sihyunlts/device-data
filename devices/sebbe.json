@@ -1,0 +1,26 @@
+{
+  "brand": "SEBBE",
+  "devices": [
+    {"model": "S21_US", "codename": "S21", "name": "S21", "source": "google-play"},
+    {"model": "S21_EEA", "codename": "S21_EEA", "name": "S21_EEA", "source": "google-play"},
+    {"model": "S22-EEA", "codename": "S22-EEA", "name": "S22-EEA", "source": "google-play"},
+    {"model": "S22-US", "codename": "S22-US", "name": "S22-US", "source": "google-play"},
+    {"model": "S22_EEA", "codename": "S22_EEA", "name": "S22_EEA", "source": "google-play"},
+    {"model": "S22_M_EEA", "codename": "S22_M_EEA", "name": "S22_M_EEA", "source": "google-play"},
+    {"model": "S22_M_US", "codename": "S22_M_US", "name": "S22_M_US", "source": "google-play"},
+    {"model": "S22_T_EEA", "codename": "S22_T_EEA", "name": "S22_T_EEA", "source": "google-play"},
+    {"model": "S22_T_US", "codename": "S22_T_US", "name": "S22_T_US", "source": "google-play"},
+    {"model": "S22_US", "codename": "S22_US", "name": "S22_US", "source": "google-play"},
+    {"model": "S23_EEA", "codename": "S23_EEA", "name": "S23_EEA", "source": "google-play"},
+    {"model": "S23_EEA_A", "codename": "S23_EEA_A", "name": "S23_EEA_A", "source": "google-play"},
+    {"model": "S23_M_US", "codename": "S23_M_US", "name": "S23_M_US", "source": "google-play"},
+    {"model": "S23_T_EEA", "codename": "S23_T_EEA", "name": "S23_T_EEA", "source": "google-play"},
+    {"model": "S23_T_US", "codename": "S23_T_US", "name": "S23_T_US", "source": "google-play"},
+    {"model": "S23_U_EEA", "codename": "S23_U_EEA", "name": "S23_U_EEA", "source": "google-play"},
+    {"model": "S23_U_US", "codename": "S23_U_US", "name": "S23_U_US", "source": "google-play"},
+    {"model": "S23_US", "codename": "S23_US", "name": "S23_US", "source": "google-play"},
+    {"model": "S23_US_B", "codename": "S23_US_B", "name": "S23_US_B", "source": "google-play"},
+    {"model": "SE8", "codename": "SE8", "name": "SE8", "source": "google-play"},
+    {"model": "SE9", "codename": "SE9", "name": "SE9", "source": "google-play"}
+  ]
+}

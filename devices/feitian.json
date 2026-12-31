@@ -1,0 +1,9 @@
+{
+  "brand": "FEITIAN",
+  "devices": [
+    {"model": "F20", "codename": "F20", "name": "F20", "source": "google-play"},
+    {"model": "F100", "codename": "F100", "name": "F100", "source": "google-play"},
+    {"model": "F100", "codename": "F100", "name": "F100_EEA", "source": "google-play"},
+    {"model": "F310P", "codename": "F310P", "name": "F310 P", "source": "google-play"}
+  ]
+}

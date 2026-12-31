@@ -1,0 +1,7 @@
+{
+  "brand": "YAYGO",
+  "devices": [
+    {"model": "ATV-101", "codename": "HND", "name": "SEI600YAY", "source": "google-play"},
+    {"model": "ATV-101", "codename": "HND", "name": "SEI600YAY4", "source": "google-play"}
+  ]
+}

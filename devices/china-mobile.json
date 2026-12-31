@@ -1,0 +1,9 @@
+{
+  "brand": "China Mobile",
+  "devices": [
+    {"model": "M651G", "codename": "M651G", "name": "A3", "source": "google-play"},
+    {"model": "M654G", "codename": "M654G", "name": "A5", "source": "google-play"},
+    {"model": "M762G", "codename": "M762G", "name": "M762G", "source": "google-play"},
+    {"model": "M823", "codename": "m823_cmcc", "name": "n1 max", "source": "google-play"}
+  ]
+}

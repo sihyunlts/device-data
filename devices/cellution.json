@@ -1,0 +1,14 @@
+{
+  "brand": "Cellution",
+  "devices": [
+    {"model": "Cosmas", "codename": "Cosmas", "name": "Cosmas", "source": "google-play"},
+    {"model": "COSMAS T", "codename": "COSMAS_T", "name": "COSMAS_T", "source": "google-play"},
+    {"model": "COSMAS_TF", "codename": "COSMAS_TF", "name": "COSMAS_TF", "source": "google-play"},
+    {"model": "COSMAS X", "codename": "COSMAS_X", "name": "COSMAS_X", "source": "google-play"},
+    {"model": "CT_Cosmas_V", "codename": "CT_Cosmas_V", "name": "CT_Cosmas_V", "source": "google-play"},
+    {"model": "IRIS", "codename": "IRIS", "name": "IRIS", "source": "google-play"},
+    {"model": "IRIS_EV", "codename": "IRIS_EV", "name": "IRIS_EV", "source": "google-play"},
+    {"model": "PADUA", "codename": "PADUA", "name": "PADUA", "source": "google-play"},
+    {"model": "PADUA_1", "codename": "PADUA_1", "name": "PADUA_1", "source": "google-play"}
+  ]
+}

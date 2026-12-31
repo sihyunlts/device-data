@@ -1,0 +1,9 @@
+{
+  "brand": "ZULEISY",
+  "devices": [
+    {"model": "E8A", "codename": "E8A", "name": "E8A", "source": "google-play"},
+    {"model": "E8A", "codename": "E8A_EEA", "name": "E8A_EEA", "source": "google-play"},
+    {"model": "E10A", "codename": "E10A", "name": "E10A_EA", "source": "google-play"},
+    {"model": "E10A_EA", "codename": "E10A", "name": "E10A_EA", "source": "google-play"}
+  ]
+}

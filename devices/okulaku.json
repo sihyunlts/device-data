@@ -1,0 +1,8 @@
+{
+  "brand": "okulaku",
+  "devices": [
+    {"model": "K10", "codename": "K10", "name": "K10", "source": "google-play"},
+    {"model": "UKD30", "codename": "UKD30", "name": "UKD30", "source": "google-play"},
+    {"model": "ZIDS701", "codename": "ZIDS701", "name": "ZIDS701", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "SYLVANIA",
+  "devices": [
+    {"model": "4K Smart TV", "codename": "gangbyeon", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "SLTDVD1024", "codename": "mdt1005_mk_32", "name": "SLTDVD1024", "source": "google-play"},
+    {"model": "SLTDVD1024_B", "codename": "SLTDVD1024_B", "name": "SLTDVD1024_B", "source": "google-play"},
+    {"model": "SLTDVD9220-C", "codename": "SLTDVD9220-C", "name": "SLTDVD9220_C", "source": "google-play"},
+    {"model": "2K Smart TV", "codename": "kanda", "name": "Smart TV", "source": "google-play"}
+  ]
+}

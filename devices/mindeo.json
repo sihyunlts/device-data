@@ -1,0 +1,11 @@
+{
+  "brand": "MINDEO",
+  "devices": [
+    {"model": "D70", "codename": "D70", "name": "D70", "source": "google-play"},
+    {"model": "M50_EEA", "codename": "M50_EEA", "name": "M50_EEA", "source": "google-play"},
+    {"model": "MS8389", "codename": "MS8389", "name": "MS8389", "source": "google-play"},
+    {"model": "MS8389", "codename": "MS8389RU", "name": "MS8389", "source": "google-play"},
+    {"model": "MS8589", "codename": "MS8589", "name": "MS8589", "source": "google-play"},
+    {"model": "MS8589", "codename": "MS8589RU", "name": "MS8589_RU", "source": "google-play"}
+  ]
+}

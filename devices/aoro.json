@@ -1,0 +1,9 @@
+{
+  "brand": "AORO",
+  "devices": [
+    {"model": "AORO-M7", "codename": "AORO-M7", "name": "AORO-M7", "source": "google-play"},
+    {"model": "AORO_A25", "codename": "AORO_A25", "name": "AORO_A25", "source": "google-play"},
+    {"model": "M8", "codename": "AORO_M8", "name": "AORO_M8", "source": "google-play"},
+    {"model": "M8", "codename": "M8", "name": "M8", "source": "google-play"}
+  ]
+}

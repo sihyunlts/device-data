@@ -1,0 +1,6 @@
+{
+  "brand": "oneview",
+  "devices": [
+    {"model": "OV2219", "codename": "OV2219", "name": "OV2219", "source": "google-play"}
+  ]
+}

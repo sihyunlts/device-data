@@ -1,0 +1,6 @@
+{
+  "brand": "Geeken",
+  "devices": [
+    {"model": "GI-IFP", "codename": "IFPD", "name": "Geeken_IFPD", "source": "google-play"}
+  ]
+}

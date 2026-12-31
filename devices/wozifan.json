@@ -1,0 +1,16 @@
+{
+  "brand": "WOZIFAN",
+  "devices": [
+    {"model": "3W_EEA", "codename": "W3_EEA", "name": "3W_EEA", "source": "google-play"},
+    {"model": "3W_US", "codename": "W3_US", "name": "3W_US", "source": "google-play"},
+    {"model": "W10_EEA", "codename": "W10_EEA", "name": "W10_EEA", "source": "google-play"},
+    {"model": "W10_T_EEA", "codename": "W10_T_EEA", "name": "W10_T_EEA", "source": "google-play"},
+    {"model": "W10_T_US", "codename": "W10_T_US", "name": "W10_T_US", "source": "google-play"},
+    {"model": "W10_US", "codename": "W10_US", "name": "W10_US", "source": "google-play"},
+    {"model": "W11_EEA", "codename": "W11_EEA", "name": "W11_EEA", "source": "google-play"},
+    {"model": "W11_US", "codename": "W11_US", "name": "W11_US", "source": "google-play"},
+    {"model": "W500_EEA", "codename": "W500_EEA", "name": "W500 _EEA", "source": "google-play"},
+    {"model": "W500_M_US", "codename": "W500_M_US", "name": "W500_M_US", "source": "google-play"},
+    {"model": "W500_US", "codename": "W500_US", "name": "W500_US", "source": "google-play"}
+  ]
+}

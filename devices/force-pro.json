@@ -1,0 +1,6 @@
+{
+  "brand": "FORCE PRO",
+  "devices": [
+    {"model": "ForcePro", "codename": "SEI800EV", "name": "ForcePro", "source": "google-play"}
+  ]
+}

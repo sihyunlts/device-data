@@ -1,0 +1,28 @@
+{
+  "brand": "TJD(SZ)",
+  "devices": [
+    {"model": "MT-750QU", "codename": "MT-750QU", "name": "MT 750QU", "source": "google-play"},
+    {"model": "MT-701QU", "codename": "MT-701QU", "name": "MT-701QU", "source": "google-play"},
+    {"model": "MT-702QU", "codename": "MT-702QU", "name": "MT-702QU", "source": "google-play"},
+    {"model": "MT-707OF", "codename": "MT-707OF", "name": "MT-707OF", "source": "google-play"},
+    {"model": "MT-710QF", "codename": "MT-710QF", "name": "MT-710QF", "source": "google-play"},
+    {"model": "TJD MT-710QU", "codename": "MT-710QU", "name": "MT-710QU", "source": "google-play"},
+    {"model": "MT-710QU_Pro", "codename": "MT-710QU_Pro", "name": "MT-710QU_Pro", "source": "google-play"},
+    {"model": "MT-715QR", "codename": "MT-715QR", "name": "MT-715QR", "source": "google-play"},
+    {"model": "MT-717QW", "codename": "MT-717QW", "name": "MT-717QW", "source": "google-play"},
+    {"model": "MT-750QR", "codename": "MT-750QR", "name": "MT-750QR", "source": "google-play"},
+    {"model": "MT-750QU_Pro", "codename": "MT-750QU_Pro", "name": "MT-750QU_Pro", "source": "google-play"},
+    {"model": "MT-750QU", "codename": "MT-750QU_V1", "name": "MT-750QU_V1", "source": "google-play"},
+    {"model": "MT-761QU", "codename": "MT-761QU", "name": "MT-761QU", "source": "google-play"},
+    {"model": "MT-761QU_Pro", "codename": "MT-761QU_Pro", "name": "MT-761QU_Pro", "source": "google-play"},
+    {"model": "MT-762QR", "codename": "MT-762QR", "name": "MT-762QR", "source": "google-play"},
+    {"model": "MT-790QR_V1", "codename": "MT-790QR_V1", "name": "MT-790QR_V1", "source": "google-play"},
+    {"model": "MT-790QR_V1_EEA", "codename": "MT-790QR_V1_EEA", "name": "MT-790QR_V1_EEA", "source": "google-play"},
+    {"model": "MT-792OF", "codename": "MT-792OF_EEA", "name": "MT-792OF_EEA", "source": "google-play"},
+    {"model": "MT-1010OF", "codename": "MT-1010OF", "name": "MT-1010OF", "source": "google-play"},
+    {"model": "MT-1011", "codename": "MT-1011", "name": "MT-1011", "source": "google-play"},
+    {"model": "MT-1011OF", "codename": "MT-1011OF", "name": "MT-1011OF", "source": "google-play"},
+    {"model": "MT-1011QR", "codename": "MT-1011QR", "name": "MT-1011QR", "source": "google-play"},
+    {"model": "MT_1025QU", "codename": "MT_1025QU", "name": "MT_1025QU", "source": "google-play"}
+  ]
+}

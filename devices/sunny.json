@@ -1,0 +1,12 @@
+{
+  "brand": "Sunny",
+  "devices": [
+    {"model": "SN01DNGL300", "codename": "YQB", "name": "SN01DNGL300", "source": "google-play"},
+    {"model": "SN7016", "codename": "SN7016", "name": "SN7016", "source": "google-play"},
+    {"model": "SN7032", "codename": "SN7032", "name": "SN7032", "source": "google-play"},
+    {"model": "SN10016", "codename": "SN10016", "name": "SN10016", "source": "google-play"},
+    {"model": "SN10064", "codename": "TABLET", "name": "SN10064", "source": "google-play"},
+    {"model": "SUNNY 2K Google TV", "codename": "capitolhill", "name": "SUNNY 2K Google TV", "source": "google-play"},
+    {"model": "SUNNY 4K Google TV", "codename": "keoneae", "name": "SUNNY 4K Google TV", "source": "google-play"}
+  ]
+}

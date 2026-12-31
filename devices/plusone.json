@@ -1,0 +1,20 @@
+{
+  "brand": "Plusone",
+  "devices": [
+    {"model": "FTU152A", "codename": "FTU152A", "name": "FREETEL Priori3S", "source": "google-play"},
+    {"model": "FTJ162B", "codename": "SAMURAI_KIWAMI2", "name": "FREETEL SAMURAI KIWAMI 2", "source": "google-play"},
+    {"model": "FTJ161B", "codename": "FTJ161B", "name": "FREETEL Samurai Rei", "source": "google-play"},
+    {"model": "FTJ152C", "codename": "FTJ152C", "name": "FTJ152C", "source": "google-play"},
+    {"model": "FTJ161A", "codename": "FTJ161A", "name": "FTJ161A", "source": "google-play"},
+    {"model": "FTU152D", "codename": "FTU152D", "name": "FTU152D", "source": "google-play"},
+    {"model": "FTU161G", "codename": "FTU161G", "name": "Fun +", "source": "google-play"},
+    {"model": "Fun +", "codename": "FTU161G", "name": "Fun +", "source": "google-play"},
+    {"model": "FTE161E", "codename": "ICE2", "name": "Ice 2", "source": "google-play"},
+    {"model": "FTJ161E-VN", "codename": "FTJ161E-VN", "name": "Ice 2", "source": "google-play"},
+    {"model": "ICE2", "codename": "ICE2", "name": "Ice 2", "source": "google-play"},
+    {"model": "FTJ152D", "codename": "FTJ152D", "name": "Kiwami", "source": "google-play"},
+    {"model": "FTJ152B", "codename": "FTJ152B", "name": "Priori3S", "source": "google-play"},
+    {"model": "FTJ152A", "codename": "FTJ152A", "name": "Priori 3", "source": "google-play"},
+    {"model": "Smart_HD", "codename": "Smart_HD", "name": "Smart HD", "source": "google-play"}
+  ]
+}

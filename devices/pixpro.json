@@ -1,0 +1,8 @@
+{
+  "brand": "PIXPRO",
+  "devices": [
+    {"model": "PIXPRO L1 PRO", "codename": "PIXPRO_L1_PRO", "name": "PIXPRO L1 PRO", "source": "google-play"},
+    {"model": "PIXPRO T3", "codename": "T3", "name": "PIXPRO T3", "source": "google-play"},
+    {"model": "PX-M1025", "codename": "VT10_Rugged", "name": "VisionTab_10", "source": "google-play"}
+  ]
+}

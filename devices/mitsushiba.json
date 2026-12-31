@@ -1,0 +1,7 @@
+{
+  "brand": "MITSUSHIBA",
+  "devices": [
+    {"model": "TP-10-0232P3G", "codename": "TP-10-0232P3G", "name": "MITSUSHIBA", "source": "google-play"},
+    {"model": "TP-07-016", "codename": "TP-07-016", "name": "TP-07-016", "source": "google-play"}
+  ]
+}

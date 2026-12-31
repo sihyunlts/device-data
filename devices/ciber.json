@@ -1,0 +1,8 @@
+{
+  "brand": "CIBER",
+  "devices": [
+    {"model": "B610A103A", "codename": "B610A103A", "name": "B610A103A", "source": "google-play"},
+    {"model": "B610A115", "codename": "B610A115", "name": "B610A115", "source": "google-play"},
+    {"model": "B610A215", "codename": "B610A215", "name": "B610A215", "source": "google-play"}
+  ]
+}

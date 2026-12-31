@@ -1,0 +1,7 @@
+{
+  "brand": "X_View",
+  "devices": [
+    {"model": "Protab10", "codename": "Protab10", "name": "Protab10", "source": "google-play"},
+    {"model": "X_View_Q7", "codename": "X_View_Q7", "name": "X_View_Q7", "source": "google-play"}
+  ]
+}

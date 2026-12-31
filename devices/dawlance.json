@@ -1,0 +1,10 @@
+{
+  "brand": "Dawlance",
+  "devices": [
+    {"model": "DAWLANCE GSMART 2KTV", "codename": "umeda", "name": "DAWLANCE GSMART 2KTV", "source": "google-play"},
+    {"model": "DAWLANCE GSMART 4KTV", "codename": "anaheim", "name": "DAWLANCE GSMART 4KTV", "source": "google-play"},
+    {"model": "DAWLANCE GSMART 4KTV", "codename": "SW6H", "name": "DAWLANCE GSMART 4KTV", "source": "google-play"},
+    {"model": "Dawlance Nano QLED", "codename": "aberdeen", "name": "Dawlance Nano QLED", "source": "google-play"},
+    {"model": "Dawlance OLED Google TV", "codename": "aberdeen", "name": "Dawlance OLED Google TV", "source": "google-play"}
+  ]
+}

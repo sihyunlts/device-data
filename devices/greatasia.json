@@ -1,0 +1,22 @@
+{
+  "brand": "GREATASIA",
+  "devices": [
+    {"model": "E10_A133_EEA", "codename": "E10_A133_EEA", "name": "E10_A133_EEA", "source": "google-play"},
+    {"model": "E10A133_EEA", "codename": "E10A133_EEA", "name": "E10A133_EEA", "source": "google-play"},
+    {"model": "E101GC", "codename": "E101GC", "name": "E101GC", "source": "google-play"},
+    {"model": "E101GC4G", "codename": "E101GC4G", "name": "E101GC4G", "source": "google-play"},
+    {"model": "E101GCM", "codename": "E101GCM", "name": "E101GCM", "source": "google-play"},
+    {"model": "E108GC", "codename": "E108GC", "name": "E108GC", "source": "google-play"},
+    {"model": "E700_Kids_EEA", "codename": "E700_Kids_EEA", "name": "E700_Kids_EEA", "source": "google-play"},
+    {"model": "E720_EEA", "codename": "E720_EEA", "name": "E720_EEA", "source": "google-play"},
+    {"model": "E9863", "codename": "E9863", "name": "E9863", "source": "google-play"},
+    {"model": "ET103G", "codename": "ET103G", "name": "ET103G", "source": "google-play"},
+    {"model": "Kidpa_M7", "codename": "Kidpa_M7", "name": "Kidpad_M7", "source": "google-play"},
+    {"model": "Pad_M30", "codename": "Pad_M30", "name": "Pad_M30", "source": "google-play"},
+    {"model": "TK-E8765", "codename": "TK-E8765", "name": "TK-E8765", "source": "google-play"},
+    {"model": "TK-P86", "codename": "TK-P86", "name": "TK-P86", "source": "google-play"},
+    {"model": "TK-P1197", "codename": "TK-P1197", "name": "TK-P1197", "source": "google-play"},
+    {"model": "TK_E109GCM", "codename": "TK_E109GCM", "name": "TK_E109GCM", "source": "google-play"},
+    {"model": "TK_E720_EEA", "codename": "TK_E720_EEA", "name": "TK_E720_EEA", "source": "google-play"}
+  ]
+}

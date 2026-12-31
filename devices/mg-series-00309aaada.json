@@ -1,0 +1,6 @@
+{
+  "brand": "MG Series",
+  "devices": [
+    {"model": "TR10CS2", "codename": "TR10CS2_3", "name": "Any 302", "source": "google-play"}
+  ]
+}

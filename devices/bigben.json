@@ -1,0 +1,8 @@
+{
+  "brand": "Bigben",
+  "devices": [
+    {"model": "BB8252", "codename": "Bigben-TAB", "name": "BB8252", "source": "google-play"},
+    {"model": "Bigtech_B_RU", "codename": "Bigtech_B_RU", "name": "Bigtech_B_RU", "source": "google-play"},
+    {"model": "GAMETAB-ONE", "codename": "GAMETAB-ONE", "name": "GAMETAB-ONE", "source": "google-play"}
+  ]
+}

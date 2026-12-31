@@ -1,0 +1,9 @@
+{
+  "brand": "Transvision",
+  "devices": [
+    {"model": "TRANSVISION-Xstream", "codename": "SEI500TR", "name": "SEI500TR", "source": "google-play"},
+    {"model": "TRANSVISION-iTV", "codename": "USB6_IR80", "name": "Transvision", "source": "google-play"},
+    {"model": "TRANSVISION-OTT-Box", "codename": "UHD_I56AD_TRV", "name": "TRANSVISION-OTT-Box", "source": "google-play"},
+    {"model": "TRANSVISION-Xstream", "codename": "SEI500TR", "name": "TRANSVISION-Xstream", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "brand": "Fxtec",
+  "devices": [
+    {"model": "QX1000", "codename": "QX1000", "name": "Fxtec QX1000", "source": "google-play"}
+  ]
+}

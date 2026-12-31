@@ -1,0 +1,26 @@
+{
+  "brand": "Cat",
+  "devices": [
+    {"model": "B15", "codename": "TOUGH", "name": "B15", "source": "google-play"},
+    {"model": "B15Q", "codename": "B15Q", "name": "B15Q", "source": "google-play"},
+    {"model": "B15Q", "codename": "CatB15Q", "name": "B15Q", "source": "google-play"},
+    {"model": "S22 FLIP", "codename": "S22FLIP", "name": "Cat S22 FLIP", "source": "google-play"},
+    {"model": "S31", "codename": "CatS31", "name": "Cat S31", "source": "google-play"},
+    {"model": "S41", "codename": "CatS41", "name": "Cat S41", "source": "google-play"},
+    {"model": "S42", "codename": "S42", "name": "Cat S42", "source": "google-play"},
+    {"model": "S42", "codename": "S42G", "name": "Cat S42", "source": "google-play"},
+    {"model": "S48c", "codename": "CatS48c", "name": "Cat S48c", "source": "google-play"},
+    {"model": "S52", "codename": "CatS52", "name": "Cat S52", "source": "google-play"},
+    {"model": "S61", "codename": "CatS61", "name": "Cat S61", "source": "google-play"},
+    {"model": "S61B", "codename": "CatS61", "name": "Cat S61B", "source": "google-play"},
+    {"model": "S62", "codename": "S62", "name": "Cat S62", "source": "google-play"},
+    {"model": "S62 Pro", "codename": "S62Pro", "name": "Cat S62 Pro", "source": "google-play"},
+    {"model": "Cat S75", "codename": "BM1S1B", "name": "Cat S75", "source": "google-play"},
+    {"model": "S75", "codename": "BM1S1B", "name": "Cat S75", "source": "google-play"},
+    {"model": "S50c", "codename": "CatS50c", "name": "CatS50c", "source": "google-play"},
+    {"model": "S30", "codename": "CatS30", "name": "S30", "source": "google-play"},
+    {"model": "S40", "codename": "CatS40", "name": "S40", "source": "google-play"},
+    {"model": "S50", "codename": "CatS50", "name": "S50", "source": "google-play"},
+    {"model": "S62 Pro", "codename": "S62Pro", "name": "S62Pro", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "CryptoDATA",
+  "devices": [
+    {"model": "Hidr_S1_PRO", "codename": "Hidr_S1_PRO", "name": "Hidr S1 PRO", "source": "google-play"},
+    {"model": "Hidr_S1_PRO", "codename": "Hidr_S1_PRO", "name": "Hidr S1 PRO ROW", "source": "google-play"},
+    {"model": "Hidr_S1_PRO", "codename": "Hidr_S1_PRO", "name": "Hidr S1 PRO RU", "source": "google-play"},
+    {"model": "EVO", "codename": "HidR_EVO", "name": "HidR_EVO", "source": "google-play"}
+  ]
+}

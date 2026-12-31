@@ -1,0 +1,7 @@
+{
+  "brand": "Nexvoo",
+  "devices": [
+    {"model": "N380", "codename": "N380", "name": "NexFone N380", "source": "google-play"},
+    {"model": "N380_EEA", "codename": "N380_EEA", "name": "NexFone N380", "source": "google-play"}
+  ]
+}

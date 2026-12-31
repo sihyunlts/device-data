@@ -1,0 +1,10 @@
+{
+  "brand": "Surfans",
+  "devices": [
+    {"model": "K7", "codename": "K7", "name": "K7", "source": "google-play"},
+    {"model": "K7S", "codename": "K7S", "name": "K7S", "source": "google-play"},
+    {"model": "K10", "codename": "K10", "name": "K10", "source": "google-play"},
+    {"model": "Surfans P10P", "codename": "P10P", "name": "P10P", "source": "google-play"},
+    {"model": "Y57A", "codename": "Y57A", "name": "Y57A", "source": "google-play"}
+  ]
+}

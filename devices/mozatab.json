@@ -1,0 +1,6 @@
+{
+  "brand": "MozaTab",
+  "devices": [
+    {"model": "TU10MK1", "codename": "MTN_E1", "name": "MTN_E1", "source": "google-play"}
+  ]
+}

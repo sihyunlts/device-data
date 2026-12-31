@@ -1,0 +1,12 @@
+{
+  "brand": "Proline",
+  "devices": [
+    {"model": "H1010", "codename": "H1010", "name": "base10.3g silver", "source": "google-play"},
+    {"model": "H7835M", "codename": "H7835M", "name": "H7835M", "source": "google-play"},
+    {"model": "H7885M", "codename": "H7885M", "name": "H7885M", "source": "google-play"},
+    {"model": "H10885M", "codename": "H10885M", "name": "H10885M", "source": "google-play"},
+    {"model": "H10888M", "codename": "H10888M", "name": "H10888M", "source": "google-play"},
+    {"model": "M504", "codename": "M504", "name": "M504", "source": "google-play"},
+    {"model": "Proline_FalconXL", "codename": "Proline_FalconXL", "name": "Proline FalconXL", "source": "google-play"}
+  ]
+}

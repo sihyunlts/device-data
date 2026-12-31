@@ -1,0 +1,24 @@
+{
+  "brand": "Master-G",
+  "devices": [
+    {"model": "4K SA Smart TV", "codename": "pioneer", "name": "4K Smart TV", "source": "google-play"},
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "MASTER-G Android TV", "codename": "martin", "name": "Chile, Bolivia,Peru,Argentina", "source": "google-play"},
+    {"model": "MASTER-G Android TV", "codename": "patrick", "name": "Chile, Bolivia,Peru,Argentina", "source": "google-play"},
+    {"model": "MASETR-G Android Monitor", "codename": "martin", "name": "Chile,Bolivia,Peru", "source": "google-play"},
+    {"model": "MASTER-G Android Monitor", "codename": "martin", "name": "Chile,Bolivia,Peru", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "mountbaker", "name": "Master-G", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "MASTER-G", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "hongkong", "name": "Master-G", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "lavender", "name": "MASTER-G", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "dawu", "name": "MASTER_G", "source": "google-play"},
+    {"model": "MGTBA8OC", "codename": "MGTBA8OC", "name": "MGTBA8OC", "source": "google-play"},
+    {"model": "MGTBA10OC", "codename": "MGTBA10OC", "name": "MGTBA10OC", "source": "google-play"},
+    {"model": "R3G", "codename": "R3_GTV", "name": "R3_GTV", "source": "google-play"},
+    {"model": "R4G", "codename": "R4_GTV", "name": "R4_GTV", "source": "google-play"},
+    {"model": "R10G", "codename": "R10G", "name": "R10G", "source": "google-play"},
+    {"model": "2K SA Smart TV", "codename": "mateo", "name": "Smart TV", "source": "google-play"},
+    {"model": "AI PONT SA", "codename": "osaka", "name": "Smart TV", "source": "google-play"}
+  ]
+}

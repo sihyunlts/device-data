@@ -1,0 +1,6 @@
+{
+  "brand": "HYPRO",
+  "devices": [
+    {"model": "HYPRO S6", "codename": "HYPRO_S6", "name": "S6", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "brand": "QBell",
+  "devices": [
+    {"model": "QBELL Android TV 2K", "codename": "nippori", "name": "EU", "source": "google-play"},
+    {"model": "Qbell 2K Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "Qbell 2K Android TV", "codename": "martin", "name": "EU、UK、AP", "source": "google-play"},
+    {"model": "Qbell 4K Android TV", "codename": "guandu", "name": "Italy", "source": "google-play"},
+    {"model": "Qbell FHD Android TV", "codename": "tamachi", "name": "Italy", "source": "google-play"},
+    {"model": "Qbell UHD Android TV", "codename": "yeongdeungpo", "name": "Italy", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "jagalchi", "name": "QBELL", "source": "google-play"},
+    {"model": "QBell 2K Android TV", "codename": "komagome", "name": "QBell", "source": "google-play"},
+    {"model": "QBELL 2K Android TV", "codename": "mountbaker", "name": "QBELL", "source": "google-play"},
+    {"model": "QBELL 2K Android TV", "codename": "stanford", "name": "QBELL", "source": "google-play"},
+    {"model": "QBell 4K Android TV", "codename": "bangbae", "name": "QBell", "source": "google-play"},
+    {"model": "QBELL 4K Android TV", "codename": "hongkong", "name": "QBELL", "source": "google-play"},
+    {"model": "QBELL 4K Android TV", "codename": "lavender", "name": "QBELL", "source": "google-play"},
+    {"model": "QBELL 4K Android TV", "codename": "zhongshan", "name": "QBELL", "source": "google-play"},
+    {"model": "QBELL Android TV", "codename": "hanyang", "name": "Qbell android TV", "source": "google-play"},
+    {"model": "QPHONE_9_3", "codename": "QPHONE_9_3", "name": "QPHONE_9_3", "source": "google-play"},
+    {"model": "QPHONE_10.1", "codename": "QPHONE_10_1", "name": "QPHONE_10_1", "source": "google-play"},
+    {"model": "QTAB10", "codename": "QTAB10", "name": "QTAB10", "source": "google-play"}
+  ]
+}

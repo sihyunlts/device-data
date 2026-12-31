@@ -1,0 +1,7 @@
+{
+  "brand": "Helgi",
+  "devices": [
+    {"model": "HCPxx10", "codename": "rk3576_u", "name": "HELGI_C_Series_PRO", "source": "google-play"},
+    {"model": "Helgi_HX10", "codename": "rk3588_t", "name": "HXxx10", "source": "google-play"}
+  ]
+}

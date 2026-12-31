@@ -1,0 +1,6 @@
+{
+  "brand": "ascon",
+  "devices": [
+    {"model": "AT14P464", "codename": "AT14", "name": "AT14", "source": "google-play"}
+  ]
+}

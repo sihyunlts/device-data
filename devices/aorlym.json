@@ -1,0 +1,15 @@
+{
+  "brand": "AORLYM",
+  "devices": [
+    {"model": "P10", "codename": "RK5S-A", "name": "P10", "source": "google-play"},
+    {"model": "P10 Kid", "codename": "RK5Kid-A", "name": "P10 Kid", "source": "google-play"},
+    {"model": "P10 Pro", "codename": "T5-A", "name": "P10 Pro", "source": "google-play"},
+    {"model": "P11", "codename": "T2-A", "name": "P11", "source": "google-play"},
+    {"model": "P11 Pro", "codename": "T4-A", "name": "P11 Pro", "source": "google-play"},
+    {"model": "P12", "codename": "P7C-A", "name": "P12", "source": "google-play"},
+    {"model": "P12 Plus", "codename": "P9T-A", "name": "P12 Power", "source": "google-play"},
+    {"model": "P12 Pro", "codename": "P7S-A", "name": "P12 Pro", "source": "google-play"},
+    {"model": "P13", "codename": "P8C-A", "name": "P13", "source": "google-play"},
+    {"model": "P13 Pro", "codename": "P8-A", "name": "P13 Pro", "source": "google-play"}
+  ]
+}

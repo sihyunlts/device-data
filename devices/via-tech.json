@@ -1,0 +1,6 @@
+{
+  "brand": "VIA Tech",
+  "devices": [
+    {"model": "Mobile360 IVT01", "codename": "IVT01", "name": "Mobile360 IVT01", "source": "google-play"}
+  ]
+}

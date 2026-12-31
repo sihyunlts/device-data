@@ -1,0 +1,32 @@
+{
+  "brand": "PAX (CN)",
+  "devices": [
+    {"model": "A50", "codename": "A50", "name": "A50", "source": "google-play"},
+    {"model": "A77", "codename": "A77", "name": "A77", "source": "google-play"},
+    {"model": "A99", "codename": "AXXX", "name": "A99", "source": "google-play"},
+    {"model": "A650", "codename": "A650", "name": "A650", "source": "google-play"},
+    {"model": "A910S", "codename": "AXXX", "name": "A910S", "source": "google-play"},
+    {"model": "A920Pro", "codename": "UIS7681_A14", "name": "A920Pro", "source": "google-play"},
+    {"model": "A950", "codename": "A950", "name": "A950", "source": "google-play"},
+    {"model": "A950", "codename": "UIS7681_A14", "name": "A950", "source": "google-play"},
+    {"model": "A960", "codename": "UIS8581E_A14", "name": "A960", "source": "google-play"},
+    {"model": "A6650", "codename": "A6650", "name": "A6650", "source": "google-play"},
+    {"model": "A6650", "codename": "A6650", "name": "A6650_EEA", "source": "google-play"},
+    {"model": "A6650", "codename": "A6650", "name": "A6650_PEEA", "source": "google-play"},
+    {"model": "A6650", "codename": "A6650", "name": "A6650_PLUS", "source": "google-play"},
+    {"model": "E600M", "codename": "E600M", "name": "E600M", "source": "google-play"},
+    {"model": "E700M", "codename": "E700M", "name": "E700M", "source": "google-play"},
+    {"model": "L1450P", "codename": "L1450P", "name": "L1450P", "source": "google-play"},
+    {"model": "L1620", "codename": "L1620", "name": "L1620", "source": "google-play"},
+    {"model": "M8", "codename": "M8", "name": "M8", "source": "google-play"},
+    {"model": "M11", "codename": "M11", "name": "M11", "source": "google-play"},
+    {"model": "M11", "codename": "M11", "name": "M11_EEA", "source": "google-play"},
+    {"model": "M11", "codename": "M11", "name": "M11_US", "source": "google-play"},
+    {"model": "M30", "codename": "PAXM30", "name": "M30", "source": "google-play"},
+    {"model": "M50", "codename": "PAXM50", "name": "M50", "source": "google-play"},
+    {"model": "M50", "codename": "PAYPHONEM50", "name": "Pay Phone M50", "source": "google-play"},
+    {"model": "M50", "codename": "PAYPHONEM50", "name": "Pay Phone M50 EEA", "source": "google-play"},
+    {"model": "M8", "codename": "PAYTABLETM8", "name": "PAYTABLETM8", "source": "google-play"},
+    {"model": "SK900", "codename": "L161X", "name": "SK900", "source": "google-play"}
+  ]
+}

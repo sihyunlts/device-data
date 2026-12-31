@@ -1,0 +1,16 @@
+{
+  "brand": "Advantage Air",
+  "devices": [
+    {"model": "PIC7GS8", "codename": "PIC7GS8", "name": "PIC7GS8", "source": "google-play"},
+    {"model": "PIC7GS10-A", "codename": "PIC7GS10-A", "name": "PIC7GS10-A", "source": "google-play"},
+    {"model": "PIC7GS13", "codename": "PIC7GS13", "name": "PIC7GS13", "source": "google-play"},
+    {"model": "PIC7GS16", "codename": "PIC7GS16", "name": "PIC7GS16", "source": "google-play"},
+    {"model": "PIC8GS8", "codename": "PIC8GS8", "name": "PIC8GS8", "source": "google-play"},
+    {"model": "PIC8GS10", "codename": "PIC8GS10", "name": "PIC8GS10", "source": "google-play"},
+    {"model": "PIC8GS12", "codename": "PIC8GS12", "name": "PIC8GS12", "source": "google-play"},
+    {"model": "PIC8GS16", "codename": "PIC8GS16", "name": "PIC8GS16", "source": "google-play"},
+    {"model": "PIC10GS8", "codename": "PIC10GS8", "name": "PIC10GS8", "source": "google-play"},
+    {"model": "PIC10GS10", "codename": "PIC10GS10", "name": "PIC10GS10", "source": "google-play"},
+    {"model": "PIC10GS13", "codename": "PIC10GS13", "name": "PIC10GS13", "source": "google-play"}
+  ]
+}

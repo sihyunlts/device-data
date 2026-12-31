@@ -1,0 +1,6 @@
+{
+  "brand": "EVOTA",
+  "devices": [
+    {"model": "EVOTA_EP", "codename": "MTK9679", "name": "EVOTA_EP", "source": "google-play"}
+  ]
+}

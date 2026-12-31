@@ -1,0 +1,14 @@
+{
+  "brand": "Figo",
+  "devices": [
+    {"model": "A9", "codename": "A9", "name": "A9", "source": "google-play"},
+    {"model": "ATRIUM II F55L2", "codename": "F55L2", "name": "ATRIUM II F55L2", "source": "google-play"},
+    {"model": "CENTRIC S50G", "codename": "S50G", "name": "CENTRIC S50G", "source": "google-play"},
+    {"model": "F40G2", "codename": "F40G2", "name": "F40G2", "source": "google-play"},
+    {"model": "L5510", "codename": "Telecell", "name": "Fierce_L5510", "source": "google-play"},
+    {"model": "J9", "codename": "J9", "name": "J9", "source": "google-play"},
+    {"model": "M50L", "codename": "M50L", "name": "M50L", "source": "google-play"},
+    {"model": "Orbit_ll", "codename": "Orbit_ll", "name": "Orbit_ll", "source": "google-play"},
+    {"model": "UltraJ8", "codename": "UltraJ8", "name": "Ultra J8", "source": "google-play"}
+  ]
+}

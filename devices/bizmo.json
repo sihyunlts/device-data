@@ -1,0 +1,6 @@
+{
+  "brand": "Bizmo",
+  "devices": [
+    {"model": "A11-G99", "codename": "A11-G99", "name": "A11-G99", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "NexiGo",
+  "devices": [
+    {"model": "NovaMini_Lite", "codename": "coorg", "name": "NovaMini_Lite", "source": "google-play"},
+    {"model": "PJ40Pro", "codename": "coorg", "name": "PJ40Pro", "source": "google-play"}
+  ]
+}

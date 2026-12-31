@@ -1,0 +1,7 @@
+{
+  "brand": "YGF(tech)",
+  "devices": [
+    {"model": "YGF-F7", "codename": "YGF_F7", "name": "YGF-F7", "source": "google-play"},
+    {"model": "YGF-F35", "codename": "YGF-F35", "name": "YGF-F35", "source": "google-play"}
+  ]
+}

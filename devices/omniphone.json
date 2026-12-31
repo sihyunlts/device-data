@@ -1,0 +1,6 @@
+{
+  "brand": "Omniphone",
+  "devices": [
+    {"model": "New10", "codename": "New10", "name": "New10", "source": "google-play"}
+  ]
+}

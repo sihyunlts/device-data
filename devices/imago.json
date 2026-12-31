@@ -1,0 +1,6 @@
+{
+  "brand": "IMAGO",
+  "devices": [
+    {"model": "PRIME", "codename": "AIOS", "name": "AIOS", "source": "google-play"}
+  ]
+}

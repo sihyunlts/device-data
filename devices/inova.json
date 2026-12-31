@@ -1,0 +1,6 @@
+{
+  "brand": "INOVA",
+  "devices": [
+    {"model": "IV_4G_1", "codename": "Northlight_4G", "name": "Northlight_4G", "source": "google-play"}
+  ]
+}

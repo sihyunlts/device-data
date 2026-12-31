@@ -1,0 +1,10 @@
+{
+  "brand": "Sun_King",
+  "devices": [
+    {"model": "EZ 2", "codename": "EZ_2", "name": "EZ 2", "source": "google-play"},
+    {"model": "EZ 3", "codename": "EZ_3", "name": "EZ 3", "source": "google-play"},
+    {"model": "EZ 3 Pro", "codename": "EZ_3_Pro", "name": "EZ 3 Pro", "source": "google-play"},
+    {"model": "EZ 1", "codename": "EZ1_go", "name": "EZ_1", "source": "google-play"},
+    {"model": "EZ 1", "codename": "EZ_1", "name": "EZ_1", "source": "google-play"}
+  ]
+}

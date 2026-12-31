@@ -1,0 +1,6 @@
+{
+  "brand": "ASHIMA",
+  "devices": [
+    {"model": "SmartTV 4K", "codename": "songshan", "name": "OEM50ANDROID22/OEM55ANDROID22", "source": "google-play"}
+  ]
+}

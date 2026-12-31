@@ -1,0 +1,8 @@
+{
+  "brand": "Heco",
+  "devices": [
+    {"model": "KiddoPad_K2", "codename": "KiddoPad_K2", "name": "KiddoPad_K2", "source": "google-play"},
+    {"model": "Pad_Mini", "codename": "Pad_Mini", "name": "Pad_Mini", "source": "google-play"},
+    {"model": "Pad Neo", "codename": "Pad_Neo", "name": "Pad_Neo", "source": "google-play"}
+  ]
+}

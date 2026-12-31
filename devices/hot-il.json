@@ -1,0 +1,9 @@
+{
+  "brand": "HOT (il)",
+  "devices": [
+    {"model": "HOT Streamer V5", "codename": "DIW252_ALT_ME", "name": "CONNECT_V5", "source": "google-play"},
+    {"model": "HOT ONE", "codename": "VSB3918_ALT_ME", "name": "HOT ONE", "source": "google-play"},
+    {"model": "HOT Streamer", "codename": "DV8555-KIH", "name": "HOT Streamer", "source": "google-play"},
+    {"model": "HOT Streamer V3", "codename": "DIW377_ALT_ME", "name": "StreamerV3", "source": "google-play"}
+  ]
+}

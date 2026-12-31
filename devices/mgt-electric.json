@@ -1,0 +1,9 @@
+{
+  "brand": "Mgt electric",
+  "devices": [
+    {"model": "Lumyai", "codename": "Lumyai", "name": "Lumyai", "source": "google-play"},
+    {"model": "M2", "codename": "M2", "name": "M2", "source": "google-play"},
+    {"model": "T4", "codename": "T4", "name": "MGT_T4", "source": "google-play"},
+    {"model": "Super", "codename": "Super", "name": "Super", "source": "google-play"}
+  ]
+}

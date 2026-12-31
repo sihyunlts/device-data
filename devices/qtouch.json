@@ -1,0 +1,23 @@
+{
+  "brand": "Qtouch",
+  "devices": [
+    {"model": "CMC_AL10", "codename": "CMC_AL10", "name": "CMC_AL10", "source": "google-play"},
+    {"model": "Q01A", "codename": "Q01A", "name": "Q01A", "source": "google-play"},
+    {"model": "Q05A", "codename": "Q05A", "name": "Q05A", "source": "google-play"},
+    {"model": "Q524", "codename": "Q524", "name": "Q524", "source": "google-play"},
+    {"model": "Q624", "codename": "Q624", "name": "Q624", "source": "google-play"},
+    {"model": "Q624H", "codename": "Q624H", "name": "Q624H", "source": "google-play"},
+    {"model": "Q625", "codename": "Q625", "name": "Q625", "source": "google-play"},
+    {"model": "QS31", "codename": "QS31", "name": "QS31", "source": "google-play"},
+    {"model": "QS355", "codename": "QS355", "name": "QS355", "source": "google-play"},
+    {"model": "QS362", "codename": "QS362", "name": "QS362", "source": "google-play"},
+    {"model": "QS701", "codename": "QS701", "name": "QS701", "source": "google-play"},
+    {"model": "QS702", "codename": "QTOUCH-QS702", "name": "QS702", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "jagalchi", "name": "QTOUCH", "source": "google-play"},
+    {"model": "Qtouch_Q81", "codename": "Qtouch_Q81", "name": "Qtouch_Q81", "source": "google-play"},
+    {"model": "Qtouch_Q85", "codename": "Qtouch_Q85", "name": "Qtouch_Q85", "source": "google-play"},
+    {"model": "Qtouch_Q88", "codename": "Qtouch_Q88", "name": "Qtouch_Q88", "source": "google-play"},
+    {"model": "Qtouch_Q502", "codename": "Qtouch_Q502", "name": "Qtouch_Q502", "source": "google-play"},
+    {"model": "Qtouch_QT10", "codename": "Qtouch_QT10", "name": "Qtouch_QT10", "source": "google-play"}
+  ]
+}

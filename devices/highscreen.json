@@ -1,0 +1,28 @@
+{
+  "brand": "HighScreen",
+  "devices": [
+    {"model": "Bay", "codename": "Bay", "name": "Bay", "source": "google-play"},
+    {"model": "Easy-Power", "codename": "Easy-Power", "name": "Easy Power", "source": "google-play"},
+    {"model": "Easy-Power-Pro", "codename": "Easy-Power-Pro", "name": "Easy Power Pro", "source": "google-play"},
+    {"model": "Easy_XL", "codename": "Easy_XL", "name": "Easy XL", "source": "google-play"},
+    {"model": "Easy_XL_Pro", "codename": "Easy_XL_Pro", "name": "Easy XL Pro", "source": "google-play"},
+    {"model": "Expanse", "codename": "Expanse", "name": "Expanse", "source": "google-play"},
+    {"model": "Fest", "codename": "Fest", "name": "Fest", "source": "google-play"},
+    {"model": "FestXL", "codename": "FestXL", "name": "Fest XL", "source": "google-play"},
+    {"model": "FestXL-Pro", "codename": "FestXL-Pro", "name": "Fest XL PRO", "source": "google-play"},
+    {"model": "HS Boost 4", "codename": "HS_Boost_4", "name": "HS_Boost_4", "source": "google-play"},
+    {"model": "Fest-Pro", "codename": "Fest-Pro", "name": "K2050 C1 Fest Pro", "source": "google-play"},
+    {"model": "Max3", "codename": "Max3", "name": "Max3", "source": "google-play"},
+    {"model": "PowerFive", "codename": "PowerFive", "name": "Power Five", "source": "google-play"},
+    {"model": "PowerFour", "codename": "PowerFour", "name": "Power Four", "source": "google-play"},
+    {"model": "Power Ice", "codename": "BBL7353RV", "name": "Power Ice", "source": "google-play"},
+    {"model": "Power Ice Evo", "codename": "PowerIceEvo", "name": "Power Ice EVO", "source": "google-play"},
+    {"model": "Power Rage", "codename": "PowerRage", "name": "Power Rage", "source": "google-play"},
+    {"model": "PowerFiveMax2", "codename": "PowerFiveMax2", "name": "PowerFiveMax2", "source": "google-play"},
+    {"model": "PowerFiveMaxLite", "codename": "PowerFiveMaxLite", "name": "PowerFiveMaxLite", "source": "google-play"},
+    {"model": "Power Ice Max", "codename": "PowerIceMax", "name": "PowerIceMax", "source": "google-play"},
+    {"model": "Power Rage Evo", "codename": "PowerRageEvo", "name": "PowerRageEvo", "source": "google-play"},
+    {"model": "Prime L", "codename": "PrimeL", "name": "Prime L", "source": "google-play"},
+    {"model": "Tasty", "codename": "Tasty", "name": "Tasty", "source": "google-play"}
+  ]
+}

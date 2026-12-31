@@ -1,0 +1,7 @@
+{
+  "brand": "NOWO",
+  "devices": [
+    {"model": "DV 8535 4K", "codename": "DV8535-KPN", "name": "DV 8535 4K", "source": "google-play"},
+    {"model": "DV 8935 X4", "codename": "DV8935-KPN", "name": "DV 8935 X4", "source": "google-play"}
+  ]
+}

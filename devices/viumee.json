@@ -1,0 +1,13 @@
+{
+  "brand": "Viumee",
+  "devices": [
+    {"model": "EV5", "codename": "EV5", "name": "EV5", "source": "google-play"},
+    {"model": "EV5 X", "codename": "EV5_X", "name": "EV5 X", "source": "google-play"},
+    {"model": "EV6", "codename": "EV6", "name": "EV6", "source": "google-play"},
+    {"model": "EV6 ELITE", "codename": "EV6_ELITE", "name": "EV6 ELITE", "source": "google-play"},
+    {"model": "EV7", "codename": "EV7", "name": "EV7", "source": "google-play"},
+    {"model": "EV7_Play", "codename": "EV7_Play", "name": "EV7 Play", "source": "google-play"},
+    {"model": "EV7_Pro", "codename": "EV7_Pro", "name": "EV7 Pro", "source": "google-play"},
+    {"model": "SMART_EV5", "codename": "SMART_EV5", "name": "SMART EV5", "source": "google-play"}
+  ]
+}

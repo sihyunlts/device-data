@@ -1,0 +1,6 @@
+{
+  "brand": "Carchi",
+  "devices": [
+    {"model": "R10", "codename": "R10_PLUS", "name": "R10_PLUS", "source": "google-play"}
+  ]
+}

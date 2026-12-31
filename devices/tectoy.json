@@ -1,0 +1,7 @@
+{
+  "brand": "Tectoy",
+  "devices": [
+    {"model": "TECTOY_5029Y", "codename": "TokyoPro", "name": "TECTOY ON 128GB", "source": "google-play"},
+    {"model": "TT1000", "codename": "TT1000", "name": "TT1000", "source": "google-play"}
+  ]
+}

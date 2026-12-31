@@ -1,0 +1,6 @@
+{
+  "brand": "Whisbird",
+  "devices": [
+    {"model": "S888", "codename": "S888", "name": "S888", "source": "google-play"}
+  ]
+}

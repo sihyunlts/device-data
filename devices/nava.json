@@ -1,0 +1,6 @@
+{
+  "brand": "NAVA",
+  "devices": [
+    {"model": "P68", "codename": "P68", "name": "P68", "source": "google-play"}
+  ]
+}

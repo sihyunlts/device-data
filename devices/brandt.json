@@ -1,0 +1,17 @@
+{
+  "brand": "Brandt",
+  "devices": [
+    {"model": "B-ONE", "codename": "B-ONE", "name": "B-ONE", "source": "google-play"},
+    {"model": "BPRIME", "codename": "BPRIME", "name": "BPRIME", "source": "google-play"},
+    {"model": "BPRIMES", "codename": "BPRIMES", "name": "BPRIMES", "source": "google-play"},
+    {"model": "BRANDT FHD TV", "codename": "takao", "name": "BRANDT FHD TV", "source": "google-play"},
+    {"model": "BRANDT UHD TV", "codename": "OD0M_EA_T32", "name": "BRANDT UHD TV", "source": "google-play"},
+    {"model": "BSTAR", "codename": "BSTAR", "name": "BSTAR", "source": "google-play"},
+    {"model": "BSTAR+", "codename": "BSTAR_PLUS", "name": "BSTAR+", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"},
+    {"model": "R3G", "codename": "R3_GTV", "name": "R3_GTV", "source": "google-play"},
+    {"model": "R4", "codename": "R4", "name": "R4", "source": "google-play"},
+    {"model": "R4G", "codename": "R4_GTV", "name": "R4_GTV", "source": "google-play"},
+    {"model": "R6G", "codename": "vileparle", "name": "vileparle", "source": "google-play"}
+  ]
+}

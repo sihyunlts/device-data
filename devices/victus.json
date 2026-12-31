@@ -1,0 +1,7 @@
+{
+  "brand": "VICTUS",
+  "devices": [
+    {"model": "VRS5_Plus", "codename": "VRS5_Plus", "name": "VRS5_Plus", "source": "google-play"},
+    {"model": "VRS6 Plus", "codename": "VRS6_Plus", "name": "VRS6_Plus", "source": "google-play"}
+  ]
+}

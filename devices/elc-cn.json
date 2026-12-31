@@ -1,0 +1,6 @@
+{
+  "brand": "ELC(cn)",
+  "devices": [
+    {"model": "M108", "codename": "M108", "name": "M108", "source": "google-play"}
+  ]
+}

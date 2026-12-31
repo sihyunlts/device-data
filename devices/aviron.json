@@ -1,0 +1,7 @@
+{
+  "brand": "Aviron",
+  "devices": [
+    {"model": "ATS", "codename": "ATS", "name": "ATS", "source": "google-play"},
+    {"model": "ATS6", "codename": "ATS6", "name": "ATS6", "source": "google-play"}
+  ]
+}

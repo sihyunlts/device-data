@@ -1,0 +1,7 @@
+{
+  "brand": "wanbo",
+  "devices": [
+    {"model": "Vali1 Pro", "codename": "coorg", "name": "Vali1 Pro", "source": "google-play"},
+    {"model": "X7 Pro Max", "codename": "coorg", "name": "X7 Pro Max", "source": "google-play"}
+  ]
+}

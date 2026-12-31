@@ -1,0 +1,9 @@
+{
+  "brand": "TWOE",
+  "devices": [
+    {"model": "2E E450 2018", "codename": "E450A2018", "name": "2E E450A 2018", "source": "google-play"},
+    {"model": "E500A_2019", "codename": "E500A_2019", "name": "E500A_2019", "source": "google-play"},
+    {"model": "F534L", "codename": "F534L", "name": "F534L", "source": "google-play"},
+    {"model": "F572L", "codename": "F572L", "name": "F572L", "source": "google-play"}
+  ]
+}

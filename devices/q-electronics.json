@@ -1,0 +1,7 @@
+{
+  "brand": "Q-electronics",
+  "devices": [
+    {"model": "QP-TAQC70", "codename": "QP-TAQC70", "name": "QP-TAQC70", "source": "google-play"},
+    {"model": "QP-TAQC80", "codename": "QP-TAQC80", "name": "QP-TAQC80", "source": "google-play"}
+  ]
+}

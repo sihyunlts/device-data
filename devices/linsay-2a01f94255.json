@@ -1,0 +1,19 @@
+{
+  "brand": "Linsay",
+  "devices": [
+    {"model": "F7HD4CORE", "codename": "F7HD4CORE", "name": "F7HD4CORE", "source": "google-play"},
+    {"model": "F7UHD", "codename": "F7UHD", "name": "F7UHD", "source": "google-play"},
+    {"model": "F10XIPG", "codename": "F10XIPG", "name": "F10XIPG", "source": "google-play"},
+    {"model": "F10XIPGPLUS", "codename": "F10XIPGPLUS", "name": "F10XIPGPLUS", "source": "google-play"},
+    {"model": "F10XIPS", "codename": "F10XIPS", "name": "F10XIPS", "source": "google-play"},
+    {"model": "LINSAY F10XIPS", "codename": "F10XIPS", "name": "F10XIPS", "source": "google-play"},
+    {"model": "F10XIPSQ", "codename": "F10XIPSQ", "name": "F10XIPSQ", "source": "google-play"},
+    {"model": "F_7HD4CORE", "codename": "F_7HD4CORE", "name": "F_7HD4CORE", "source": "google-play"},
+    {"model": "F_7UHD", "codename": "F_7UHD", "name": "F_7UHD", "source": "google-play"},
+    {"model": "F_10XHD", "codename": "F_10XHD", "name": "F_10XHD", "source": "google-play"},
+    {"model": "F_10XIPS", "codename": "F_10XIPS", "name": "F_10XIPS", "source": "google-play"},
+    {"model": "LINSAY F7HD4CORE", "codename": "LINSAY-F7HD4CORE", "name": "LINSAY_F7HD4CORE", "source": "google-play"},
+    {"model": "LINSAY_F10XHD", "codename": "LINSAY_F10XHD", "name": "LINSAY_F10XHD", "source": "google-play"},
+    {"model": "LINSAY_F10XIPS", "codename": "LINSAY_F10XIPS", "name": "LINSAY_F10XIPS", "source": "google-play"}
+  ]
+}

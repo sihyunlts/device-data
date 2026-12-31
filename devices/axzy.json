@@ -1,0 +1,8 @@
+{
+  "brand": "Axzy",
+  "devices": [
+    {"model": "Axzy_Pad", "codename": "Axzy_Pad", "name": "Axzy_Pad", "source": "google-play"},
+    {"model": "E140B", "codename": "Axzy_Pad", "name": "Axzy_Pad", "source": "google-play"},
+    {"model": "Axzy_Pad_Pro", "codename": "Axzy_Pad_Pro", "name": "Axzy_Pad_Pro", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "brand": "VOLENTEX",
+  "devices": [
+    {"model": "Volentex_101", "codename": "M10_A04", "name": "M10", "source": "google-play"},
+    {"model": "Volentex_101", "codename": "M10_A04_EEA", "name": "M10_A04_EEA", "source": "google-play"},
+    {"model": "T8", "codename": "T8", "name": "T8", "source": "google-play"},
+    {"model": "T10", "codename": "T10", "name": "T10", "source": "google-play"}
+  ]
+}

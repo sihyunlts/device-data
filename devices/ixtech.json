@@ -1,0 +1,9 @@
+{
+  "brand": "IXTECH",
+  "devices": [
+    {"model": "IX701", "codename": "IX701", "name": "IX701", "source": "google-play"},
+    {"model": "IX1011", "codename": "IX1011", "name": "IX1011", "source": "google-play"},
+    {"model": "IX1012", "codename": "IX1012", "name": "IX1012", "source": "google-play"},
+    {"model": "IX1013", "codename": "IX1013", "name": "IX1013", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "REDMAGIC",
+  "devices": [
+    {"model": "NP06J", "codename": "PQ85P01_A", "name": "NP06J", "source": "google-play"},
+    {"model": "NX799J", "codename": "NX799J", "name": "NX799J", "source": "google-play"},
+    {"model": "NX819J", "codename": "NX819J_A", "name": "NX819J_A", "source": "google-play"},
+    {"model": "NX809J", "codename": "NX809J", "name": "REDMAGIC 11 Pro+", "source": "google-play"},
+    {"model": "NX799J", "codename": "NX799J", "name": "红魔11 Air", "source": "google-play"}
+  ]
+}

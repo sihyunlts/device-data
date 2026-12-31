@@ -1,0 +1,33 @@
+{
+  "brand": "Urovo",
+  "devices": [
+    {"model": "CT58S", "codename": "CT58S", "name": "CT58S", "source": "google-play"},
+    {"model": "DT20", "codename": "SQ57", "name": "DT20", "source": "google-play"},
+    {"model": "DT20_Pro", "codename": "SQ57S", "name": "DT20 Pro", "source": "google-play"},
+    {"model": "DT20", "codename": "SQ57", "name": "DT20_EEA", "source": "google-play"},
+    {"model": "DT20", "codename": "SQ57", "name": "DT20_RU", "source": "google-play"},
+    {"model": "DT40", "codename": "DT40", "name": "DT40", "source": "google-play"},
+    {"model": "DT40", "codename": "DT40", "name": "DT40_EEA", "source": "google-play"},
+    {"model": "DT50", "codename": "DT50", "name": "DT50", "source": "google-play"},
+    {"model": "DT50", "codename": "DT50_Pro", "name": "DT50", "source": "google-play"},
+    {"model": "DT50", "codename": "DT50S", "name": "DT50", "source": "google-play"},
+    {"model": "DT50_5G", "codename": "DT50_5G", "name": "DT50 5G", "source": "google-play"},
+    {"model": "DT50", "codename": "DT50_Pro", "name": "DT50 Pro", "source": "google-play"},
+    {"model": "DT66", "codename": "DT66", "name": "DT66", "source": "google-play"},
+    {"model": "DT610", "codename": "DT610", "name": "DT610", "source": "google-play"},
+    {"model": "DT630", "codename": "DT630", "name": "DT630", "source": "google-play"},
+    {"model": "i6200Series", "codename": "i6200Series", "name": "i6200Series", "source": "google-play"},
+    {"model": "i6310", "codename": "i6310", "name": "i6310", "source": "google-play"},
+    {"model": "i9000S", "codename": "i9000S", "name": "i9000S", "source": "google-play"},
+    {"model": "i9100", "codename": "i9100", "name": "i9100", "source": "google-play"},
+    {"model": "K388_Pro", "codename": "K388_Pro", "name": "K388 Pro", "source": "google-play"},
+    {"model": "P8100", "codename": "P8100", "name": "P8100", "source": "google-play"},
+    {"model": "P8100P 4G", "codename": "P8100P", "name": "P8100P", "source": "google-play"},
+    {"model": "P8100P_5G", "codename": "P8100P_5G", "name": "P8100P 5G", "source": "google-play"},
+    {"model": "RT40", "codename": "SQ47", "name": "RT40", "source": "google-play"},
+    {"model": "RT40S", "codename": "RT40S", "name": "RT40S", "source": "google-play"},
+    {"model": "SP35", "codename": "SP35", "name": "SP35", "source": "google-play"},
+    {"model": "U2", "codename": "SQ46M", "name": "U2", "source": "google-play"},
+    {"model": "U2S", "codename": "U2S", "name": "U2S", "source": "google-play"}
+  ]
+}

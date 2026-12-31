@@ -1,0 +1,19 @@
+{
+  "brand": "iRiver",
+  "devices": [
+    {"model": "ILT-MX100", "codename": "smdkc110", "name": "", "source": "google-play"},
+    {"model": "DDA800R", "codename": "m805_892x", "name": "DMT580D", "source": "google-play"},
+    {"model": "DMT580D", "codename": "m805_892x", "name": "DMT580D", "source": "google-play"},
+    {"model": "MIT700", "codename": "m805_892x", "name": "DMT580D", "source": "google-play"},
+    {"model": "Iriver4KAndroidTV", "codename": "shilin", "name": "Iriver", "source": "google-play"},
+    {"model": "Iriver 4K Android TV", "codename": "seocho", "name": "iRiver", "source": "google-play"},
+    {"model": "MM-3201", "codename": "mm3201", "name": "MM3202", "source": "google-play"},
+    {"model": "MM-3202", "codename": "mm3201", "name": "MM3202", "source": "google-play"},
+    {"model": "I-K1", "codename": "msm7627a_sku3", "name": "ULALA", "source": "google-play"},
+    {"model": "ITQ701", "codename": "itq701", "name": "Wow TAB +", "source": "google-play"},
+    {"model": "ITQ1000", "codename": "itq1000", "name": "WOW Tab+(ITQ1000)", "source": "google-play"},
+    {"model": "ITQ700", "codename": "itq700", "name": "Wow(Window of the world)", "source": "google-play"},
+    {"model": "YBMK01", "codename": "itq700", "name": "Wow(Window of the world)", "source": "google-play"},
+    {"model": "WPT005", "codename": "wikipad", "name": "WPT005", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "preo",
+  "devices": [
+    {"model": "PTAB_P8", "codename": "PTAB_P8", "name": "PTAB_P8", "source": "google-play"},
+    {"model": "PTABP10", "codename": "PTABP10", "name": "PTABP10", "source": "google-play"}
+  ]
+}

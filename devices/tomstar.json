@@ -1,0 +1,9 @@
+{
+  "brand": "TomStar",
+  "devices": [
+    {"model": "A1000", "codename": "A1000", "name": "A1000", "source": "google-play"},
+    {"model": "A1020", "codename": "A1020", "name": "A1020", "source": "google-play"},
+    {"model": "A1110", "codename": "A1110", "name": "A1110", "source": "google-play"},
+    {"model": "G6_pro", "codename": "G6_pro", "name": "G6_pro", "source": "google-play"}
+  ]
+}

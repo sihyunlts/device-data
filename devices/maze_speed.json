@@ -1,0 +1,26 @@
+{
+  "brand": "Maze_speed",
+  "devices": [
+    {"model": "M65P", "codename": "M65P", "name": "M65", "source": "google-play"},
+    {"model": "M1582C", "codename": "M1582C", "name": "M1582C", "source": "google-play"},
+    {"model": "M1582C_MAX", "codename": "M1582C_MAX", "name": "M1582C MAX", "source": "google-play"},
+    {"model": "M1586K", "codename": "M1586K", "name": "M1586K", "source": "google-play"},
+    {"model": "M1587K", "codename": "M1587K", "name": "M1587K", "source": "google-play"},
+    {"model": "M6561", "codename": "M6561", "name": "M6561", "source": "google-play"},
+    {"model": "MS650G", "codename": "MS650G", "name": "MS650G", "source": "google-play"},
+    {"model": "MS5314G", "codename": "MS5314G", "name": "MS5314G", "source": "google-play"},
+    {"model": "MS5414G", "codename": "MS5414G", "name": "MS5414G", "source": "google-play"},
+    {"model": "MS5424G", "codename": "MS5424G", "name": "MS5424G", "source": "google-play"},
+    {"model": "MS5514G", "codename": "MS5514G", "name": "MS5514G", "source": "google-play"},
+    {"model": "MS5524G", "codename": "MS5524G", "name": "MS5524G", "source": "google-play"},
+    {"model": "MS5528G", "codename": "MS5528G", "name": "MS5528G", "source": "google-play"},
+    {"model": "MS5539G", "codename": "MS5539G", "name": "MS5539G", "source": "google-play"},
+    {"model": "MS5614G", "codename": "MS5614G", "name": "MS5614G", "source": "google-play"},
+    {"model": "SM4T", "codename": "SM4T", "name": "SM4T", "source": "google-play"},
+    {"model": "SSB8C223", "codename": "SSB8C223", "name": "SSB8C223", "source": "google-play"},
+    {"model": "SSB8T323", "codename": "SSB8T323", "name": "SSB8T323", "source": "google-play"},
+    {"model": "SSB10T323", "codename": "SSB10T323", "name": "SSB10T323", "source": "google-play"},
+    {"model": "SSB1000T", "codename": "SSB1000T", "name": "SSB1000T", "source": "google-play"},
+    {"model": "SSB1001T", "codename": "SSB1001T", "name": "SSB1001T", "source": "google-play"}
+  ]
+}

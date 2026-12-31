@@ -1,0 +1,8 @@
+{
+  "brand": "TheNudge",
+  "devices": [
+    {"model": "HDBN", "codename": "HDBN", "name": "HyundaiIT_Smartboard_Ai", "source": "google-play"},
+    {"model": "HDBC", "codename": "HDBC", "name": "HyundaiIT_Smartboard_Ci", "source": "google-play"},
+    {"model": "HDJN", "codename": "oversea_v", "name": "Smartboard_Ai", "source": "google-play"}
+  ]
+}

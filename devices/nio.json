@@ -1,0 +1,7 @@
+{
+  "brand": "NIO",
+  "devices": [
+    {"model": "N2301", "codename": "davinci", "name": "N2301", "source": "google-play"},
+    {"model": "N2401", "codename": "picasso", "name": "N2401", "source": "google-play"}
+  ]
+}

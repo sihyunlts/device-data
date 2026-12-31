@@ -1,0 +1,19 @@
+{
+  "brand": "EXCEED",
+  "devices": [
+    {"model": "E10G21", "codename": "E10G21", "name": "E10G21", "source": "google-play"},
+    {"model": "E10G22", "codename": "E10G22", "name": "E10G22", "source": "google-play"},
+    {"model": "E10W10", "codename": "E10W10", "name": "E10W10", "source": "google-play"},
+    {"model": "E22", "codename": "Exceed_E22", "name": "E22", "source": "google-play"},
+    {"model": "EX7L4", "codename": "EX7L4", "name": "EX7L4", "source": "google-play"},
+    {"model": "EX7S4", "codename": "EX7S4", "name": "EX7S4", "source": "google-play"},
+    {"model": "EX7SL4", "codename": "EX7SL4", "name": "EX7SL4", "source": "google-play"},
+    {"model": "EX7W1", "codename": "EX7W1", "name": "EX7W1", "source": "google-play"},
+    {"model": "EX7W1S", "codename": "EX7W1S", "name": "EX7W1S", "source": "google-play"},
+    {"model": "EX7W4", "codename": "EX7W4", "name": "EX7W4", "source": "google-play"},
+    {"model": "EX7X4", "codename": "EX7X4", "name": "EX7X4", "source": "google-play"},
+    {"model": "EX8S1", "codename": "EX8S1", "name": "EX8S1", "source": "google-play"},
+    {"model": "EX10S4", "codename": "EX10S4", "name": "EX10S4", "source": "google-play"},
+    {"model": "EX10S10", "codename": "EX10S10", "name": "EX10S10", "source": "google-play"}
+  ]
+}

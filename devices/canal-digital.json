@@ -1,0 +1,7 @@
+{
+  "brand": "Canal Digital",
+  "devices": [
+    {"model": "Allente 1", "codename": "OnePlace2", "name": "Allente 1", "source": "google-play"},
+    {"model": "S70CDS", "codename": "canal_sat_bcm", "name": "OnePlace", "source": "google-play"}
+  ]
+}

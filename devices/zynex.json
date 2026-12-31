@@ -1,0 +1,13 @@
+{
+  "brand": "Zynex",
+  "devices": [
+    {"model": "G13R", "codename": "G13R", "name": "G13R", "source": "google-play"},
+    {"model": "G16L", "codename": "G16L", "name": "G16L", "source": "google-play"},
+    {"model": "G141K", "codename": "G141K", "name": "G141K", "source": "google-play"},
+    {"model": "G141L", "codename": "G141L", "name": "G141L", "source": "google-play"},
+    {"model": "KB1002", "codename": "KB1002", "name": "KB1002", "source": "google-play"},
+    {"model": "KB1006", "codename": "KB1006", "name": "KB1006", "source": "google-play"},
+    {"model": "X107L", "codename": "X107L", "name": "X107L", "source": "google-play"},
+    {"model": "X109K_RU", "codename": "X109K_RU", "name": "X109K_RU", "source": "google-play"}
+  ]
+}

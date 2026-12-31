@@ -1,0 +1,7 @@
+{
+  "brand": "HumanWare",
+  "devices": [
+    {"model": "Connect12V21", "codename": "Connect12V21", "name": "Connect12V21", "source": "google-play"},
+    {"model": "Connect12V21_EEA", "codename": "Connect12V21_EEA", "name": "Connect12V21_EEA", "source": "google-play"}
+  ]
+}

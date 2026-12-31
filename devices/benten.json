@@ -1,0 +1,11 @@
+{
+  "brand": "Benten",
+  "devices": [
+    {"model": "S9_4G", "codename": "Benten_S9", "name": "Benten_S9_4G", "source": "google-play"},
+    {"model": "Benten_T20", "codename": "Benten_T20", "name": "Benten_T20", "source": "google-play"},
+    {"model": "T30", "codename": "Benten_T30", "name": "Benten_T30", "source": "google-play"},
+    {"model": "T8", "codename": "T8", "name": "T8", "source": "google-play"},
+    {"model": "T10", "codename": "Benten_T10", "name": "T10", "source": "google-play"},
+    {"model": "T30", "codename": "T30", "name": "T30", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "brand": "Vantiva",
+  "devices": [
+    {"model": "AgileTV", "codename": "dwt765mm", "name": "Agile TV", "source": "google-play"},
+    {"model": "AgileTV", "codename": "uzw4060mm", "name": "Agile TV", "source": "google-play"},
+    {"model": "TV", "codename": "uiw4020cog", "name": "CogecoTV", "source": "google-play"}
+  ]
+}

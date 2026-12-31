@@ -1,0 +1,7 @@
+{
+  "brand": "Land Rover",
+  "devices": [
+    {"model": "Land Rover Explore", "codename": "LRExplore", "name": "Explore", "source": "google-play"},
+    {"model": "Land Rover Explore R", "codename": "LRExploreR", "name": "Land Rover Explore R", "source": "google-play"}
+  ]
+}

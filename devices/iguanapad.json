@@ -1,0 +1,6 @@
+{
+  "brand": "IguanaPad",
+  "devices": [
+    {"model": "XM14G", "codename": "XM14G", "name": "XM14G", "source": "google-play"}
+  ]
+}

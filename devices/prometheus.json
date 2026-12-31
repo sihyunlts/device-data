@@ -1,0 +1,6 @@
+{
+  "brand": "Prometheus",
+  "devices": [
+    {"model": "SMART TV", "codename": "stanford", "name": "PROMETHEUS", "source": "google-play"}
+  ]
+}

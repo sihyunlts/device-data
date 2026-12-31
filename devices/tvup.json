@@ -1,0 +1,8 @@
+{
+  "brand": "TVUp",
+  "devices": [
+    {"model": "Denali", "codename": "Denali_B866V2F", "name": "Denali", "source": "google-play"},
+    {"model": "HP5116", "codename": "HPA12_8GB", "name": "HP5116", "source": "google-play"},
+    {"model": "Mediacenter 6G 4K", "codename": "SEI300T", "name": "Mediacenter 6G 4K", "source": "google-play"}
+  ]
+}

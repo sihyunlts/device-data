@@ -1,0 +1,6 @@
+{
+  "brand": "At_Home_Series",
+  "devices": [
+    {"model": "At_Home", "codename": "At_Home", "name": "CTIHOMEUH50", "source": "google-play"}
+  ]
+}

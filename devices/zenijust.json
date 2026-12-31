@@ -1,0 +1,6 @@
+{
+  "brand": "Zenijust",
+  "devices": [
+    {"model": "H20", "codename": "H20_EEA", "name": "H20", "source": "google-play"}
+  ]
+}

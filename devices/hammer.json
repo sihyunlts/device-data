@@ -1,0 +1,23 @@
+{
+  "brand": "Hammer",
+  "devices": [
+    {"model": "Construction_3_5G", "codename": "Hammer_Construction_3_5G", "name": "Construction_3_5G_EEA", "source": "google-play"},
+    {"model": "Energy_X2", "codename": "Hammer_Energy_X2", "name": "Energy_X2_EEA", "source": "google-play"},
+    {"model": "Hammer_Blade_3", "codename": "Hammer_Blade_3", "name": "Hammer Blade 3", "source": "google-play"},
+    {"model": "Hammer_Blade_4", "codename": "Hammer_Blade_4", "name": "Hammer Blade 4", "source": "google-play"},
+    {"model": "Hammer_Blade_5G", "codename": "Hammer_Blade_5G", "name": "Hammer Blade 5G", "source": "google-play"},
+    {"model": "Blade_6_Pro", "codename": "Hammer_Blade_6_Pro", "name": "Hammer Blade 6 PRO", "source": "google-play"},
+    {"model": "Hammer Blade Va 5G", "codename": "HS2402", "name": "Hammer Blade Va 5G EEA", "source": "google-play"},
+    {"model": "Hammer_Construction", "codename": "Hammer_Construction", "name": "Hammer Construction", "source": "google-play"},
+    {"model": "Hammer_Energy_2_2022", "codename": "Energy_2_2022", "name": "Hammer Energy 2 2022", "source": "google-play"},
+    {"model": "Hammer_Explorer_Plus", "codename": "Explorer_Plus", "name": "Hammer Explorer Plus", "source": "google-play"},
+    {"model": "Hammer_Explorer_Pro", "codename": "Hammer_Expl_Pro", "name": "Hammer Explorer Pro", "source": "google-play"},
+    {"model": "Hammer_Construction_2_5G", "codename": "HS2403x", "name": "Hammer_Construction_2_5G_EEA", "source": "google-play"},
+    {"model": "Hammer_Construction_2_Thermal_5G", "codename": "HS2404x", "name": "Hammer_Construction_2_Thermal_5G_EEA", "source": "google-play"},
+    {"model": "Hammer_Iron_6", "codename": "HS2512", "name": "Hammer_Iron_6", "source": "google-play"},
+    {"model": "Hammer_Iron_6_5G", "codename": "Hammer_Iron_6_5G", "name": "Hammer_Iron_6_5G", "source": "google-play"},
+    {"model": "Iron_7_Thermal", "codename": "Iron_7_Thermal", "name": "Hammer_Iron_7_Thermal", "source": "google-play"},
+    {"model": "Iron Va", "codename": "HS2401x", "name": "Hammer_Iron_Va_EEA", "source": "google-play"},
+    {"model": "Workpad_LTE", "codename": "Hammer_Workpad_LTE", "name": "Hammer_Workpad_LTE", "source": "google-play"}
+  ]
+}

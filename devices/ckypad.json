@@ -1,0 +1,8 @@
+{
+  "brand": "Ckypad",
+  "devices": [
+    {"model": "Cpad10EEA", "codename": "Cpad10EEA", "name": "Cpad10EEA", "source": "google-play"},
+    {"model": "Ctab 12_EEA", "codename": "Ctab12_EEA", "name": "Ctab12_EEA", "source": "google-play"},
+    {"model": "Ctab14EEA", "codename": "Ctab14EEA", "name": "Ctab14EEA", "source": "google-play"}
+  ]
+}

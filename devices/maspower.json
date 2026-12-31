@@ -1,0 +1,7 @@
+{
+  "brand": "Maspower",
+  "devices": [
+    {"model": "MPT-1011", "codename": "MPT-1011", "name": "K7MPT-1011", "source": "google-play"},
+    {"model": "MPT-1012", "codename": "MPT-1012", "name": "K8MPT-1012", "source": "google-play"}
+  ]
+}

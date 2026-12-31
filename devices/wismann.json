@@ -1,0 +1,9 @@
+{
+  "brand": "Wismann",
+  "devices": [
+    {"model": "2K SMART TV", "codename": "jagalchi", "name": "WISMANN", "source": "google-play"},
+    {"model": "2K SMART TV", "codename": "stanford", "name": "WISMANN", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "elliniko", "name": "WISMANN", "source": "google-play"},
+    {"model": "4K SMART TV", "codename": "zhongshan", "name": "WISMANN", "source": "google-play"}
+  ]
+}

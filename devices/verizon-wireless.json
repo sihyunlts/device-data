@@ -1,0 +1,20 @@
+{
+  "brand": "Verizon Wireless",
+  "devices": [
+    {"model": "5059S", "codename": "U50PLUS", "name": "5059S", "source": "google-play"},
+    {"model": "QMV7A", "codename": "QMV7A", "name": "Ellipsis 7", "source": "google-play"},
+    {"model": "QMV7B", "codename": "QMV7A", "name": "Ellipsis 7", "source": "google-play"},
+    {"model": "QMV7A", "codename": "QMV7A", "name": "Ellipsis 7 (QMV7A)", "source": "google-play"},
+    {"model": "QMV7B", "codename": "QMV7A", "name": "Ellipsis 7 (QMV7B)", "source": "google-play"},
+    {"model": "QTAQZ3", "codename": "QTAQZ3", "name": "Ellipsis 8", "source": "google-play"},
+    {"model": "QTASUN1", "codename": "QTASUN1", "name": "Ellipsis 8 HD", "source": "google-play"},
+    {"model": "QTASUN2", "codename": "QTASUN1", "name": "Ellipsis 8 HD", "source": "google-play"},
+    {"model": "QTAIR7", "codename": "QTAIR7", "name": "Ellipsis 10", "source": "google-play"},
+    {"model": "QTAXIA1", "codename": "QTAXIA1", "name": "Ellipsis ® 10 HD", "source": "google-play"},
+    {"model": "QTASUN2", "codename": "QTASUN2", "name": "Gizmo Tab", "source": "google-play"},
+    {"model": "QTASUN2", "codename": "QTASUN2", "name": "Gizo Tab", "source": "google-play"},
+    {"model": "QTAQZ3KID", "codename": "QTAQZ3KID", "name": "QTAQZ3KID", "source": "google-play"},
+    {"model": "9198S", "codename": "Transformer_VZW", "name": "TCL TAB Pro 5G", "source": "google-play"},
+    {"model": "Wear24", "codename": "dorado", "name": "Wear24", "source": "google-play"}
+  ]
+}

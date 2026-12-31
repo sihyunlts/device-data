@@ -1,0 +1,6 @@
+{
+  "brand": "KPP(KR)",
+  "devices": [
+    {"model": "KSTB2500", "codename": "KSTB2500", "name": "Swan", "source": "google-play"}
+  ]
+}

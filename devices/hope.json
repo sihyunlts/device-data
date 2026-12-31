@@ -1,0 +1,6 @@
+{
+  "brand": "HOPE",
+  "devices": [
+    {"model": "S25u", "codename": "HOPE_S25u", "name": "S25u", "source": "google-play"}
+  ]
+}

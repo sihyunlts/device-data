@@ -1,0 +1,6 @@
+{
+  "brand": "SENSONICS",
+  "devices": [
+    {"model": "K3C_7570", "codename": "K3C", "name": "K3C_7570", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "brand": "Pretech",
+  "devices": [
+    {"model": "L1108", "codename": "1108A", "name": "1108", "source": "google-play"},
+    {"model": "L1108", "codename": "1108A", "name": "1108A", "source": "google-play"},
+    {"model": "L1008", "codename": "L1008", "name": "L1008", "source": "google-play"},
+    {"model": "L1009", "codename": "L1009", "name": "L1009", "source": "google-play"},
+    {"model": "P301_L1108", "codename": "L1108", "name": "L1108", "source": "google-play"},
+    {"model": "L1208", "codename": "L1208", "name": "L1208", "source": "google-play"},
+    {"model": "WP30", "codename": "WP30", "name": "WP30", "source": "google-play"},
+    {"model": "WP101", "codename": "WP101", "name": "WP101", "source": "google-play"},
+    {"model": "WP103", "codename": "WP103", "name": "WP103", "source": "google-play"},
+    {"model": "WP106", "codename": "WP106", "name": "WP106", "source": "google-play"}
+  ]
+}

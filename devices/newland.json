@@ -1,0 +1,32 @@
+{
+  "brand": "Newland",
+  "devices": [
+    {"model": "NLS-MT93", "codename": "MT93", "name": "MT93", "source": "google-play"},
+    {"model": "N950", "codename": "SmartPOS", "name": "N950", "source": "google-play"},
+    {"model": "NLS-MT90", "codename": "NLS-MT90-GL", "name": "Newland NLS-MT90", "source": "google-play"},
+    {"model": "NLS-N7", "codename": "NLS-N7-GL", "name": "Newland NLS-N7", "source": "google-play"},
+    {"model": "NLS-NQuire", "codename": "NLS-NQuire", "name": "Newland NLS-NQuire", "source": "google-play"},
+    {"model": "NLS-MT93", "codename": "NLS-MT93", "name": "NLS-MT93", "source": "google-play"},
+    {"model": "NLS-MT95", "codename": "NLS-MT95", "name": "NLS-MT95", "source": "google-play"},
+    {"model": "NLS-MT65", "codename": "NLS-MT6550-AM", "name": "NLS-MT6550-AM", "source": "google-play"},
+    {"model": "NLS-MT65", "codename": "NLS-MT6552-EEA", "name": "NLS-MT6552-EEA", "source": "google-play"},
+    {"model": "NLS-MT65", "codename": "NLS-MT6552-GL", "name": "NLS-MT6552-GL", "source": "google-play"},
+    {"model": "NLS-MT65", "codename": "NLS-MT6552-RU", "name": "NLS-MT6552-RU", "source": "google-play"},
+    {"model": "NLS-MT65", "codename": "NLS-MT6555-GL", "name": "NLS-MT6555-GL", "source": "google-play"},
+    {"model": "NLS-MT67", "codename": "NLS-MT6755-GL", "name": "NLS-MT6755-GL", "source": "google-play"},
+    {"model": "NLS-MT67", "codename": "NLS-MT6757", "name": "NLS-MT6757", "source": "google-play"},
+    {"model": "NLS-MT90", "codename": "NLS-MT9052-GL", "name": "NLS-MT9050-AM", "source": "google-play"},
+    {"model": "NLS-MT90", "codename": "NLS-MT9052-GL", "name": "NLS-MT9052-EEA", "source": "google-play"},
+    {"model": "NLS-MT90", "codename": "NLS-MT9052-GL", "name": "NLS-MT9052-GL", "source": "google-play"},
+    {"model": "NLS-MT90", "codename": "NLS-MT9052-GL", "name": "NLS-MT9052-RU", "source": "google-play"},
+    {"model": "NLS-MT90", "codename": "NLS-MT9055-GL", "name": "NLS-MT9055-GL", "source": "google-play"},
+    {"model": "NLS-MT95", "codename": "NLS-MT9556", "name": "NLS-MT9556", "source": "google-play"},
+    {"model": "NLS-N7", "codename": "NLS-N7", "name": "NLS-N7", "source": "google-play"},
+    {"model": "NLS-NFT10", "codename": "NLS-NFT10-GL", "name": "NLS-NFT10", "source": "google-play"},
+    {"model": "NLS-NFT10", "codename": "NLS-NFT10-RU", "name": "NLS-NFT10", "source": "google-play"},
+    {"model": "NLS-SD100P", "codename": "NLS-SD100P", "name": "NLS-SD100P", "source": "google-play"},
+    {"model": "S30", "codename": "S30", "name": "S30", "source": "google-play"},
+    {"model": "S90", "codename": "S90", "name": "S90Pro", "source": "google-play"},
+    {"model": "X70", "codename": "X70", "name": "X70", "source": "google-play"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "brand": "LLOYD",
+  "devices": [
+    {"model": "ATV R1", "codename": "R1", "name": "Android TV", "source": "google-play"},
+    {"model": "ATV R2", "codename": "R2", "name": "Android TV", "source": "google-play"},
+    {"model": "LLO41F", "codename": "landen", "name": "Havells India Ltd", "source": "google-play"},
+    {"model": "LLOYD SMART TV 2K", "codename": "landen", "name": "Havells India Ltd", "source": "google-play"},
+    {"model": "LLOYD 2K SMART TV", "codename": "umeda", "name": "LLOYD 2K SMART TV", "source": "google-play"},
+    {"model": "LLOYD 4K SMART NF TV", "codename": "SW6H", "name": "LLOYD 4K SMART NF TV", "source": "google-play"},
+    {"model": "LLOYD 4K SMART TV", "codename": "anaheim", "name": "LLOYD 4K SMART TV", "source": "google-play"},
+    {"model": "LLOYD 4K SMART TV", "codename": "SW6H", "name": "LLOYD 4K SMART TV", "source": "google-play"},
+    {"model": "R3", "codename": "R3", "name": "R3", "source": "google-play"}
+  ]
+}

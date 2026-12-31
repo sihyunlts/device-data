@@ -1,0 +1,13 @@
+{
+  "brand": "Umx(Ultimate Mobile Experience)",
+  "devices": [
+    {"model": "U2-PLUS-TE-VR", "codename": "U2-PLUS-TE-VR", "name": "U2-PLUS-TE-VR", "source": "google-play"},
+    {"model": "U2VR", "codename": "U2VR", "name": "U2VR", "source": "google-play"},
+    {"model": "U3AR", "codename": "U3AR", "name": "U3AR", "source": "google-play"},
+    {"model": "U504TL", "codename": "U504TL", "name": "U504TL", "source": "google-play"},
+    {"model": "U673C", "codename": "U673C", "name": "U673C", "source": "google-play"},
+    {"model": "U683CL", "codename": "U683CL", "name": "U683CL", "source": "google-play"},
+    {"model": "U693CL", "codename": "U693CL", "name": "U693CL", "source": "google-play"},
+    {"model": "U696CL", "codename": "U696CL", "name": "U696CL", "source": "google-play"}
+  ]
+}
